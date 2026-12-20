@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1019">
+<title>История архитектуры</title>
+<link rel="icon" type="image/svg+xml" href="./column.svg">
+
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+<button id="home" title="К началу"><img src="./column.svg" alt="" width="40" height="44"><span>История архитектуры</span></button>
+<nav>
+<button id="search" aria-label="Поиск" title="Поиск по атласу"><i data-icon="search"></i><span>Поиск</span><kbd>/</kbd></button>
+<button id="list" aria-label="Каталог" title="Каталог"><i data-icon="grid"></i><span>Каталог</span></button>
+<button id="help" aria-label="Об атласе" title="Об атласе"><i data-icon="info"></i></button>
+</nav>
+</header>
+<main>
+<section id="space" aria-label="Трёхмерный граф">
+<canvas id="map" tabindex="0" aria-label="Вращайте стрелками. Клавиши плюс и минус меняют масштаб. Для выбора темы откройте каталог."></canvas>
+<div id="tools">
+<button id="plus" title="Приблизить" aria-label="Приблизить"><i data-icon="plus"></i></button>
+<button id="minus" title="Отдалить" aria-label="Отдалить"><i data-icon="minus"></i></button>
+<button id="reset" title="Вернуть ракурс" aria-label="Вернуть ракурс"><i data-icon="focus"></i></button>
+<button id="wide" title="Развернуть граф" aria-label="Развернуть граф"><i data-icon="wide"></i></button>
+</div>
+<div id="guide"><i data-icon="rotate"></i>Потяните, чтобы вращать <i data-icon="wheel"></i>Колесо меняет масштаб</div>
+</section>
+<aside aria-live="polite" id="panel"></aside>
+</main>
+<footer><div id="eras" aria-label="Эпохи"></div></footer>
+<dialog id="library" aria-label="Каталог">
+<div class="line"><h2>Каталог</h2><button data-close aria-label="Закрыть"><i data-icon="close"></i></button></div>
+<label><i data-icon="search"></i><input type="search" placeholder="Стиль, здание, страна или технология" aria-label="Поиск по атласу"></label>
+<div id="filters"></div><div id="results"></div>
+</dialog>
+<dialog id="article" aria-label="Статья"></dialog>
+<dialog id="light" aria-label="Фотография"></dialog>
+<dialog id="about" aria-label="Об атласе">
+<div class="line"><h2>Об атласе</h2><button data-close aria-label="Закрыть"><i data-icon="close"></i></button></div>
+<p id="count"></p>
+<p>Выберите фотографию или точку, чтобы перенести её в центр. Яркие линии связывают выбранную тему с ближайшими. В статье объясняется, где есть преемственность, а где мы сопоставляем похожие решения. Расстояние в пространстве не измеряет время.</p>
+<p>Поверните граф мышью или пальцем. Масштаб меняется колесом, двумя пальцами или кнопками. Выберите эпоху внизу для перехода к одной из её ключевых тем.</p>
+<p>Нажмите / для поиска, Esc для возврата. Стрелки в фокусе графа меняют ракурс, в карточке ведут к соседней теме по хронологии.</p>
+<p>Границы эпох условны. Дата традиции может не совпадать с датой постройки примера. Источники и сведения о правах на снимок есть в каждой статье.</p>
+</dialog>
+<noscript>Для интерактивного атласа включите JavaScript в браузере.</noscript>
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+</body></html>
