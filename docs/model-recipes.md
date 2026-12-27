@@ -1,4 +1,4 @@
-# 3D model recipes / Рецепты 3D-моделей
+# 3D model recipes
 
 [← Contribution guide](../CONTRIBUTING.md)
 
@@ -32,7 +32,7 @@ Example: the existing `malta` recipe is index 0 in `ancient.cjs`. The call `B(0,
 
 ## Workflow: revise or add a building
 
-1. Identify the permanent object ID, exact building/part, dates and state. Start from an official site, measured drawings when available, and multiple licensed/reference photographs. In a PR include links, even when photographs are not redistributed.
+1. Identify the permanent object ID, exact building/part, dates and state. Start from an official site, measured drawings when available, and multiple licensed/reference photographs. In your submission include links, even when photographs are not redistributed.
 2. Analyze massing and axes, plan proportions, levels, structure and openings. Identify 3–5 traits that make this building distinct (e.g. number of bays, vault type, roof, asymmetry, procession). Distinguish reconstruction from surviving fabric.
 3. Keep the recipe in small parametric blocks. Name reusable parameters, use loops only for verified repetition, and preserve the silhouette, hierarchy and structural logic. Do not hide important geometry in decoration. A unique object should not simply reuse a generic recipe. Separate phases or explicitly state what is not shown. Avoid protected imported meshes and textures.
 4. Find the existing ID in `ids.json` and its index in the correct file. For a new model, append a unique ID to the array (do not reorder existing IDs), add a matching case to modern.cjs, and create/update the corresponding JSON card. Use a new case even if the building shares a typology with another.
@@ -54,7 +54,7 @@ node src/bob/generate.cjs malta
 npm test
 ```
 
-Replace `malta` with the chosen ID. The default Windows path is `qa/bob/bob-windows-x86_64.exe`. With no argument the generator rebuilds every recipe; do not do this for a one-object change. Generated `.pipe` and `.stl` files in `qa/bob/work` are intermediate files and are not committed. Commit the edited recipe, updated `.mesh`, JSON card if needed and relevant licensed references. Keep stable geometry IDs.
+Replace `malta` with the chosen ID. The default Windows path is `qa/bob/bob-windows-x86_64.exe`. With no argument the generator rebuilds every recipe; do not do this for a one-object change. Generated `.pipe` and `.stl` files in `qa/bob/work` are intermediate files and are not committed. Submit the finished recipe as plain TXT, the JSON card with its stable ID, and the licensed references and PNG/JPEG previews. Do not attach binary meshes; the owner regenerates them after review.
 
 6. Open `exports/site/index.html?lang=en#<id>` and `?lang=ru#<id>`. Rotate the model in 3D. Compare front, side, top and oblique views against sources. Check the card's date, phase, caption, reference image and both language versions. Verify that nothing contradicts the model.
 
@@ -71,17 +71,6 @@ Replace `malta` with the chosen ID. The default Windows path is `qa/bob/bob-wind
 | Accessibility & UI | Both RU/EN cards; preview on desktop/mobile, rotate without breaking the interface |
 | Rights | Original contribution, no pirated meshes or protected drawings; third-party licenses preserved |
 
-Run `npm test` for all recipe compilation, mesh structure and corpus checks. With Playwright Chromium installed (`npm install` followed by `npx playwright install chromium`), use `npm run qa:models` and `npm run qa:ui`. No automated test proves historical accuracy. Include reference views and before/after screenshots in the PR; note what you could not verify.
+Run `npm test` for all recipe compilation, mesh structure and corpus checks. With Playwright Chromium installed (`npm install` followed by `npx playwright install chromium`), use `npm run qa:models` and `npm run qa:ui`. No automated test proves historical accuracy. Include reference views and before/after screenshots in the submission; note what you could not verify.
 
-The mesh format uses two little-endian uint16 counts (vertices, faces), then three uint16 coordinates per vertex and three uint16 indices per face (the high bit marks edge visibility). Do not edit the binary manually. Bob is responsible for polygonal surface generation; the atlas renderer converts the mesh to WebGL. Read [original pipeline notes](models.md).
-
----
-
-## Правила для русскоязычных участников
-
-1. Найдите ID здания в `src/objects` и `src/bob/ids.json`. Определите, что именно моделируется: весь ансамбль, отдельный объём, фрагмент, современная руина или реконструкция. Для датировки используйте фазу показанной постройки.
-2. Найдите план, разрез, фасады и несколько фотографий; источники приведите в PR. Выделите отличительные конструктивные признаки, а не только абстрактный силуэт. Не заявляйте обмерную точность без обмеров.
-3. Для геометрии используйте Bob 1.3.2. Рецепты находятся в трёх файлах по индексам ID: 0–54 ancient.cjs, 55–106 middle.cjs, 107+ modern.cjs. Новые ID добавляются в конец, существующие не переставляются. Основной фасад направлен к −Y, ось Z вверх. Параметры и сигнатуры приведены выше.
-4. Установите BOB_BIN, выполните `node src/bob/generate.cjs <id>`, затем `npm test`. Для одной правки не пересобирайте все модели. Сохраняйте исходный рецепт, одноимённый .mesh и карточку, не промежуточные .stl/.pipe.
-5. Сравните фронтальный, боковой, верхний и перспективный ракурсы с референсами; проверьте масштаб, число опор, пролёты, ярусы, силуэт и соответствие карточке на обоих языках. Неподтверждённые детали обозначайте явно.
-6. Отправьте pull request с ID, ссылками на источники, скриншотами до/после и результатами проверок. Оригинальные работы распространяются на открытых лицензиях Atlas; сохраняйте права сторонних материалов.
+The mesh format uses two little-endian uint16 counts (vertices, faces), then three uint16 coordinates per vertex and three uint16 indices per face (the high bit marks edge visibility). Do not edit the binary manually. Bob is responsible for polygonal surface generation; the atlas renderer converts the mesh to WebGL. Read [the pipeline notes](models.md). Send the ready plain-text recipe through the [submission form](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml); only the owner may integrate approved changes into the official repository.

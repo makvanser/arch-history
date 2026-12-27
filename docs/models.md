@@ -1,18 +1,19 @@
-# Модели атласа · 27.12.2026
+# Atlas model pipeline
 
-В атласе 184 карточки. У 28 сохранилась прежняя процедурная геометрия, у 156 добавлены отдельные схемы из Bob. Это учебные макеты с условными пропорциями и упрощённым окружением. Город, ансамбль, тип сооружения или технологию может представлять один фрагмент. Макеты не являются результатом обмеров или фотограмметрии. Сведения о памятнике и исходной фотографии находятся в его [документе](authoring.md). Снимок можно открыть в статье.
+The 184 cards use 28 procedural geometries and 156 separate Bob schematic meshes. These are educational models with approximate proportions and simplified surroundings, not surveyed or photogrammetric reconstructions. A city, ensemble, building type or technique may be represented by a clearly identified fragment.
 
-[Подробное двуязычное руководство для участников](model-recipes.md).
+For full modeling rules, see [3D model recipes](model-recipes.md); for sending work to the owner, see [Contributing](../CONTRIBUTING.md).
 
-## Как подготовить новый макет
+## Local generation
 
-1. Используйте [Bndrwe/bob](https://github.com/Bndrwe/bob/releases/tag/v1.3.2). Текущая сборка создана в Bob 1.3.2. Задайте BOB_BIN как путь к проверенному исполняемому файлу. Локальный путь по умолчанию — qa/bob/bob-windows-x86_64.exe.
-2. Сопоставьте существующему id его место в src/bob/ids.json. Порядок стабилен, новые записи добавляйте в конец. Для первых 55 макетов рецепты находятся в ancient.cjs, следующие 52 в middle.cjs, остальные в modern.cjs. В каждом случае координата Z направлена вверх, основной фасад — к отрицательной Y. Новые рецепты проверяйте по планам, разрезам и фотографиям. Не выдавайте гипотетические детали за документированные.
-3. Из корня выполните `node src/bob/generate.cjs etruscan`, заменив имя нужным id. Без аргументов команда обновляет весь набор. Генератор создаёт Bob Pipe, вызывает Bob с экспортом всех частей в STL и преобразует результат в assets/models/<id>.mesh. Промежуточные файлы остаются в qa/bob/work. В статье обновляется только ссылка geometry со значением bob:<id>.
-4. Выполните `node src/build.mjs`. Для обычной сборки из готовых сеток Bob не требуется. Проверьте `node qa/models.cjs`, `node qa/inspect.cjs` и `node qa/orbit.cjs` с Playwright и Edge. Просмотрите контрольные листы qa/bob/contact-*.jpg, проверьте ракурсы и подпись в RU и EN.
+Use official Bob 1.3.2. Set BOB_BIN to the verified executable path; the default Windows location is qa/bob/bob-windows-x86_64.exe. Find the permanent ID in src/bob/ids.json; it maps to ancient.cjs (0–54), middle.cjs (55–106), and modern.cjs (107 onwards). Append IDs, never reorder them. Z is vertical and the main front faces negative Y. Use multiple photographs, plans, sections and reliable publications.
 
-## Доставка и отрисовка
+Run node src/bob/generate.cjs <id> from the project root, replacing <id> with the selected ID. The generator compiles Bob Pipe, exports STL, packs assets/models/<id>.mesh, and maps geometry bob:<id> to the card. Intermediate work stays under qa/bob/work. Run npm test; optionally run the browser checks described in the recipe guide.
 
-Файл mesh содержит два 16-битных счётчика, по три 16-битных координаты на вершину и три индекса на треугольник. Старший бит индекса задаёт видимость следующего ребра. Плоские диагонали от триангуляции скрыты. Единый масштаб сохраняет соотношение сторон. В WebGL ось Y направлена вверх.
+Submit the finished object JSON, recipe as inert TXT, annotated PNG/JPEG previews and source/licensing information. Do not send executable scripts, archives or binary meshes. The owner regenerates accepted models in a controlled environment.
 
-Сборка проверяет длину буфера и допустимость индексов, затем включает один набор геометрии в models.js для обеих локалей и автономного запуска. Буферы WebGL создаются при показе и вытесняются из кэша по мере просмотра. Камера и выбор начального ракурса находятся в src/graph.js, свет и материал в src/hologram.js. Если WebGL недоступен, у новых моделей остаётся вращаемый каркас. Для прежних процедурных объектов в этом режиме доступна фотография.
+## Delivery and rendering
+
+Each mesh has two little-endian uint16 counts, three uint16 coordinates per vertex, three encoded indices per triangle; the high index bit marks edge visibility. Flat triangulation diagonals are hidden. Normalization preserves relative proportions but not physical dimensions. WebGL uses Y-up.
+
+The builder verifies lengths and indices and includes one shared geometry archive in models.js. WebGL buffers are created when needed and evicted as required. Camera/view selection is handled in src/graph.js, lighting/materials in src/hologram.js. A wireframe fallback is available for Bob models when WebGL is unavailable; older procedural objects can show the photograph.

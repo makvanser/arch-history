@@ -64,7 +64,7 @@ cd arch-history
 
 **[Участвовать в проекте / Contributing](CONTRIBUTING.md)** · [Рецепты 3D-моделей / Model recipes](docs/model-recipes.md).
 
-Заметили спорную датировку, ошибку в модели или хотите предложить памятник? [Откройте задачу](https://github.com/makvanser/arch-history/issues/new) и приложите ссылку на объект и, по возможности, источник или чертёж.
+Заметили спорную датировку, ошибку в модели или хотите предложить памятник? [Отправьте заявку](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml) с готовыми материалами и ссылками на источники. Все материалы проверяются владельцем; прямого доступа к записи в репозиторий нет.
 
 ## English
 
@@ -72,7 +72,7 @@ cd arch-history
 
 Start with [Ancient Egypt](https://makvanser.github.io/arch-history/?lang=en#chapter:egypt), [Ancient Greece](https://makvanser.github.io/arch-history/?lang=en#chapter:greece), or [Rome](https://makvanser.github.io/arch-history/?lang=en#rome). Select a model to see photographs, dates and sources. Models are schematic and proportions are approximate.
 
-Drag to orbit, Shift-drag to pan, and scroll or pinch to zoom. Press `/` to search and `Esc` to return. [Report a correction or suggest a building](https://github.com/makvanser/arch-history/issues/new).
+Drag to orbit, Shift-drag to pan, and scroll or pinch to zoom. Press `/` to search and `Esc` to return. [Submit a correction, building or model for owner review](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml). Only the owner can approve and publish contributions.
 
 ### Run locally
 
