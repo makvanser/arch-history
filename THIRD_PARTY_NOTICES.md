@@ -8,7 +8,7 @@ Images were prepared for web display (including resizing and WebP conversion whe
 
 Некоторые изображения памятников могут подпадать под дополнительные правила охраны культурного наследия или авторских прав на архитектурные произведения. A photographic license does not necessarily clear rights in the depicted building or all local heritage restrictions. The source pages for the Colosseum and Baths of Caracalla, for example, disclose Italian cultural-heritage notices; see [Article 108 of the Italian cultural heritage code](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=108&atto.codiceRedazionale=004G0066&atto.dataPubblicazioneGazzetta=2004-02-24). No new grant of those permissions is asserted here.
 
-## Image credits (272 files)
+## Image credits (273 files)
 
 | File | Creator / credit | Original source | License or status |
 | --- | --- | --- | --- |
@@ -299,3 +299,4 @@ For the exact project license scope see [LICENSE-CONTENT.md](LICENSE-CONTENT.md)
 | `assets/photos/aztec-study-detail.webp` | Gary Todd from Xinzheng, China | [Source](https://commons.wikimedia.org/wiki/File:Model_of_Tenochtitlan_Ceremonial_Center_Great_Temple_%289755406755%29.jpg) | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | `assets/photos/inca-study-detail.webp` | bobistraveling | [Source](https://commons.wikimedia.org/wiki/File:218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | `assets/photos/empire-archive-plan.jpg` | Anonymous engraver · Paris Musées / Musée Carnavalet – Histoire de Paris | [Source](https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/plans-et-elevations-de-l-arc-de-triomphe) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `assets/photos/byzantine-plan-section.webp` | Wilhelm Lübke / Max Semrau, 1908; two scans assembled for Atlas | [Plan](https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Grundriss.jpg), [Section](https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Laengsschnitt.jpg) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
