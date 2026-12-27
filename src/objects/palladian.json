@@ -14,7 +14,9 @@
     "example": "Вилла Ротонда",
     "place": "Виченца, Италия",
     "description": "Андреа Палладио дал жилой вилле четыре парадных фасада. Из каждого портика открывается отдельный вид на окрестности.",
-    "innovation": "В квадрат плана вписан круглый зал под куполом. Пересечение осей связывает четыре лестницы и позволяет выйти в сад с любой стороны."
+    "innovation": "В квадрат плана вписан круглый зал под куполом. Пересечение осей связывает четыре лестницы и позволяет выйти в сад с любой стороны.",
+    "history": "Андреа Палладио проектировал виллу для Паоло Альмерико близ Виченцы. Строительство продолжилось после смерти архитектора при участии Винченцо Скамоцци. Вилла служила резиденцией, а не обычным сельскохозяйственным хозяйством.",
+    "structure": "Четыре портика ориентируют квадратный объём на разные виды ландшафта, а круглый центральный зал соединяет две пересекающиеся оси. В отличие от античного храма, здесь портик повторяется на всех фасадах: образец повлиял на загородные дома последующих столетий."
   },
   "en": {
     "name": "Palladianism",
@@ -23,7 +25,9 @@
     "example": "Villa La Rotonda",
     "place": "Vicenza, Italy",
     "description": "Andrea Palladio gave a private villa four formal fronts. Each portico frames a different view of the countryside.",
-    "innovation": "A circular domed hall sits within a square plan. Intersecting axes connect four stairways, opening the house to the garden on every side."
+    "innovation": "A circular domed hall sits within a square plan. Intersecting axes connect four stairways, opening the house to the garden on every side.",
+    "history": "Andrea Palladio designed the villa for Paolo Almerico near Vicenza. Work continued after his death with Vincenzo Scamozzi. The building served as a residence rather than an ordinary agricultural estate.",
+    "structure": "Four porticoes orient the square volume towards different views, while a circular central hall connects two intersecting axes. Unlike an ancient temple, the portico repeats on every elevation, influencing later country-house architecture."
   },
   "wikipedia": [
     "Villa La Rotonda",

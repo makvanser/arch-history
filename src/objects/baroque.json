@@ -14,7 +14,9 @@
     "example": "Сан-Карло-алле-Куаттро-Фонтане",
     "place": "Рим, Италия",
     "description": "Франческо Борромини вписал храм в тесный участок на перекрёстке. Выпуклые и вогнутые участки фасада создают волнообразный силуэт.",
-    "innovation": "Над сложным контуром стен арки и паруса образуют опору для овального купола. Размер кессонов уменьшается к фонарю, зрительно увеличивая высоту."
+    "innovation": "Над сложным контуром стен арки и паруса образуют опору для овального купола. Размер кессонов уменьшается к фонарю, зрительно увеличивая высоту.",
+    "history": "Небольшая церковь построена для ордена тринитариев в Риме. Работы над храмом начались в 1638 году; фасад относится к позднему этапу творчества Борромини.",
+    "structure": "В плане продольная ось и поперечные углубления образуют взаимосвязанный контур стен. Белый интерьер делает особенно заметными ритм колонн, движение антаблемента и переход к овальному куполу. Это показательный пример того, как геометрия создаёт пространственный эффект без богатой полихромной отделки."
   },
   "en": {
     "name": "Baroque",
@@ -23,7 +25,9 @@
     "example": "San Carlo alle Quattro Fontane",
     "place": "Rome, Italy",
     "description": "Francesco Borromini fitted the church onto a tight corner site. Alternating convex and concave sections give the façade its undulating profile.",
-    "innovation": "Arches and pendentives support an oval dome above the complex outline of the walls. The coffers shrink towards the lantern, making the dome appear taller."
+    "innovation": "Arches and pendentives support an oval dome above the complex outline of the walls. The coffers shrink towards the lantern, making the dome appear taller.",
+    "history": "The small church was built for the Trinitarian order in Rome. Work began in 1638; the facade belongs to the late phase of Borromini’s career.",
+    "structure": "In plan, the longitudinal axis and lateral recesses form a continuous wall contour. The white interior emphasises the rhythm of columns, the movement of the entablature and the transition to the oval dome. Geometry creates the spatial effect without elaborate polychrome finishes."
   },
   "wikipedia": [
     "San Carlo alle Quattro Fontane",
@@ -56,5 +60,16 @@
   "architect": [
     "Франческо Борромини",
     "Francesco Borromini"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/baroque-study-detail.webp",
+    "author": "Architas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_%28Rome%29_-_Dome.jpg",
+    "caption": [
+      "Овальный купол и уменьшающиеся кессоны",
+      "Oval dome and diminishing coffers"
+    ]
+  }
 }

@@ -14,7 +14,9 @@
     "example": "Дом Шрёдер",
     "place": "Утрехт, Нидерланды",
     "description": "Геррит Ритвельд и Трюс Шрёдер разложили фасад на цветные линии и прямоугольные плоскости. Они словно продолжаются за пределами замкнутой коробки дома.",
-    "innovation": "Днём подвижные перегородки верхнего этажа убирают, образуя общее пространство. Вечером их возвращают на место, выделяя отдельные спальни."
+    "innovation": "Днём подвижные перегородки верхнего этажа убирают, образуя общее пространство. Вечером их возвращают на место, выделяя отдельные спальни.",
+    "history": "Дом построен в Утрехте в 1924 году по проекту Геррита Ритвельда для Трюс Шрёдер, активно участвовавшей в разработке жилой среды. Он примыкает к торцу обычной кирпичной застройки.",
+    "structure": "На первом этаже сохраняются более традиционные помещения, тогда как верхний можно открывать и разделять. Угловое окно и балконы подчёркивают независимость горизонтальных и вертикальных элементов. Цвет выделяет детали, не имитируя массивность стены: идеи группы De Stijl становятся средствами организации повседневного пространства."
   },
   "en": {
     "name": "De Stijl",
@@ -23,7 +25,9 @@
     "example": "Rietveld Schröder House",
     "place": "Utrecht, Netherlands",
     "description": "Gerrit Rietveld and Truus Schröder broke the façade into coloured lines and rectangular planes. They seem to extend beyond the enclosing box of the house.",
-    "innovation": "During the day, movable partitions slide away to create a shared upper floor. In the evening they return to divide it into individual bedrooms."
+    "innovation": "During the day, movable partitions slide away to create a shared upper floor. In the evening they return to divide it into individual bedrooms.",
+    "history": "Built in Utrecht in 1924, the house was designed by Gerrit Rietveld for Truus Schröder, who actively helped shape its domestic environment. It adjoins the end of a conventional brick terrace.",
+    "structure": "The ground floor retains more conventional rooms, whereas the upper floor can be opened and divided. A corner window and balconies emphasise the independence of horizontal and vertical elements. Colour distinguishes elements without suggesting massive walls: De Stijl ideas organise everyday space."
   },
   "wikipedia": [
     "Rietveld Schröder House",
@@ -52,5 +56,16 @@
     "ru": "1924",
     "en": "1924",
     "source": "https://whc.unesco.org/en/list/965"
+  },
+  "detail": {
+    "file": "assets/photos/de-stijl-study-detail.webp",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Casa_Rietveld_Schr%C3%B6der_11.jpg",
+    "caption": [
+      "Угловое окно и самостоятельные плоскости дома Шрёдер",
+      "Corner window and independent planes of the Schröder House"
+    ]
   }
 }

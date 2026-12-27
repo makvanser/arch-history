@@ -14,7 +14,8 @@
     "example": "Вокзал Чхатрапати-Шиваджи",
     "place": "Мумбаи, Индия",
     "description": "Вокзал соединяет викторианскую неоготику с местными формами башенок, куполов и каменной резьбы. Его часто рассматривают и как памятник индийской готики.",
-    "innovation": "Парадный корпус с центральным куполом скрывает переход к широким навесам перронов. Металлические фермы позволяют перекрыть сразу несколько путей."
+    "innovation": "Парадный корпус с центральным куполом скрывает переход к широким навесам перронов. Металлические фермы позволяют перекрыть сразу несколько путей.",
+    "history": "Вокзал завершён в Бомбее в 1887 году по проекту Фредерика Уильяма Стивенса. Он выражал роль железнодорожной администрации в колониальном городе. Готическая вертикаль, каменные башни, купол и детали, связанные с индийскими архитектурными традициями, сочетаются с функциональной планировкой вокзального комплекса. Для анализа важно сопоставить представительский административный фасад с протяжёнными железнодорожными платформами."
   },
   "en": {
     "name": "Indo-Saracenic architecture",
@@ -23,7 +24,8 @@
     "example": "Chhatrapati Shivaji Terminus",
     "place": "Mumbai, India",
     "description": "The station combines Victorian Gothic Revival architecture with local forms of turrets, domes and carved stonework. It is also widely regarded as an example of Indian Gothic.",
-    "innovation": "The formal front block with its central dome conceals the transition to broad platform canopies. Metal trusses span several tracks at once."
+    "innovation": "The formal front block with its central dome conceals the transition to broad platform canopies. Metal trusses span several tracks at once.",
+    "history": "The terminus was completed in Bombay in 1887 to the design of Frederick William Stevens. It expressed the role of railway administration in the colonial city. Gothic verticality, stone towers, a dome and details linked to Indian architectural traditions combine with the practical layout of a railway complex. Compare the representative administrative facade with the extended railway platforms."
   },
   "wikipedia": [
     "Chhatrapati Shivaji Terminus",

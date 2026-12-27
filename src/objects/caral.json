@@ -14,7 +14,8 @@
     "example": "Караль",
     "place": "Долина Супе, Перу",
     "description": "Над зелёной долиной реки на сухой террасе стоят шесть крупных ступенчатых сооружений. У подножия некоторых из них круглые площади утоплены в грунт, и на площадь нужно спускаться.",
-    "innovation": "Для заполнения платформ строители плели из растительного волокна сетчатые мешки, шикры. В них собирали камни и целыми мешками укладывали внутри кладки. Так мелкие камни оставались собраны в отдельные блоки."
+    "innovation": "Для заполнения платформ строители плели из растительного волокна сетчатые мешки, шикры. В них собирали камни и целыми мешками укладывали внутри кладки. Так мелкие камни оставались собраны в отдельные блоки.",
+    "history": "Караль сформировался в долине Супе на территории современного Перу в III тысячелетии до н. э. Монументальные платформы, площади и жилые зоны показывают сложную организацию поселения. Различия в размерах и планировке общественных сооружений указывают на их иерархию, хотя назначение отдельных помещений часто остаётся предметом исследования."
   },
   "en": {
     "name": "Early Andean cities",
@@ -23,7 +24,8 @@
     "example": "Caral",
     "place": "Supe Valley, Peru",
     "description": "Six large stepped structures stand on a dry terrace above the green river valley. At the foot of some, visitors descend into sunken circular plazas.",
-    "innovation": "To fill the platforms, builders wove net bags called shicras from plant fibres. They packed them with stones and laid the bags within the masonry, keeping small stones together in discrete units."
+    "innovation": "To fill the platforms, builders wove net bags called shicras from plant fibres. They packed them with stones and laid the bags within the masonry, keeping small stones together in discrete units.",
+    "history": "Caral developed in Peru’s Supe Valley during the third millennium BCE. Monumental platforms, plazas and residential areas reveal a complex settlement organisation. Differences in the size and layout of civic structures indicate a hierarchy, though the functions of particular rooms remain subjects of research."
   },
   "wikipedia": [
     "Caral",
@@ -58,5 +60,16 @@
     "ru": "Около 3000–1800 гг. до н. э.",
     "en": "c. 3000–1800 BCE",
     "source": "https://zonacaral.gob.pe/es/ruta-caral/ciudad-sagrada-de-caral/"
+  },
+  "detail": {
+    "file": "assets/photos/caral-study-detail.webp",
+    "author": "KyleThayer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Caral_1.JPG",
+    "caption": [
+      "Каменная кладка и ступени платформы",
+      "Stone masonry and platform steps"
+    ]
   }
 }

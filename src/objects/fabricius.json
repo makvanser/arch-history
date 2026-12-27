@@ -14,7 +14,8 @@
     "example": "Мост на остров Тиберина",
     "place": "Рим, Италия",
     "description": "С левого берега Тибра на остров ведёт мост с двумя широкими каменными арками. Четыре надписи сохранили имя Луция Фабриция, при котором здесь заменили деревянную переправу.",
-    "innovation": "В центральной опоре моста виден третий, узкий проём. Во время паводка вода проходит и сквозь него. Так поток встречает меньшее сопротивление и слабее давит на опору."
+    "innovation": "В центральной опоре моста виден третий, узкий проём. Во время паводка вода проходит и сквозь него. Так поток встречает меньшее сопротивление и слабее давит на опору.",
+    "history": "Мост Фабриция построен в 62 году до н. э. и соединяет левый берег Тибра с Тиберинским островом. Две основные каменные арки опираются на массивный речной устой с дополнительным отверстием. Оно позволяет пропускать воду при высоком уровне реки. Сохранившиеся надписи связывают сооружение с римским куратором дорог Луцием Фабрицием."
   },
   "en": {
     "name": "Pons Fabricius",
@@ -23,7 +24,8 @@
     "example": "Bridge to Tiber Island",
     "place": "Rome, Italy",
     "description": "Two broad stone arches span the river from its left bank to Tiber Island. Four inscriptions preserve the name of Lucius Fabricius, the official who oversaw the replacement of a wooden crossing here.",
-    "innovation": "A third, narrower opening pierces the central pier. At flood stage water can pass through it too, reducing resistance to the flow and relieving pressure on the pier."
+    "innovation": "A third, narrower opening pierces the central pier. At flood stage water can pass through it too, reducing resistance to the flow and relieving pressure on the pier.",
+    "history": "Pons Fabricius was built in 62 BCE and links the left bank of the Tiber with Tiber Island. Two main stone arches rest on a massive river pier with an additional opening. This helps water pass through at high river levels. Surviving inscriptions associate the work with the Roman roads curator Lucius Fabricius."
   },
   "wikipedia": [
     "Pons Fabricius",
@@ -51,5 +53,16 @@
     "ru": "62 г. до н. э.",
     "en": "62 BCE",
     "source": "https://www.turismoroma.it/en/node/80265"
+  },
+  "detail": {
+    "file": "assets/photos/fabricius-study-detail.webp",
+    "author": "Giovanni Battista Piranesi",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Piranesi-4020.jpg",
+    "caption": [
+      "Исторический обмерный фасад моста",
+      "Historic measured elevation of the bridge"
+    ]
   }
 }

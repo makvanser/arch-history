@@ -14,7 +14,8 @@
     "example": "Большая ступа в Санчи",
     "place": "Мадхья-Прадеш, Индия",
     "description": "Над холмом возвышается полусфера с оградой и каменными зонтами наверху. На четырёх резных воротах, торанах, разворачиваются сцены из жизни Будды и его прошлых рождений.",
-    "innovation": "Священный центр заключён в плотном массиве. Ограды и терраса задают два уровня обхода по часовой стрелке. При каждом повороте меняется вид на ворота и рельефы."
+    "innovation": "Священный центр заключён в плотном массиве. Ограды и терраса задают два уровня обхода по часовой стрелке. При каждом повороте меняется вид на ворота и рельефы.",
+    "history": "Большая ступа Санчи восходит к эпохе Ашоки и была увеличена в последующие столетия. Полусферический объём окружён ритуальными обходами на разных уровнях, а четыре резных ворот ориентируют подходы. В отличие от храма с внутренним залом, основное пространственное действие здесь происходит снаружи: движение вокруг священного центра организует архитектурную композицию."
   },
   "en": {
     "name": "Buddhist stupas",
@@ -23,7 +24,8 @@
     "example": "Great Stupa at Sanchi",
     "place": "Madhya Pradesh, India",
     "description": "A hemisphere crowned by a railing and stone parasols rises above the hill. Four carved gateways, or toranas, depict scenes from the Buddha’s life and previous births.",
-    "innovation": "A solid mass encloses the sacred centre. Railings and a terrace define clockwise processional routes on two levels. Each turn brings a new view of the gateways and reliefs."
+    "innovation": "A solid mass encloses the sacred centre. Railings and a terrace define clockwise processional routes on two levels. Each turn brings a new view of the gateways and reliefs.",
+    "history": "The Great Stupa at Sanchi originated in Ashoka’s period and was enlarged in later centuries. The hemispherical mound is surrounded by circumambulatory routes at different levels, with four carved gateways orienting approaches. Unlike a temple with an internal hall, its main spatial action occurs outside: movement around the sacred centre organises the architecture."
   },
   "wikipedia": [
     "Sanchi Stupa",

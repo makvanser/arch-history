@@ -14,7 +14,8 @@
     "example": "Крайслер-билдинг",
     "place": "Нью-Йорк, США",
     "description": "Уильям ван Ален превратил завершение небоскрёба в каскад сияющих дуг. Стальные орлы и детали с автомобильными мотивами напоминают о заказчике здания.",
-    "innovation": "Рёбра и листы нержавеющей стали образуют лёгкую облицовку короны. Треугольные окна прорезают её повторяющимися рядами, подчёркивая сужение к шпилю."
+    "innovation": "Рёбра и листы нержавеющей стали образуют лёгкую облицовку короны. Треугольные окна прорезают её повторяющимися рядами, подчёркивая сужение к шпилю.",
+    "history": "Крайслер-билдинг завершён в 1930 году в ходе нью-йоркского соревнования за высоту. Проект Уильяма ван Алена сочетает коммерческую башню с индивидуальным образом автомобильной компании. Нижние объёмы отступают ступенями, освобождая силуэт верхней части; на фоне регулярной сетки офисных окон металлическая корона выглядит самостоятельным архитектурным элементом. Сравнение основания, типового этажа и вершины показывает композиционный принцип ар-деко."
   },
   "en": {
     "name": "Art Deco",
@@ -23,7 +24,8 @@
     "example": "Chrysler Building",
     "place": "New York, United States",
     "description": "William Van Alen turned the skyscraper’s crown into a cascade of gleaming arcs. Steel eagles and automotive motifs recall the client who commissioned the building.",
-    "innovation": "Stainless steel ribs and sheets form a lightweight skin around the crown. Repeated rows of triangular windows emphasise its taper towards the spire."
+    "innovation": "Stainless steel ribs and sheets form a lightweight skin around the crown. Repeated rows of triangular windows emphasise its taper towards the spire.",
+    "history": "The Chrysler Building was completed in 1930 during New York’s competition for height. William Van Alen’s design combines a commercial tower with the image of an automobile company. Lower volumes step back to release the upper silhouette; against the regular office window grid, the metal crown becomes an architectural element in its own right. The base, typical floor and summit reveal Art Deco composition."
   },
   "wikipedia": [
     "Chrysler Building",
@@ -63,5 +65,16 @@
   "architect": [
     "Уильям ван Ален",
     "William Van Alen"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/art-deco-study-detail.webp",
+    "author": "Carol M. Highsmith",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_spire%2C_Manhattan%2C_by_Carol_Highsmith_%28LOC_highsm.04444%29.jpg",
+    "caption": [
+      "Архивный снимок короны Chrysler Building",
+      "Archival photograph of the Chrysler Building crown"
+    ]
+  }
 }

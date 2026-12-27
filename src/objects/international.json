@@ -14,7 +14,9 @@
     "example": "Сигрем-билдинг",
     "place": "Нью-Йорк, США",
     "description": "Людвиг Мис ван дер Роэ и Филип Джонсон отодвинули башню от красной линии Парк-авеню. Площадь перед входом открыла вид на всю высоту фасада.",
-    "innovation": "Несущий стальной каркас закрыт огнезащитой. Бронзовые двутавры на внешней стороне навесного фасада показывают ритм конструкции, хотя сами здание не несут."
+    "innovation": "Несущий стальной каркас закрыт огнезащитой. Бронзовые двутавры на внешней стороне навесного фасада показывают ритм конструкции, хотя сами здание не несут.",
+    "history": "Сигрем-билдинг построен в Нью-Йорке в 1954–1958 годах по проекту Миса ван дер Роэ при участии Филипа Джонсона. Башню отодвинули от Парк-авеню, оставив перед ней открытое пространство.",
+    "structure": "Стальной каркас скрыт за огнезащитой, тогда как бронзовые вертикальные профили снаружи подчёркивают регулярность фасада. Площадь с бассейнами превращает отступ от улицы в общественное пространство. Важна связь между типовым офисным этажом, фасадной сеткой и городской композицией."
   },
   "en": {
     "name": "International Style",
@@ -23,7 +25,9 @@
     "example": "Seagram Building",
     "place": "New York, United States",
     "description": "Ludwig Mies van der Rohe and Philip Johnson set the tower back from the Park Avenue street line. The entrance plaza opens a view of the full height of the façade.",
-    "innovation": "Fireproofing conceals the structural steel frame. Bronze I-sections on the outside of the curtain wall express the rhythm of the structure without carrying the building’s weight."
+    "innovation": "Fireproofing conceals the structural steel frame. Bronze I-sections on the outside of the curtain wall express the rhythm of the structure without carrying the building’s weight.",
+    "history": "The Seagram Building was constructed in New York in 1954–1958 by Mies van der Rohe with Philip Johnson. The tower was set back from Park Avenue to create an open plaza.",
+    "structure": "The steel frame is concealed behind fireproofing, while bronze external profiles emphasise the facade's regularity. The plaza with pools makes the street setback a public space. The relationship between repetitive office floors, facade grid and urban composition is essential."
   },
   "wikipedia": [
     "Seagram Building",
@@ -59,5 +63,16 @@
     "ru": "1956–1958",
     "en": "1956–1958",
     "source": "https://s-media.nyc.gov/agencies/lpc/lp/1666.pdf#page=2"
+  },
+  "detail": {
+    "file": "assets/photos/international-study-detail.webp",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Seagram_Building_Nov_2025_19.jpg",
+    "caption": [
+      "Входная площадь и бронзовый фасад Seagram Building",
+      "Entrance plaza and bronze façade of the Seagram Building"
+    ]
   }
 }

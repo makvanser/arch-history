@@ -14,7 +14,8 @@
     "example": "Шпайерский собор",
     "place": "Шпайер, Германия",
     "description": "Собор заложили в 1030 году как базилику с плоским потолком. К концу столетия над центральным нефом возвели каменные своды. Мощные пристенные полуколонны отмечают шаг каждого пролёта.",
-    "innovation": "Пересечение двух цилиндрических сводов образует крестовый свод. Значительная часть нагрузки передаётся к четырём углам каждой ячейки. В Шпайере под ними усилили каждую вторую опору аркады."
+    "innovation": "Пересечение двух цилиндрических сводов образует крестовый свод. Значительная часть нагрузки передаётся к четырём углам каждой ячейки. В Шпайере под ними усилили каждую вторую опору аркады.",
+    "history": "Императорский собор Шпайера строился и перестраивался в XI веке при Салической династии. Его протяжённое трёхнефное пространство и трансепт образуют ясную систему крупных пролётов. Крестовые своды центрального нефа требуют усиленных опор; чередование устоев делает конструктивный ритм видимым. Наружные галереи и башни усиливают самостоятельность отдельных объёмов."
   },
   "en": {
     "name": "Romanesque",
@@ -23,7 +24,8 @@
     "example": "Speyer Cathedral",
     "place": "Speyer, Germany",
     "description": "Work began in 1030 on a basilica with a flat ceiling. By the end of the century stone vaults spanned the nave. Massive engaged half-columns mark the rhythm of the bays.",
-    "innovation": "Two intersecting barrel vaults form a groin vault. Much of the load passes to the four corners of each bay. At Speyer builders strengthened every other pier of the arcade beneath them."
+    "innovation": "Two intersecting barrel vaults form a groin vault. Much of the load passes to the four corners of each bay. At Speyer builders strengthened every other pier of the arcade beneath them.",
+    "history": "The imperial cathedral of Speyer was built and rebuilt in the eleventh century under the Salian dynasty. Its long three-aisled space and transept form a clear system of large bays. Groin vaults in the central nave require strengthened supports; alternating piers make their structural rhythm visible. Exterior galleries and towers articulate separate volumes."
   },
   "wikipedia": [
     "Speyer Cathedral",
@@ -52,5 +54,16 @@
     "ru": "Начат около 1030 г.",
     "en": "Begun c. 1030",
     "source": "https://whc.unesco.org/en/list/168/"
+  },
+  "detail": {
+    "file": "assets/photos/romanesque-study-detail.webp",
+    "author": "Georg Dehio / Gustav von Bezold",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Dehio_48_Speyer.jpg",
+    "caption": [
+      "План Шпайерского собора",
+      "Plan of Speyer Cathedral"
+    ]
   }
 }

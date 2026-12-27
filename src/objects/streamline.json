@@ -14,7 +14,8 @@
     "example": "Павильон Де Ла Варр",
     "place": "Бексхилл-он-Си, Великобритания",
     "description": "Застеклённая лестница и длинные балконы павильона напоминают палубы пассажирского лайнера. В приморском здании Эриха Мендельсона и Сержа Чермаева особенно заметен обтекаемый язык модернизма.",
-    "innovation": "Стальной каркас освобождает закруглённый торец от массивной несущей стены. Сквозь стекло снаружи виден спиральный подъём лестницы."
+    "innovation": "Стальной каркас освобождает закруглённый торец от массивной несущей стены. Сквозь стекло снаружи виден спиральный подъём лестницы.",
+    "history": "Павильон открылся в 1935 году в Бексхилле-он-Си как общественный культурный комплекс на берегу Ла-Манша. План объединяет зрительный зал, кафе, террасы и открытые пространства для отдыха. Морской горизонт воспринимается через непрерывные полосы остекления и балконы; сомкнутые служебные массы контрастируют с открытым торцом лестницы. Обтекаемость здесь не декоративный мотив, а способ связать движение, досуг и морской пейзаж."
   },
   "en": {
     "name": "Streamline Moderne",
@@ -23,7 +24,8 @@
     "example": "De La Warr Pavilion",
     "place": "Bexhill-on-Sea, United Kingdom",
     "description": "A glazed staircase and long balconies recall the decks of an ocean liner. Erich Mendelsohn and Serge Chermayeff’s seaside pavilion gives particularly clear expression to the streamlined forms of Modernism.",
-    "innovation": "A steel frame frees the rounded end from the need for a massive load-bearing wall. From outside, visitors can see the stairs spiral upwards behind glass."
+    "innovation": "A steel frame frees the rounded end from the need for a massive load-bearing wall. From outside, visitors can see the stairs spiral upwards behind glass.",
+    "history": "The pavilion opened in 1935 in Bexhill-on-Sea as a public cultural complex on the English Channel. Its plan combines an auditorium, café, terraces and outdoor leisure spaces. Window bands and balconies frame the sea horizon; closed service volumes contrast with the glazed end of the stair. Streamlining connects movement, leisure and the coastal landscape rather than simply decorating the building."
   },
   "wikipedia": [
     "De La Warr Pavilion",
@@ -60,5 +62,16 @@
     "ru": "1935",
     "en": "1935",
     "source": "https://en.wikipedia.org/wiki/De_La_Warr_Pavilion"
+  },
+  "detail": {
+    "file": "assets/photos/streamline-study-detail.webp",
+    "author": "Brian Hession",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:De_La_Warr_Pavilion_stairwell.jpg",
+    "caption": [
+      "Внутренняя винтовая лестница павильона De La Warr",
+      "Interior spiral staircase of the De La Warr Pavilion"
+    ]
   }
 }

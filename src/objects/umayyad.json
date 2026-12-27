@@ -14,7 +14,8 @@
     "example": "Большая мечеть Дамаска",
     "place": "Дамаск, Сирия",
     "description": "Из двора с мозаичными пейзажами открывается фасад молитвенного зала. В центре над ним поднимается купол. Ансамбль занял место древнего священного участка города.",
-    "innovation": "Строители использовали часть ограды римского храма. Внутри три продольных нефа, параллельных стене молитвенного направления, пересекает более высокий проход, который ведёт от двора к михрабу."
+    "innovation": "Строители использовали часть ограды римского храма. Внутри три продольных нефа, параллельных стене молитвенного направления, пересекает более высокий проход, который ведёт от двора к михрабу.",
+    "history": "Большая мечеть построена в начале VIII века при аль-Валиде I. Прямоугольный двор и молитвенный зал занимают территорию древнего священного комплекса. Центральный поперечный проход выделяет путь к михрабу; аркады двора объединяют ансамбль. Часть мозаик и архитектурных деталей восстановлена после повреждений. Это важный ранний пример монументальной соборной мечети."
   },
   "en": {
     "name": "Umayyad mosques",
@@ -23,7 +24,8 @@
     "example": "Great Mosque of Damascus",
     "place": "Damascus, Syria",
     "description": "The courtyard with its mosaic landscapes opens onto the façade of the prayer hall. A dome rises above its centre. The complex occupies the site of an ancient sacred precinct.",
-    "innovation": "Builders reused part of the enclosure of a Roman temple. Inside, three aisles parallel to the qibla wall intersect a taller passage leading from the courtyard to the mihrab."
+    "innovation": "Builders reused part of the enclosure of a Roman temple. Inside, three aisles parallel to the qibla wall intersect a taller passage leading from the courtyard to the mihrab.",
+    "history": "The Great Mosque was built in the early eighth century under al-Walid I. Its rectangular court and prayer hall occupy the site of an ancient sacred precinct. A central transverse aisle marks the approach to the mihrab; courtyard arcades unify the ensemble. Some mosaics and details have been restored after damage. It is an important early monumental congregational mosque."
   },
   "wikipedia": [
     "Umayyad Mosque",
@@ -66,5 +68,16 @@
     "ru": "708–715 гг.",
     "en": "708–715",
     "source": "https://smarthistory.org/mosque-damascus/"
+  },
+  "detail": {
+    "file": "assets/photos/umayyad-study-detail.webp",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Syria%2C_Damascus%2C_The_Umayyad_Mosque.jpg",
+    "caption": [
+      "Двор и аркада Великой мечети Дамаска",
+      "Courtyard and arcade of the Great Mosque of Damascus"
+    ]
   }
 }

@@ -14,7 +14,8 @@
     "example": "Отель «Кандалама»",
     "place": "Дамбулла, Шри-Ланка",
     "description": "Джеффри Бава вытянул гостиничные корпуса вдоль скального уступа у водохранилища. Камень выходит прямо в проходы, а растительность закрывает часть фасадов.",
-    "innovation": "Наружная решётка даёт опору лианам и затеняет балконы. Открытые переходы пропускают воздух и связывают номера с ландшафтом."
+    "innovation": "Наружная решётка даёт опору лианам и затеняет балконы. Открытые переходы пропускают воздух и связывают номера с ландшафтом.",
+    "history": "Отель построен в Шри-Ланке в 1990-х годах; Бава организовал длинный объём так, чтобы он следовал рельефу, а виды направлялись в сторону водохранилища. Вместо изолированного кондиционируемого холла важную роль играют затенённые открытые коридоры. Скальные выходы и растительность становятся частью маршрута. Пример позволяет анализировать региональную архитектуру через климат и работу с участком, а не только через визуальную стилистику."
   },
   "en": {
     "name": "Tropical Modernism",
@@ -23,7 +24,8 @@
     "example": "Kandalama Hotel",
     "place": "Dambulla, Sri Lanka",
     "description": "Geoffrey Bawa stretched the hotel wings along a rocky ledge beside a reservoir. Exposed rock projects into the corridors, and vegetation covers parts of the façades.",
-    "innovation": "An external lattice supports climbing plants and shades the balconies. Open walkways admit breezes and connect the rooms to the landscape."
+    "innovation": "An external lattice supports climbing plants and shades the balconies. Open walkways admit breezes and connect the rooms to the landscape.",
+    "history": "Built in Sri Lanka in the 1990s, the hotel follows the contours and directs views towards the reservoir. Shaded open corridors are important alternatives to an isolated conditioned lobby. Rocky outcrops and vegetation become part of the route. The building can be studied through climate and site response rather than merely through visual style."
   },
   "wikipedia": [
     "Heritance Kandalama",
@@ -60,5 +62,16 @@
     "ru": "1992–1995",
     "en": "1992–1995",
     "source": "https://www.archnet.org/sites/3041?media_content_id=29412"
+  },
+  "detail": {
+    "file": "assets/photos/tropical-study-detail.webp",
+    "author": "JanManu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kandalama_Hotel%2C_Dambulla-Arch.GeoffreyBawa-SriLanka.jpg",
+    "caption": [
+      "Галерея и озеленённый фасад Kandalama Hotel",
+      "Gallery and planted façade of Kandalama Hotel"
+    ]
   }
 }

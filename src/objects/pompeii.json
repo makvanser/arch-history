@@ -14,7 +14,8 @@
     "example": "Главный атрий дома Фавна",
     "place": "Помпеи, Италия",
     "description": "В самнитских Помпеях богатая семья заняла целый квартал. За входом скрывались два атрия и два сада с колоннадами. Маленькая бронзовая фигура танцующего Фавна дала дому современное имя.",
-    "innovation": "Скаты кровли направляли дождь к отверстию над атрием. Внизу воду принимал неглубокий бассейн, имплювий. Один и тот же проём освещал комнаты в глубине квартала и собирал воду с крыши."
+    "innovation": "Скаты кровли направляли дождь к отверстию над атрием. Внизу воду принимал неглубокий бассейн, имплювий. Один и тот же проём освещал комнаты в глубине квартала и собирал воду с крыши.",
+    "history": "Дом Фавна занимает крупный участок в Помпеях и демонстрирует сложную организацию элитного жилища поздней республики. За входами следуют атрии, перистили и парадные помещения, образуя переход от улицы к внутренним садам. Не следует путать изображённый атрий с полным планом дома: это только одна часть большой пространственной системы."
   },
   "en": {
     "name": "House of the Faun",
@@ -23,7 +24,8 @@
     "example": "Main atrium of the House of the Faun",
     "place": "Pompeii, Italy",
     "description": "In Samnite Pompeii one wealthy household occupied an entire block. Beyond the entrance lay two atria and two gardens with colonnades. A small bronze figure of a dancing faun gave the house its modern name.",
-    "innovation": "The roof sloped inward to channel rain through an opening over the atrium. Below it, a shallow pool called the impluvium caught the water. The same opening brought daylight deep into the block and collected runoff from the roof."
+    "innovation": "The roof sloped inward to channel rain through an opening over the atrium. Below it, a shallow pool called the impluvium caught the water. The same opening brought daylight deep into the block and collected runoff from the roof.",
+    "history": "The House of the Faun occupies a large plot in Pompeii and demonstrates the complex organisation of an elite late Republican residence. Entrances lead to atria, peristyles and reception rooms, forming a transition from street to internal gardens. The depicted atrium is not the complete house plan: it is only one element of a larger spatial organisation."
   },
   "wikipedia": [
     "House of the Faun",

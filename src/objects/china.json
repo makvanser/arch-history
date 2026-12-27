@@ -14,7 +14,8 @@
     "example": "Восточный зал храма Фогуан",
     "place": "Утайшань, Китай",
     "description": "Деревянный зал 857 года стоит на горном склоне. Низкая широкая кровля нависает над площадкой перед входом. Под её краем видны несколько рядов фигурных деревянных деталей.",
-    "innovation": "Система доугун состоит из опорных колодок и горизонтальных кронштейнов. Каждый ряд выступает немного дальше нижнего, передавая вес черепичной крыши на колонны и позволяя вынести карниз далеко за стену."
+    "innovation": "Система доугун состоит из опорных колодок и горизонтальных кронштейнов. Каждый ряд выступает немного дальше нижнего, передавая вес черепичной крыши на колонны и позволяя вынести карниз далеко за стену.",
+    "history": "Восточный зал Фогуан относится к эпохе Тан и является редким сохранившимся примером крупной деревянной постройки этого времени. Стены не определяют основной шаг несущей системы: его задают ряды колонн и балки. Внутри располагаются буддийские скульптуры, а древняя конструкция кровли позволяет изучать связь модульного плана и деревянных узлов."
   },
   "en": {
     "name": "Tang China",
@@ -23,7 +24,8 @@
     "example": "East Hall of Foguang Temple",
     "place": "Mount Wutai, China",
     "description": "This timber hall dating from 857 stands on a mountainside. Its broad, low roof overhangs the terrace in front of the entrance. Several rows of shaped timber elements are visible beneath the eaves.",
-    "innovation": "The dougong system consists of bearing blocks and horizontal brackets. Each tier projects slightly beyond the one below, transferring the weight of the tiled roof to the columns and allowing the eaves to project well beyond the wall."
+    "innovation": "The dougong system consists of bearing blocks and horizontal brackets. Each tier projects slightly beyond the one below, transferring the weight of the tiled roof to the columns and allowing the eaves to project well beyond the wall.",
+    "history": "The East Hall of Foguang dates from the Tang dynasty and is a rare surviving large timber building of the period. The main structural bays are defined by rows of columns and beams rather than by walls. Buddhist sculptures occupy the interior, and the surviving roof structure allows study of the relationship between modular plans and timber joints."
   },
   "wikipedia": [
     "Foguang Temple",

@@ -14,7 +14,9 @@
     "example": "Дом Роби",
     "place": "Чикаго, США",
     "description": "Фрэнк Ллойд Райт подчеркнул горизонталь длинными карнизами и рядами окон. Из-за сильного выноса кровли жилой этаж кажется ниже, чем он есть.",
-    "innovation": "Стальные балки поддерживают кровлю далеко за линией наружных стен. Каминное ядро разделяет гостиную и столовую, оставляя свободный проход вокруг."
+    "innovation": "Стальные балки поддерживают кровлю далеко за линией наружных стен. Каминное ядро разделяет гостиную и столовую, оставляя свободный проход вокруг.",
+    "history": "Дом Роби построен в Чикаго в 1908–1910 годах для Фредерика Роби. На вытянутом угловом участке Фрэнк Ллойд Райт отказался от обычного центрального фасада с подчёркнутым парадным входом.",
+    "structure": "Два продольных объёма смещены друг относительно друга, а вход скрыт под выносом кровли. Кирпичные швы подчёркивают горизонтали; витражные окна и террасы продолжают жилое пространство наружу. Архитектуру следует изучать в плане: движение вокруг каминного ядра связывает комнаты."
   },
   "en": {
     "name": "Prairie School",
@@ -23,7 +25,9 @@
     "example": "Robie House",
     "place": "Chicago, United States",
     "description": "Frank Lloyd Wright stressed the horizontal with long eaves and bands of windows. The deep roof overhang makes the main living floor appear lower than it is.",
-    "innovation": "Steel beams carry the roof far beyond the exterior walls. A central fireplace separates the living and dining rooms while allowing free movement around it."
+    "innovation": "Steel beams carry the roof far beyond the exterior walls. A central fireplace separates the living and dining rooms while allowing free movement around it.",
+    "history": "Robie House was built in Chicago in 1908–1910 for Frederick Robie. On its elongated corner site, Frank Lloyd Wright rejected the conventional central facade with a prominent front door.",
+    "structure": "Two elongated volumes are offset, while the entrance is concealed beneath a roof projection. Brick joints accentuate the horizontal lines; art-glass windows and terraces extend living spaces outdoors. The plan reveals how movement around the fireplace core connects rooms."
   },
   "wikipedia": [
     "Robie House",

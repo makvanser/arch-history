@@ -14,7 +14,8 @@
     "example": "Офис «Сентрал Бехер»",
     "place": "Апелдорн, Нидерланды",
     "description": "Херман Херцбергер предложил сотрудникам страховой компании подобие небольшого города. Внутренние улицы связывают рабочие островки и общие площадки.",
-    "innovation": "План собран из повторяющихся квадратных ячеек. Верхний свет проникает в промежутки между ними, а рабочие группы могут по-разному обживать свой участок."
+    "innovation": "План собран из повторяющихся квадратных ячеек. Верхний свет проникает в промежутки между ними, а рабочие группы могут по-разному обживать свой участок.",
+    "history": "Офисный комплекс Хермана Херцбергера завершён в Апелдорне в 1972 году. Вместо больших однородных этажей архитектор предложил последовательность небольших рабочих зон, соединённых общими маршрутами. Повторяющийся модуль допускает разные способы размещения мебели и персонализации пространства. Сравнение плана с разрезом показывает иерархию от отдельного рабочего места до внутренней улицы; архитектура задаёт рамку для изменений, но не предписывает единственный сценарий."
   },
   "en": {
     "name": "Structuralism",
@@ -23,7 +24,8 @@
     "example": "Centraal Beheer offices",
     "place": "Apeldoorn, Netherlands",
     "description": "Herman Hertzberger designed a miniature town for the employees of an insurance company. Internal streets connect islands of workstations and shared spaces.",
-    "innovation": "Repeating square units form the plan. Daylight enters from above through the gaps between them, and teams can adapt their own areas in different ways."
+    "innovation": "Repeating square units form the plan. Daylight enters from above through the gaps between them, and teams can adapt their own areas in different ways.",
+    "history": "Herman Hertzberger’s office complex was completed in Apeldoorn in 1972. Instead of large homogeneous floors, it offers small working zones linked by shared routes. The recurring module supports different furniture arrangements and personalisation. Plans and sections show the hierarchy from workstation to internal street; the architecture provides a framework for change instead of a single prescribed scenario."
   },
   "wikipedia": [
     "Herman Hertzberger",

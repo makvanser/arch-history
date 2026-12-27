@@ -14,7 +14,8 @@
     "example": "Скальный дворец",
     "place": "Меса-Верде, США",
     "description": "Под естественным навесом скалы помещается поселение в несколько этажей. Прямоугольные комнаты обращены к площадкам с круглыми углублёнными залами, кивами, где проходили собрания и церемонии.",
-    "innovation": "Блоки песчаника обрабатывали более твёрдым камнем. В швы с раствором из грунта, воды и золы вдавливали мелкие осколки, заполняя зазоры. Деревянные балки несли перекрытия."
+    "innovation": "Блоки песчаника обрабатывали более твёрдым камнем. В швы с раствором из грунта, воды и золы вдавливали мелкие осколки, заполняя зазоры. Деревянные балки несли перекрытия.",
+    "history": "Скальный дворец Меса-Верде построен предками современных народов пуэбло в XIII веке. Естественный скальный навес создаёт защищённое пространство, в пределах которого размещены жилые и кладовые комнаты, башнеобразные объёмы и заглублённые кивы. Необычная плотность застройки связана с ограниченной площадью площадки. Археологические остатки помогают изучать план поселения, но не дают точных ответов о назначении каждого помещения."
   },
   "en": {
     "name": "Ancestral Pueblo settlements",
@@ -23,7 +24,8 @@
     "example": "Cliff Palace",
     "place": "Mesa Verde, USA",
     "description": "A multi-storey settlement fits beneath a natural rock overhang. Rectangular rooms face terraces with sunken circular chambers called kivas, where people gathered for meetings and ceremonies.",
-    "innovation": "Builders dressed sandstone blocks with harder stone. They pressed small chips into joints filled with mortar made from earth, water and ash to close the gaps. Timber beams supported the floors."
+    "innovation": "Builders dressed sandstone blocks with harder stone. They pressed small chips into joints filled with mortar made from earth, water and ash to close the gaps. Timber beams supported the floors.",
+    "history": "Cliff Palace at Mesa Verde was built by Ancestral Pueblo peoples in the thirteenth century. A natural rock shelter contains residential and storage rooms, tower-like volumes and sunken kivas. Building density relates to the constrained area of the ledge. Archaeological remains help reconstruct settlement organisation, but cannot establish the precise function of every room."
   },
   "wikipedia": [
     "Cliff Palace",

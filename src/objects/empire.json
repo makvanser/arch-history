@@ -61,23 +61,120 @@
     "source": "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe"
   },
   "detail": {
-    "file": "assets/photos/empire-side.jpg",
-    "author": "Roland Turner",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "url": "https://commons.wikimedia.org/wiki/File%3ALeft_side_view_of_the_Arc_de_Triomphe%2C_Paris_9_October_2018_01.jpg",
+    "file": "assets/photos/empire-archive-plan.jpg",
+    "author": "Anonymous engraver · Paris Musées / Musée Carnavalet – Histoire de Paris",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/plans-et-elevations-de-l-arc-de-triomphe",
     "caption": [
-      "Боковой фасад. Малый свод поперечного прохода",
-      "Side elevation. The smaller transverse arch"
+      "Исторические варианты фасадов и планов Арки Звезды; некоторые венчания не были осуществлены.",
+      "Historical design variants and plans of the Étoile arch; some crowning schemes were never built."
     ]
   },
   "architect": [
-    "Жан-Франсуа Шальгрен и Жан-Арно Реймон · первоначальный проект",
-    "Jean-François Chalgrin and Jean-Arnaud Raymond · initial design"
+    "Жан-Франсуа Шальгрен, Жан-Арно Реймон; завершение — Гийом-Абель Блуэ",
+    "Jean-François Chalgrin, Jean-Arnaud Raymond; completion — Guillaume-Abel Blouet"
   ],
   "secondary": "https://www.paris-arc-de-triomphe.fr/decouvrir/les-groupes-sculptes",
   "modelScope": [
     "Арка с двумя пересекающимися проходами. Четыре горельефа обозначены силуэтами.",
     "Two intersecting passages. Silhouettes indicate the four sculptural groups."
-  ]
+  ],
+  "type": "monument",
+  "study": {
+    "original": "Arc de triomphe de l’Étoile",
+    "architect": [
+      "Жан-Франсуа Шальгрен и Жан-Арно Реймон; Луи-Робер Гу, Жан-Николя Юйо и Гийом-Абель Блуэ (последующие этапы)",
+      "Jean-François Chalgrin and Jean-Arnaud Raymond; Louis-Robert Goust, Jean-Nicolas Huyot and Guillaume-Abel Blouet (later stages)"
+    ],
+    "date": [
+      "1806–1836; открыта 29 июля 1836 года",
+      "1806–1836; inaugurated on 29 July 1836"
+    ],
+    "era": [
+      "Франция, первая половина XIX века",
+      "France, first half of the 19th century"
+    ],
+    "style": [
+      "Ампир, неоклассицизм",
+      "Empire style, Neoclassicism"
+    ],
+    "type": [
+      "Триумфальный монумент, мемориал",
+      "Triumphal monument, memorial"
+    ],
+    "intro": [
+      "На площади Шарля де Голля, прежде площади Звезды, Триумфальная арка завершает дальнюю перспективу Елисейских Полей. Наполеон задумал её как памятник своей армии. В отличие от обычных ворот, через которые проходит городская дорога, монумент связывает архитектурную форму с масштабом городской площади. Его размеры позволяют читать проём, устои и горизонтальный аттик издалека.",
+      "At Place Charles de Gaulle, formerly Place de l’Étoile, the Arc de Triomphe terminates the long view along the Champs-Élysées. Napoleon conceived it as a memorial to his army. Rather than functioning simply as a gateway along a road, the monument relates its architectural form to an entire urban square. Its scale makes the openings, piers and horizontal attic legible from far away."
+    ],
+    "history": [
+      "В 1806 году проект получили Шальгрен и Реймон. В 1810 году деревянно-тканевая модель в натуральную величину позволила оценить будущий монумент. После смерти Шальгрена в 1811 году последовали остановки и пересмотр решений; работами руководили Луи-Робер Гу и Жан-Николя Юйо. В 1832 году Луи-Филипп поручил завершение Гийому-Абелю Блуэ. Арку посвятили армиям Революции и Империи и открыли в 1836 году.",
+      "Chalgrin and Raymond received the commission in 1806. A full-scale timber-and-canvas representation in 1810 made it possible to assess the future monument. After Chalgrin died in 1811, interruptions and changes of design followed under Louis-Robert Goust and Jean-Nicolas Huyot. Louis-Philippe appointed Guillaume-Abel Blouet in 1832 to finish the project. Dedicated to the armies of the Revolution and the Empire, the arch was inaugurated in 1836."
+    ],
+    "composition": [
+      "Объём организован вокруг двух взаимно перпендикулярных проходов. Большой свод направлен вдоль исторической оси, меньший соединяет боковые стороны. Четыре массивных устоя образуют план монумента; над ними непрерывные линии антаблемента и аттика связывают фасады. Основные размеры по учебному досье CMN: высота 49,54 м, ширина главного фасада 44,82 м, глубина 22,21 м. Высоты двух проёмов — 29,42 и 18,68 м.",
+      "Two perpendicular passages organize the mass. The larger vault aligns with the historic axis, while the smaller one connects the sides. Four substantial piers define the plan; the continuous entablature and attic unite the elevations. The CMN teaching dossier gives overall dimensions of 49.54 m in height, 44.82 m across the principal façade and 22.21 m in depth. The two openings reach 29.42 m and 18.68 m in height."
+    ],
+    "materials": [
+      "Монумент построен из камня и бутовой кладки. Камень из района Шато-Ландон вошёл в основной массив; для элементов скульптурного убранства антаблемента использовали также камень из Шеренса. Арочные проёмы передают нагрузки через массивные опоры. Архитектурный ордер здесь выражен преимущественно горизонтальными членениями и строгими плоскостями, а не рядами свободно стоящих колонн. Внутреннюю поверхность большого свода оживляют кессоны с розетками.",
+      "Stone and rubble masonry form the monument's substantial mass. Stone from Château-Landon was used in the main fabric; stone from Chérence was also chosen for sculptural work on the entablature. The vaulted openings transfer loads through the massive supports. The classical language is expressed chiefly by horizontal divisions and disciplined wall surfaces rather than rows of freestanding columns. Recessed coffers containing rosettes articulate the underside of the great vault."
+    ],
+    "features": [
+      "Шальгрен опирался на античные триумфальные арки, в том числе арку Тита в Риме, но переосмыслил их пропорции. Четыре самостоятельных горельефа усиливают масштаб устоев: «Выступление добровольцев» Франсуа Рюда, «Триумф 1810 года» Жана-Пьера Корто, «Сопротивление» и «Мир» Антуана Этекса. Сравнение выполненных фасадов с архивными вариантами показывает, как менялись проекты аттика и венчания; не все предложенные скульптурные завершения были построены.",
+      "Chalgrin drew on ancient triumphal arches, including the Arch of Titus in Rome, while reinterpreting their proportions. Four sculptural groups reinforce the scale of the piers: François Rude's Departure of the Volunteers, Jean-Pierre Cortot's Triumph of 1810, and Antoine Étex's Resistance and Peace. Comparing the completed building with archival design variants reveals changes to the attic and crowning sculpture; not every proposed scheme was executed."
+    ],
+    "impact": [
+      "В XIX веке радиальная сеть улиц вокруг площади усилила роль арки как ориентира Парижа. Она стала частью протяжённой исторической оси дворцов, площадей и монументов. В XX веке под сводом разместили могилу Неизвестного солдата, придав сооружению новое мемориальное значение. Для архитектурного анализа важно видеть здесь не увеличенную копию одного римского памятника, а соединение античного типологического мотива, государственной символики и композиции современной столицы.",
+      "The radial street network created around the square in the nineteenth century strengthened the arch's role as a Parisian landmark. It forms part of the long historic axis connecting palaces, squares and monuments. In the twentieth century the Tomb of the Unknown Soldier beneath the vault added a further commemorative meaning. Architecturally, the building is not simply an enlarged copy of a Roman monument, but a synthesis of an ancient type, public symbolism and metropolitan urban composition."
+    ],
+    "fact": [
+      "Историческая гравюра в карточке показывает альтернативные варианты, а не обмер нынешней арки; сравните венчания аттика с современной фотографией.",
+      "The archival print in the card shows design alternatives, not a measured survey of the completed arch; compare the different attic crowns with the modern photograph."
+    ],
+    "key": [
+      [
+        "1806–1836: строительство при нескольких режимах.",
+        "Четыре устоя и два пересекающихся свода.",
+        "Антаблемент и аттик связывают четыре фасада.",
+        "Четыре горельефа выполнены Рюдом, Корто и Этексом.",
+        "Монумент отмечает историческую ось Парижа."
+      ],
+      [
+        "1806–1836: construction through several political regimes.",
+        "Four piers and two intersecting vaults.",
+        "Entablature and attic unite all four elevations.",
+        "Four sculptural groups by Rude, Cortot and Étex.",
+        "The monument marks Paris’s historic axis."
+      ]
+    ],
+    "sources": [
+      "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe",
+      "https://www.paris-arc-de-triomphe.fr/en/discover/the-sculpted-groups",
+      "https://www.paris-arc-de-triomphe.fr/var/cmn_inter/storage/original/application/8b8758daa9afa0ce5606f26088e0b928.pdf#page=3",
+      "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/plans-et-elevations-de-l-arc-de-triomphe",
+      "https://commons.wikimedia.org/wiki/File%3ALeft_side_view_of_the_Arc_de_Triomphe%2C_Paris_9_October_2018_01.jpg"
+    ],
+    "sourceTitles": {
+      "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe": [
+        "CMN · история строительства",
+        "CMN · construction history"
+      ],
+      "https://www.paris-arc-de-triomphe.fr/en/discover/the-sculpted-groups": [
+        "CMN · четыре горельефа",
+        "CMN · four sculptural groups"
+      ],
+      "https://www.paris-arc-de-triomphe.fr/var/cmn_inter/storage/original/application/8b8758daa9afa0ce5606f26088e0b928.pdf#page=3": [
+        "CMN · учебное досье и размеры",
+        "CMN · educational dossier and dimensions"
+      ],
+      "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/plans-et-elevations-de-l-arc-de-triomphe": [
+        "Музей Карнавале · архивная гравюра (CC0)",
+        "Musée Carnavalet · archival print (CC0)"
+      ],
+      "https://commons.wikimedia.org/wiki/File%3ALeft_side_view_of_the_Arc_de_Triomphe%2C_Paris_9_October_2018_01.jpg": [
+        "Боковой фасад · фотография",
+        "Side elevation · photograph"
+      ]
+    }
+  }
 }

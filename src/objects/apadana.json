@@ -55,5 +55,16 @@
         "The Gate of All Lands opened onto a court beside the Apadana. Two monumental stairways linked this court to the raised audience hall."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/apadana-study-detail.webp",
+    "author": "Charles Chipiez",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Persepolis_Reconstruction_Apadana_Toit_Chipiez.JPEG",
+    "caption": [
+      "Историческая реконструкция колонн и перекрытия; цветовая схема условна.",
+      "Historical reconstruction of columns and roof; the colour scheme is interpretive."
+    ]
+  }
 }

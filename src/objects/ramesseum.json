@@ -59,5 +59,16 @@
   "modelScope": [
     "Реконструкция ядра храма и части складов. Высоты и сохранность показаны условно.",
     "Reconstruction of the temple core and selected stores. Heights and preservation are schematic."
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/ramesseum-study-detail.webp",
+    "author": "James Edward Quibell (1867–1935)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Ramesseum_plan_by_James_E._Quibell.jpg",
+    "caption": [
+      "План Рамессеума и окружающих складов",
+      "Plan of the Ramesseum and surrounding storerooms"
+    ]
+  }
 }

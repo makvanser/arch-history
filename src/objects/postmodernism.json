@@ -14,7 +14,8 @@
     "example": "Бывшая штаб-квартира AT&T",
     "place": "Нью-Йорк, США",
     "description": "Филип Джонсон и Джон Бёрджи поставили на вершину небоскрёба разорванный фронтон, похожий на завершение шкафа Чиппендейла. Вход выделяет огромная арка.",
-    "innovation": "За гранитной облицовкой работает современный каркас. Разделение несущей и наружной частей позволяет свободно менять масштаб исторических деталей."
+    "innovation": "За гранитной облицовкой работает современный каркас. Разделение несущей и наружной частей позволяет свободно менять масштаб исторических деталей.",
+    "history": "Башня завершена в Нью-Йорке в 1984 году как штаб-квартира AT&T. В отличие от соседних стеклянных высоток, гранитная оболочка создаёт впечатление массивного каменного объёма. Большой арочный портал и нарочито узнаваемая вершина задают три выраженные зоны фасада. Постмодернистский приём состоит не в восстановлении исторической конструкции, а в новом прочтении знакомых форм на масштабе офисной башни."
   },
   "en": {
     "name": "Postmodernism",
@@ -23,7 +24,8 @@
     "example": "Former AT&T headquarters",
     "place": "New York, United States",
     "description": "Philip Johnson and John Burgee crowned the skyscraper with a broken pediment resembling the top of a Chippendale cabinet. A monumental arch marks the entrance.",
-    "innovation": "A modern frame supports the tower behind its granite cladding. Separating structure from exterior finish allows historical details to change scale freely."
+    "innovation": "A modern frame supports the tower behind its granite cladding. Separating structure from exterior finish allows historical details to change scale freely.",
+    "history": "Completed in New York in 1984 as AT&T’s headquarters, the tower uses granite cladding to suggest a massive stone volume unlike neighbouring glass skyscrapers. A large arched portal and conspicuous crown establish three clear facade zones. The postmodern strategy is not to revive an historical construction system but to reinterpret familiar forms at office-tower scale."
   },
   "wikipedia": [
     "550 Madison Avenue",
@@ -59,5 +61,16 @@
     "ru": "1978–1984",
     "en": "1978–1984",
     "source": "https://www.nyc.gov/site/lpc/about/pr2018/073118.page"
+  },
+  "detail": {
+    "file": "assets/photos/postmodernism-study-detail.webp",
+    "author": "Epicgenius",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Madison_Av_Nov_2021_37.jpg",
+    "caption": [
+      "Облицовка и входное пространство бывшего AT&T Building",
+      "Cladding and entrance space of the former AT&T Building"
+    ]
   }
 }

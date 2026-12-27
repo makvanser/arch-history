@@ -14,7 +14,8 @@
     "example": "Загородная резиденция Адриана",
     "place": "Тиволи, Италия",
     "description": "Между садами и бассейнами императорской резиденции разбросаны жилые корпуса, термы и павильоны. В так называемом Морском театре за кольцом ионических колонн и каналом скрывается миниатюрная вилла на острове.",
-    "innovation": "У ансамбля была вторая дорожная сеть под землёй. Служебные переходы соединяли разнесённые по склону корпуса. По одним ходили пешком, по другим проезжали повозки, поэтому грузы можно было доставлять в обход парадных дворов."
+    "innovation": "У ансамбля была вторая дорожная сеть под землёй. Служебные переходы соединяли разнесённые по склону корпуса. По одним ходили пешком, по другим проезжали повозки, поэтому грузы можно было доставлять в обход парадных дворов.",
+    "history": "Вилла построена во II веке близ Тиволи. Она включает не один дворец, а сеть павильонов, терм, садов и водных пространств. Разные комплексы соединены маршрутами с меняющимися ориентациями; заглублённые служебные проходы обслуживали обширную резиденцию. План ансамбля необходим для понимания его архитектуры."
   },
   "en": {
     "name": "Hadrian’s Villa",
@@ -23,7 +24,8 @@
     "example": "Hadrian’s country residence",
     "place": "Tivoli, Italy",
     "description": "Residential quarters, baths and pavilions are scattered among the gardens and pools of the imperial retreat. At the so-called Maritime Theatre a ring of Ionic columns and a canal enclose a miniature villa on an island.",
-    "innovation": "A second road network ran underground. Service passages connected buildings spread across the hillside. Some were for pedestrians and others took carts, so deliveries could bypass the formal courtyards."
+    "innovation": "A second road network ran underground. Service passages connected buildings spread across the hillside. Some were for pedestrians and others took carts, so deliveries could bypass the formal courtyards.",
+    "history": "The villa was built in the second century near Tivoli. Rather than one palace, it contains a network of pavilions, baths, gardens and water spaces. Routes with changing orientations link the complexes; sunken service passages supported the extensive residence. The site plan is essential to understanding its architecture."
   },
   "wikipedia": [
     "Hadrian's Villa",
@@ -58,5 +60,16 @@
     "ru": "118–138 гг. н. э.",
     "en": "118–138 CE",
     "source": "https://villae.cultura.gov.it/en/the-locations/villa-adriana/"
+  },
+  "detail": {
+    "file": "assets/photos/hadrian-villa-study-detail.webp",
+    "author": "Ursus",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Villa-Hadriana-map.jpg",
+    "caption": [
+      "План виллы Адриана с основными ансамблями",
+      "Plan of Hadrian’s Villa showing principal complexes"
+    ]
   }
 }

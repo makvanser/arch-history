@@ -14,7 +14,8 @@
     "example": "Пирамиды Мероэ",
     "place": "Мероэ, Судан",
     "description": "На склонах над Нилом стоят группы узких пирамид с крутыми гранями. У подножия многих из них видны маленькие прямоугольные часовни.",
-    "innovation": "Лестница с востока вела под землю к погребальным камерам. Над ними возводили пирамиду, а для приношений оставляли доступную снаружи часовню."
+    "innovation": "Лестница с востока вела под землю к погребальным камерам. Над ними возводили пирамиду, а для приношений оставляли доступную снаружи часовню.",
+    "history": "Пирамиды Мероэ относятся к царским некрополям государства Куш на территории современного Судана. Их крутые грани и относительно небольшие основания отличаются от крупных пирамид Гизы. Перед восточными сторонами многих гробниц расположены небольшие часовни, связывающие культ с погребальным сооружением. Верхние части некоторых пирамид утрачены или были восстановлены; археологическое состояние следует отделять от предполагаемого первоначального силуэта."
   },
   "en": {
     "name": "Architecture of Kush",
@@ -23,7 +24,8 @@
     "example": "Pyramids of Meroë",
     "place": "Meroë, Sudan",
     "description": "Clusters of narrow, steep-sided pyramids stand on slopes above the Nile. Small rectangular chapels survive at the foot of many of them.",
-    "innovation": "Steps from the east led down to underground burial chambers. Builders raised a pyramid over them and left a chapel accessible from outside for offerings."
+    "innovation": "Steps from the east led down to underground burial chambers. Builders raised a pyramid over them and left a chapel accessible from outside for offerings.",
+    "history": "The pyramids of Meroë belong to royal cemeteries of the Kingdom of Kush in present-day Sudan. Their steep faces and relatively small bases differ from the great pyramids of Giza. Small chapels stand before many eastern faces, connecting funerary worship with the tomb. Some crowns are lost or restored; distinguish the archaeological condition from the presumed original silhouette."
   },
   "wikipedia": [
     "Nubian pyramids",

@@ -14,7 +14,8 @@
     "example": "Большая ограда",
     "place": "Масвинго, Зимбабве",
     "description": "Длинная стена плавно огибает внутренний двор. Вдоль неё проходит вторая стена, образуя узкий изогнутый коридор. За поворотом поднимается сплошная коническая башня, назначение которой точно неизвестно.",
-    "innovation": "Мастера подбирали плоские куски гранита и укладывали их горизонтальными рядами без раствора. Толстая у основания стена сужается кверху. По верхнему краю отдельные камни выложены шевронами."
+    "innovation": "Мастера подбирали плоские куски гранита и укладывали их горизонтальными рядами без раствора. Толстая у основания стена сужается кверху. По верхнему краю отдельные камни выложены шевронами.",
+    "history": "Большой Зимбабве развивался в XI–XV веках как политический и торговый центр южной Африки. Большая ограда, Комплекс на холме и постройки долины представляют разные пространственные группы. Стена ограды не несёт обычной кровли; её масштаб выражает организацию и статус пространства. Точная функция отдельных сооружений остаётся предметом дискуссии."
   },
   "en": {
     "name": "Great Zimbabwe",
@@ -23,7 +24,8 @@
     "example": "Great Enclosure",
     "place": "Masvingo, Zimbabwe",
     "description": "A long wall sweeps around the courtyard. A second wall runs alongside it, forming a narrow curved passage. Around the bend stands a solid conical tower whose precise purpose remains unknown.",
-    "innovation": "Builders selected flat pieces of granite and laid them in horizontal courses without mortar. The wall tapers from a thick base. Near the top, individual stones form chevrons."
+    "innovation": "Builders selected flat pieces of granite and laid them in horizontal courses without mortar. The wall tapers from a thick base. Near the top, individual stones form chevrons.",
+    "history": "Great Zimbabwe developed from the eleventh to fifteenth centuries as a political and trading centre of southern Africa. The Great Enclosure, Hill Complex and valley structures are distinct spatial groups. The enclosure wall does not support an ordinary roof; its scale expresses spatial organisation and status. Precise functions of individual structures remain debated."
   },
   "wikipedia": [
     "Great Zimbabwe",
@@ -52,5 +54,16 @@
     "ru": "Конец XIII — начало XIV в. (этап строительства ограды)",
     "en": "Late 13th to early 14th century (enclosure construction phase)",
     "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5C9929FB69CE65473F2FD3879FF6B853/S0003598X00097726a.pdf/inside-and-outside-the-dry-stone-walls-revisiting-the-material-culture-of-great-zimbabwe.pdf#page=5"
+  },
+  "detail": {
+    "file": "assets/photos/zimbabwe-study-detail.webp",
+    "author": "Janice Bell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Great-zim-aerial-looking-West.JPG",
+    "caption": [
+      "Аэрофото Великой ограды и прилегающего комплекса",
+      "Aerial view of the Great Enclosure and surrounding complex"
+    ]
   }
 }

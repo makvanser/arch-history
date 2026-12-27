@@ -77,5 +77,16 @@
     "ru": "Строительство начато в 308 г.",
     "en": "Construction began in 308 CE",
     "source": "https://colosseo.it/en/marvels/basilica-of-maxentius/"
+  },
+  "detail": {
+    "file": "assets/photos/maxentius-study-detail.webp",
+    "author": "Georg Dehio / Gustav von Bezold",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Dehio_6_Basilica_of_Maxentius_Floor_plan.jpg",
+    "caption": [
+      "План базилики Максенция",
+      "Plan of the Basilica of Maxentius"
+    ]
   }
 }

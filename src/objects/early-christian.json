@@ -14,7 +14,8 @@
     "example": "Санта-Сабина",
     "place": "Рим, Италия",
     "description": "Две аркады ведут взгляд от входа до полукруглой апсиды. Подобные вытянутые залы служили римлянам для гражданских собраний. Христиане приспособили эту форму для общей молитвы.",
-    "innovation": "Крыши боковых нефов расположены ниже кровли центрального. Над арками остаётся полоса стены с окнами, которые освещают центральный проход по всей длине."
+    "innovation": "Крыши боковых нефов расположены ниже кровли центрального. Над арками остаётся полоса стены с окнами, которые освещают центральный проход по всей длине.",
+    "history": "Базилика Санта-Сабина построена в Риме в V веке. Центральный неф ведёт к апсиде, боковые нефы отделены рядами колонн. Свет поступает через верхний ярус окон над кровлями боковых нефов. Простая кирпичная наружная оболочка и выразительное внутреннее пространство отражают преобразование римского общественного типа в христианский храм."
   },
   "en": {
     "name": "Early Christian basilica",
@@ -23,7 +24,8 @@
     "example": "Santa Sabina",
     "place": "Rome, Italy",
     "description": "Two arcades draw the eye from the entrance to the semicircular apse. Romans used similar elongated halls for civic assemblies. Christians adapted the form for communal prayer.",
-    "innovation": "The aisle roofs sit below the nave roof. This leaves a band of wall above the arches for clerestory windows that light the full length of the nave."
+    "innovation": "The aisle roofs sit below the nave roof. This leaves a band of wall above the arches for clerestory windows that light the full length of the nave.",
+    "history": "Santa Sabina was built in Rome in the fifth century. Its central nave leads to the apse, with side aisles separated by rows of columns. Light enters through the clerestory above the aisle roofs. The plain brick envelope and expressive interior reflect the transformation of a Roman civic building type into a Christian church."
   },
   "wikipedia": [
     "Santa Sabina",
@@ -59,5 +61,16 @@
     "ru": "422–432 гг.",
     "en": "422–432 CE",
     "source": "https://smarthistory.org/santa-sabina/"
+  },
+  "detail": {
+    "file": "assets/photos/early-christian-study-detail.webp",
+    "author": "Fiat 500e",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Santa_Sabina_%28Rome%29_-_Esterno.jpg",
+    "caption": [
+      "Внешний вид Санта-Сабины: апсида и клересторий",
+      "Exterior of Santa Sabina: apse and clerestory"
+    ]
   }
 }

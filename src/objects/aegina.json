@@ -55,5 +55,16 @@
         "Both temples have six columns across the front. The long sides have fifteen at Corinth and twelve on Aegina, giving the Doric peripteral temple different proportions."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/aegina-study-detail.webp",
+    "author": "Витольд Муратов",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Panorama_of_the_west_pediment_of_the_temple_of_Aphaia_in_the_Glyptothek_Munich_n1.jpg",
+    "caption": [
+      "Фронтонная скульптура храма",
+      "Pedimental sculpture of the temple"
+    ]
+  }
 }

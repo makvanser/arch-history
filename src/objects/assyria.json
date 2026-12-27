@@ -14,7 +14,8 @@
     "example": "Дворец Саргона II, реконструкция XIX века",
     "place": "Хорсабад, Ирак",
     "description": "Крылатые быки с человеческими лицами встречали посетителей у ворот дворца. У некоторых фигур пять ног. Спереди страж неподвижен, сбоку он шагает.",
-    "innovation": "Основу стен составлял сырцовый кирпич. Нижнюю часть облицовывали большими вертикальными каменными плитами, на которых резчики разворачивали сцены царских походов и церемоний."
+    "innovation": "Основу стен составлял сырцовый кирпич. Нижнюю часть облицовывали большими вертикальными каменными плитами, на которых резчики разворачивали сцены царских походов и церемоний.",
+    "history": "Дур-Шаррукин, резиденция Саргона II, возведён в конце VIII века до н. э. близ современного Хорсабада. Дворец занимал монументальную платформу с последовательностью дворов и помещений, различавшихся по функции. Переходы между ними контролировали доступ к парадным залам. Реконструкция на иллюстрации XIX века передаёт общую схему, но не является точным документом внешнего вида несохранившихся сооружений."
   },
   "en": {
     "name": "Neo-Assyrian palaces",
@@ -23,7 +24,8 @@
     "example": "Palace of Sargon II, 19th-century reconstruction",
     "place": "Khorsabad, Iraq",
     "description": "Winged bulls with human faces greeted visitors at the palace gates. Some figures have five legs. Seen from the front, the guardian stands still. From the side, it strides forwards.",
-    "innovation": "The walls had mudbrick cores. Large upright stone slabs lined their lower sections, giving sculptors space to depict royal campaigns and ceremonies."
+    "innovation": "The walls had mudbrick cores. Large upright stone slabs lined their lower sections, giving sculptors space to depict royal campaigns and ceremonies.",
+    "history": "Dur-Sharrukin, Sargon II’s residence, was built in the late eighth century BCE near modern Khorsabad. The palace occupied a monumental platform with successive courts and rooms of different functions. Their thresholds controlled access to reception halls. The nineteenth-century reconstruction conveys an overall scheme but is not an exact record of the appearance of lost structures."
   },
   "wikipedia": [
     "Dur-Sharrukin",
@@ -63,5 +65,16 @@
   "shortName": [
     "Дур-Шаррукин",
     "Dur-Sharrukin"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/assyria-study-detail.webp",
+    "author": "Victor Place (1818-1875)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Palais_Khorsabad_plan_general_Victor_Place.jpg",
+    "caption": [
+      "Исторический план дворцового ансамбля",
+      "Historic plan of the palace complex"
+    ]
+  }
 }

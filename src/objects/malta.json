@@ -14,7 +14,8 @@
     "example": "Хаджьяр-Им",
     "place": "Кренди, Мальта",
     "description": "За вогнутым фасадом открывается группа округлых камер. По сторонам прохода стены расходятся полукружиями, как лепестки.",
-    "innovation": "Мастера ставили огромные известняковые плиты на ребро. Для некоторых дверей они прорубали прямоугольное отверстие в одной плите, оставляя проём и его обрамление единым блоком."
+    "innovation": "Мастера ставили огромные известняковые плиты на ребро. Для некоторых дверей они прорубали прямоугольное отверстие в одной плите, оставляя проём и его обрамление единым блоком.",
+    "history": "Хаджьяр-Им относится к доисторическим храмовым комплексам Мальты, сооружённым в IV–III тысячелетиях до н. э. Массивные вертикальные блоки ограждают ряд округлых помещений, к которым ведёт последовательность проходов. Световые проёмы, ниши и каменные пороги помогают понять внутреннюю организацию. О первоначальной форме кровли и значении некоторых элементов существуют разные гипотезы; сохранившиеся стены не следует представлять как полную реконструкцию."
   },
   "en": {
     "name": "Megalithic Malta",
@@ -23,7 +24,8 @@
     "example": "Ħaġar Qim",
     "place": "Qrendi, Malta",
     "description": "A group of rounded chambers opens up behind a concave façade. On either side of the passage the walls curve outwards like petals.",
-    "innovation": "Builders stood huge limestone slabs on edge. For some doorways they cut a rectangular opening through a single slab, leaving the opening and its surround in one block."
+    "innovation": "Builders stood huge limestone slabs on edge. For some doorways they cut a rectangular opening through a single slab, leaving the opening and its surround in one block.",
+    "history": "Ħaġar Qim belongs to Malta’s prehistoric temple complexes built in the fourth and third millennia BCE. Massive upright blocks enclose a series of rounded chambers linked by successive passages. Openings, niches and stone thresholds help explain the internal organisation. The original roof form and meaning of some elements remain debated; existing walls should not be treated as a complete reconstruction."
   },
   "wikipedia": [
     "Ħaġar Qim",
@@ -51,5 +53,16 @@
     "ru": "Около 3600–3200 гг. до н. э.",
     "en": "c. 3600–3200 BCE",
     "source": "https://heritagemalta.mt/news/hagar-qim-mnajdra-temples-open-for-free-on-saturday-10th-february/"
+  },
+  "detail": {
+    "file": "assets/photos/malta-study-detail.webp",
+    "author": "Jean-Pierre Houël",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Hagar_Qim_par_Houel.jpg",
+    "caption": [
+      "Исторический вид мегалитического комплекса",
+      "Historic view of the megalithic complex"
+    ]
   }
 }

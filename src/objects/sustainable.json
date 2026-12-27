@@ -14,7 +14,8 @@
     "example": "Экоквартал BedZED",
     "place": "Лондон, Великобритания",
     "description": "В квартале объединили жильё и рабочие помещения, уделив особое внимание расходу энергии. Выступающие над кровлей цветные колпаки показывают направление ветра.",
-    "innovation": "Поворачивающиеся устройства используют ветер для притока свежего воздуха и вытяжки. Теплообменник передаёт часть тепла выходящего потока входящему."
+    "innovation": "Поворачивающиеся устройства используют ветер для притока свежего воздуха и вытяжки. Теплообменник передаёт часть тепла выходящего потока входящему.",
+    "history": "BedZED завершён в 2002 году в лондонском районе Саттон как экспериментальный жилой квартал Bioregional и архитектора Билла Данстера. Солнечная ориентация, высокая теплоизоляция, теплоёмкость и компактная группировка зданий помогают уменьшить потребность в отоплении. Первоначальные технологические решения менялись в ходе эксплуатации. Для оценки экологической архитектуры важно сопоставлять проектные намерения с фактическими результатами, а не судить по наличию солнечных панелей и видимых устройств."
   },
   "en": {
     "name": "Sustainable architecture",
@@ -23,7 +24,8 @@
     "example": "BedZED eco-neighbourhood",
     "place": "London, United Kingdom",
     "description": "The development combines homes and workspaces with particular attention to energy use. Colourful cowls rising above the roof indicate wind direction.",
-    "innovation": "The rotating cowls harness the wind to draw in fresh air and exhaust stale air. A heat exchanger transfers some of the heat from the outgoing air to the incoming stream."
+    "innovation": "The rotating cowls harness the wind to draw in fresh air and exhaust stale air. A heat exchanger transfers some of the heat from the outgoing air to the incoming stream.",
+    "history": "BedZED was completed in 2002 in London’s Sutton borough as an experimental housing development by Bioregional and Bill Dunster. Solar orientation, insulation, thermal mass and compact grouping help reduce heating demand. Some original technologies changed during operation. Environmental architecture should be assessed by comparing design intentions with actual outcomes, not simply by the presence of panels and visible devices."
   },
   "wikipedia": [
     "BedZED",
@@ -53,5 +55,16 @@
     "ru": "2000–2002",
     "en": "2000–2002",
     "source": "https://en.wikipedia.org/wiki/BedZED"
+  },
+  "detail": {
+    "file": "assets/photos/sustainable-study-detail.webp",
+    "author": "Tom Chance from Peckham",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:BedZED_roofs_2007.jpg",
+    "caption": [
+      "Ветроуловители на кровлях квартала BedZED",
+      "Roof-mounted wind cowls at BedZED"
+    ]
   }
 }

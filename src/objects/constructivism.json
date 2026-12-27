@@ -14,7 +14,9 @@
     "example": "Дом Наркомфина",
     "place": "Москва, Россия",
     "description": "Моисей Гинзбург и Игнатий Милинис проверяли, какие домашние функции можно сделать общими. К жилому корпусу ведёт переход из коммунального блока с помещениями для совместного досуга и питания.",
-    "innovation": "В секции дома жилые ячейки разных уровней входят одна в другую. Это позволило сделать гостиные выше подсобных помещений и обойтись коридорами лишь на части этажей."
+    "innovation": "В секции дома жилые ячейки разных уровней входят одна в другую. Это позволило сделать гостиные выше подсобных помещений и обойтись коридорами лишь на части этажей.",
+    "history": "Дом Наркомфина возведён в Москве в 1928–1930 годах как эксперимент с переходным типом коллективного жилья. Гинзбург и Милинис использовали исследования жилых ячеек, чтобы испытать новые бытовые сценарии.",
+    "structure": "Главный жилой корпус поднят над землёй, горизонтальные окна освещают жилые зоны, а коммунальный блок связан с ним переходом. Не все функции были коллективизированы: разные типы ячеек предполагают разные формы быта. Разрез позволяет проследить взаимное положение двухуровневых квартир и коридоров."
   },
   "en": {
     "name": "Constructivism",
@@ -23,7 +25,9 @@
     "example": "Narkomfin Building",
     "place": "Moscow, Russia",
     "description": "Moisei Ginzburg and Ignaty Milinis explored which domestic activities residents could share. A passage connects the residential wing to a communal block with dining and recreation spaces.",
-    "innovation": "In section, split-level flats interlock. This gives living rooms higher ceilings than service rooms and allows corridors to serve several levels."
+    "innovation": "In section, split-level flats interlock. This gives living rooms higher ceilings than service rooms and allows corridors to serve several levels.",
+    "history": "The Narkomfin Building was constructed in Moscow in 1928–1930 as an experiment in transitional collective housing. Ginzburg and Milinis used research into dwelling units to test new domestic patterns.",
+    "structure": "The main residential block is raised above the ground, horizontal windows light living areas and a bridge links the communal block. Not all functions were collectivised: different unit types assumed different patterns of living. The section clarifies the relationship between split-level apartments and corridors."
   },
   "wikipedia": [
     "Narkomfin building",

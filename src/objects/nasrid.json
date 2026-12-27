@@ -14,7 +14,8 @@
     "example": "Альгамбра",
     "place": "Гранада, Испания",
     "description": "Из затенённых залов открываются виды на дворы с бассейнами и фонтанами. В Зале двух сестёр взгляд переходит от геометрии керамической облицовки к узору свода над головой.",
-    "innovation": "Свод разбит на множество мелких ячеек, мукарн. Они расходятся ярусами от центральной звезды. Боковой свет из окон дробится на выступах и углублениях, меняя видимый рисунок в течение дня."
+    "innovation": "Свод разбит на множество мелких ячеек, мукарн. Они расходятся ярусами от центральной звезды. Боковой свет из окон дробится на выступах и углублениях, меняя видимый рисунок в течение дня.",
+    "history": "Альгамбра развивалась как укреплённая дворцовая резиденция Насридов в XIII–XV веках. Вместо единого монументального фасада она предлагает цепочку сравнительно замкнутых дворов, залов, переходов и видовых пространств. Внутри чередуются водные поверхности, тень, солнечные участки и тонкий декор. Позднейший дворец Карла V представляет отдельный архитектурный этап ансамбля."
   },
   "en": {
     "name": "Nasrid palaces",
@@ -23,7 +24,8 @@
     "example": "Alhambra",
     "place": "Granada, Spain",
     "description": "Shaded halls overlook courtyards with pools and fountains. In the Hall of the Two Sisters the eye moves from the geometry of the tilework to the intricate pattern of the vault overhead.",
-    "innovation": "The vault consists of many small cells known as muqarnas. They spread out in tiers from a central star. Light entering from the side catches projections and recesses, changing the visible pattern throughout the day."
+    "innovation": "The vault consists of many small cells known as muqarnas. They spread out in tiers from a central star. Light entering from the side catches projections and recesses, changing the visible pattern throughout the day.",
+    "history": "The Alhambra developed as a fortified Nasrid palatial residence in the thirteenth to fifteenth centuries. Rather than one monumental front, it offers a sequence of comparatively enclosed courts, halls, passages and views. Water surfaces, shadow, sunlit areas and delicate decoration alternate. Charles V’s later palace represents a separate architectural phase."
   },
   "wikipedia": [
     "Alhambra",
@@ -51,5 +53,16 @@
     "ru": "С 1238 г. (дворцовый город Насридов)",
     "en": "From 1238 (Nasrid palace city)",
     "source": "https://www.alhambra-patronato.es/wp-content/uploads/2021/03/plano-alhambra.pdf#page=1"
+  },
+  "detail": {
+    "file": "assets/photos/nasrid-study-detail.webp",
+    "author": "R Prazeres",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alhambra_general_plan_%28numbered%29.png",
+    "caption": [
+      "План Альгамбры вдоль холма",
+      "Plan of the Alhambra along the ridge"
+    ]
   }
 }

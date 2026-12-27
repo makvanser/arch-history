@@ -55,5 +55,16 @@
         "The House of the Faun has a reception room between atrium and garden. The Vettii gave that space to the garden."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/vettii-study-detail.webp",
+    "author": "August Mau",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Floor_Plan_of_the_House_of_the_Vettii_Pompeii_%28VI_15%2C1%29_by_August_Mau_1907.jpg",
+    "caption": [
+      "План Дома Веттиев",
+      "Plan of the House of the Vettii"
+    ]
+  }
 }

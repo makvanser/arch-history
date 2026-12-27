@@ -14,7 +14,8 @@
     "example": "Монастырь Хорю-дзи",
     "place": "Икаруга, Япония",
     "description": "В западном дворе рядом стоят пятиярусная пагода и главный зал Кондо. Их силуэты уравновешивают друг друга, хотя один вытянут вверх, а другой распластан под широкими крышами.",
-    "innovation": "Деревянные кронштейны на вершинах колонн поддерживают глубокие свесы крыши. Вода с черепицы падает в стороне от подножия стоек, а под карнизом получается укрытый от дождя проход."
+    "innovation": "Деревянные кронштейны на вершинах колонн поддерживают глубокие свесы крыши. Вода с черепицы падает в стороне от подножия стоек, а под карнизом получается укрытый от дождя проход.",
+    "history": "Хорю-дзи хранит ряд древнейших сохранившихся деревянных зданий Японии. В западном дворе трапециевидно воспринимаемый ансамбль образуют отдельно стоящие кондо и пятиярусная пагода, окружённые галереей. Их асимметричное взаимное положение отличается от строго осевых схем некоторых других буддийских комплексов. Конструкция выявляется в ритме стоек и кронштейнов, несущих кровли."
   },
   "en": {
     "name": "Asuka Japan",
@@ -23,7 +24,8 @@
     "example": "Hōryū-ji Temple",
     "place": "Ikaruga, Japan",
     "description": "A five-storey pagoda and the main hall, the Kondō, stand side by side in the western courtyard. Their silhouettes balance each other, one soaring upwards and the other spreading out beneath broad roofs.",
-    "innovation": "Timber brackets at the tops of the columns support deep roof overhangs. Rainwater runs off the tiles well clear of the column bases, leaving a sheltered passage beneath the eaves."
+    "innovation": "Timber brackets at the tops of the columns support deep roof overhangs. Rainwater runs off the tiles well clear of the column bases, leaving a sheltered passage beneath the eaves.",
+    "history": "Hōryū-ji preserves some of Japan’s oldest surviving wooden buildings. Its western courtyard contains a freestanding kondō and five-storey pagoda within a surrounding gallery. Their asymmetrical relationship differs from strictly axial layouts of other Buddhist complexes. The rhythm of posts and roof-bearing brackets reveals the construction."
   },
   "wikipedia": [
     "Hōryū-ji",
@@ -52,5 +54,16 @@
     "ru": "Конец VII — начало VIII в. (сохранившиеся здания)",
     "en": "Late 7th to early 8th century (surviving structures)",
     "source": "https://whc.unesco.org/en/list/660/"
+  },
+  "detail": {
+    "file": "assets/photos/japan-study-detail.webp",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Horyu-ji45s2s4500.jpg",
+    "caption": [
+      "Ансамбль Хорю-дзи с пагодой и храмом",
+      "Hōryū-ji ensemble with pagoda and temple"
+    ]
   }
 }

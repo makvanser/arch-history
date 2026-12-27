@@ -14,7 +14,8 @@
     "example": "Витрувий вручает трактат Августу",
     "place": "Гравюра С. Леклерка, 1684",
     "description": "Как проложить улицы с учётом ветра, рассчитать пропорции храма и поднять воду? В десяти книгах «Об архитектуре» Витрувий объединил искусство проектирования с механикой и наблюдениями за природой.",
-    "innovation": "В книге I Витрувий сформулировал три требования к постройке — прочность, пользу и красоту. О базилике в Фано он говорит как о собственном проекте. Колонны на всю высоту центрального зала позволили обойтись без второго яруса опор. В других главах он разбирает и чужие открытия, называя имена мастеров."
+    "innovation": "В книге I Витрувий сформулировал три требования к постройке — прочность, пользу и красоту. О базилике в Фано он говорит как о собственном проекте. Колонны на всю высоту центрального зала позволили обойтись без второго яруса опор. В других главах он разбирает и чужие открытия, называя имена мастеров.",
+    "history": "Трактат составлен в конце I века до н. э.; его значение для Возрождения связано с обращением архитекторов к античной теории, пропорциям и строительной практике. Иллюстрация здесь историческая интерпретация, а не портрет с натуры."
   },
   "en": {
     "name": "Marcus Vitruvius",
@@ -23,7 +24,8 @@
     "example": "Vitruvius presenting his treatise to Augustus",
     "place": "Engraving by S. Le Clerc, 1684",
     "description": "How should streets be laid out with prevailing winds in mind? How do you calculate the proportions of a temple or lift water? In the ten books of On Architecture, Vitruvius brought design together with mechanics and the study of nature.",
-    "innovation": "In Book I Vitruvius sets out three requirements for a building — strength, usefulness and beauty. He describes the basilica at Fano as his own design. Columns rising the full height of the central hall did away with a second tier of supports. Elsewhere he discusses the discoveries of other builders and names their inventors."
+    "innovation": "In Book I Vitruvius sets out three requirements for a building — strength, usefulness and beauty. He describes the basilica at Fano as his own design. Columns rising the full height of the central hall did away with a second tier of supports. Elsewhere he discusses the discoveries of other builders and names their inventors.",
+    "history": "The treatise was composed in the late first century BCE; its significance for the Renaissance lies in architects’ revival of ancient theory, proportions and building practice. The illustration is a historical interpretation, not a portrait from life."
   },
   "wikipedia": [
     "Vitruvius",

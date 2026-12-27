@@ -14,7 +14,8 @@
     "example": "Пятничная мечеть Исфахана",
     "place": "Исфахан, Иран",
     "description": "Мечеть перестраивали больше тысячи лет. В сельджукское время здесь появились два больших кирпичных купола, а двор постепенно приобрёл четыре глубоких сводчатых портала, айвана.",
-    "innovation": "Чтобы поставить круглый купол над квадратным залом, каменщики перекрыли углы малыми арками, тромпами. Квадрат перешёл в восьмиугольник, а следующие ярусы кладки ещё ближе подвели опоры к окружности."
+    "innovation": "Чтобы поставить круглый купол над квадратным залом, каменщики перекрыли углы малыми арками, тромпами. Квадрат перешёл в восьмиугольник, а следующие ярусы кладки ещё ближе подвели опоры к окружности.",
+    "history": "Пятничная мечеть Исфахана — многослойное сооружение, изменявшееся от ранних гипостильных залов к ансамблю четырёх айванов. Купола южной и северной частей относятся к сельджукскому периоду. Южный айван выделяет направление молитвы, а вокруг двора проходят галереи. Сопоставление строительных этапов показывает постепенное развитие типа иранской дворовой мечети."
   },
   "en": {
     "name": "Seljuk architecture",
@@ -23,7 +24,8 @@
     "example": "Friday Mosque of Isfahan",
     "place": "Isfahan, Iran",
     "description": "Builders have remodelled the mosque for over a thousand years. Two large brick domes date from the Seljuk period, and the courtyard gradually acquired four deep vaulted portals called iwans.",
-    "innovation": "To support a circular dome over a square hall, masons spanned the corners with small arches called squinches. This turned the square into an octagon. Further courses of masonry brought the supports closer to a circle."
+    "innovation": "To support a circular dome over a square hall, masons spanned the corners with small arches called squinches. This turned the square into an octagon. Further courses of masonry brought the supports closer to a circle.",
+    "history": "Isfahan’s Friday Mosque is a layered building that evolved from early hypostyle halls into a four-iwan ensemble. Domes in its southern and northern parts date to the Seljuk period. The south iwan emphasises the prayer direction and galleries surround the courtyard. Building phases illustrate the gradual development of the Iranian courtyard mosque."
   },
   "wikipedia": [
     "Jameh Mosque of Isfahan",
@@ -52,5 +54,16 @@
     "ru": "Купол над южной частью мечети заказан в 1086 г.",
     "en": "The qibla dome was commissioned in 1086",
     "source": "https://smarthistory.org/the-great-mosque-or-masjid-e-jameh-of-isfahan/"
+  },
+  "detail": {
+    "file": "assets/photos/seljuk-study-detail.webp",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gran_Mezquita_de_Isfah%C3%A1n%2C_Isfahan%2C_Ir%C3%A1n%2C_2016-09-19%2C_DD_43-45_HDR_Alt.jpg",
+    "caption": [
+      "Кирпичное устройство купола в пятничной мечети Исфахана",
+      "Brick dome construction at the Jameh Mosque of Isfahan"
+    ]
   }
 }

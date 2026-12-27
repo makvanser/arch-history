@@ -14,7 +14,8 @@
     "example": "Церковь Святого Георгия",
     "place": "Лалибэла, Эфиопия",
     "description": "С края площадки сначала видна только крестообразная кровля. Чтобы попасть к двери, нужно спуститься по проходу во двор, лежащий далеко ниже окружающей поверхности.",
-    "innovation": "Мастера вырубили в породе котлован и оставили в центре цельный блок в форме креста. Затем выбрали камень внутри и прорезали окна. Канавы и траншеи помогают отводить дождевую воду."
+    "innovation": "Мастера вырубили в породе котлован и оставили в центре цельный блок в форме креста. Затем выбрали камень внутри и прорезали окна. Канавы и траншеи помогают отводить дождевую воду.",
+    "history": "Церковь Бетэ-Гийоргис входит в ансамбль высеченных в скале храмов Лалибэлы. К ней ведёт углублённый проход, поэтому сооружение воспринимается не как объект, поставленный на участке, а как объём, освобождённый из массива породы. Крестообразный план читается сверху и в интерьере; окна прорезаны в стенах оставленного каменного блока."
   },
   "en": {
     "name": "Rock-hewn churches of Ethiopia",
@@ -23,7 +24,8 @@
     "example": "Church of St George",
     "place": "Lalibela, Ethiopia",
     "description": "From the edge of the site only the cross-shaped roof is visible at first. To reach the doorway, visitors descend a passage into a courtyard far below the surrounding ground.",
-    "innovation": "Workers cut a pit into the rock, leaving a solid cross-shaped block in the centre. They then hollowed out the interior and cut windows. Channels and trenches help drain rainwater."
+    "innovation": "Workers cut a pit into the rock, leaving a solid cross-shaped block in the centre. They then hollowed out the interior and cut windows. Channels and trenches help drain rainwater.",
+    "history": "Bet Giyorgis belongs to the rock-hewn church ensemble at Lalibela. A sunken passage leads to it, so the building is experienced not as an object placed on a site but as a volume released from solid rock. Its cruciform plan is legible from above and within; windows are cut into the retained stone block."
   },
   "wikipedia": [
     "Church of Saint George, Lalibela",
@@ -51,5 +53,16 @@
     "ru": "Ориентировочно XII–XIII вв.",
     "en": "c. 12th–13th centuries",
     "source": "https://smarthistory.org/christian-ethiopian-art/"
+  },
+  "detail": {
+    "file": "assets/photos/ethiopia-study-detail.webp",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bete_Giyorgis_01.jpg",
+    "caption": [
+      "Вид сверху на скальный крестовый храм",
+      "Elevated view of the rock-hewn cruciform church"
+    ]
   }
 }

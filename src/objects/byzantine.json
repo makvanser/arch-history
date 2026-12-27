@@ -14,7 +14,8 @@
     "example": "Святая София",
     "place": "Стамбул, Турция",
     "description": "В 532–537 годах по заказу Юстиниана Анфимий из Тралл и Исидор из Милета возвели храм в Константинополе. Кольцо окон у основания купола стирает видимую границу между ним и опорами.",
-    "innovation": "Криволинейные треугольники, паруса, соединяют круглое основание купола с четырьмя арками над квадратом. По продольной оси к ним примыкают полукупола. Они помогают воспринимать распор и продолжают центральный зал."
+    "innovation": "Криволинейные треугольники, паруса, соединяют круглое основание купола с четырьмя арками над квадратом. По продольной оси к ним примыкают полукупола. Они помогают воспринимать распор и продолжают центральный зал.",
+    "history": "Храм сменил более раннюю церковь после восстания Ника. Его центральный купол частично обрушился в 558 году и был перестроен с изменённой геометрией; позднейшие укрепления и минареты относятся к другим этапам. Внутреннее пространство объединяет продольное движение базилики и центральную купольную композицию, поэтому сравнивать необходимо планы и разрезы разных строительных периодов."
   },
   "en": {
     "name": "Byzantium",
@@ -23,7 +24,8 @@
     "example": "Hagia Sophia",
     "place": "Istanbul, Türkiye",
     "description": "Anthemius of Tralles and Isidore of Miletus built this church in Constantinople for Justinian in AD 532–537. A ring of windows at the base of the dome blurs the boundary between the dome and its supports.",
-    "innovation": "Curved triangles called pendentives connect the circular base of the dome to four arches over a square. Semi-domes adjoin the arches along the longitudinal axis, helping to resist thrust and extending the central hall."
+    "innovation": "Curved triangles called pendentives connect the circular base of the dome to four arches over a square. Semi-domes adjoin the arches along the longitudinal axis, helping to resist thrust and extending the central hall.",
+    "history": "The church replaced an earlier building after the Nika revolt. Its central dome partially collapsed in 558 and was rebuilt with altered geometry; later buttresses and minarets belong to different phases. Its interior combines longitudinal basilican movement with a central domed composition, so plans and sections of different building periods must be distinguished."
   },
   "wikipedia": [
     "Hagia Sophia",

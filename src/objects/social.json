@@ -14,7 +14,8 @@
     "example": "Начальная школа Гандо",
     "place": "Гандо, Буркина-Фасо",
     "description": "Франсис Кере строил школу вместе с жителями родного села. Местная глина стала основой стен, а широкий навес защищает классы и площадки рядом с ними.",
-    "innovation": "Металлическая кровля поднята над потолком с отверстиями. Нагретый воздух выходит через потолок в продуваемый зазор, освобождая место для более прохладного воздуха из окон."
+    "innovation": "Металлическая кровля поднята над потолком с отверстиями. Нагретый воздух выходит через потолок в продуваемый зазор, освобождая место для более прохладного воздуха из окон.",
+    "history": "Школа завершена в Гандо в 2001 году благодаря сотрудничеству архитектора Франсиса Кере и местного сообщества. Камеры классов расположены под общей лёгкой кровлей, а пространство рядом с ними защищено от солнца. Использование доступных материалов сочеталось с обучением местных строителей. Важное достоинство проекта не только узнаваемый навес, но и простая климатическая логика, возможность обслуживания и социальный процесс строительства."
   },
   "en": {
     "name": "Participatory design",
@@ -23,7 +24,8 @@
     "example": "Gando Primary School",
     "place": "Gando, Burkina Faso",
     "description": "Francis Kéré built the school with residents of his home village. Local clay forms the basis of the walls, and a wide canopy shelters classrooms and adjacent outdoor spaces.",
-    "innovation": "A metal roof sits above a perforated ceiling. Hot air rises through the ceiling into a ventilated gap, drawing cooler air in through the windows."
+    "innovation": "A metal roof sits above a perforated ceiling. Hot air rises through the ceiling into a ventilated gap, drawing cooler air in through the windows.",
+    "history": "The school was completed in Gando in 2001 through collaboration between architect Francis Kéré and the local community. Classrooms sit beneath a shared light roof and adjacent spaces are shaded. Accessible materials were combined with training local builders. The building’s significance lies in its straightforward climatic strategy, maintainability and social construction process as well as its recognisable canopy."
   },
   "wikipedia": [
     "Gando, Burkina Faso",

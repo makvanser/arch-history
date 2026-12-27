@@ -14,7 +14,8 @@
     "example": "Каза-дель-Фашо",
     "place": "Комо, Италия",
     "description": "Джузеппе Терраньи спроектировал штаб местной фашистской партии как строгий объём высотой в половину стороны его квадратного плана. Фасады различаются соотношением пустот и каменной облицовки.",
-    "innovation": "Железобетонная сетка позволяет отодвинуть часть окон в глубину и получить лоджии. Стеклоблоки пропускают рассеянный свет в зал собраний."
+    "innovation": "Железобетонная сетка позволяет отодвинуть часть окон в глубину и получить лоджии. Стеклоблоки пропускают рассеянный свет в зал собраний.",
+    "history": "Каза-дель-Фашо построена в Комо в 1932–1936 годах. Она предназначалась для аппарата фашистской партии, и прозрачность центрального зала несла политическое значение, которое нельзя отделять от истории здания. Внешние фасады не повторяются буквально: каждый выявляет различную глубину каркаса и характер внутренних пространств. Для архитектурного анализа сопоставьте планы, разрез и четыре фасада, а не ограничивайтесь изображением главного входа."
   },
   "en": {
     "name": "Italian Rationalism",
@@ -23,7 +24,8 @@
     "example": "Casa del Fascio",
     "place": "Como, Italy",
     "description": "Giuseppe Terragni designed the local Fascist Party headquarters as a simple volume half as tall as the side of its square plan. The balance of voids and stone cladding varies across the façades.",
-    "innovation": "A reinforced concrete grid allows the windows to recede in places, creating loggias. Glass blocks admit diffuse light to the assembly hall."
+    "innovation": "A reinforced concrete grid allows the windows to recede in places, creating loggias. Glass blocks admit diffuse light to the assembly hall.",
+    "history": "The Casa del Fascio was built in Como in 1932–1936. It housed the Fascist Party apparatus, and the transparency of the central hall carried political meaning inseparable from the building’s history. The elevations do not repeat literally: each reveals a different structural depth and internal arrangement. Compare plans, section and all four elevations rather than only the main entrance."
   },
   "wikipedia": [
     "Casa del Fascio (Como)",

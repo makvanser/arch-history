@@ -55,5 +55,16 @@
         "At the Erechtheion the scrolls of the capitals face the viewer in front of the porch. The Corinthian capitals on Lysicrates’ round monument can be seen from many directions."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/lysicrates-study-detail.webp",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%81%CE%B9%CE%BD%CE%B8%CE%B9%CE%B1%CE%BA%CF%8C_%CE%BA%CE%B9%CE%BF%CE%BD%CF%8C%CE%BA%CF%81%CE%B1%CE%BD%CE%BF_%CF%83%CF%84%CE%BF_%CE%9C%CE%BD%CE%B7%CE%BC%CE%B5%CE%AF%CE%BF_%CF%84%CE%BF%CF%85_%CE%9B%CF%85%CF%83%CE%B9%CE%BA%CF%81%CE%AC%CF%84%CE%B7.jpg",
+    "caption": [
+      "Коринфская капитель и фриз",
+      "Corinthian capital and frieze"
+    ]
+  }
 }

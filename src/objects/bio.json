@@ -14,7 +14,8 @@
     "example": "Уан Сентрал Парк",
     "place": "Сидней, Австралия",
     "description": "Жан Нувель и ботаник Патрик Блан перенесли растительность соседнего парка на фасады жилых башен. Растения образуют полосы на балконах и плотные вертикальные сады.",
-    "innovation": "Система подвижных зеркал направляет солнечный свет на отражатели под выступающей консолью. Лучи попадают на участки внизу, которые иначе оставались бы в тени."
+    "innovation": "Система подвижных зеркал направляет солнечный свет на отражатели под выступающей консолью. Лучи попадают на участки внизу, которые иначе оставались бы в тени.",
+    "history": "Комплекс One Central Park завершён в Сиднее в 2014 году по архитектурному проекту Ateliers Jean Nouvel в сотрудничестве с PTW. Разные уровни озеленения, балконы и стены интегрированы в фасад жилых башен. Консоль с отражателями дополняет естественное освещение нижних зон. Для анализа подобного объекта важно разделять несущую конструкцию, систему посадки и ухода за растениями и инженерное управление светом."
   },
   "en": {
     "name": "Biophilic architecture",
@@ -23,7 +24,8 @@
     "example": "One Central Park",
     "place": "Sydney, Australia",
     "description": "Jean Nouvel and botanist Patrick Blanc extended the greenery of a neighbouring park onto the façades of residential towers. Plants form bands along balconies and dense vertical gardens.",
-    "innovation": "A system of moving mirrors directs sunlight towards reflectors beneath a projecting cantilever. The light reaches areas below that would otherwise remain in shadow."
+    "innovation": "A system of moving mirrors directs sunlight towards reflectors beneath a projecting cantilever. The light reaches areas below that would otherwise remain in shadow.",
+    "history": "One Central Park was completed in Sydney in 2014, designed by Ateliers Jean Nouvel in collaboration with PTW. Different levels of planting, balconies and walls are integrated into the apartment towers. A cantilevered reflector system supplements daylight below. Analysis should distinguish load-bearing structure, planting and maintenance systems, and the engineering of redirected light."
   },
   "wikipedia": [
     "One Central Park",
@@ -60,5 +62,16 @@
     "ru": "2008–2014, проект и строительство",
     "en": "2008–2014, design and construction",
     "source": "https://www.jeannouvel.com/en/projects/one-central-park/"
+  },
+  "detail": {
+    "file": "assets/photos/bio-study-detail.webp",
+    "author": "bobarc",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hanging_gardens_of_One_Central_Park%2C_Sydney.jpg",
+    "caption": [
+      "Выносная отражающая конструкция One Central Park",
+      "Cantilevered reflector at One Central Park"
+    ]
   }
 }

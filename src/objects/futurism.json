@@ -14,7 +14,8 @@
     "example": "Завод «Линготто»",
     "place": "Турин, Италия",
     "description": "Футуристы представляли город как непрерывное движение машин, лифтов и поездов. Завод Джакомо Матте-Трукко даёт наглядную параллель этим проектам, хотя создавался как производственный комплекс.",
-    "innovation": "Сборка автомобилей продвигалась от нижних этажей к верхним. На крыше готовые машины выходили на испытательный трек с виражами."
+    "innovation": "Сборка автомобилей продвигалась от нижних этажей к верхним. На крыше готовые машины выходили на испытательный трек с виражами.",
+    "history": "Автомобильный завод FIAT в Турине построен в 1910–1920-х годах по проекту Джакомо Матте-Трукко. Железобетонный каркас и вытянутые производственные корпуса поддерживали последовательность сборочных операций. Готовые машины поднимались на крышу, где проходили испытания на кольцевой трассе. Здание связано с восприятием техники и скорости эпохи футуризма, хотя является прежде всего промышленной архитектурой."
   },
   "en": {
     "name": "Futurism",
@@ -23,7 +24,8 @@
     "example": "Lingotto factory",
     "place": "Turin, Italy",
     "description": "The Futurists imagined a city of machines, lifts and trains in perpetual motion. Giacomo Mattè-Trucco’s factory, designed for industrial production, offers a vivid parallel to those visions.",
-    "innovation": "Car assembly progressed upwards from the lower floors. Finished cars emerged onto a rooftop test track with banked bends."
+    "innovation": "Car assembly progressed upwards from the lower floors. Finished cars emerged onto a rooftop test track with banked bends.",
+    "history": "The Fiat factory in Turin was built in the 1910s and 1920s to Giacomo Mattè-Trucco’s design. Its reinforced-concrete frame and elongated factory blocks supported successive assembly operations. Finished cars reached the roof for testing on an oval track. The building relates to Futurism’s fascination with technology and speed, although it is principally industrial architecture."
   },
   "wikipedia": [
     "Lingotto",

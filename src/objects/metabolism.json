@@ -14,7 +14,8 @@
     "example": "Капсульная башня «Накагин»",
     "place": "Токио, Япония",
     "description": "Кисё Курокава предложил разделить здание на долговечные ядра и сменные жилые блоки. Построенную в 1972 году башню разобрали в 2022 году, часть капсул сохранили.",
-    "innovation": "Каждый заводской блок с круглым окном крепился болтами к железобетонному ядру. План регулярной замены капсул так и не удалось осуществить."
+    "innovation": "Каждый заводской блок с круглым окном крепился болтами к железобетонному ядру. План регулярной замены капсул так и не удалось осуществить.",
+    "history": "Башня Кисё Курокавы была построена в Токио в 1972 году из двух вертикальных ядер и присоединённых к ним жилых капсул промышленного изготовления. Каждая капсула предполагала самостоятельное использование; автор рассчитывал на периодическую замену модулей, которая практически не осуществлялась. Комплекс разобрали в 2022 году. Его история показывает разрыв между идеей сменяемой архитектуры и экономическими, эксплуатационными и техническими условиями её реализации."
   },
   "en": {
     "name": "Metabolism",
@@ -23,7 +24,8 @@
     "example": "Nakagin Capsule Tower",
     "place": "Tokyo, Japan",
     "description": "Kisho Kurokawa proposed separating long-lasting cores from replaceable living units. Built in 1972, the tower was dismantled in 2022. Some capsules survive.",
-    "innovation": "Bolts secured each prefabricated unit with its round window to a reinforced concrete core. The planned cycle of capsule replacement never took place."
+    "innovation": "Bolts secured each prefabricated unit with its round window to a reinforced concrete core. The planned cycle of capsule replacement never took place.",
+    "history": "Kisho Kurokawa’s tower was built in Tokyo in 1972 from two vertical cores and attached factory-produced residential capsules. Each capsule was conceived for individual use; the architect envisaged periodic replacement, which hardly occurred. The complex was dismantled in 2022. Its history reveals the gap between replaceable architecture as an idea and its economic, maintenance and technical realities."
   },
   "wikipedia": [
     "Nakagin Capsule Tower",
@@ -67,5 +69,16 @@
   "modelScope": [
     "Схема до демонтажа 2022 года. 140 капсул, их размещение по этажам приблизительно.",
     "Before demolition in 2022. The distribution of the 140 capsules across floors is approximate."
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/metabolism-study-detail.webp",
+    "author": "Dick Thomas Johnson from Tokyo, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nakagin_Capsule_Tower_%2851474580769%29.jpg",
+    "caption": [
+      "Коридор двенадцатого этажа: индивидуальные входы в капсулы и инженерное оборудование.",
+      "Twelfth-floor corridor: individual capsule entrances and building services."
+    ]
+  }
 }

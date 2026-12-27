@@ -14,7 +14,8 @@
     "example": "Храм Кандарья-Махадева",
     "place": "Кхаджурахо, Индия",
     "description": "От входа через колонные залы к святилищу Шивы ведёт последовательность всё более высоких помещений. Снаружи её можно прочитать по силуэту храма XI века.",
-    "innovation": "Криволинейная башня над святилищем называется шикхарой. Вокруг неё группируются уменьшенные подобия той же формы. Ряды малых башен подводят взгляд к ребристому диску на вершине."
+    "innovation": "Криволинейная башня над святилищем называется шикхарой. Вокруг неё группируются уменьшенные подобия той же формы. Ряды малых башен подводят взгляд к ребристому диску на вершине.",
+    "history": "Кандарья-Махадева построен в Кхаджурахо в XI веке при династии Чандела. Ось ведёт от входного портика через залы к небольшому святилищу. Профилированная башня над ним окружена уменьшенными башенками, а общий силуэт повышается по мере приближения к центру. Рельефы встроены в систему выступов и углублений, а не нанесены на гладкую стену."
   },
   "en": {
     "name": "North Indian Nagara style",
@@ -23,7 +24,8 @@
     "example": "Kandariya Mahadeva Temple",
     "place": "Khajuraho, India",
     "description": "A sequence of increasingly tall spaces leads from the entrance through pillared halls to the sanctuary of Shiva. The silhouette of this 11th-century temple reveals the sequence from outside.",
-    "innovation": "The curving tower above the sanctuary is called a shikhara. Smaller versions of the same form cluster around it. Rows of little towers draw the eye towards the ribbed disc at the summit."
+    "innovation": "The curving tower above the sanctuary is called a shikhara. Smaller versions of the same form cluster around it. Rows of little towers draw the eye towards the ribbed disc at the summit.",
+    "history": "Kandariya Mahadeva was built at Khajuraho in the eleventh century under the Chandela dynasty. An axis leads from entrance porch through halls to a small sanctuary. Its profiled tower is surrounded by miniature towers, and the overall silhouette rises toward the centre. Reliefs belong to the system of projections and recesses instead of being applied to a flat wall."
   },
   "wikipedia": [
     "Kandariya Mahadeva Temple",
@@ -52,5 +54,16 @@
     "ru": "Около 1025–1050 гг.",
     "en": "c. 1025–1050",
     "source": "https://en.wikipedia.org/wiki/Kandariya_Mahadeva_Temple"
+  },
+  "detail": {
+    "file": "assets/photos/nagara-study-detail.webp",
+    "author": "Tangopaso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Plan_of_Kandariya_Mahadeva_temple.jpg",
+    "caption": [
+      "План Кандария Махадева",
+      "Plan of Kandariya Mahadeva Temple"
+    ]
   }
 }

@@ -14,7 +14,8 @@
     "example": "Башня Эйнштейна",
     "place": "Потсдам, Германия",
     "description": "Эрих Мендельсон придал солнечной обсерватории вид единой вылепленной массы. Окна, лестницы и башня переходят друг в друга без привычных карнизов.",
-    "innovation": "Зеркала на вершине направляют солнечный свет вниз к приборам. Гладкая штукатурка объединяет участки кирпичной кладки и железобетона в непрерывную поверхность."
+    "innovation": "Зеркала на вершине направляют солнечный свет вниз к приборам. Гладкая штукатурка объединяет участки кирпичной кладки и железобетона в непрерывную поверхность.",
+    "history": "Башня Эйнштейна сооружена в Потсдаме в начале 1920-х годов по проекту Эриха Мендельсона для солнечной обсерватории. Вертикальная башня направляет свет в подземную лабораторию, а вытянутые ниже объёмы содержат рабочие помещения. Несмотря на пластичный вид, здание выполнено из сочетания кирпича и бетона под штукатуркой, а не целиком из монолитного железобетона. Это важное отличие между выразительной формой и реальной техникой строительства."
   },
   "en": {
     "name": "Expressionism",
@@ -23,7 +24,8 @@
     "example": "Einstein Tower",
     "place": "Potsdam, Germany",
     "description": "Erich Mendelsohn gave this solar observatory the appearance of a single sculpted mass. The windows, stairs and tower flow into one another without conventional cornices.",
-    "innovation": "Mirrors at the top direct sunlight down to the instruments. Smooth render unites sections of brickwork and reinforced concrete into a continuous surface."
+    "innovation": "Mirrors at the top direct sunlight down to the instruments. Smooth render unites sections of brickwork and reinforced concrete into a continuous surface.",
+    "history": "The Einstein Tower was built at Potsdam in the early 1920s as a solar observatory designed by Erich Mendelsohn. The vertical tower directs light to an underground laboratory, while elongated lower masses contain working rooms. Despite its plastic appearance, it combines brick and concrete beneath render rather than being entirely cast in reinforced concrete. This distinguishes expressive form from actual construction."
   },
   "wikipedia": [
     "Einstein Tower",
@@ -56,5 +58,16 @@
   "architect": [
     "Эрих Мендельсон",
     "Erich Mendelsohn"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/expressionism-study-detail.webp",
+    "author": "Marcus Winter from Potsdam, Germany",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Einstein_Tower_rear_view.jpg",
+    "caption": [
+      "Тыльный вид башни Эйнштейна и её пластическое основание",
+      "Rear view of the Einstein Tower and its sculpted base"
+    ]
+  }
 }

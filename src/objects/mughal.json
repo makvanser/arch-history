@@ -14,7 +14,8 @@
     "example": "Тадж-Махал",
     "place": "Агра, Индия",
     "description": "Беломраморный мавзолей стоит на террасе над Джамной. К нему ведёт продольный водоём, в котором отражаются купол и минареты.",
-    "innovation": "В двойном куполе внутренний свод задаёт высоту зала, а внешняя оболочка поднимает силуэт над садом. В мрамор лицевых плит врезаны узоры из цветного камня."
+    "innovation": "В двойном куполе внутренний свод задаёт высоту зала, а внешняя оболочка поднимает силуэт над садом. В мрамор лицевых плит врезаны узоры из цветного камня.",
+    "history": "Тадж-Махал построен в Агре по заказу Шах-Джахана в память о Мумтаз-Махал в XVII веке. Беломраморный мавзолей стоит на поднятой платформе у реки Ямуны, где завершается ось сада. Мечеть и симметричное ей здание уравновешивают композицию. Внутреннее пространство центрального зала и внешний купольный силуэт различаются благодаря двойной оболочке; детали инкрустаций раскрывают иной масштаб архитектуры."
   },
   "en": {
     "name": "Mughal architecture",
@@ -23,7 +24,8 @@
     "example": "Taj Mahal",
     "place": "Agra, India",
     "description": "The white marble mausoleum stands on a terrace above the Yamuna. A long pool leads towards it, reflecting the dome and minarets.",
-    "innovation": "The inner shell of the double dome sets the height of the hall. The outer shell raises the silhouette above the garden. Coloured stone inlays form patterns in the marble facing."
+    "innovation": "The inner shell of the double dome sets the height of the hall. The outer shell raises the silhouette above the garden. Coloured stone inlays form patterns in the marble facing.",
+    "history": "The Taj Mahal was built in seventeenth-century Agra for Shah Jahan in memory of Mumtaz Mahal. The white marble mausoleum stands on a raised platform beside the Yamuna River, terminating the garden axis. A mosque and its symmetrical counterpart balance the composition. The interior hall and exterior dome silhouette differ through a double shell; inlay reveals another architectural scale."
   },
   "wikipedia": [
     "Taj Mahal",

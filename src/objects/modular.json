@@ -14,7 +14,9 @@
     "example": "Хабитат-67",
     "place": "Монреаль, Канада",
     "description": "Моше Сафди предложил для Всемирной выставки плотную жилую застройку с частными садами. Ступенчатое расположение квартир открыло виды на реку Святого Лаврентия.",
-    "innovation": "Из 365 готовых железобетонных блоков собрали 158 квартир. За счёт сдвига объёмов крыша нижнего блока становится террасой верхнего жилища."
+    "innovation": "Из 365 готовых железобетонных блоков собрали 158 квартир. За счёт сдвига объёмов крыша нижнего блока становится террасой верхнего жилища.",
+    "history": "Моше Сафди разработал жилой комплекс для выставки Expo 67 в Монреале как эксперимент по объединению плотности многоквартирного дома с качествами индивидуального жилища.",
+    "structure": "Сборные железобетонные коробки сгруппированы со смещениями, так что кровля одного модуля может стать террасой другого. Несколько модулей образуют одну квартиру; доступ организован через пешеходные галереи. Комплекс демонстрирует как возможности пространственного модульного строительства, так и его сложность."
   },
   "en": {
     "name": "Modular housing",
@@ -23,7 +25,9 @@
     "example": "Habitat 67",
     "place": "Montreal, Canada",
     "description": "Moshe Safdie proposed high-density housing with private gardens for the World’s Fair. The stepped arrangement of the flats opened up views of the St Lawrence River.",
-    "innovation": "Builders assembled 158 flats from 365 precast reinforced concrete units. Offsetting the units turns the roof of one into a terrace for the dwelling above."
+    "innovation": "Builders assembled 158 flats from 365 precast reinforced concrete units. Offsetting the units turns the roof of one into a terrace for the dwelling above.",
+    "history": "Moshe Safdie developed the housing complex for Expo 67 in Montreal as an experiment combining apartment-building density with qualities of individual houses.",
+    "structure": "Precast concrete boxes are arranged with offsets, so the roof of one module can become a terrace for another. Several modules may form one apartment; pedestrian galleries provide access. The complex demonstrates both the spatial possibilities and complexity of modular construction."
   },
   "wikipedia": [
     "Habitat 67",

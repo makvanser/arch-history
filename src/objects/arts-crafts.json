@@ -14,7 +14,9 @@
     "example": "Красный дом",
     "place": "Бекслихит, Великобритания",
     "description": "Филип Уэбб спроектировал дом для Уильяма Морриса. Кирпич, черепица, росписи и мебель составили единое произведение труда архитекторов и ремесленников.",
-    "innovation": "Расположение комнат определяет рисунок окон и форму дворового фасада. Угловой план позволяет окружить часть сада жилыми помещениями."
+    "innovation": "Расположение комнат определяет рисунок окон и форму дворового фасада. Угловой план позволяет окружить часть сада жилыми помещениями.",
+    "history": "Красный дом построен в Бекслихите для Уильяма и Джейн Моррис в 1859–1860 годах. Филип Уэбб отказался от симметричной парадной композиции в пользу дома, приспособленного к семейной жизни.",
+    "structure": "Крутые крыши, кирпичные арки и разные по форме окна позволяют читать назначение помещений снаружи. Мебель, витражи и декоративное искусство связаны с архитектурой. Дом стал ориентиром для движения Arts and Crafts и его критики механического воспроизведения орнамента."
   },
   "en": {
     "name": "Arts and Crafts",
@@ -23,7 +25,9 @@
     "example": "Red House",
     "place": "Bexleyheath, United Kingdom",
     "description": "Philip Webb designed the house for William Morris. Brickwork, tiles, murals and furniture form a single work created jointly by architects and craftspeople.",
-    "innovation": "The arrangement of rooms determines the pattern of windows and the shape of the courtyard façade. An L-shaped plan lets the living spaces wrap around part of the garden."
+    "innovation": "The arrangement of rooms determines the pattern of windows and the shape of the courtyard façade. An L-shaped plan lets the living spaces wrap around part of the garden.",
+    "history": "Red House was built in Bexleyheath for William and Jane Morris in 1859–1860. Philip Webb rejected the symmetrical formal composition in favour of a house shaped around domestic life.",
+    "structure": "Steep roofs, brick arches and varied windows make internal uses legible outside. Furniture, stained glass and decorative art are integrated with the architecture. The house became a reference for the Arts and Crafts movement and its critique of mechanically reproduced ornament."
   },
   "wikipedia": [
     "Red House, Bexleyheath",

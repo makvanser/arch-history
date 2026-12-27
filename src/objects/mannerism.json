@@ -14,7 +14,9 @@
     "example": "Палаццо дель Те",
     "place": "Мантуя, Италия",
     "description": "Джулио Романо строит загородный дворец как череду зрительных неожиданностей. Во дворе отдельные триглифы словно выскальзывают из фриза.",
-    "innovation": "Художник нарушает привычный шаг ордера и смещает части каменного декора. Глаз считывает мнимую потерю равновесия, хотя кладка остаётся устойчивой."
+    "innovation": "Художник нарушает привычный шаг ордера и смещает части каменного декора. Глаз считывает мнимую потерю равновесия, хотя кладка остаётся устойчивой.",
+    "history": "Джулио Романо спроектировал загородную резиденцию Федерико II Гонзага в Мантуе в XVI веке. Это место придворного отдыха и приёмов, а не оборонительный замок.",
+    "structure": "Квадратный главный двор, рустованные стены и последовательность залов образуют ясную классическую систему; намеренно смещённые триглифы и нарушения привычного ордера вводят в неё напряжение. В Зале гигантов живопись превращает архитектуру в иллюзию обрушения."
   },
   "en": {
     "name": "Mannerism",
@@ -23,7 +25,9 @@
     "example": "Palazzo del Te",
     "place": "Mantua, Italy",
     "description": "Giulio Romano designed this country palace as a sequence of visual surprises. In the courtyard, individual triglyphs seem to slip out of the frieze.",
-    "innovation": "Romano interrupted the regular spacing of the classical order and shifted elements of the stone ornament. The composition appears to lose its balance even as the masonry remains stable."
+    "innovation": "Romano interrupted the regular spacing of the classical order and shifted elements of the stone ornament. The composition appears to lose its balance even as the masonry remains stable.",
+    "history": "Giulio Romano designed the suburban residence of Federico II Gonzaga in Mantua during the sixteenth century. It was a courtly retreat and reception venue rather than a defensive castle.",
+    "structure": "A square main courtyard, rusticated walls and a sequence of rooms establish a classical order; deliberately displaced triglyphs and disrupted conventions introduce tension. In the Room of the Giants, painting transforms architecture into an illusion of collapse."
   },
   "wikipedia": [
     "Palazzo del Te",
@@ -56,5 +60,16 @@
   "architect": [
     "Джулио Романо",
     "Giulio Romano"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/mannerism-study-detail.webp",
+    "author": "Capricornis crispus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Modellino_in_legno_di_Palazzo_Te_in_Palazzo_Te_-_Mantova.jpg",
+    "caption": [
+      "Архитектурный макет Палаццо Те с главным двором и садовой частью.",
+      "Architectural model of Palazzo Te with its main courtyard and garden precinct."
+    ]
+  }
 }

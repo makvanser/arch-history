@@ -14,7 +14,8 @@
     "example": "Британский музей",
     "place": "Лондон, Великобритания",
     "description": "На главном фасаде Роберт Смёрк развернул протяжённую ионическую колоннаду. Образ греческого храма обозначил общественное назначение музея.",
-    "innovation": "Колонны поворачивают вместе с боковыми крыльями, очерчивая двор перед входом. Более глубокий портик отмечает ось лестницы и вестибюля."
+    "innovation": "Колонны поворачивают вместе с боковыми крыльями, очерчивая двор перед входом. Более глубокий портик отмечает ось лестницы и вестибюля.",
+    "history": "Нынешнее здание Британского музея на Грейт-Рассел-стрит проектировал Роберт Смёрк; основные работы шли в XIX веке. Ионический портик образует парадный вход, а протяжённая колоннада объединяет фасад общественного учреждения. За ним находится система выставочных и служебных помещений вокруг двора. Современная стеклянная кровля Большого двора появилась позднее и не относится к первоначальному проекту."
   },
   "en": {
     "name": "Greek Revival",
@@ -23,7 +24,8 @@
     "example": "British Museum",
     "place": "London, United Kingdom",
     "description": "Robert Smirke extended an Ionic colonnade across the main façade. The image of a Greek temple signalled the museum’s civic purpose.",
-    "innovation": "The columns turn with the side wings to enclose the entrance court. A deeper portico marks the axis of the steps and entrance hall."
+    "innovation": "The columns turn with the side wings to enclose the entrance court. A deeper portico marks the axis of the steps and entrance hall.",
+    "history": "The present British Museum building on Great Russell Street was designed by Robert Smirke; major works took place in the nineteenth century. An Ionic portico forms the ceremonial entrance and an extended colonnade unifies the public institution’s facade. Galleries and service spaces surround its courtyard. The present glass roof of the Great Court is a later intervention, not part of the original design."
   },
   "wikipedia": [
     "British Museum",

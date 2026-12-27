@@ -14,7 +14,8 @@
     "example": "Светицховели",
     "place": "Мцхета, Грузия",
     "description": "Собор XI века стоит недалеко от слияния Куры и Арагви. На восточной стене в ряду арок выделяется самая высокая центральная, а по сторонам глубоко врезаны узкие ниши.",
-    "innovation": "Над пересечением продольной и поперечной частей храма возвышается многогранный барабан. Окна между его простенками дают свет центральной части, а простенки передают вес купола на арки ниже."
+    "innovation": "Над пересечением продольной и поперечной частей храма возвышается многогранный барабан. Окна между его простенками дают свет центральной части, а простенки передают вес купола на арки ниже.",
+    "history": "Светицховели построен в Мцхете в XI веке и имеет важнейшее историческое значение для Грузинской церкви. Вытянутый крестово-купольный объём объединяет высокий центральный барабан и пониженные боковые части. Наружная каменная резьба подчёркивает порталы и окна. Стена вокруг собора и часть поздних ремонтов принадлежат иным этапам истории комплекса."
   },
   "en": {
     "name": "Medieval Georgia",
@@ -23,7 +24,8 @@
     "example": "Svetitskhoveli Cathedral",
     "place": "Mtskheta, Georgia",
     "description": "This 11th-century cathedral stands near the confluence of the Kura and Aragvi. The central arch rises above the others on the east wall, flanked by narrow, deeply recessed niches.",
-    "innovation": "A polygonal drum rises over the crossing. Windows in the drum light the centre of the church, while the masonry between them carries the weight of the dome down to the arches."
+    "innovation": "A polygonal drum rises over the crossing. Windows in the drum light the centre of the church, while the masonry between them carries the weight of the dome down to the arches.",
+    "history": "Svetitskhoveli was built in Mtskheta in the eleventh century and is of central historical importance to the Georgian Church. Its elongated cross-domed volume combines a high central drum with lower side masses. Exterior stone carving marks entrances and windows. The surrounding wall and some later repairs belong to other phases of the complex."
   },
   "wikipedia": [
     "Svetitskhoveli Cathedral",

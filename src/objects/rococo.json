@@ -14,7 +14,9 @@
     "example": "Паломническая церковь Вис",
     "place": "Штайнгаден, Германия",
     "description": "За скромным сельским фасадом открывается светлый овальный зал. Лепные завитки переходят в роспись, размывая границу между стеной и небом на потолке.",
-    "innovation": "Лёгкая оштукатуренная конструкция свода служит основой для иллюзионистической живописи. Нарисованная перспектива продолжает реальные карнизы вверх."
+    "innovation": "Лёгкая оштукатуренная конструкция свода служит основой для иллюзионистической живописи. Нарисованная перспектива продолжает реальные карнизы вверх.",
+    "history": "Церковь Вис построена в Баварии в XVIII веке братьями Доминикусом и Иоганном Баптистом Циммерманами для паломников. Архитектура, лепка и потолочная живопись задумывались как единое произведение.",
+    "structure": "Внутренние опоры обозначают овал основного зала, а боковые пространства открываются за ними. Белые поверхности, позолота и свет из высоких окон дематериализуют границы помещения. Сдержанный внешний объём позволяет особенно ясно увидеть отличие рококо от монументального барокко."
   },
   "en": {
     "name": "Rococo",
@@ -23,7 +25,9 @@
     "example": "Pilgrimage Church of Wies",
     "place": "Steingaden, Germany",
     "description": "A modest rural exterior opens into a luminous oval hall. Stucco scrolls blend into painted decoration, blurring the boundary between the walls and the sky overhead.",
-    "innovation": "A lightweight plastered vault provides the surface for illusionistic painting. Painted perspective extends the actual cornices upwards."
+    "innovation": "A lightweight plastered vault provides the surface for illusionistic painting. Painted perspective extends the actual cornices upwards.",
+    "history": "The Wies pilgrimage church was built in eighteenth-century Bavaria by the brothers Dominikus and Johann Baptist Zimmermann. Architecture, stucco and ceiling painting were conceived as an integrated work.",
+    "structure": "Interior supports define the oval of the main hall, with peripheral spaces opening behind them. White surfaces, gilding and light from tall windows soften its boundaries. The restrained exterior makes the distinction from monumental Baroque particularly clear."
   },
   "wikipedia": [
     "Wieskirche",
@@ -56,5 +60,16 @@
   "architect": [
     "Доминикус Циммерман",
     "Dominikus Zimmermann"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/rococo-study-detail.webp",
+    "author": "Dallas Epperson",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Weiskirche_-_panoramio.jpg",
+    "caption": [
+      "Внешний вид хора и колокольни Вискирхе",
+      "Exterior view of the Wies Church choir and tower"
+    ]
+  }
 }

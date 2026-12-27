@@ -71,5 +71,16 @@
   "shortName": [
     "Акведуки",
     "Aqueducts"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/aqueduct-study-detail.webp",
+    "author": "Jan Hager",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_HDR_2.jpg",
+    "caption": [
+      "Общий вид трёх ярусов Пон-дю-Гар",
+      "General view of the three levels of the Pont du Gard"
+    ]
+  }
 }

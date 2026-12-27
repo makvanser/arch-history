@@ -196,5 +196,16 @@
   "modelScope": [
     "Садовый фасад, дворы и бассейны Водного партера. Парк показан частично.",
     "Garden front, courtyards and Water Parterre pools. Only part of the park is shown."
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/classicism-study-detail.webp",
+    "author": "Jacques-François Blondel",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Versailles_-_Plan_du_premier_%C3%A9tage_de_l%27avant_corps_-_Architecture_Fran%C3%A7oise_Tome4_Livre7_Pl8_%28apts_colored%29.jpg",
+    "caption": [
+      "Исторический план центральной части Версальского дворца",
+      "Historical plan of the central part of the Palace of Versailles"
+    ]
+  }
 }

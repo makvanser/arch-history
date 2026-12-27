@@ -14,7 +14,8 @@
     "example": "Шартрский собор",
     "place": "Шартр, Франция",
     "description": "После пожара 1194 года строители сохранили часть старого западного фасада и возвели за ним высокий неф. В его верхней части почти всю ширину каждой ячейки занимают витражи.",
-    "innovation": "Рёбра свода, нервюры, проходят по границам тонких каменных участков. Снаружи арки-аркбутаны перекинуты над боковыми нефами и передают распор на массивные контрфорсы. В стене между опорами остаётся место для окон."
+    "innovation": "Рёбра свода, нервюры, проходят по границам тонких каменных участков. Снаружи арки-аркбутаны перекинуты над боковыми нефами и передают распор на массивные контрфорсы. В стене между опорами остаётся место для окон.",
+    "history": "После пожара 1194 года Шартрский собор был в значительной степени перестроен, сохранив части более ранней постройки. Высокий неф строится как последовательность ячеек с аркадой, трифорием и верхними окнами; наружные аркбутаны уравновешивают распор сводов. Неодинаковые западные башни относятся к разным строительным периодам."
   },
   "en": {
     "name": "Gothic",
@@ -23,7 +24,8 @@
     "example": "Chartres Cathedral",
     "place": "Chartres, France",
     "description": "After the fire of 1194 builders retained part of the old west front and raised a lofty nave behind it. High in the nave, stained glass fills almost the entire width of each bay.",
-    "innovation": "Vault ribs trace the edges of thin stone webs. Outside, flying buttresses span the aisles and transfer thrust to massive buttress piers. This leaves room for windows between the supports."
+    "innovation": "Vault ribs trace the edges of thin stone webs. Outside, flying buttresses span the aisles and transfer thrust to massive buttress piers. This leaves room for windows between the supports.",
+    "history": "After the fire of 1194, Chartres Cathedral was extensively rebuilt while retaining portions of an earlier church. Its tall nave consists of bays with arcade, triforium and clerestory; exterior flying buttresses resist vault thrust. The unequal west towers belong to different construction periods."
   },
   "wikipedia": [
     "Chartres Cathedral",

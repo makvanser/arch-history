@@ -14,7 +14,8 @@
     "example": "Ангкор-Ват",
     "place": "Сиемреап, Камбоджа",
     "description": "За рвом и длинной каменной дорогой поднимается храм Вишну XII века. Пять башен изображают вершины священной горы Меру. При взгляде точно по центральной оси две из них скрыты за передними.",
-    "innovation": "Квадрат верхней террасы отмечен четырьмя угловыми башнями и пятой в центре. На нижних уровнях замкнутые галереи образуют длинный путь вдоль рельефов, а крутые лестницы связывают террасы."
+    "innovation": "Квадрат верхней террасы отмечен четырьмя угловыми башнями и пятой в центре. На нижних уровнях замкнутые галереи образуют длинный путь вдоль рельефов, а крутые лестницы связывают террасы.",
+    "history": "Ангкор-Ват был создан при Сурьявармане II в XII веке и первоначально посвящён Вишну. Ров и последовательные ограды задают приближение к храму, а центральные башни организованы в схему из пяти вершин. Галереи связывают уровни и содержат протяжённые рельефные повествования. Следует различать весь ансамбль и центральный храм-гору с его символической геометрией."
   },
   "en": {
     "name": "Khmer temple-mountain",
@@ -23,7 +24,8 @@
     "example": "Angkor Wat",
     "place": "Siem Reap, Cambodia",
     "description": "A 12th-century temple to Vishnu rises beyond a moat and a long stone causeway. Five towers represent the peaks of sacred Mount Meru. Viewed directly along the central axis, two disappear behind the front pair.",
-    "innovation": "Four corner towers and a fifth at the centre mark out the square upper terrace. On the lower levels enclosed galleries form a long route past reliefs, while steep stairs connect the terraces."
+    "innovation": "Four corner towers and a fifth at the centre mark out the square upper terrace. On the lower levels enclosed galleries form a long route past reliefs, while steep stairs connect the terraces.",
+    "history": "Angkor Wat was created under Suryavarman II in the twelfth century and originally dedicated to Vishnu. A moat and successive enclosures define the approach; central towers form a five-peak arrangement. Galleries link levels and contain extensive narrative reliefs. Distinguish the entire complex from the central temple-mountain and its symbolic geometry."
   },
   "wikipedia": [
     "Angkor Wat",

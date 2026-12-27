@@ -14,7 +14,8 @@
     "example": "Зиккурат в Уре",
     "place": "Ур, Ирак",
     "description": "Три лестницы сходятся у входа на верхнюю террасу. Древние жители города посвятили зиккурат богу Луны Нанне. Часть видимого сегодня фасада восстановлена.",
-    "innovation": "Внутри лежит высушенный на солнце кирпич. От дождя его защищала оболочка из обожжённого кирпича на битумном растворе. Через специальные отверстия из кладки могла уходить влага."
+    "innovation": "Внутри лежит высушенный на солнце кирпич. От дождя его защищала оболочка из обожжённого кирпича на битумном растворе. Через специальные отверстия из кладки могла уходить влага.",
+    "history": "Зиккурат Ура сооружён при Ур-Намму и его преемниках на рубеже III–II тысячелетий до н. э. Он принадлежал священному комплексу бога луны Нанны. Три монументальных лестницы сходились у подъёма на верхнюю террасу; храмовое завершение не сохранилось. Видимая сегодня нижняя часть включает современные восстановительные работы."
   },
   "en": {
     "name": "Sumerian ziggurats",
@@ -23,7 +24,8 @@
     "example": "Ziggurat of Ur",
     "place": "Ur, Iraq",
     "description": "Three stairways converge at the entrance to the upper terrace. The ancient inhabitants dedicated the ziggurat to Nanna, the moon god. Part of the façade visible today is a reconstruction.",
-    "innovation": "A casing of fired bricks laid in bitumen mortar shielded the sun-dried brick core from rain. Special openings allowed moisture to escape from the masonry."
+    "innovation": "A casing of fired bricks laid in bitumen mortar shielded the sun-dried brick core from rain. Special openings allowed moisture to escape from the masonry.",
+    "history": "The ziggurat of Ur was built under Ur-Nammu and his successors around the turn of the second millennium BCE. It belonged to the sacred complex of the moon god Nanna. Three monumental stairs converged on the approach to an upper terrace; the summit shrine has not survived. The present lower portion incorporates modern reconstruction."
   },
   "wikipedia": [
     "Ziggurat of Ur",
@@ -64,5 +66,16 @@
     "ru": "Около 2100 г. до н. э.",
     "en": "c. 2100 BCE",
     "source": "https://smarthistory.org/ziggurat-of-ur/"
+  },
+  "detail": {
+    "file": "assets/photos/mesopotamia-study-detail.webp",
+    "author": "Kaufingdude",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Zig_close.JPG",
+    "caption": [
+      "Лестницы и кирпичная кладка зиккурата Ура",
+      "Stairways and brick masonry of the Ziggurat of Ur"
+    ]
   }
 }

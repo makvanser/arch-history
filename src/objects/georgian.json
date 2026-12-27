@@ -14,7 +14,9 @@
     "example": "Королевский полумесяц",
     "place": "Бат, Великобритания",
     "description": "Джон Вуд Младший придал тридцати домам вид единого дворца на дуге. Одинаковая линия карниза связывает их в городской ансамбль.",
-    "innovation": "Общий проект диктовал улицу и парадный фасад. Планировку и заднюю часть отдельных домов можно было менять по запросам владельцев."
+    "innovation": "Общий проект диктовал улицу и парадный фасад. Планировку и заднюю часть отдельных домов можно было менять по запросам владельцев.",
+    "history": "Джон Вуд Младший спроектировал ансамбль из тридцати городских домов в Бате в 1767–1775 годах. Заказчики отдельных домов могли по-разному устраивать помещения за общим фасадом.",
+    "structure": "Изогнутая линия фасада с гигантским ионическим ордером образует единый городской фронт над открытым газоном. Задние фасады показывают отдельные дома и отличаются от парадного ритма. Это важный пример согласования частной застройки с общей композицией города."
   },
   "en": {
     "name": "Georgian architecture",
@@ -23,7 +25,9 @@
     "example": "Royal Crescent",
     "place": "Bath, United Kingdom",
     "description": "John Wood the Younger gave thirty houses the appearance of a single palace sweeping along a curve. A continuous cornice unites the ensemble.",
-    "innovation": "The overall design fixed the street line and formal frontage. Owners could adapt the plans and rear elevations of individual houses to their needs."
+    "innovation": "The overall design fixed the street line and formal frontage. Owners could adapt the plans and rear elevations of individual houses to their needs.",
+    "history": "John Wood the Younger designed the ensemble of thirty townhouses in Bath in 1767–1775. Individual owners could arrange interiors differently behind a common facade.",
+    "structure": "The curved facade with its giant Ionic order creates a continuous urban front above the lawn. Rear elevations reveal the individual houses and differ from the formal rhythm. The ensemble illustrates the coordination of privately organised development with a shared urban composition."
   },
   "wikipedia": [
     "Royal Crescent",
@@ -52,5 +56,16 @@
     "ru": "1767–1774",
     "en": "1767–1774",
     "source": "https://en.wikipedia.org/wiki/Royal_Crescent"
+  },
+  "detail": {
+    "file": "assets/photos/georgian-study-detail.webp",
+    "author": "Tristan Surtel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Royal_Crescent_panorama.jpg",
+    "caption": [
+      "Дуга Royal Crescent со стороны парка",
+      "Curve of the Royal Crescent from the park"
+    ]
   }
 }

@@ -14,7 +14,9 @@
     "example": "Вилла Тугендгат",
     "place": "Брно, Чехия",
     "description": "Людвиг Мис ван дер Роэ обратил общую жилую комнату к саду на склоне. Стенка из оникса и изогнутая деревянная перегородка выделяют места для отдыха и приёма пищи.",
-    "innovation": "Нагрузки принимает стальной каркас. За счёт этого перегородки можно поставить независимо от опор, а крупные полотна остекления опустить механическим приводом в нижний этаж."
+    "innovation": "Нагрузки принимает стальной каркас. За счёт этого перегородки можно поставить независимо от опор, а крупные полотна остекления опустить механическим приводом в нижний этаж.",
+    "history": "Людвиг Мис ван дер Роэ спроектировал дом для Греты и Фрица Тугендгат в Брно; строительство завершено в 1930 году. Дом стоит на склоне, поэтому со стороны улицы кажется одноэтажным, а со стороны сада раскрывается в несколько уровней.",
+    "structure": "Хромированные крестообразные колонны несут перекрытие большого жилого пространства. Ониксовая перегородка и изогнутая деревянная стена обозначают зоны без закрытых комнат; часть остекления опускается в пол. Разрез объясняет разницу между уличным и садовым фасадами."
   },
   "en": {
     "name": "Modernism",
@@ -23,7 +25,9 @@
     "example": "Villa Tugendhat",
     "place": "Brno, Czechia",
     "description": "Ludwig Mies van der Rohe turned the shared living space towards the hillside garden. An onyx wall and a curved timber partition define areas for sitting and dining.",
-    "innovation": "A steel frame carries the loads. This allows partitions to stand independently of the supports and large panes of glass to descend mechanically into the floor below."
+    "innovation": "A steel frame carries the loads. This allows partitions to stand independently of the supports and large panes of glass to descend mechanically into the floor below.",
+    "history": "Ludwig Mies van der Rohe designed the house for Greta and Fritz Tugendhat in Brno; construction was completed in 1930. The sloping site makes it appear single-storeyed from the street and multilevel from the garden.",
+    "structure": "Chromed cruciform columns support the large living space. An onyx partition and curved timber wall define zones without enclosing rooms; sections of glazing can descend into the floor. The section explains the difference between street and garden elevations."
   },
   "wikipedia": [
     "Villa Tugendhat",
@@ -63,5 +67,16 @@
   "architect": [
     "Людвиг Мис ван дер Роэ",
     "Ludwig Mies van der Rohe"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/modernism-study-detail.webp",
+    "author": "Harold",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Brno%2C_%C4%8Cern%C3%A1_Pole%2C_%C4%8Cernopoln%C3%AD%2C_vila_Tugendhat_%2803%29.jpg",
+    "caption": [
+      "Уличный фасад виллы Тугендхат с верхнего уровня",
+      "Street façade of Villa Tugendhat from the upper level"
+    ]
+  }
 }

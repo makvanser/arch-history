@@ -14,7 +14,9 @@
     "example": "Музей Гуггенхайма",
     "place": "Бильбао, Испания",
     "description": "Фрэнк Гери сгруппировал вокруг атриума каменные блоки и криволинейные объёмы из титана. При движении вдоль реки они то перекрывают друг друга, то открывают просветы к городу.",
-    "innovation": "С помощью программы CATIA сложные поверхности макета перевели в цифровую геометрию. По ней рассчитывали пространственный каркас и разбивку на элементы облицовки."
+    "innovation": "С помощью программы CATIA сложные поверхности макета перевели в цифровую геометрию. По ней рассчитывали пространственный каркас и разбивку на элементы облицовки.",
+    "history": "Музей открыт в Бильбао в 1997 году на участке у реки Нервьон. Фрэнк Гери использовал крупный культурный объект как часть переосмысления бывшей промышленной территории.",
+    "structure": "От центрального атриума расходятся галереи разной формы: некоторые прямоугольны, другие рассчитаны на масштабные инсталляции. Криволинейные объёмы покрыты тонкими титановыми листами, а более спокойные части облицованы камнем. Изучение плана показывает функциональную логику за внешней сложностью."
   },
   "en": {
     "name": "Deconstructivism",
@@ -23,7 +25,9 @@
     "example": "Guggenheim Museum Bilbao",
     "place": "Bilbao, Spain",
     "description": "Frank Gehry grouped stone blocks and curved titanium volumes around an atrium. As visitors walk along the river, the forms overlap and then open up views of the city.",
-    "innovation": "The design team used CATIA to translate the complex surfaces of a physical model into digital geometry. This guided the design of the three-dimensional frame and the layout of cladding panels."
+    "innovation": "The design team used CATIA to translate the complex surfaces of a physical model into digital geometry. This guided the design of the three-dimensional frame and the layout of cladding panels.",
+    "history": "The museum opened in Bilbao in 1997 on a site beside the Nervión River. Frank Gehry used a major cultural building as part of the transformation of a former industrial area.",
+    "structure": "Galleries of varied shapes extend from the central atrium: some are rectangular, others accommodate large installations. Curved volumes are clad in thin titanium sheets and calmer masses in stone. The plan reveals the functional logic behind the external complexity."
   },
   "wikipedia": [
     "Guggenheim Museum Bilbao",
@@ -63,5 +67,16 @@
   "architect": [
     "Фрэнк Гери",
     "Frank Gehry"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/deconstructivism-study-detail.webp",
+    "author": "Mikel Arrazola",
+    "license": "CC BY 3.0 es",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/es/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Guggenheim_Bilbao_aerial_view.jpg",
+    "caption": [
+      "Вид сверху на оболочки музея в Бильбао",
+      "Elevated view of the museum shells in Bilbao"
+    ]
+  }
 }

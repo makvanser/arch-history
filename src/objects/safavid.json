@@ -14,7 +14,8 @@
     "example": "Мечеть Имама",
     "place": "Исфахан, Иран",
     "description": "Высокий портал замыкает южную сторону площади Накш-е Джахан. За ним мечеть развёрнута под углом к площади в направлении Мекки.",
-    "innovation": "Переход с поворотом связывает две оси. Из затенённого входа посетитель выходит во двор с четырьмя сводчатыми айванами и видит купол уже прямо перед собой."
+    "innovation": "Переход с поворотом связывает две оси. Из затенённого входа посетитель выходит во двор с четырьмя сводчатыми айванами и видит купол уже прямо перед собой.",
+    "history": "Мечеть построена в Исфахане в XVII веке при шахе Аббасе I как часть ансамбля центральной площади. Парадный вход обращён к площади, а основной молитвенный зал ориентирован по кибле. Поворот оси происходит внутри входной зоны. Четыре айвана и купольное святилище организуют двор, а изразцы связывают поверхности стен, сводов и минаретов в цветовую систему."
   },
   "en": {
     "name": "Safavid architecture",
@@ -23,7 +24,8 @@
     "example": "Imam Mosque",
     "place": "Isfahan, Iran",
     "description": "A tall portal closes the southern side of Naqsh-e Jahan Square. Beyond it, the mosque turns away from the square’s axis to face Mecca.",
-    "innovation": "A passage with a bend reconciles the two axes. Visitors emerge from the shaded entrance into a courtyard with four vaulted iwans and see the dome directly ahead."
+    "innovation": "A passage with a bend reconciles the two axes. Visitors emerge from the shaded entrance into a courtyard with four vaulted iwans and see the dome directly ahead.",
+    "history": "The mosque was built in Isfahan in the seventeenth century under Shah Abbas I as part of the central square ensemble. The ceremonial entry faces the square while the principal prayer hall follows the qibla. A change of axis occurs inside the entry zone. Four iwans and the domed sanctuary organise the courtyard; tiles unify wall, vault and minaret surfaces."
   },
   "wikipedia": [
     "Shah Mosque (Isfahan)",
@@ -52,5 +54,16 @@
     "ru": "1611 — около 1630 г.",
     "en": "1611–c. 1630",
     "source": "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)"
+  },
+  "detail": {
+    "file": "assets/photos/safavid-study-detail.webp",
+    "author": "Pascal Coste",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Masjid_Shah%2C_view_of_the_courtyard_by_Pascal_Coste.jpg",
+    "caption": [
+      "Исторический вид портала Имамской мечети",
+      "Historic view of the entrance to the Imam Mosque"
+    ]
   }
 }

@@ -14,7 +14,8 @@
     "example": "Ворота Иштар",
     "place": "Вавилон, Ирак",
     "description": "По синей поверхности ворот рядами идут быки и драконы. Через этот вход Дорога процессий вела к священному центру города. Часть ансамбля реконструирована в Берлине.",
-    "innovation": "Мастера разделили фигуры на участки размером с кирпич. Их формовали, обжигали, покрывали глазурью и собирали в кладке так, чтобы контур животного продолжался через швы."
+    "innovation": "Мастера разделили фигуры на участки размером с кирпич. Их формовали, обжигали, покрывали глазурью и собирали в кладке так, чтобы контур животного продолжался через швы.",
+    "history": "Ворота были частью монументальной перестройки Вавилона при Навуходоносоре II в VI веке до н. э. Дорога процессий соединяла вход с ритуальными пространствами города. Скульптурные изображения животных работали не только как декор, но и как знаки божественной защиты. Берлинская музейная реконструкция основана на раскопанных фрагментах, однако её нельзя считать полным восстановлением ворот и прилегающей городской среды."
   },
   "en": {
     "name": "Neo-Babylonian style",
@@ -23,7 +24,8 @@
     "example": "Ishtar Gate",
     "place": "Babylon, Iraq",
     "description": "Rows of bulls and dragons stride across the blue surface of the gate. The Processional Way passed through it to the sacred centre of the city. Part of the ensemble has been reconstructed in Berlin.",
-    "innovation": "Craftsmen divided the figures into brick-sized sections. They moulded, fired and glazed the bricks, then laid them so that each animal’s outline continued across the joints."
+    "innovation": "Craftsmen divided the figures into brick-sized sections. They moulded, fired and glazed the bricks, then laid them so that each animal’s outline continued across the joints.",
+    "history": "The gate formed part of Nebuchadnezzar II’s monumental rebuilding of Babylon in the sixth century BCE. The Processional Way connected the entrance to the city’s ritual spaces. The animal reliefs served as signs of divine protection as well as decoration. The Berlin museum reconstruction incorporates excavated fragments, but does not reproduce the complete gate and its surrounding city."
   },
   "wikipedia": [
     "Ishtar Gate",
@@ -52,5 +54,16 @@
     "ru": "Около 575 г. до н. э.",
     "en": "c. 575 BCE",
     "source": "https://smarthistory.org/ishtar-gate/"
+  },
+  "detail": {
+    "file": "assets/photos/babylon-study-detail.webp",
+    "author": "Raffaele pagani",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mushkhusshu%2C_il_drago-serpente_raffigurato_sulla_porta_di_Ishtar_-_Pergamon_Museum%2C_Berlin.jpg",
+    "caption": [
+      "Рельеф глазурованной кладки ворот Иштар",
+      "Glazed brick relief of the Ishtar Gate"
+    ]
   }
 }

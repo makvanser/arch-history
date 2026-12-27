@@ -14,7 +14,8 @@
     "example": "Государственный исторический музей",
     "place": "Москва, Россия",
     "description": "Краснокирпичный музей замыкает одну из сторон Красной площади. Владимир Шервуд и Анатолий Семёнов дали современному общественному зданию силуэт древнерусских палат.",
-    "innovation": "Группы высоких башен отмечают углы, а пониженные части между ними сохраняют ритм городской застройки. Мотивы старых построек повторены и в оформлении исторических залов."
+    "innovation": "Группы высоких башен отмечают углы, а пониженные части между ними сохраняют ритм городской застройки. Мотивы старых построек повторены и в оформлении исторических залов.",
+    "history": "Исторический музей построен в Москве в 1875–1883 годах по проекту Владимира Шервуда и Анатолия Семёнова. Он занял ключевое место между Красной и Манежной площадями. Симметрия общего объёма соседствует с дробным силуэтом башен, щипцов и декоративных завершений. Исторический язык фасадов и тематические интерьеры использованы для нового типа публичного музея, а не для буквального воспроизведения конкретной древнерусской постройки."
   },
   "en": {
     "name": "Russian Revival",
@@ -23,7 +24,8 @@
     "example": "State Historical Museum",
     "place": "Moscow, Russia",
     "description": "The red-brick museum closes one end of Red Square. Vladimir Sherwood and Anatoly Semyonov gave a modern public building the silhouette of a medieval Russian palace.",
-    "innovation": "Clusters of tall towers mark the corners. Lower sections between them maintain the rhythm of the streetscape. Motifs from earlier buildings reappear in the historical galleries."
+    "innovation": "Clusters of tall towers mark the corners. Lower sections between them maintain the rhythm of the streetscape. Motifs from earlier buildings reappear in the historical galleries.",
+    "history": "The State Historical Museum was built in Moscow in 1875–1883 to the design of Vladimir Sherwood and Anatoly Semyonov. It occupies a prominent site between Red and Manege squares. Overall symmetry combines with a varied silhouette of towers, gables and ornamental crowns. Historical facade language and themed interiors serve a new public museum type rather than a literal copy of one medieval Russian building."
   },
   "wikipedia": [
     "State Historical Museum",
@@ -59,5 +61,16 @@
     "ru": "1875–1881, открыт в 1883 г.",
     "en": "1875–1881, opened in 1883",
     "source": "https://en.wikipedia.org/wiki/State_Historical_Museum"
+  },
+  "detail": {
+    "file": "assets/photos/russian-revival-study-detail.webp",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Moscow_July_2011-13a.jpg",
+    "caption": [
+      "Угловой вид Исторического музея",
+      "Corner view of the State Historical Museum"
+    ]
   }
 }

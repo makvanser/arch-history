@@ -14,7 +14,8 @@
     "example": "Чугунный мост",
     "place": "Айронбридж, Великобритания",
     "description": "Над рекой Северн поднялись ажурные чугунные арки. Первый крупный мост из чугуна показал возможности литых элементов за пределами заводского цеха.",
-    "innovation": "Дуги отлили отдельными частями и собрали на месте. Некоторые узлы повторяют плотницкие соединения, привычные строителям деревянных мостов."
+    "innovation": "Дуги отлили отдельными частями и собрали на месте. Некоторые узлы повторяют плотницкие соединения, привычные строителям деревянных мостов.",
+    "history": "Мост построен через реку Северн в Шропшире в 1779 году и открыт для движения в 1781 году. Проект Томаса Фарноллса Притчарда реализовали при участии Авраама Дарби III. Сборные чугунные элементы соединены приёмами, отчасти напоминающими соединения деревянных конструкций. Памятник показывает переход к новому промышленному материалу при сохранении опыта прежних строительных технологий."
   },
   "en": {
     "name": "Industrial architecture",
@@ -23,7 +24,8 @@
     "example": "Iron Bridge",
     "place": "Ironbridge, United Kingdom",
     "description": "Openwork cast-iron arches span the River Severn. The first major cast-iron bridge demonstrated what cast components could do beyond the factory floor.",
-    "innovation": "The builders cast the arches in sections and assembled them on site. Some joints reproduce carpentry details familiar to timber bridge builders."
+    "innovation": "The builders cast the arches in sections and assembled them on site. Some joints reproduce carpentry details familiar to timber bridge builders.",
+    "history": "The bridge was built across the Severn in Shropshire in 1779 and opened to traffic in 1781. Thomas Farnolls Pritchard’s design was realised with Abraham Darby III. Prefabricated cast-iron components use connections partly reminiscent of timber joinery. It illustrates the transition to a new industrial material while drawing on older construction experience."
   },
   "wikipedia": [
     "The Iron Bridge",
@@ -52,5 +54,16 @@
     "ru": "1777–1779, открыт в 1781 г.",
     "en": "1777–1779, opened in 1781",
     "source": "https://en.wikipedia.org/wiki/The_Iron_Bridge"
+  },
+  "detail": {
+    "file": "assets/photos/industrial-study-detail.webp",
+    "author": "Alice Humphreys - transatracurium",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Iron_Bridge_%28Aerial%29.JPG",
+    "caption": [
+      "Вид сверху: настил и береговая посадка Iron Bridge",
+      "Aerial view: deck and riverbank setting of the Iron Bridge"
+    ]
   }
 }

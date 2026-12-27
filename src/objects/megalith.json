@@ -14,7 +14,8 @@
     "example": "Стоунхендж",
     "place": "Уилтшир, Великобритания",
     "description": "Земляной круг существовал здесь ещё до установки крупных камней. Внутри кольца из песчаника пять пар опор с перекладинами образовывали подкову, открытую к восходу в день летнего солнцестояния.",
-    "innovation": "Вершины опор обтёсывали, оставляя выступы. На них насаживали перемычки с выемками снизу, а соседние перемычки сцепляли пазом и гребнем, как в деревянных постройках."
+    "innovation": "Вершины опор обтёсывали, оставляя выступы. На них насаживали перемычки с выемками снизу, а соседние перемычки сцепляли пазом и гребнем, как в деревянных постройках.",
+    "history": "Стоунхендж формировался в несколько этапов на протяжении длительного периода позднего неолита и бронзового века. Его нынешний облик складывается из сохранившихся вертикальных камней, перемычек и следов более ранних сооружений. Ось подхода и ориентация каменного кольца связаны с положением солнца в дни солнцестояния. Назначение комплекса не сводится к одной достоверно установленной функции."
   },
   "en": {
     "name": "Megalithic Britain",
@@ -23,7 +24,8 @@
     "example": "Stonehenge",
     "place": "Wiltshire, UK",
     "description": "A circular earthwork predated the great stones. Within the sandstone circle, five pairs of uprights carrying lintels formed a horseshoe opening towards the midsummer sunrise.",
-    "innovation": "Masons shaped tenons on the tops of the uprights to fit mortices in the undersides of the lintels. They joined adjacent lintels with tongue-and-groove joints familiar from timber construction."
+    "innovation": "Masons shaped tenons on the tops of the uprights to fit mortices in the undersides of the lintels. They joined adjacent lintels with tongue-and-groove joints familiar from timber construction.",
+    "history": "Stonehenge developed in several phases during the late Neolithic and Bronze Age. Its present appearance combines surviving uprights, lintels and traces of earlier structures. The approach axis and orientation of the stone circle relate to solar positions at the solstices. Its purpose cannot be reduced to one securely established function."
   },
   "wikipedia": [
     "Stonehenge",
@@ -51,5 +53,16 @@
     "ru": "Около 3000 г. до н. э. (первая ограда)",
     "en": "c. 3000 BCE (first enclosure)",
     "source": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge"
+  },
+  "detail": {
+    "file": "assets/photos/megalith-study-detail.webp",
+    "author": "Anthony Johnson",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Stone_Plan.jpg",
+    "caption": [
+      "План сохранившихся камней и археологического контура",
+      "Plan of the surviving stones and archaeological layout"
+    ]
   }
 }

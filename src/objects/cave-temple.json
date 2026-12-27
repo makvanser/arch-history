@@ -14,7 +14,8 @@
     "example": "Храм Кайласанатха",
     "place": "Эллора, Индия",
     "description": "Посреди открытого двора стоит храм Шивы с башней, колонными залами и рядами каменных слонов. Главный объём всё ещё составляет одно целое со скалой под ним.",
-    "innovation": "В базальте прорубили глубокие траншеи, отделив будущий храм от склона. Убирая породу сверху вниз, резчики оставляли на месте нужные опоры, стены и выступы кровли."
+    "innovation": "В базальте прорубили глубокие траншеи, отделив будущий храм от склона. Убирая породу сверху вниз, резчики оставляли на месте нужные опоры, стены и выступы кровли.",
+    "history": "Кайласанатха — пещера № 16 ансамбля Эллоры, созданная при Раштракутах в VIII веке. В отличие от обычного здания из отдельных блоков, храм высечен из скального массива; колонны, лестницы, башня и скульптуры остаются частью общей породы. При анализе нужно учитывать последовательность удаления камня и отсутствие обычных кладочных швов."
   },
   "en": {
     "name": "Rock-cut temples of India",
@@ -23,7 +24,8 @@
     "example": "Kailasanatha Temple",
     "place": "Ellora, India",
     "description": "A temple to Shiva with a tower, pillared halls and rows of stone elephants stands in an open courtyard. The main structure remains part of the rock beneath it.",
-    "innovation": "Deep trenches cut into the basalt separated the site of the temple from the hillside. Working downwards, carvers removed rock while leaving the supports, walls and projecting eaves in place."
+    "innovation": "Deep trenches cut into the basalt separated the site of the temple from the hillside. Working downwards, carvers removed rock while leaving the supports, walls and projecting eaves in place.",
+    "history": "Kailasa is Cave 16 of the Ellora group, created under the Rashtrakutas in the eighth century. Unlike an ordinary building made of separate blocks, it was carved from solid rock; columns, stairs, tower and sculptures remain part of the same formation. Analysis must account for the sequence of rock removal and the absence of ordinary masonry joints."
   },
   "wikipedia": [
     "Kailasa Temple, Ellora",

@@ -14,7 +14,8 @@
     "example": "Башня Белен",
     "place": "Лиссабон, Португалия",
     "description": "У входа в порт Лиссабона сторожевая башня соединена с низким бастионом. В резьбе по камню можно разглядеть канаты и армиллярные сферы.",
-    "innovation": "Нижний ярус с пушечными амбразурами позволяет вести огонь у самой воды. С верхних площадок виден фарватер Тежу."
+    "innovation": "Нижний ярус с пушечными амбразурами позволяет вести огонь у самой воды. С верхних площадок виден фарватер Тежу.",
+    "history": "Башня Белен построена в начале XVI века у входа в порт Лиссабона в период морской экспансии Португалии. Низкий бастион и высокий башенный объём сочетают военную функцию с представительской архитектурой. Скульптурные канаты, щиты и другие мотивы эпохи мануэлино расположены вокруг окон, карнизов и угловых башенок. Необходимо читать вместе план батареи и вертикальную композицию башни."
   },
   "en": {
     "name": "Manueline",
@@ -23,7 +24,8 @@
     "example": "Belém Tower",
     "place": "Lisbon, Portugal",
     "description": "At the entrance to Lisbon’s harbour, a watchtower joins a low bastion. Coiled ropes and armillary spheres appear in the carved stonework.",
-    "innovation": "Gunports on the lower level allowed cannon fire just above the water. The upper platforms overlook the shipping channel of the Tagus."
+    "innovation": "Gunports on the lower level allowed cannon fire just above the water. The upper platforms overlook the shipping channel of the Tagus.",
+    "history": "Belém Tower was constructed in the early sixteenth century near the entrance to Lisbon’s harbour during Portuguese maritime expansion. A low bastion and tall tower combine defensive and representative architecture. Sculpted ropes, shields and other Manueline motifs appear around windows, cornices and corner turrets. The battery plan and tower’s vertical composition should be studied together."
   },
   "wikipedia": [
     "Belém Tower",
@@ -56,5 +58,16 @@
   "architect": [
     "Франсишку де Арруда",
     "Francisco de Arruda"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/manueline-study-detail.webp",
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lisbon_Torre_de_Bel%C3%A9m_BW_2018-10-03_16-34-03.jpg",
+    "caption": [
+      "Архитектурная пластика верхнего яруса башни",
+      "Architectural detail of the tower’s upper level"
+    ]
+  }
 }

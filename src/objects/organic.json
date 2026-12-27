@@ -14,7 +14,9 @@
     "example": "Дом над водопадом",
     "place": "Милл-Ран, США",
     "description": "Фрэнк Ллойд Райт расположил дом непосредственно над потоком. Шум воды проникает в комнаты, а уступ скалы выступает у камина.",
-    "innovation": "Железобетонные консоли выносят террасы над руслом без опор по краю. Каменные вертикали связывают перекрытия с берегом и повторяют фактуру скал."
+    "innovation": "Железобетонные консоли выносят террасы над руслом без опор по краю. Каменные вертикали связывают перекрытия с берегом и повторяют фактуру скал.",
+    "history": "Фрэнк Ллойд Райт спроектировал загородный дом для семьи Кауфман в Пенсильвании в 1935 году. Вместо того чтобы поставить дом напротив водопада, он расположил его над руслом ручья.",
+    "structure": "Каменные вертикальные стены и железобетонные террасы работают в контрасте; ступени из гостиной спускаются к воде. Длительные прогибы крупных консолей потребовали последующего усиления. Это важный пример взаимодействия ландшафта, архитектурной идеи и реального поведения конструкций."
   },
   "en": {
     "name": "Organic architecture",
@@ -23,7 +25,9 @@
     "example": "Fallingwater",
     "place": "Mill Run, United States",
     "description": "Frank Lloyd Wright placed the house directly over a stream. The sound of water fills the rooms, and a rock ledge projects beside the fireplace.",
-    "innovation": "Reinforced concrete cantilevers extend the terraces over the stream without supports at their edges. Vertical stone walls anchor the floors to the bank and echo the texture of the rocks."
+    "innovation": "Reinforced concrete cantilevers extend the terraces over the stream without supports at their edges. Vertical stone walls anchor the floors to the bank and echo the texture of the rocks.",
+    "history": "Frank Lloyd Wright designed the country house for the Kaufmann family in Pennsylvania in 1935. Instead of placing it opposite the waterfall, he situated it above the stream.",
+    "structure": "Vertical stone walls contrast with reinforced-concrete terraces; steps from the living room descend towards the water. Long-term deflection of the large cantilevers required later reinforcement. The house shows the interplay of landscape, architectural concept and actual structural behaviour."
   },
   "wikipedia": [
     "Fallingwater",

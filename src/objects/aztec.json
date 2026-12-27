@@ -14,7 +14,8 @@
     "example": "Темпло-Майор",
     "place": "Мехико, Мексика",
     "description": "Главный храм Теночтитлана объединял два святилища на общей платформе. К каждому вела своя лестница. Одно посвящалось богу дождя Тлалоку, второе покровителю города Уицилопочтли.",
-    "innovation": "Правители расширяли храм, окружая прежнюю постройку новой оболочкой. Под разобранным внешним слоем археологи нашли целые фрагменты ранних лестниц, скульптуры и остатки окраски."
+    "innovation": "Правители расширяли храм, окружая прежнюю постройку новой оболочкой. Под разобранным внешним слоем археологи нашли целые фрагменты ранних лестниц, скульптуры и остатки окраски.",
+    "history": "Храм стоял в центре священного участка столицы мешиков; город был связан с озёрным ландшафтом и сетью дамб. Парные святилища символизировали различные культы, а площадь перед ними служила пространством церемоний. После завоевания XVI века комплекс разрушили. Археологические раскопки в Мехико позволяют увидеть наложение строительных этапов, а не только предполагаемый финальный облик."
   },
   "en": {
     "name": "Aztec architecture",
@@ -23,7 +24,8 @@
     "example": "Templo Mayor",
     "place": "Mexico City, Mexico",
     "description": "The main temple of Tenochtitlan combined two shrines on a common platform, each with its own stairway. One honoured Tlaloc, the rain god, and the other Huitzilopochtli, the city’s patron.",
-    "innovation": "Rulers enlarged the temple by enclosing the earlier building in a new shell. Beneath the dismantled outer layer archaeologists found intact sections of earlier stairways, sculptures and traces of paint."
+    "innovation": "Rulers enlarged the temple by enclosing the earlier building in a new shell. Beneath the dismantled outer layer archaeologists found intact sections of earlier stairways, sculptures and traces of paint.",
+    "history": "The temple stood at the centre of the sacred precinct of the Mexica capital, embedded in a lake landscape and network of causeways. Twin shrines expressed different cults, while the plaza hosted ceremonies. The complex was destroyed after the sixteenth-century conquest. Excavations in Mexico City reveal superimposed construction phases, not only a hypothetical final appearance."
   },
   "wikipedia": [
     "Templo Mayor",
@@ -51,5 +53,16 @@
     "ru": "Около 1325–1519 гг., семь основных этапов",
     "en": "c. 1325–1519, seven main building phases",
     "source": "https://smarthistory.org/templo-mayor-at-tenochtitlan-the-coyolxauhqui-stone-and-an-olmec-mask/"
+  },
+  "detail": {
+    "file": "assets/photos/aztec-study-detail.webp",
+    "author": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Model_of_Tenochtitlan_Ceremonial_Center_Great_Temple_%289755406755%29.jpg",
+    "caption": [
+      "Музейная модель: реконструкция парных святилищ на общей платформе.",
+      "Museum model: reconstructed twin sanctuaries on their shared platform."
+    ]
   }
 }

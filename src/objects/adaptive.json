@@ -14,7 +14,8 @@
     "example": "Тейт Модерн",
     "place": "Лондон, Великобритания",
     "description": "Herzog & de Meuron превратили электростанцию Бэнксайд в музей. Кирпичный фасад и дымовая труба помогают узнать прежнее назначение здания.",
-    "innovation": "Турбинный зал сохранили как внутреннюю улицу и площадку для крупных инсталляций. В бывшей котельной устроили несколько уровней выставочных помещений."
+    "innovation": "Турбинный зал сохранили как внутреннюю улицу и площадку для крупных инсталляций. В бывшей котельной устроили несколько уровней выставочных помещений.",
+    "history": "Первая очередь Тейт Модерн открылась в 2000 году в бывшей электростанции Бэнксайд в Лондоне, спроектированной Джайлсом Гилбертом Скоттом. Музейная функция возникла не после полного сноса, а путём перестройки существующей оболочки. Гигантский масштаб Турбинного зала сохранён как общественное пространство; галереи размещены в более дробных объёмах. Здание показывает, как индустриальное наследие может задавать характер новой программы."
   },
   "en": {
     "name": "Adaptive reuse",
@@ -23,7 +24,8 @@
     "example": "Tate Modern",
     "place": "London, United Kingdom",
     "description": "Herzog & de Meuron converted Bankside Power Station into a museum. The brick façade and chimney still reveal the building’s former purpose.",
-    "innovation": "The architects retained the Turbine Hall as an indoor street and a venue for large installations. Several levels of galleries occupy the former boiler house."
+    "innovation": "The architects retained the Turbine Hall as an indoor street and a venue for large installations. Several levels of galleries occupy the former boiler house.",
+    "history": "The first phase of Tate Modern opened in 2000 in the former Bankside Power Station in London, designed by Giles Gilbert Scott. The new museum adapted the existing envelope rather than replacing it. The Turbine Hall’s enormous scale was retained as public space; galleries occupy smaller subdivisions. Industrial heritage establishes the character of the new programme."
   },
   "wikipedia": [
     "Tate Modern",
@@ -63,5 +65,16 @@
   "architect": [
     "Herzog & de Meuron · реконструкция",
     "Herzog & de Meuron · conversion"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/adaptive-study-detail.webp",
+    "author": "Hans Peter Schaefer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Tate_modern_london_2001_03.jpg",
+    "caption": [
+      "Турбинный зал Tate Modern после переустройства",
+      "Turbine Hall of Tate Modern following conversion"
+    ]
+  }
 }

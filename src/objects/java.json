@@ -14,7 +14,8 @@
     "example": "Боробудур",
     "place": "Центральная Ява, Индонезия",
     "description": "На нижних уровнях посетитель идёт между двумя стенами с рельефами. Вверху стены исчезают, и взгляд выходит поверх круглых террас к окружающим горам.",
-    "innovation": "Каменные террасы окружают естественный холм. Над квадратными уровнями устроены три круглых с решётчатыми ступами. Отвод дождевой воды с площадок защищает кладку от размывания."
+    "innovation": "Каменные террасы окружают естественный холм. Над квадратными уровнями устроены три круглых с решётчатыми ступами. Отвод дождевой воды с площадок защищает кладку от размывания.",
+    "history": "Боробудур построен на Центральной Яве в VIII–IX веках. Нижние квадратные террасы с рельефами сменяются круглыми верхними террасами с ажурными ступами; большое центральное завершение обозначает вершину маршрута. Движение вокруг каждой ступени и подъём образуют цельную культовую пространственную программу. Современное состояние включает масштабные реставрации."
   },
   "en": {
     "name": "Buddhist Java",
@@ -23,7 +24,8 @@
     "example": "Borobudur",
     "place": "Central Java, Indonesia",
     "description": "On the lower levels visitors walk between two walls covered in reliefs. Higher up, the walls disappear and the view opens across circular terraces towards the surrounding mountains.",
-    "innovation": "Stone terraces encircle a natural hill. Three circular levels with perforated stupas rise above the square ones. Draining rainwater from the terraces protects the masonry from erosion."
+    "innovation": "Stone terraces encircle a natural hill. Three circular levels with perforated stupas rise above the square ones. Draining rainwater from the terraces protects the masonry from erosion.",
+    "history": "Borobudur was built in Central Java in the eighth and ninth centuries. Lower square terraces with reliefs give way to upper circular terraces with perforated stupas; a large central crown marks the end of the route. Circumambulation and ascent form a unified ritual spatial programme. Its present state incorporates major restoration work."
   },
   "wikipedia": [
     "Borobudur",

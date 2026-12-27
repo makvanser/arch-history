@@ -14,7 +14,8 @@
     "example": "Великая мечеть Кайруана",
     "place": "Кайруан, Тунис",
     "description": "С одной стороны двора возвышается квадратный минарет, с другой тянется фасад молитвенного зала. Среди его опор можно увидеть разные античные стволы и капители.",
-    "innovation": "Два прохода шире соседних. Один ведёт прямо к михрабу, второй идёт вдоль стены, обращённой к Мекке. Вместе они образуют букву Т, а пересечение отмечено куполом."
+    "innovation": "Два прохода шире соседних. Один ведёт прямо к михрабу, второй идёт вдоль стены, обращённой к Мекке. Вместе они образуют букву Т, а пересечение отмечено куполом.",
+    "history": "Великая мечеть Кайруана сформировалась в нынешнем основном облике преимущественно в IX веке при Аглабидах. Большой двор окружён портиками, молитвенный зал организован рядами колонн, а центральный проход ведёт к выделенному михрабу. Минарет поднимается у противоположной стороны двора. Повторяемость ячеек и выделение главной оси сочетают регулярность и ритуальную иерархию."
   },
   "en": {
     "name": "Mosques of the Maghreb",
@@ -23,7 +24,8 @@
     "example": "Great Mosque of Kairouan",
     "place": "Kairouan, Tunisia",
     "description": "A square minaret rises on one side of the courtyard. The prayer hall façade stretches along the other. Its supports include a variety of ancient column shafts and capitals.",
-    "innovation": "Two aisles are wider than their neighbours. One leads straight to the mihrab and the other runs along the wall facing Mecca. Together they form a T, with a dome marking the intersection."
+    "innovation": "Two aisles are wider than their neighbours. One leads straight to the mihrab and the other runs along the wall facing Mecca. Together they form a T, with a dome marking the intersection.",
+    "history": "The Great Mosque of Kairouan acquired its principal present form mainly in the ninth century under the Aghlabids. Porticoes surround a large court; the prayer hall is organised in column rows, with a central aisle leading to the emphatic mihrab. The minaret rises at the opposite side of the court. Repeated bays combine regularity with ritual hierarchy."
   },
   "wikipedia": [
     "Great Mosque of Kairouan",

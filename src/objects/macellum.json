@@ -56,5 +56,16 @@
         "Paintings and fittings here point to food trading. The name “Trajan’s Markets” calls for more caution."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/macellum-study-detail.webp",
+    "author": "drawn by Udimu",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Macellumplan.jpg",
+    "caption": [
+      "План рынка с центральным двором",
+      "Market plan with the central courtyard"
+    ]
+  }
 }

@@ -14,7 +14,8 @@
     "example": "Пирамида Кукулькана",
     "place": "Чичен-Ица, Мексика",
     "description": "На каждой из четырёх сторон пирамиды к храму ведёт лестница. У подножия северной лестницы высечены головы змей. При низком солнце на её парапете появляется зигзаг света и тени.",
-    "innovation": "Серия из девяти уступов отбрасывает треугольные тени на наклонную плоскость парапета. Рисунок меняется с высотой солнца. Точная календарная интерпретация памятника остаётся предметом дискуссии."
+    "innovation": "Серия из девяти уступов отбрасывает треугольные тени на наклонную плоскость парапета. Рисунок меняется с высотой солнца. Точная календарная интерпретация памятника остаётся предметом дискуссии.",
+    "history": "Храм Кукулькана находится в центре монументального ядра Чичен-Ицы. Четыре лестницы поднимаются по сторонам ступенчатой пирамиды к верхнему святилищу. Террасы и лестницы подчёркивают ориентацию комплекса, а игра света на балюстраде связана с известным наблюдением вблизи равноденствий. Интерпретации его календарного и астрономического значения следует отделять от непосредственно измеримых архитектурных свойств."
   },
   "en": {
     "name": "Maya architecture",
@@ -23,7 +24,8 @@
     "example": "Pyramid of Kukulcán",
     "place": "Chichén Itzá, Mexico",
     "description": "A stairway on each of the four sides leads up to the temple. Carved serpent heads flank the foot of the north stairway. When the sun is low, a zigzag of light and shade appears on its parapet.",
-    "innovation": "Nine terraces cast triangular shadows on the sloping parapet. The pattern changes with the height of the sun. The monument’s precise calendrical significance remains a matter of debate."
+    "innovation": "Nine terraces cast triangular shadows on the sloping parapet. The pattern changes with the height of the sun. The monument’s precise calendrical significance remains a matter of debate.",
+    "history": "The Temple of Kukulcán stands in the monumental core of Chichén Itzá. Four stairways ascend the stepped pyramid towards the summit shrine. Terraces and stairs emphasise the building’s orientation, and light on a balustrade produces a well-known effect around the equinoxes. Interpretations of calendrical and astronomical meaning should be distinguished from directly measurable architectural properties."
   },
   "wikipedia": [
     "El Castillo, Chichen Itza",

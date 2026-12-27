@@ -14,7 +14,8 @@
     "example": "Главное здание МГУ",
     "place": "Москва, Россия",
     "description": "На Воробьёвых горах университет стал одной из высотных доминант Москвы. Центральная башня со шпилем окружена симметричными крыльями с учебными и жилыми помещениями.",
-    "innovation": "Стальной каркас принимает нагрузки высотной части. Ступенчатая композиция понижает масштаб здания от вершины к периферийным корпусам."
+    "innovation": "Стальной каркас принимает нагрузки высотной части. Ступенчатая композиция понижает масштаб здания от вершины к периферийным корпусам.",
+    "history": "Главное здание МГУ на Воробьёвых горах построено в 1949–1953 годах по проекту коллектива во главе со Львом Рудневым. Центральная высотная часть объединена с протяжёнными боковыми корпусами учебных и жилых функций. Оси подъездов и симметрия комплекса формируют значение здания в панораме города. Шпиль, скульптура и облицовка выражают репрезентативную программу, не совпадая непосредственно с работой несущего каркаса."
   },
   "en": {
     "name": "Stalinist architecture",
@@ -23,7 +24,8 @@
     "example": "Main Building of Moscow State University",
     "place": "Moscow, Russia",
     "description": "The university on Sparrow Hills became one of the defining landmarks of the Moscow skyline. Symmetrical wings containing teaching and residential spaces flank the central tower and spire.",
-    "innovation": "A steel frame supports the high-rise section. A series of setbacks reduces the scale of the building from its summit to the outer wings."
+    "innovation": "A steel frame supports the high-rise section. A series of setbacks reduces the scale of the building from its summit to the outer wings.",
+    "history": "The Moscow State University main building on Sparrow Hills was constructed in 1949–1953 by a team led by Lev Rudnev. Its central tower connects to extended side wings for teaching and housing. Approach axes and symmetry establish its role in the city panorama. Spire, sculpture and cladding express the representative programme rather than directly revealing the load-bearing frame."
   },
   "wikipedia": [
     "Main building of Moscow State University",
@@ -63,5 +65,16 @@
   "modelScope": [
     "Главное здание без ансамбля кампуса. Приборы на башнях и скульптуры упрощены.",
     "Main building without the surrounding campus. Tower instruments and sculpture are simplified."
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/stalinist-study-detail.webp",
+    "author": "Fred Schaerli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Moscow_State_University_5.JPG",
+    "caption": [
+      "Главный вход МГУ: портик и пластика цоколя",
+      "Main entrance of Moscow State University: portico and base"
+    ]
+  }
 }

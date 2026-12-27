@@ -14,7 +14,9 @@
     "example": "Купол Санта-Мария-дель-Фьоре",
     "place": "Флоренция, Италия",
     "description": "Филиппо Брунеллески пришлось перекрыть огромный восьмигранник уже начатого готического собора. Восемь белых рёбер позволяют прочитать его геометрию даже издалека.",
-    "innovation": "Две кирпичные оболочки соединили рёбрами. Кладка «в ёлочку» помогала удерживать кирпичи в ходе работ, и мастера обошлись без сплошной деревянной опалубки на весь пролёт."
+    "innovation": "Две кирпичные оболочки соединили рёбрами. Кладка «в ёлочку» помогала удерживать кирпичи в ходе работ, и мастера обошлись без сплошной деревянной опалубки на весь пролёт.",
+    "history": "Работа над куполом началась в 1420 году; собор освятили в 1436 году. Брунеллески организовал подъём материалов специальными строительными механизмами, поскольку обычное кружало было бы чрезвычайно трудно устроить на такой высоте.",
+    "structure": "Снаружи видны восемь главных рёбер; между ними скрыты дополнительные рёбра и проходы между оболочками. Купол следует изучать в разрезе, а не только как силуэт: он совмещает средневековую геометрию и новую организацию строительства."
   },
   "en": {
     "name": "Renaissance",
@@ -23,7 +25,9 @@
     "example": "Dome of Santa Maria del Fiore",
     "place": "Florence, Italy",
     "description": "Filippo Brunelleschi had to span the vast octagonal crossing of a Gothic cathedral already under construction. Eight white ribs make the dome’s geometry legible from afar.",
-    "innovation": "Ribs tie two brick shells together. Herringbone courses helped hold the bricks in place during construction, allowing the builders to dispense with full-span timber centring."
+    "innovation": "Ribs tie two brick shells together. Herringbone courses helped hold the bricks in place during construction, allowing the builders to dispense with full-span timber centring.",
+    "history": "Construction began in 1420 and the cathedral was consecrated in 1436. Brunelleschi organised the lifting of materials with purpose-designed machinery because conventional centring would have been extremely difficult at this height.",
+    "structure": "Eight principal ribs are visible outside; additional ribs and passages lie between the shells. The section is as important as the silhouette: medieval geometry meets a new organisation of construction."
   },
   "wikipedia": [
     "Florence Cathedral",

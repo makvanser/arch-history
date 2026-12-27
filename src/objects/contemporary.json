@@ -14,7 +14,8 @@
     "example": "Шард",
     "place": "Лондон, Великобритания",
     "description": "Ренцо Пиано собрал рядом с вокзалом Лондон-Бридж вертикальный городской квартал. Восьми наклонным стеклянным граням башня обязана названием «Осколок».",
-    "innovation": "Широкие нижние этажи подходят для офисов, выше расположены рестораны и гостиница, а в узкой части — квартиры. Центральное бетонное ядро объединяет лифты, лестницы и сети."
+    "innovation": "Широкие нижние этажи подходят для офисов, выше расположены рестораны и гостиница, а в узкой части — квартиры. Центральное бетонное ядро объединяет лифты, лестницы и сети.",
+    "history": "Башня Шард открыта в Лондоне в 2012 году рядом с транспортным узлом London Bridge. Ренцо Пиано стремился объединить несколько городских функций в вертикальном объёме. Наклонные остеклённые грани уменьшают площадь этажей по мере подъёма и образуют открытое завершение. Важно понимать связь формы и программы: офисные этажи требуют иных глубин, чем гостиничные номера и смотровые уровни."
   },
   "en": {
     "name": "Mixed-use towers",
@@ -23,7 +24,8 @@
     "example": "The Shard",
     "place": "London, United Kingdom",
     "description": "Renzo Piano created a vertical neighbourhood beside London Bridge station. Eight sloping planes of glass give the tower its name.",
-    "innovation": "Broad lower floors suit offices. Restaurants and a hotel occupy the floors above, with flats in the narrow section. A central concrete core houses lifts, stairs and services."
+    "innovation": "Broad lower floors suit offices. Restaurants and a hotel occupy the floors above, with flats in the narrow section. A central concrete core houses lifts, stairs and services.",
+    "history": "The Shard opened in London in 2012 beside the London Bridge transport hub. Renzo Piano sought to combine several urban uses in a vertical volume. Sloping glazed facets reduce floor area with height and form an open crown. Form and programme are related: office floors require different depths from hotel rooms and viewing levels."
   },
   "wikipedia": [
     "The Shard",

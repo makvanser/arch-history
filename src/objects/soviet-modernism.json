@@ -14,7 +14,8 @@
     "example": "Кремлёвский дворец съездов",
     "place": "Москва, Россия",
     "description": "Построенный в 1961 году дворец обращён к Кремлю ритмом светлых пилонов и остекления. Мрамор, стекло и анодированный алюминий задают облик большого общественного здания.",
-    "innovation": "Часть помещений опустили ниже уровня земли, ограничив высоту фасадов. Прозрачный наружный пояс освещает фойе вокруг закрытого зрительного зала."
+    "innovation": "Часть помещений опустили ниже уровня земли, ограничив высоту фасадов. Прозрачный наружный пояс освещает фойе вокруг закрытого зрительного зала.",
+    "history": "Дворец построен в Московском Кремле и открыт в 1961 году для партийных съездов и массовых мероприятий. Проект под руководством Михаила Посохина решал сложную задачу размещения большого зрительного зала в историческом ансамбле. Регулярная колоннада и стеклянный пояс фасада отличаются от пластики соседних дворцов; часть объёма скрыта под землёй. Здание важно изучать в разрезе и градостроительном контексте."
   },
   "en": {
     "name": "Soviet Modernism",
@@ -23,7 +24,8 @@
     "example": "Kremlin Palace of Congresses",
     "place": "Moscow, Russia",
     "description": "Built in 1961, the palace presents a rhythm of pale piers and glazing to the Kremlin. Marble, glass and anodised aluminium define the appearance of this large public building.",
-    "innovation": "Placing some rooms below ground limited the height of the façades. A transparent perimeter brings daylight into foyers surrounding the enclosed auditorium."
+    "innovation": "Placing some rooms below ground limited the height of the façades. A transparent perimeter brings daylight into foyers surrounding the enclosed auditorium.",
+    "history": "Opened in the Moscow Kremlin in 1961, the palace accommodated party congresses and large events. The team led by Mikhail Posokhin confronted the problem of placing a major auditorium within a historic ensemble. The regular colonnade and glazed facade contrast with neighbouring palaces; part of the volume is below ground. Section and urban context are essential."
   },
   "wikipedia": [
     "State Kremlin Palace",

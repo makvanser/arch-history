@@ -14,7 +14,8 @@
     "example": "Библиотека Венского экономического университета",
     "place": "Вена, Австрия",
     "description": "В 2008 году Патрик Шумахер предложил назвать параметризмом подход, при котором части здания меняются согласованно. В венской библиотеке Zaha Hadid Architects ломаные грани фасада переходят в плавные линии пандусов и мостов вокруг атриума.",
-    "innovation": "В параметрической модели проектировщик задаёт зависимости между элементами. При изменении исходной кривой программа может пересчитать форму связанных с ней ограждений и кромок перекрытий."
+    "innovation": "В параметрической модели проектировщик задаёт зависимости между элементами. При изменении исходной кривой программа может пересчитать форму связанных с ней ограждений и кромок перекрытий.",
+    "history": "Библиотека и учебный центр Венского экономического университета, спроектированные Zaha Hadid Architects, открылись в 2013 году. Выступающий тёмный объём читального зала и светлая нижняя часть выделяют различные функции. Внутренний атриум соединяет уровни рампами и лестницами, раскрывая маршруты посетителей. Цифровая геометрия здесь прежде всего координирует пространственную систему и её ограждающие поверхности."
   },
   "en": {
     "name": "Parametricism",
@@ -23,7 +24,8 @@
     "example": "Library and Learning Center, Vienna University of Economics and Business",
     "place": "Vienna, Austria",
     "description": "In 2008 Patrik Schumacher proposed the term Parametricism for an approach in which parts of a building change in concert. At the Vienna library by Zaha Hadid Architects, angular façade planes give way to the flowing lines of ramps and bridges around the atrium.",
-    "innovation": "The designer defines relationships between elements in a parametric model. When a reference curve changes, software can recalculate the shapes of the railings and slab edges linked to it."
+    "innovation": "The designer defines relationships between elements in a parametric model. When a reference curve changes, software can recalculate the shapes of the railings and slab edges linked to it.",
+    "history": "The Vienna University of Economics and Business Library and Learning Center by Zaha Hadid Architects opened in 2013. The projecting dark reading-room volume and light lower portion distinguish functions. Its interior atrium connects levels through ramps and stairs, making visitor routes visible. Digital geometry coordinates the spatial system and enclosing surfaces."
   },
   "wikipedia": [
     "Vienna University of Economics and Business",

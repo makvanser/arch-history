@@ -55,5 +55,16 @@
         "Three tiers of arches carry one channel over the Gard. Outside Rome two independent channels shared one arcade."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/claudia-study-detail.webp",
+    "author": "Chris 73",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aqua_Claudia_01.jpg",
+    "caption": [
+      "Протяжённая аркада акведука",
+      "Extended arcade of the aqueduct"
+    ]
+  }
 }

@@ -14,7 +14,8 @@
     "example": "Церковь Покрова в Филях",
     "place": "Москва, Россия",
     "description": "Красная кладка подчёркивает белокаменные обрамления окон и карнизы. Объёмы убывают кверху, повторяя очертания друг друга.",
-    "innovation": "Над основным объёмом подняты восьмигранные ярусы, один из которых отведён под звон. Внизу размещён тёплый храм, выше — летний."
+    "innovation": "Над основным объёмом подняты восьмигранные ярусы, один из которых отведён под звон. Внизу размещён тёплый храм, выше — летний.",
+    "history": "Церковь в Филях возведена на рубеже XVII–XVIII веков для Льва Нарышкина. Композиция состоит из нижнего храма, верхней церкви и расположенных выше ярусов звонницы. Наружные лестницы, крыльца и галереи ведут к объёму верхнего храма. Белокаменные детали контрастируют с красным кирпичом; вертикальное нарастание и богатство силуэта отличают памятник от более компактных традиционных приходских церквей."
   },
   "en": {
     "name": "Naryshkin Baroque",
@@ -23,7 +24,8 @@
     "example": "Church of the Intercession at Fili",
     "place": "Moscow, Russia",
     "description": "Red brickwork sets off white stone window surrounds and cornices. Successively smaller volumes echo one another as they rise.",
-    "innovation": "Octagonal tiers rise above the main body, one housing the bells. The heated winter church occupies the lower floor, with the summer church above."
+    "innovation": "Octagonal tiers rise above the main body, one housing the bells. The heated winter church occupies the lower floor, with the summer church above.",
+    "history": "The church at Fili was built around the turn of the eighteenth century for Lev Naryshkin. Its composition includes a lower church, upper church and successive bell-tower levels. Exterior stairs, porches and galleries lead to the upper church. White stone detailing contrasts with red brick; increasing verticality and an elaborate silhouette distinguish it from more compact traditional parish churches."
   },
   "wikipedia": [
     "Church of the Intercession at Fili",
@@ -59,5 +61,16 @@
     "ru": "Около 1689–1694 гг.",
     "en": "c. 1689–1694",
     "source": "https://en.wikipedia.org/wiki/Church_of_the_Intercession_at_Fili"
+  },
+  "detail": {
+    "file": "assets/photos/naryshkin-study-detail.webp",
+    "author": "Ludvig14",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Moscow_Fili_ChurchProtectionTheotokos3.jpg",
+    "caption": [
+      "Общий вид высотной композиции храма в Филях",
+      "View of the tiered composition of the church at Fili"
+    ]
   }
 }

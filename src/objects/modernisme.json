@@ -14,7 +14,9 @@
     "example": "Дом Бальо",
     "place": "Барселона, Испания",
     "description": "Антони Гауди перестроил существующий жилой дом. За волнистым фасадом скрывается двор с глазурованной плиткой от бледно-голубой до густой синей.",
-    "innovation": "У верхних этажей плитка темнее, а окна меньше. Внизу крупные окна и светлая отделка помогают распределить дневной свет по высоте колодца."
+    "innovation": "У верхних этажей плитка темнее, а окна меньше. Внизу крупные окна и светлая отделка помогают распределить дневной свет по высоте колодца.",
+    "history": "Антони Гауди перестроил уже существовавший доходный дом на Пасео-де-Грасиа в Барселоне в 1904–1906 годах для Жозепа Бальо. Архитектор преобразовал фасад и внутренние помещения, сохранив часть первоначальной структуры.",
+    "structure": "Внутренний световой двор расширен, а керамическая облицовка меняет оттенок по высоте для более равномерного восприятия света. На чердаке повторяются цепные арки; кровля и дымовые трубы образуют скульптурный силуэт. Здесь форма связана с реконструкцией рядового жилого здания."
   },
   "en": {
     "name": "Catalan Modernisme",
@@ -23,7 +25,9 @@
     "example": "Casa Batlló",
     "place": "Barcelona, Spain",
     "description": "Antoni Gaudí remodelled an existing apartment building. Behind the undulating façade lies a courtyard lined with glazed tiles ranging from pale to deep blue.",
-    "innovation": "Higher up, the tiles darken and the windows shrink. Larger windows and paler finishes below help distribute daylight throughout the light well."
+    "innovation": "Higher up, the tiles darken and the windows shrink. Larger windows and paler finishes below help distribute daylight throughout the light well.",
+    "history": "Antoni Gaudí remodelled an existing apartment building on Passeig de Gràcia in Barcelona in 1904–1906 for Josep Batlló. He transformed its facade and interiors while retaining parts of the previous structure.",
+    "structure": "The internal lightwell was enlarged and its ceramic lining varies in tone with height to balance the perception of light. Catenary arches repeat in the attic; roof and chimneys form a sculptural silhouette. Form is inseparable from the remodelling of an ordinary apartment building."
   },
   "wikipedia": [
     "Casa Batlló",

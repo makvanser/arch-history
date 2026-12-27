@@ -14,7 +14,8 @@
     "example": "Кафедральный собор Ани",
     "place": "Ани, Турция",
     "description": "На каменных стенах бывшей армянской столицы видны узкие арки на парных колонках. Внутри собора зодчего Трдата купол утрачен, зато хорошо читается устройство его опор.",
-    "innovation": "Каждый из четырёх устоев составлен из нескольких выступающих частей. Они подхватывают арки разной высоты. В плане этот пучок опор отмечает углы центрального квадрата."
+    "innovation": "Каждый из четырёх устоев составлен из нескольких выступающих частей. Они подхватывают арки разной высоты. В плане этот пучок опор отмечает углы центрального квадрата.",
+    "history": "Собор Ани сооружён на рубеже X–XI веков в столице Багратидов. После землетрясений купол и часть стен утрачены, однако массивные опоры, стрельчатые арки и каменная кладка остаются читаемыми. Наружные неглубокие аркады объединяют стены в ритмическую систему. Важно различать состояние сохранившегося памятника и гипотетическую реконструкцию его первоначального купольного завершения."
   },
   "en": {
     "name": "Bagratid Armenia",
@@ -23,7 +24,8 @@
     "example": "Cathedral of Ani",
     "place": "Ani, Türkiye",
     "description": "Narrow arches on paired colonnettes articulate the stone walls in the former Armenian capital. The dome of the cathedral designed by Trdat has been lost, but the structure of its supports remains clear.",
-    "innovation": "Each of the four piers consists of several projecting members that carry arches at different heights. In plan these clusters mark the corners of the central square."
+    "innovation": "Each of the four piers consists of several projecting members that carry arches at different heights. In plan these clusters mark the corners of the central square.",
+    "history": "Ani Cathedral was built around the turn of the eleventh century in the Bagratid capital. Earthquakes destroyed the dome and parts of the walls, but massive supports, pointed arches and masonry remain legible. Shallow exterior arcades unify the walls rhythmically. Distinguish the surviving monument from hypothetical reconstructions of its original domed crown."
   },
   "wikipedia": [
     "Cathedral of Ani",

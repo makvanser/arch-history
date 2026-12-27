@@ -14,7 +14,8 @@
     "example": "Мачу-Пикчу",
     "place": "Регион Куско, Перу",
     "description": "На горном гребне храмовые и жилые постройки соседствуют с сельскохозяйственными террасами. Естественные выходы скалы включены в кладку и обрядовые площадки.",
-    "innovation": "Подпорные стены разбивают склон на ступени. Водопроницаемые слои под грунтом отводят дождевую воду, уменьшая давление на стенки террас."
+    "innovation": "Подпорные стены разбивают склон на ступени. Водопроницаемые слои под грунтом отводят дождевую воду, уменьшая давление на стенки террас.",
+    "history": "Мачу-Пикчу сооружён инками в XV веке на горном хребте между крутыми склонами. Каменные террасы удерживали грунт и обеспечивали дренаж, а лестницы связывали участки на разных отметках. В центральной зоне различимы жилые и церемониальные постройки, но назначение некоторых помещений спорно. Архитектурный анализ следует начинать с топографии и водоотведения, а не с отдельных фасадов."
   },
   "en": {
     "name": "Inca architecture",
@@ -23,7 +24,8 @@
     "example": "Machu Picchu",
     "place": "Cusco Region, Peru",
     "description": "Temples and dwellings share a mountain ridge with agricultural terraces. Natural rock outcrops form part of the masonry and ceremonial spaces.",
-    "innovation": "Retaining walls divide the slope into steps. Permeable layers beneath the soil drain rainwater and reduce pressure on the terrace walls."
+    "innovation": "Retaining walls divide the slope into steps. Permeable layers beneath the soil drain rainwater and reduce pressure on the terrace walls.",
+    "history": "Machu Picchu was built by the Incas in the fifteenth century on a ridge between steep slopes. Stone terraces retained soil and supported drainage, while stairs connected different levels. Residential and ceremonial buildings are identifiable centrally, but the functions of some rooms are disputed. Analysis should begin with topography and drainage rather than isolated facades."
   },
   "wikipedia": [
     "Machu Picchu",
@@ -52,5 +54,16 @@
     "ru": "Около 1450–1470 гг.",
     "en": "c. 1450–1470",
     "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+  },
+  "detail": {
+    "file": "assets/photos/inca-study-detail.webp",
+    "author": "bobistraveling",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg",
+    "caption": [
+      "Вид на горный рельеф и террасирование Мачу-Пикчу",
+      "View of the mountain topography and terraces at Machu Picchu"
+    ]
   }
 }

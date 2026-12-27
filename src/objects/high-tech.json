@@ -14,7 +14,8 @@
     "example": "Здание «Ллойдс»",
     "place": "Лондон, Великобритания",
     "description": "Ричард Роджерс и его команда показали с улицы лифты, лестницы и воздуховоды. Внутри торговые этажи окружают высокий остеклённый атриум.",
-    "innovation": "Шесть служебных башен вынесены за пределы основного объёма. Так инженерное оборудование можно обслуживать отдельно, а рабочие площади свободнее перепланировать."
+    "innovation": "Шесть служебных башен вынесены за пределы основного объёма. Так инженерное оборудование можно обслуживать отдельно, а рабочие площади свободнее перепланировать.",
+    "history": "Здание Lloyd’s в Лондоне завершено в 1986 году по проекту Ричарда Роджерса и его бюро. Внутренний торговый атриум окружён этажами, для которых необходима возможность изменения планировки. Лифты, лестницы, инженерные стояки и часть обслуживания вынесены к периферии, освобождая пространство внутри. Снаружи эти элементы читаются как самостоятельная система, поэтому технологический образ напрямую связан с организацией здания."
   },
   "en": {
     "name": "High-tech architecture",
@@ -23,7 +24,8 @@
     "example": "Lloyd’s Building",
     "place": "London, United Kingdom",
     "description": "Richard Rogers and his team made lifts, stairs and air ducts visible from the street. Inside, trading floors surround a tall glazed atrium.",
-    "innovation": "Six service towers stand outside the main volume. This allows separate maintenance of building services and gives occupants greater freedom to reconfigure workspaces."
+    "innovation": "Six service towers stand outside the main volume. This allows separate maintenance of building services and gives occupants greater freedom to reconfigure workspaces.",
+    "history": "The Lloyd’s Building in London was completed in 1986 to the design of Richard Rogers and his practice. An underwriting atrium is surrounded by floors requiring flexibility. Lifts, stairs, services and parts of the support programme are grouped at the perimeter, freeing interior space. The external technological image is directly linked to the building’s organisation."
   },
   "wikipedia": [
     "Lloyd's building",

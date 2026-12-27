@@ -55,5 +55,16 @@
         "The tomb at a fork shows why patrons valued sites along busy roads such as the Appian Way."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/eurysaces-study-detail.webp",
+    "author": "Unknown artist Unknown artist",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Funeral_stele_Atistia_Terme.jpg",
+    "caption": [
+      "Посвятительная надпись на гробнице",
+      "Dedication inscription on the tomb"
+    ]
+  }
 }

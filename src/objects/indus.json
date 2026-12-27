@@ -14,7 +14,8 @@
     "example": "Мохенджо-Даро",
     "place": "Синд, Пакистан",
     "description": "Улицы города идут вдоль прямоугольных кварталов. В верхней части поселения две лестницы спускаются к дну большого кирпичного бассейна. Исследователи спорят о его назначении.",
-    "innovation": "Кирпичи дна тщательно пригнали и уложили на ребро. Слой битума в конструкции стен удерживал воду, а через слив её можно было отвести в крытый канал."
+    "innovation": "Кирпичи дна тщательно пригнали и уложили на ребро. Слой битума в конструкции стен удерживал воду, а через слив её можно было отвести в крытый канал.",
+    "history": "Мохенджо-Даро развивался в III тысячелетии до н. э. в долине Инда. Регулярные улицы, дворовые жилища и система водоотведения показывают важность городской инфраструктуры. Большая купальня находится среди сооружений возвышенной части поселения; её точная функция остаётся предметом интерпретации. Обожжённый кирпич и гидроизоляция имеют здесь особое значение."
   },
   "en": {
     "name": "Cities of the Indus Valley",
@@ -23,7 +24,8 @@
     "example": "Mohenjo-daro",
     "place": "Sindh, Pakistan",
     "description": "Streets run along rectangular city blocks. In the upper town two flights of steps descend to the bottom of a large brick tank. Its purpose remains a matter of debate.",
-    "innovation": "Builders laid the closely fitted floor bricks on edge. A layer of bitumen within the walls kept the tank watertight, and an outlet allowed water to drain into a covered channel."
+    "innovation": "Builders laid the closely fitted floor bricks on edge. A layer of bitumen within the walls kept the tank watertight, and an outlet allowed water to drain into a covered channel.",
+    "history": "Mohenjo-daro developed in the Indus Valley in the third millennium BCE. Regular streets, courtyard houses and drainage demonstrate the importance of urban infrastructure. The Great Bath lies among structures on the raised part of the settlement; its precise function remains interpretive. Fired brick and waterproofing are particularly important here."
   },
   "wikipedia": [
     "Mohenjo-daro",
@@ -58,5 +60,16 @@
     "ru": "Около 2600–1900 гг. до н. э. (хараппский период)",
     "en": "c. 2600–1900 BCE (Harappan period)",
     "source": "https://www.harappa.com/indus/7.html"
+  },
+  "detail": {
+    "file": "assets/photos/indus-study-detail.webp",
+    "author": "Saqib Qayyum",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG",
+    "caption": [
+      "Большая купальня Мохенджо-Даро",
+      "Great Bath at Mohenjo-daro"
+    ]
   }
 }

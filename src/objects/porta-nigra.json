@@ -55,5 +55,16 @@
         "Constantine’s arch framed ceremonial passage. At Trier two lines of gates controlled access to the city."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/porta-nigra-study-detail.webp",
+    "author": "Berthold Werner",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Trier_Porta_Nigra_BW_3.JPG",
+    "caption": [
+      "Противоположный фасад ворот",
+      "Opposite façade of the gate"
+    ]
+  }
 }

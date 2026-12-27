@@ -14,7 +14,9 @@
     "example": "Центральный вокзал",
     "place": "Нью-Йорк, США",
     "description": "Высокий свод и огромные арочные окна придают пассажирскому залу масштаб римских терм. Под ним лежит многоуровневый узел пригородных путей.",
-    "innovation": "Пандусы связывают залы и платформы на разных отметках. Уклон позволяет потоку пассажиров с багажом двигаться между уровнями без лестниц."
+    "innovation": "Пандусы связывают залы и платформы на разных отметках. Уклон позволяет потоку пассажиров с багажом двигаться между уровнями без лестниц.",
+    "history": "Нынешний вокзал открылся в Нью-Йорке в 1913 году. Архитекторы Reed & Stem и Warren & Wetmore участвовали в создании комплекса, связанного с электрификацией железнодорожных путей.",
+    "structure": "Здание сочетает парадный главный зал с системой распределения пассажиров по разным уровням. Помещения обеспечивают пересадки и движение потоков, а построенные над путями кварталы связывают вокзал с городской тканью. Это пример того, как монументальный язык боз-ар обслуживает современную транспортную инфраструктуру."
   },
   "en": {
     "name": "Beaux-Arts",
@@ -23,7 +25,9 @@
     "example": "Grand Central Terminal",
     "place": "New York, United States",
     "description": "A high vault and enormous arched windows give the main concourse the scale of Roman baths. A multilevel network of suburban tracks lies beneath it.",
-    "innovation": "Ramps link concourses and platforms at different heights. Their gentle slopes allow passengers carrying luggage to move between levels without using stairs."
+    "innovation": "Ramps link concourses and platforms at different heights. Their gentle slopes allow passengers carrying luggage to move between levels without using stairs.",
+    "history": "The current terminal opened in New York in 1913. Architects Reed & Stem and Warren & Wetmore contributed to the complex associated with electrification of the railway approaches.",
+    "structure": "The building combines a ceremonial main concourse with passenger distribution across different levels. Its spaces support transfers and circulation, while development above the tracks links the terminal with the city. Beaux-Arts monumentality serves modern transport infrastructure."
   },
   "wikipedia": [
     "Grand Central Terminal",
@@ -52,5 +56,16 @@
     "ru": "Открыт в 1913 г.",
     "en": "Opened in 1913",
     "source": "https://m.grandcentralterminal.com/about/"
+  },
+  "detail": {
+    "file": "assets/photos/beaux-arts-study-detail.webp",
+    "author": "Author: Michelle Young of Untapped New York .",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:GCT_Aerial-Untapped_New_York-Michelle_Young.jpg",
+    "caption": [
+      "Аэрофото Grand Central и прилегающей городской ткани",
+      "Aerial view of Grand Central and the surrounding urban fabric"
+    ]
   }
 }

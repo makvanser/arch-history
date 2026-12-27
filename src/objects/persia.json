@@ -14,7 +14,8 @@
     "example": "Персеполь",
     "place": "Мервдешт, Иран",
     "description": "На высокой террасе стоят остатки дворцов персидских царей. К залу приёмов, Ападане, ведут широкие лестницы. На рельефах вдоль ступеней один за другим идут посланники разных народов с дарами.",
-    "innovation": "На вершине каменной колонны парные фигуры животных образовывали седло для деревянной балки. Такая капитель увеличивала площадку опирания кровли и оставляла сам ствол сравнительно тонким."
+    "innovation": "На вершине каменной колонны парные фигуры животных образовывали седло для деревянной балки. Такая капитель увеличивала площадку опирания кровли и оставляла сам ствол сравнительно тонким.",
+    "history": "Персеполь основан Дарием I и развивался при последующих Ахеменидах. На искусственно устроенной террасе расположены парадные лестницы, залы приёмов, дворцы и служебные сооружения. Многочисленные колонны Ападаны позволяли перекрывать значительную площадь при сравнительно свободном внутреннем пространстве. Сейчас сохранились преимущественно каменные элементы; деревянные конструкции кровель и ограждения реконструируются по исследованиям."
   },
   "en": {
     "name": "Achaemenid Persia",
@@ -23,7 +24,8 @@
     "example": "Persepolis",
     "place": "Marvdasht, Iran",
     "description": "The remains of the Persian kings’ palaces stand on a high terrace. Broad staircases lead to the audience hall, the Apadana. Reliefs along the steps show envoys from different peoples bearing gifts in procession.",
-    "innovation": "Pairs of animal figures formed a saddle for a timber beam at the top of each stone column. This capital provided a wider bearing surface for the roof while keeping the shaft relatively slender."
+    "innovation": "Pairs of animal figures formed a saddle for a timber beam at the top of each stone column. This capital provided a wider bearing surface for the roof while keeping the shaft relatively slender.",
+    "history": "Persepolis was founded by Darius I and developed under later Achaemenids. A constructed terrace contains ceremonial stairs, reception halls, palaces and service structures. Numerous columns in the Apadana roofed a large area with relatively open interior space. Mainly stone elements survive; timber roofs and enclosures are reconstructed through research."
   },
   "wikipedia": [
     "Persepolis",
@@ -58,5 +60,16 @@
     "ru": "Основан в 518 г. до н. э.",
     "en": "Founded in 518 BCE",
     "source": "https://whc.unesco.org/en/list/114"
+  },
+  "detail": {
+    "file": "assets/photos/persia-study-detail.webp",
+    "author": "Encyclopædia Britannica",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Plan_of_Persepolis.png",
+    "caption": [
+      "План дворцовой террасы Персеполя",
+      "Plan of the palace terrace at Persepolis"
+    ]
   }
 }

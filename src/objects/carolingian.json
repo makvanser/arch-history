@@ -14,7 +14,8 @@
     "example": "Дворцовая капелла Карла Великого",
     "place": "Ахен, Германия",
     "description": "Внутри позднейшего собора сохранилась капелла рубежа VIII и IX веков. С западной галереи, где стоит трон, виден весь высокий зал под куполом.",
-    "innovation": "Вокруг восьмигранного центра идёт двухэтажная галерея с шестнадцатью наружными гранями. Между двумя контурами чередуются ячейки разной формы, а восемь мощных устоев несут купол."
+    "innovation": "Вокруг восьмигранного центра идёт двухэтажная галерея с шестнадцатью наружными гранями. Между двумя контурами чередуются ячейки разной формы, а восемь мощных устоев несут купол.",
+    "history": "Капелла построена в составе дворцового комплекса Карла Великого в Ахене. Её централизованный план связан с образцами позднеантичной и ранневизантийской архитектуры, прежде всего с Сан-Витале в Равенне. Нижний ярус и верхняя императорская галерея различаются пространственным положением; высокий центральный объём объединяет их. Готический хор и наружные пристройки нынешнего собора относятся к позднейшим этапам."
   },
   "en": {
     "name": "Carolingian Renaissance",
@@ -23,7 +24,8 @@
     "example": "Charlemagne’s Palatine Chapel",
     "place": "Aachen, Germany",
     "description": "The chapel, built around 800, survives within the later cathedral. The west gallery, where the throne stands, overlooks the full height of the domed hall.",
-    "innovation": "A two-storey gallery with sixteen outer faces encircles the octagonal centre. Bays of different shapes alternate between the two outlines, while eight massive piers carry the dome."
+    "innovation": "A two-storey gallery with sixteen outer faces encircles the octagonal centre. Bays of different shapes alternate between the two outlines, while eight massive piers carry the dome.",
+    "history": "The chapel was built as part of Charlemagne’s palace complex in Aachen. Its centralised plan relates to late antique and early Byzantine precedents, especially San Vitale in Ravenna. The lower level and upper imperial gallery occupy distinct positions, unified by the tall central volume. The Gothic choir and exterior additions belong to later periods."
   },
   "wikipedia": [
     "Palatine Chapel, Aachen",
@@ -59,5 +61,16 @@
     "ru": "Около 800 г.",
     "en": "c. 800 CE",
     "source": "https://www.aachenerdom.de/en/a-place-of-history/"
+  },
+  "detail": {
+    "file": "assets/photos/carolingian-study-detail.webp",
+    "author": "Velvet",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aix_dom_int_vue_cote.jpg",
+    "caption": [
+      "Внутренний восьмиугольный зал капеллы",
+      "Interior octagonal hall of the chapel"
+    ]
   }
 }

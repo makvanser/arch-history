@@ -14,7 +14,8 @@
     "example": "Мьёсторнет",
     "place": "Брумунндаль, Норвегия",
     "description": "В норвежской башне за деревянной облицовкой видны крупные диагональные связи. В одном объёме собраны гостиничные номера, квартиры и офисы.",
-    "innovation": "Колонны и раскосы из клеёной древесины образуют четыре фасадные фермы, воспринимающие ветер. Бетонные перекрытия верхних этажей увеличивают массу и помогают ограничить ускорения при раскачивании."
+    "innovation": "Колонны и раскосы из клеёной древесины образуют четыре фасадные фермы, воспринимающие ветер. Бетонные перекрытия верхних этажей увеличивают массу и помогают ограничить ускорения при раскачивании.",
+    "history": "Мьёсторнет завершён в Брумунндале в 2019 году. Высотное здание сочетает жильё, гостиницу и офисы, показывая возможность применения массивных деревянных конструкций в многоэтажной застройке. При проектировании нужно учитывать не только прочность отдельных элементов, но и жёсткость пространственной системы, колебания, огнестойкость и защиту от влаги. Видимые наружные диагонали помогают понять роль связевой системы."
   },
   "en": {
     "name": "Tall timber buildings",
@@ -23,7 +24,8 @@
     "example": "Mjøstårnet",
     "place": "Brumunddal, Norway",
     "description": "Large diagonal braces are visible behind the timber cladding of this Norwegian tower. The building houses hotel rooms, flats and offices.",
-    "innovation": "Glued laminated timber columns and braces form four façade trusses that resist wind loads. Concrete floors on the upper levels add mass, helping to limit acceleration as the tower sways."
+    "innovation": "Glued laminated timber columns and braces form four façade trusses that resist wind loads. Concrete floors on the upper levels add mass, helping to limit acceleration as the tower sways.",
+    "history": "Mjøstårnet was completed in Brumunddal in 2019. The tower combines housing, hotel and offices, demonstrating mass-timber construction in multistorey development. Design must account not only for member strength but also overall stiffness, vibration, fire resistance and moisture protection. The visible exterior diagonals help explain the bracing system."
   },
   "wikipedia": [
     "Mjøstårnet",
@@ -59,5 +61,16 @@
     "ru": "Открыт в 2019 г.",
     "en": "Opened in 2019",
     "source": "https://prod.moelven.com/no/aktuelt-og-nyheter/nyhetsarkiv/2019/na-er-verdens-hoyeste-trehus-apnet/"
+  },
+  "detail": {
+    "file": "assets/photos/timber-study-detail.webp",
+    "author": "Øyvind Holmstad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Narsot%C3%A5rnet_IV.jpg",
+    "caption": [
+      "Силуэт Mjøstårnet и открытое завершение каркаса",
+      "Silhouette of Mjøstårnet and open frame at the top"
+    ]
   }
 }

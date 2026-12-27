@@ -14,7 +14,8 @@
     "example": "Кунстхаус",
     "place": "Грац, Австрия",
     "description": "Питер Кук и Колин Фурнье дали выставочному зданию очертания живого организма. Над синей оболочкой поднимаются трубчатые световые проёмы.",
-    "innovation": "Форму переводили из физического макета в цифровую модель для изготовления каркаса и акриловых панелей. Под прозрачной оболочкой кольцевые лампы медиафасада BIX работают как крупные пиксели."
+    "innovation": "Форму переводили из физического макета в цифровую модель для изготовления каркаса и акриловых панелей. Под прозрачной оболочкой кольцевые лампы медиафасада BIX работают как крупные пиксели.",
+    "history": "Кунстхаус открыт в Граце в 2003 году. Архитекторы Питер Кук и Колин Фурнье противопоставили новый объём исторической городской застройке, не маскируя его под старинный дом. Выставочные пространства собраны внутри оболочки, а световые трубы направляют дневной свет внутрь. Ночная медиаоболочка работает как часть городской коммуникации; форма объединяет архитектуру, цифровое изготовление и изменяемый визуальный образ."
   },
   "en": {
     "name": "Blob architecture",
@@ -23,7 +24,8 @@
     "example": "Kunsthaus Graz",
     "place": "Graz, Austria",
     "description": "Peter Cook and Colin Fournier gave the exhibition building the outline of a living organism. Tubular skylights rise above its blue skin.",
-    "innovation": "The team transferred the shape from a physical model into a digital one to fabricate the frame and acrylic panels. Beneath the transparent skin, circular lamps act as oversized pixels on the BIX media façade."
+    "innovation": "The team transferred the shape from a physical model into a digital one to fabricate the frame and acrylic panels. Beneath the transparent skin, circular lamps act as oversized pixels on the BIX media façade.",
+    "history": "Kunsthaus opened in Graz in 2003. Peter Cook and Colin Fournier contrasted the new mass with the historic city rather than disguising it as an old house. Exhibition spaces are contained within the envelope, with roof nozzles admitting daylight. The night-time media skin acts as urban communication; form brings together architecture, digital fabrication and a changing visual image."
   },
   "wikipedia": [
     "Kunsthaus Graz",
@@ -52,5 +54,16 @@
     "ru": "Открыт в 2003 г.",
     "en": "Opened in 2003",
     "source": "https://en.wikipedia.org/wiki/Kunsthaus_Graz"
+  },
+  "detail": {
+    "file": "assets/photos/blob-study-detail.webp",
+    "author": "Stephan Weinberger / Invisible at German Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kunsthaus-Graz-Nacht-Medienfassade.jpg",
+    "caption": [
+      "Медиафасад BIX Kunsthaus Graz",
+      "BIX media façade of Kunsthaus Graz"
+    ]
   }
 }

@@ -14,7 +14,8 @@
     "example": "Кафедральный собор Бразилиа",
     "place": "Бразилиа, Бразилия",
     "description": "Оскар Нимейер спроектировал зал, над которым раскрывается венец из белых рёбер. Посетитель проходит по затемнённому спуску и попадает в зал, залитый цветным светом.",
-    "innovation": "Шестнадцать изогнутых железобетонных опор сходятся у вершины и вновь расходятся. Промежутки между ними заняты стеклом, поэтому граница стены и кровли исчезает."
+    "innovation": "Шестнадцать изогнутых железобетонных опор сходятся у вершины и вновь расходятся. Промежутки между ними заняты стеклом, поэтому граница стены и кровли исчезает.",
+    "history": "Собор возводился в новой столице Бразилии по проекту Оскара Нимейера и был посвящён в 1970 году. Нижняя часть объёма частично заглублена: вход через тёмный тоннель делает переход к освещённому залу особенно выразительным. Независимая колокольня и внешние скульптуры отмечают подход. Кольцевое расположение опор создаёт одновременно конструктивную систему и композицию, отличную от продольной базилики."
   },
   "en": {
     "name": "Brazilian Modernism",
@@ -23,7 +24,8 @@
     "example": "Cathedral of Brasília",
     "place": "Brasília, Brazil",
     "description": "Oscar Niemeyer designed a hall crowned by a ring of white ribs that flare out above it. Visitors descend through a dark passage and enter a space flooded with coloured light.",
-    "innovation": "Sixteen curved reinforced concrete supports converge near the top and then spread apart again. Glass fills the gaps between them, dissolving the distinction between wall and roof."
+    "innovation": "Sixteen curved reinforced concrete supports converge near the top and then spread apart again. Glass fills the gaps between them, dissolving the distinction between wall and roof.",
+    "history": "The cathedral was built in Brazil’s new capital to Oscar Niemeyer’s design and dedicated in 1970. Its lower volume is partly below ground: entry through a dark tunnel makes the transition to the luminous hall especially dramatic. A detached bell tower and external sculptures mark the approach. The ring of supports creates both structural system and a composition unlike a longitudinal basilica."
   },
   "wikipedia": [
     "Cathedral of Brasília",

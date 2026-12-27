@@ -14,7 +14,8 @@
     "example": "Купол Скалы",
     "place": "Иерусалим",
     "description": "Золотой купол отмечает скалу в самом центре восьмигранного святилища. Мозаики и длинные полосы надписей можно рассмотреть, двигаясь вокруг неё.",
-    "innovation": "Внутри наружного восьмиугольника мастера поставили ещё одну восьмигранную аркаду и круг опор под деревянным куполом. Между ними остаются два кольцевых прохода, по которым можно обойти святыню."
+    "innovation": "Внутри наружного восьмиугольника мастера поставили ещё одну восьмигранную аркаду и круг опор под деревянным куполом. Между ними остаются два кольцевых прохода, по которым можно обойти святыню.",
+    "history": "Купол Скалы построен в Иерусалиме при халифе Абд аль-Малике в конце VII века. Восьмиугольная ограда окружает два кольца опор вокруг центральной скалы; это святилище, а не гипостильная соборная мечеть. Мозаики и надписи формируют сакральную программу интерьера, а нынешняя наружная облицовка включает позднейшие ремонты."
   },
   "en": {
     "name": "Early Islam",
@@ -23,7 +24,8 @@
     "example": "Dome of the Rock",
     "place": "Jerusalem",
     "description": "A golden dome marks the rock at the very centre of the octagonal shrine. Visitors can study mosaics and long bands of inscriptions as they walk around it.",
-    "innovation": "Within the outer octagon, builders placed a second octagonal arcade and a ring of supports beneath the timber dome. The two resulting ambulatories allow visitors to circle the sacred rock."
+    "innovation": "Within the outer octagon, builders placed a second octagonal arcade and a ring of supports beneath the timber dome. The two resulting ambulatories allow visitors to circle the sacred rock.",
+    "history": "The Dome of the Rock was built in Jerusalem under Caliph Abd al-Malik in the late seventh century. An octagonal enclosure surrounds two rings of supports around the central rock; it is a shrine rather than a hypostyle congregational mosque. Mosaics and inscriptions articulate its sacred programme, while the present external cladding includes later restoration."
   },
   "wikipedia": [
     "Dome of the Rock",

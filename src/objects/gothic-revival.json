@@ -14,7 +14,9 @@
     "example": "Вестминстерский дворец",
     "place": "Лондон, Великобритания",
     "description": "Чарльз Барри и Огастес Пьюджин выбрали для нового парламента язык английской готики. Шпили и башни отмечают разные по назначению части здания.",
-    "innovation": "Средневековую пластику совместили с регулярным планом. На оси центрального вестибюля разнесены палаты общин и лордов, а световые дворы освещают помещения в глубине."
+    "innovation": "Средневековую пластику совместили с регулярным планом. На оси центрального вестибюля разнесены палаты общин и лордов, а световые дворы освещают помещения в глубине.",
+    "history": "После пожара 1834 года новый дворец парламента проектировал Чарльз Барри, а Огастес Пьюджин сыграл ключевую роль в разработке готических деталей и интерьеров. Некоторые части средневекового комплекса сохранили.",
+    "structure": "Две палаты соединены системой осей и центральным вестибюлем. Протяжённый фасад по Темзе организован регулярным ритмом, который прерывают башни разного масштаба. Средневековый язык здесь служит современному парламентскому зданию, а не копированию замка."
   },
   "en": {
     "name": "Gothic Revival",
@@ -23,7 +25,9 @@
     "example": "Palace of Westminster",
     "place": "London, United Kingdom",
     "description": "Charles Barry and Augustus Pugin chose English Gothic for the new Houses of Parliament. Towers and spires distinguish parts of the building with different functions.",
-    "innovation": "Medieval forms accompany a regular plan. The Commons and Lords chambers stand on opposite sides of the Central Lobby along a common axis. Light wells bring daylight deep into the building."
+    "innovation": "Medieval forms accompany a regular plan. The Commons and Lords chambers stand on opposite sides of the Central Lobby along a common axis. Light wells bring daylight deep into the building.",
+    "history": "After the fire of 1834, Charles Barry designed the new parliamentary palace, while Augustus Pugin played a major role in its Gothic details and interiors. Parts of the medieval complex survived.",
+    "structure": "The two chambers are linked by an axial system and central lobby. The long Thames elevation follows a regular rhythm interrupted by towers of different scales. Medieval vocabulary serves a modern parliamentary programme rather than imitating a castle."
   },
   "wikipedia": [
     "Palace of Westminster",

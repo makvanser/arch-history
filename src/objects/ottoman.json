@@ -14,7 +14,8 @@
     "example": "Мечеть Селимие",
     "place": "Эдирне, Турция",
     "description": "Синан собрал молитвенный зал под единым куполом. Четыре тонких минарета отмечают границы центрального объёма.",
-    "innovation": "Восемь опор принимают нагрузку купола через арки. Отодвигая опоры к краям зала, архитектор освобождает центр для молящихся."
+    "innovation": "Восемь опор принимают нагрузку купола через арки. Отодвигая опоры к краям зала, архитектор освобождает центр для молящихся.",
+    "history": "Мечеть Селимие построена в Эдирне в 1568–1575 годах архитектором Синаном по заказу Селима II. Центральный купол опирается на восемь крупных устоев; периферийные галереи и вспомогательные объёмы подчинены единому высокому залу. Четыре тонких минарета подчёркивают углы основной массы. Перед молитвенным залом располагается двор с аркадами. Сопоставление плана и разреза раскрывает зрелый вариант централизованной османской мечети."
   },
   "en": {
     "name": "Classical Ottoman architecture",
@@ -23,7 +24,8 @@
     "example": "Selimiye Mosque",
     "place": "Edirne, Turkey",
     "description": "Sinan gathered the prayer hall beneath a single dome. Four slender minarets mark the limits of the central volume.",
-    "innovation": "Arches transfer the weight of the dome to eight piers. By moving the piers towards the edges of the hall, Sinan left the centre open for worshippers."
+    "innovation": "Arches transfer the weight of the dome to eight piers. By moving the piers towards the edges of the hall, Sinan left the centre open for worshippers.",
+    "history": "The Selimiye Mosque was built in Edirne in 1568–1575 by Sinan for Selim II. Its central dome rests on eight major piers; peripheral galleries and secondary spaces are subordinated to the tall unified hall. Four slender minarets emphasise the corners of the main mass. An arcaded courtyard precedes the prayer hall. Plan and section reveal a mature centralised Ottoman mosque."
   },
   "wikipedia": [
     "Selimiye Mosque, Edirne",
@@ -63,5 +65,16 @@
   "architect": [
     "Мимар Синан",
     "Mimar Sinan"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/ottoman-study-detail.webp",
+    "author": "Casal Partiu",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2013-Turquia-Edirne-0006_%2837184674376%29.jpg",
+    "caption": [
+      "Аркады двора мечети Селимие",
+      "Selimiye Mosque courtyard arcades"
+    ]
+  }
 }

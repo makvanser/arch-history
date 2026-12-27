@@ -14,7 +14,9 @@
     "example": "Особняк Тасселя",
     "place": "Брюссель, Бельгия",
     "description": "Виктор Орта продолжил изгиб линии от металлической стойки к перилам и мозаике пола. Пространство лестницы стало центром узкого городского дома.",
-    "innovation": "Тонкие металлические опоры заменяют часть внутренних стен. Верхний свет через остекление попадает в середину глубокого участка."
+    "innovation": "Тонкие металлические опоры заменяют часть внутренних стен. Верхний свет через остекление попадает в середину глубокого участка.",
+    "history": "Особняк построен в Брюсселе в 1893–1894 годах для Эмиля Тасселя. Виктор Орта пересмотрел традиционную планировку узкого городского участка, где парадные комнаты обычно отделены от служебных.",
+    "structure": "Между передней и задней частями дома располагается освещённое сверху пространство лестницы. Открытый металл, витраж, настенная роспись и мозаика образуют согласованный рисунок. Особняк позволяет изучить модерн не как набор растительных мотивов, а как изменение самой пространственной организации жилища."
   },
   "en": {
     "name": "Art Nouveau",
@@ -23,7 +25,9 @@
     "example": "Hôtel Tassel",
     "place": "Brussels, Belgium",
     "description": "Victor Horta carried a continuous curve from a metal post into the balustrade and floor mosaic. The staircase became the heart of this narrow townhouse.",
-    "innovation": "Slender metal supports replace some interior walls. Overhead glazing brings daylight into the middle of the deep plot."
+    "innovation": "Slender metal supports replace some interior walls. Overhead glazing brings daylight into the middle of the deep plot.",
+    "history": "The townhouse was built in Brussels in 1893–1894 for Émile Tassel. Victor Horta reconsidered the conventional layout of a narrow urban plot, where formal rooms were normally separated from service areas.",
+    "structure": "A top-lit stair space connects the front and rear portions. Exposed metal, stained glass, wall painting and mosaic form a coordinated pattern. The house demonstrates Art Nouveau as a transformation of domestic space, not merely a collection of plant-like motifs."
   },
   "wikipedia": [
     "Hôtel Tassel",

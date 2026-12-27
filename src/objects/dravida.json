@@ -14,7 +14,8 @@
     "example": "Храм Брихадишвара",
     "place": "Танджавур, Индия",
     "description": "Над большим двором храма Шивы, построенного при царе Раджарадже I около 1010 года, возвышается башня святилища. Снизу легко проследить её горизонтальные ярусы до округлого завершения.",
-    "innovation": "Каждый следующий ярус занимает меньшую площадь, чем предыдущий. Уступы повторяются в миниатюрных святилищах по краям. Так из множества небольших каменных форм складывается единая пирамида."
+    "innovation": "Каждый следующий ярус занимает меньшую площадь, чем предыдущий. Уступы повторяются в миниатюрных святилищах по краям. Так из множества небольших каменных форм складывается единая пирамида.",
+    "history": "Храм построен в Танджавуре при царе Раджарадже I и посвящён Шиве. Ограда, входные ворота, павильоны и главное святилище образуют протяжённую ось. Высокая вимана поднимается непосредственно над святилищем; её ступенчатый силуэт отличается от позднейших южноиндийских комплексов, где доминируют башни ворот. Сравнение планов помогает понять это различие."
   },
   "en": {
     "name": "Dravidian style",
@@ -23,7 +24,8 @@
     "example": "Brihadisvara Temple",
     "place": "Thanjavur, India",
     "description": "The sanctuary tower rises above the great courtyard of this temple to Shiva, built under King Rajaraja I around 1010. From below it is easy to trace the horizontal tiers up to the rounded crown.",
-    "innovation": "Each tier occupies less space than the one below. Miniature shrines along the edges echo the setbacks. Many small stone forms thus combine into a single pyramid."
+    "innovation": "Each tier occupies less space than the one below. Miniature shrines along the edges echo the setbacks. Many small stone forms thus combine into a single pyramid.",
+    "history": "The temple was built at Thanjavur under Raja Raja I and dedicated to Shiva. Enclosure, gateways, pavilions and principal shrine form an extended axis. The tall vimana rises directly above the sanctuary; its stepped silhouette differs from later South Indian complexes dominated by gateway towers. Comparing plans makes this distinction clearer."
   },
   "wikipedia": [
     "Brihadisvara Temple",
@@ -59,5 +61,16 @@
     "ru": "Около 1003–1010 гг.",
     "en": "c. 1003–1010",
     "source": "https://whc.unesco.org/en/list/250/"
+  },
+  "detail": {
+    "file": "assets/photos/dravida-study-detail.webp",
+    "author": "KARTY JazZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:1000_years_Old_Thanjavur_Brihadeeshwara_Temple_View_at_Sunrise.jpg",
+    "caption": [
+      "Вимана и скульптурное членение храма",
+      "Vimana and sculpted articulation of the temple"
+    ]
   }
 }

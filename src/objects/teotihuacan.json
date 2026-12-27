@@ -14,7 +14,8 @@
     "example": "Пирамида Солнца",
     "place": "Теотиуакан, Мексика",
     "description": "Пирамида стоит сбоку от главной городской оси, Дороги мёртвых. Лестница обращена к ней, а за спиной поднимающегося постепенно открывается сетка улиц и дворов древнего города.",
-    "innovation": "Ступенчатую платформу строили из грунта, песка и сырцового кирпича. Каменная облицовка формирует уступы и удерживает внешнюю поверхность. Нынешний силуэт частично связан с реставрацией начала XX века."
+    "innovation": "Ступенчатую платформу строили из грунта, песка и сырцового кирпича. Каменная облицовка формирует уступы и удерживает внешнюю поверхность. Нынешний силуэт частично связан с реставрацией начала XX века.",
+    "history": "Пирамида Солнца относится к раннему этапу формирования монументального Теотиуакана в первые века нашей эры. Она господствует над Дорогой мёртвых, но не завершает её ось; в северном конце города расположена Пирамида Луны. Первоначальное верхнее святилище не сохранилось. Городскую композицию следует изучать по плану ансамбля."
   },
   "en": {
     "name": "Teotihuacan",
@@ -23,7 +24,8 @@
     "example": "Pyramid of the Sun",
     "place": "Teotihuacan, Mexico",
     "description": "The pyramid stands to one side of the city’s main axis, the Avenue of the Dead. Its stairway faces the avenue. As visitors climb, the grid of streets and courtyards gradually comes into view behind them.",
-    "innovation": "Builders used earth, sand and mudbrick for the stepped platform. Stone facing forms the terraces and holds the outer surface in place. The present silhouette owes something to restoration in the early 20th century."
+    "innovation": "Builders used earth, sand and mudbrick for the stepped platform. Stone facing forms the terraces and holds the outer surface in place. The present silhouette owes something to restoration in the early 20th century.",
+    "history": "The Pyramid of the Sun belongs to the early monumental development of Teotihuacan in the first centuries CE. It dominates the Avenue of the Dead but does not terminate its axis; the Pyramid of the Moon lies at the northern end. The original summit shrine is lost. Study the urban composition through the site plan."
   },
   "wikipedia": [
     "Pyramid of the Sun",
@@ -66,5 +68,16 @@
     "ru": "Завершена около 200 г. н. э.",
     "en": "Completed c. 200 CE",
     "source": "https://www.metmuseum.org/es/essays/teotihuacan-pyramids-of-the-sun-and-the-moon"
+  },
+  "detail": {
+    "file": "assets/photos/teotihuacan-study-detail.webp",
+    "author": "Wolfgang Sauber",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ciudadela_-_Blick_zur_Sonnenpyramide.jpg",
+    "caption": [
+      "Городская ось Теотиуакана",
+      "Urban axis of Teotihuacan"
+    ]
   }
 }

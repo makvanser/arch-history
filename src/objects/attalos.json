@@ -55,5 +55,16 @@
         "The kings of Pergamon used colonnades to frame a courtyard at the altar and to line the edge of a public square in Athens."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/attalos-study-detail.webp",
+    "author": "Kritheus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:StoaAttaloy_DSC_0346-1_s.jpg",
+    "caption": [
+      "Внутренняя колоннада восстановленной стои",
+      "Interior colonnade of the reconstructed stoa"
+    ]
+  }
 }

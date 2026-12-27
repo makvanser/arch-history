@@ -14,7 +14,8 @@
     "example": "Императорская вилла Кацура",
     "place": "Киото, Япония",
     "description": "Корпуса виллы сдвинуты относительно друг друга, словно ступени. У каждого помещения свой ракурс на пруд, островки и сад.",
-    "innovation": "Лёгкие раздвижные экраны меняют границы комнат. Вынесенная под карниз веранда работает как переход между интерьером и садом."
+    "innovation": "Лёгкие раздвижные экраны меняют границы комнат. Вынесенная под карниз веранда работает как переход между интерьером и садом.",
+    "history": "Императорская вилла Кацура близ Киото формировалась в XVII веке как загородная резиденция. Группы жилых помещений и чайные павильоны взаимодействуют с садом, прудом и тщательно устроенными маршрутами. Модуль татами определяет пропорции помещений, а открывающиеся перегородки позволяют изменять их связь с галереей. Архитектура воспринимается последовательностью ракурсов, поэтому её нельзя исчерпывающе объяснить одной парадной перспективой."
   },
   "en": {
     "name": "Sukiya-zukuri",
@@ -23,7 +24,8 @@
     "example": "Katsura Imperial Villa",
     "place": "Kyoto, Japan",
     "description": "The villa’s wings form a staggered sequence like steps. Each room offers a different angle on the pond, islands and garden.",
-    "innovation": "Light sliding screens shift the boundaries of rooms. A veranda beneath the eaves forms a transition between the interior and the garden."
+    "innovation": "Light sliding screens shift the boundaries of rooms. A veranda beneath the eaves forms a transition between the interior and the garden.",
+    "history": "Katsura Imperial Villa near Kyoto developed in the seventeenth century as a country residence. Residential groups and tea pavilions interact with the garden, pond and carefully arranged paths. The tatami module establishes room proportions, while sliding partitions vary their relationship with the veranda. Architecture is experienced through successive views rather than a single formal perspective."
   },
   "wikipedia": [
     "Katsura Imperial Villa",
@@ -53,5 +55,16 @@
     "ru": "Примерно 1615–1662, несколько этапов",
     "en": "c. 1615–1662, in phases",
     "source": "https://kyoto-gosho.kunaicho.go.jp/en/katsura-rikyu/"
+  },
+  "detail": {
+    "file": "assets/photos/sukiya-study-detail.webp",
+    "author": "KimonBerlin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Katsura_Rikyu_%283264662094%29.jpg",
+    "caption": [
+      "Павильон и сад Императорской виллы Кацура",
+      "Pavilion and garden of Katsura Imperial Villa"
+    ]
   }
 }

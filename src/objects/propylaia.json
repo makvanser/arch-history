@@ -56,5 +56,16 @@
         "At the Parthenon the orders can be distinguished in the friezes and columns. At the Propylaea the change unfolds as one walks from the facade into the passage."
       ]
     }
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/propylaia-study-detail.webp",
+    "author": "Tusculum",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Athens_Propylaia_plan.jpg",
+    "caption": [
+      "План Пропилей: центральный проход и два крыла",
+      "Plan of the Propylaea: central passage and two wings"
+    ]
+  }
 }

@@ -14,7 +14,9 @@
     "example": "Уэйнрайт-билдинг",
     "place": "Сент-Луис, США",
     "description": "Данкмар Адлер и Луис Салливан разбили фасад на торговое основание, ряд конторских этажей и верхний технический пояс. Узкие простенки подчёркивают рост здания вверх.",
-    "innovation": "Стальной скелет берёт на себя вес перекрытий. Наружную стену можно облегчить и прорезать крупными окнами, чтобы дать свет повторяющимся кабинетам."
+    "innovation": "Стальной скелет берёт на себя вес перекрытий. Наружную стену можно облегчить и прорезать крупными окнами, чтобы дать свет повторяющимся кабинетам.",
+    "history": "Здание построено в Сент-Луисе в 1890–1891 годах как коммерческий офис. Данкмар Адлер и Луис Салливан решали задачу нового типа многоэтажного сооружения, возникшего благодаря лифтам и металлическому каркасу.",
+    "structure": "Фасад показывает повторяемость рабочих этажей, но не сводится к голой сетке: терракотовый орнамент сгущается у входа и под карнизом. Нижние этажи отличаются от конторских, а завершение объединяет вертикальные простенки. Здание важно для понимания формирования языка коммерческой высотной архитектуры."
   },
   "en": {
     "name": "Chicago School",
@@ -23,7 +25,9 @@
     "example": "Wainwright Building",
     "place": "St Louis, United States",
     "description": "Dankmar Adler and Louis Sullivan divided the façade into a retail base, a stack of office floors and an upper service zone. Narrow piers accentuate the building’s height.",
-    "innovation": "A steel skeleton carries the floors. Lighter exterior walls allow large windows to bring daylight into the repeating rows of offices."
+    "innovation": "A steel skeleton carries the floors. Lighter exterior walls allow large windows to bring daylight into the repeating rows of offices.",
+    "history": "Completed in St Louis in 1890–1891 as a commercial office building, Adler and Sullivan addressed a new multistorey building type made possible by elevators and metal framing.",
+    "structure": "The facade expresses repetitive office floors but is not a bare grid: terracotta ornament intensifies around the entrance and cornice. The lower floors differ from the offices, while the crown gathers the vertical piers. It marks the development of a language for commercial tall buildings."
   },
   "wikipedia": [
     "Wainwright Building",
@@ -57,5 +61,16 @@
   "architect": [
     "Данкмар Адлер и Луис Салливан",
     "Dankmar Adler and Louis Sullivan"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/chicago-study-detail.webp",
+    "author": "Paul Sableman",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Wainwright_Building_entrance.jpg",
+    "caption": [
+      "Входной портал и терракотовый декор Wainwright Building",
+      "Entrance and terracotta ornament of the Wainwright Building"
+    ]
+  }
 }

@@ -14,7 +14,8 @@
     "example": "Запретный город",
     "place": "Пекин, Китай",
     "description": "Путь к императору проходит через ворота, дворы и парадные залы на общей оси. Ансамбль заложили при Мин, многие сохранившиеся здания перестроили при Цин.",
-    "innovation": "В деревянном каркасе колонны и балки несут кровлю. Ярусы кронштейнов доугун передают нагрузку широкого свеса на опоры и защищают стены от осадков."
+    "innovation": "В деревянном каркасе колонны и балки несут кровлю. Ярусы кронштейнов доугун передают нагрузку широкого свеса на опоры и защищают стены от осадков.",
+    "history": "Императорский дворцовый комплекс в Пекине завершён в начале XV века при династии Мин и служил резиденцией также при Цин. Главные ворота, дворы и залы организованы вдоль северо-южной оси, но жилые и служебные группы образуют параллельные последовательности. Разная высота цоколей и формы кровель обозначают статус сооружений. Это архитектурная система управления доступом и церемониальной иерархией."
   },
   "en": {
     "name": "Ming architecture",
@@ -23,7 +24,8 @@
     "example": "Forbidden City",
     "place": "Beijing, China",
     "description": "The route to the emperor led through gates, courtyards and ceremonial halls along a single axis. The Ming founded the complex, and the Qing rebuilt many of the structures that survive today.",
-    "innovation": "Timber columns and beams carry the roof. Tiers of interlocking dougong brackets transfer the weight of the broad eaves to the supports, allowing the roof to shelter the walls from rain."
+    "innovation": "Timber columns and beams carry the roof. Tiers of interlocking dougong brackets transfer the weight of the broad eaves to the supports, allowing the roof to shelter the walls from rain.",
+    "history": "The imperial palace complex in Beijing was completed in the early fifteenth century under the Ming and also served as residence under the Qing. Principal gates, courts and halls follow a north–south axis, while residential and service groups form parallel sequences. Podium heights and roof forms indicate status. The ensemble is an architectural system of controlled access and ceremonial hierarchy."
   },
   "wikipedia": [
     "Forbidden City",

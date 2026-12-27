@@ -14,7 +14,9 @@
     "example": "Опера Гарнье",
     "place": "Париж, Франция",
     "description": "Шарль Гарнье соединил аркады, парные колонны, цветной камень и золочёную скульптуру. В театре есть и вторая сцена — парадная лестница, где публика встречается до спектакля.",
-    "innovation": "Лестничные марши расходятся к галереям нескольких уровней. Балконы обращены внутрь, поэтому перемещения гостей видны со всех сторон."
+    "innovation": "Лестничные марши расходятся к галереям нескольких уровней. Балконы обращены внутрь, поэтому перемещения гостей видны со всех сторон.",
+    "history": "Шарль Гарнье выиграл конкурс на новую парижскую оперу в 1861 году; здание открыли в 1875-м. Театр стал символом преобразований города во времена Второй империи.",
+    "structure": "Большая лестница и многоуровневые фойе делают движение зрителей частью представления. За богато оформленной публичной частью скрыты сцена, высокая сценическая коробка и служебные маршруты. Сопоставление разреза и фасада показывает соединение инженерной программы и репрезентативной архитектуры."
   },
   "en": {
     "name": "Eclecticism",
@@ -23,7 +25,9 @@
     "example": "Palais Garnier",
     "place": "Paris, France",
     "description": "Charles Garnier combined arcades, paired columns, coloured stone and gilded sculpture. The opera house has a second stage in its grand staircase, where the audience gathers before a performance.",
-    "innovation": "Flights of stairs branch towards galleries on several levels. Inward-facing balconies make the movement of guests visible from all sides."
+    "innovation": "Flights of stairs branch towards galleries on several levels. Inward-facing balconies make the movement of guests visible from all sides.",
+    "history": "Charles Garnier won the competition for the new Paris opera house in 1861; it opened in 1875. The theatre became a symbol of the Second Empire’s transformation of Paris.",
+    "structure": "The grand stair and multilevel foyers make the movement of spectators part of the spectacle. Behind the richly decorated public wing are the stage, fly tower and service circulation. Comparing section and facade reveals the combination of technical programme and representative architecture."
   },
   "wikipedia": [
     "Palais Garnier",

@@ -14,7 +14,8 @@
     "example": "Большая мечеть Самарры",
     "place": "Самарра, Ирак",
     "description": "За внешней стеной мечети IX века стоит минарет Мальвия. Его силуэт узнаваем издалека благодаря широкой спирали, которая постепенно сужается к вершине.",
-    "innovation": "Вокруг кирпичного ядра строители провели непрерывный наружный пандус. Путь наверх одновременно образует ступенчатый контур башни и позволяет обойти её по всей окружности."
+    "innovation": "Вокруг кирпичного ядра строители провели непрерывный наружный пандус. Путь наверх одновременно образует ступенчатый контур башни и позволяет обойти её по всей окружности.",
+    "history": "Мечеть построена при аббасидском халифе аль-Мутаваккиле в IX веке, когда Самарра служила столицей. Огромная прямоугольная ограда заключала двор и многопролётный молитвенный зал. Минарет стоит отдельно у северной стороны, связан с мечетью осью входа. Его спираль напоминает ступенчатые памятники Месопотамии, но выполняет функцию минарета; прямую генетическую связь не следует считать установленной."
   },
   "en": {
     "name": "Abbasid architecture",
@@ -23,7 +24,8 @@
     "example": "Great Mosque of Samarra",
     "place": "Samarra, Iraq",
     "description": "The Malwiya minaret stands beyond the outer wall of the 9th-century mosque. Its broad spiral gradually narrows towards the summit, giving it a silhouette recognisable from afar.",
-    "innovation": "Builders wound a continuous external ramp around the brick core. The route to the top gives the tower its stepped outline and takes visitors around its entire circumference."
+    "innovation": "Builders wound a continuous external ramp around the brick core. The route to the top gives the tower its stepped outline and takes visitors around its entire circumference.",
+    "history": "The mosque was built under the Abbasid caliph al-Mutawakkil in the ninth century, when Samarra served as capital. A huge rectangular enclosure contained a courtyard and many-bayed prayer hall. The minaret stands separately on the north side and relates to the entrance axis. Its spiral recalls Mesopotamian stepped monuments, but serves as a minaret; a direct historical derivation is not established."
   },
   "wikipedia": [
     "Great Mosque of Samarra",

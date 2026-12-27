@@ -14,7 +14,8 @@
     "example": "Кутб-Минар",
     "place": "Дели, Индия",
     "description": "У мечети Кувват-уль-Ислам возвышается минарет, начатый на рубеже XII и XIII веков. Нижние ярусы покрыты чередующимися округлыми и угловатыми выступами и поясами надписей.",
-    "innovation": "Ствол постепенно сужается кверху. Кольцевые балконы опираются на выступающие из стены ряды резных каменных кронштейнов, поэтому под ними не понадобились колонны до земли."
+    "innovation": "Ствол постепенно сужается кверху. Кольцевые балконы опираются на выступающие из стены ряды резных каменных кронштейнов, поэтому под ними не понадобились колонны до земли.",
+    "history": "Строительство минарета началось при Кутб ад-Дине Айбаке и продолжалось при Илтутмише; верхние части менялись после повреждений и ремонтов. Башня входит в ансамбль мечети и других памятников раннего Делийского султаната. При изучении фасада обратите внимание на изменение материала и профиля ствола по высоте: конструкция отражает несколько строительных этапов."
   },
   "en": {
     "name": "Delhi Sultanate",
@@ -23,7 +24,8 @@
     "example": "Qutb Minar",
     "place": "Delhi, India",
     "description": "Beside the Quwwat-ul-Islam Mosque stands a minaret begun around 1200. Alternating rounded and angular projections and bands of inscriptions cover the lower storeys.",
-    "innovation": "The shaft tapers towards the top. Rings of carved stone brackets project from the wall to support the circular balconies, removing the need for columns rising from the ground."
+    "innovation": "The shaft tapers towards the top. Rings of carved stone brackets project from the wall to support the circular balconies, removing the need for columns rising from the ground.",
+    "history": "Construction began under Qutb al-Din Aibak and continued under Iltutmish; upper portions changed after damage and repair. The tower belongs to a mosque complex and other monuments of the early Delhi Sultanate. Changes in material and shaft profile with height are important: the structure records several phases of building."
   },
   "wikipedia": [
     "Qutb Minar",
@@ -51,5 +53,16 @@
     "ru": "Заложен в 1199 г.",
     "en": "Founded in 1199",
     "source": "https://delhitourism.gov.in/tourist_place/qutab_minar.html"
+  },
+  "detail": {
+    "file": "assets/photos/delhi-study-detail.webp",
+    "author": "Shreejit Jadhav",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Qutub_minar_and_a_tomb.JPG",
+    "caption": [
+      "Каннелюры нижнего яруса Кутб-Минара",
+      "Fluting on the lower storey of Qutb Minar"
+    ]
   }
 }

@@ -14,7 +14,9 @@
     "example": "Здание Баухауса",
     "place": "Дессау, Германия",
     "description": "Вальтер Гропиус разделил учебные помещения, мастерские и общежитие по отдельным крыльям. Чтобы увидеть все части школы, здание приходится обойти.",
-    "innovation": "Стеклянная стена мастерских подвешена перед несущим каркасом. Колонны отступают внутрь, поэтому на углу стекло непрерывно переходит с одной стороны на другую."
+    "innovation": "Стеклянная стена мастерских подвешена перед несущим каркасом. Колонны отступают внутрь, поэтому на углу стекло непрерывно переходит с одной стороны на другую.",
+    "history": "Школа Баухаус переехала из Веймара в Дессау в 1925 году. Новый комплекс открылся в 1926-м и включил мастерские, учебные помещения, общие пространства и студенческие комнаты; его функция определила план.",
+    "structure": "Крылья разной высоты и ориентации связаны мостом и низким блоком общих помещений. Фасады различаются: прозрачная стеклянная стена мастерских противопоставлена полосам окон и отдельным балконам студенческого корпуса. Это ключ к пониманию здания как пространственной системы, а не симметричной композиции."
   },
   "en": {
     "name": "Bauhaus",
@@ -23,7 +25,9 @@
     "example": "Bauhaus Building",
     "place": "Dessau, Germany",
     "description": "Walter Gropius placed classrooms, workshops and student accommodation in separate wings. To see every part of the school, visitors must walk around it.",
-    "innovation": "The glass curtain wall of the workshops hangs in front of the structural frame. The columns stand back from the façade, allowing the glazing to wrap continuously around the corner."
+    "innovation": "The glass curtain wall of the workshops hangs in front of the structural frame. The columns stand back from the façade, allowing the glazing to wrap continuously around the corner.",
+    "history": "The Bauhaus moved from Weimar to Dessau in 1925. The new complex opened in 1926, containing workshops, classrooms, communal spaces and student rooms; its programme determined the plan.",
+    "structure": "Wings of different heights and orientations are connected by a bridge and a low communal block. Their elevations differ: a transparent workshop curtain wall contrasts with window bands and individual balconies of the student wing. The building is a spatial system rather than a symmetrical composition."
   },
   "wikipedia": [
     "Bauhaus Dessau",
@@ -60,5 +64,16 @@
     "ru": "1925–1926",
     "en": "1925–1926",
     "source": "https://en.wikipedia.org/wiki/Bauhaus_Dessau"
+  },
+  "detail": {
+    "file": "assets/photos/bauhaus-study-detail.webp",
+    "author": "M_H.DE",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bauhaus_Dessau%2CGropiusallee.jpg",
+    "caption": [
+      "Вид со стороны Gropiusallee: мастерские и переход",
+      "Gropiusallee view: workshops and connecting bridge"
+    ]
   }
 }

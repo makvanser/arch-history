@@ -14,7 +14,9 @@
     "example": "Парижский Пантеон",
     "place": "Париж, Франция",
     "description": "Жак-Жермен Суффло задумал церковь Святой Женевьевы в форме греческого креста. После Французской революции она стала усыпальницей выдающихся людей страны.",
-    "innovation": "Внутренние ряды колонн оставляют открытыми дальние виды между рукавами креста. В кладку включены железные связи, усиливающие каменные части конструкции."
+    "innovation": "Внутренние ряды колонн оставляют открытыми дальние виды между рукавами креста. В кладку включены железные связи, усиливающие каменные части конструкции.",
+    "history": "Людовик XV заказал Жаку-Жермену Суффло новую церковь Святой Женевьевы. Во время Французской революции здание получило функцию национального пантеона; его назначение неоднократно менялось.",
+    "structure": "Греческий крест плана, высокий портик и купол соединяют несколько традиций. Суффло стремился совместить ясный классический ордер с впечатлением лёгкости готической конструкции. Сравнение плана и разреза помогает понять, как центральный объём опирается на четыре мощных устоя."
   },
   "en": {
     "name": "Neoclassicism",
@@ -23,7 +25,9 @@
     "example": "Panthéon",
     "place": "Paris, France",
     "description": "Jacques-Germain Soufflot conceived the Church of Sainte-Geneviève on a Greek-cross plan. After the French Revolution it became a mausoleum for distinguished figures in French history.",
-    "innovation": "Rows of columns preserve long sightlines between the arms of the cross. Iron ties embedded in the masonry strengthen the stone structure."
+    "innovation": "Rows of columns preserve long sightlines between the arms of the cross. Iron ties embedded in the masonry strengthen the stone structure.",
+    "history": "Louis XV commissioned Jacques-Germain Soufflot to build a new church dedicated to Saint Geneviève. During the French Revolution it became a national pantheon; its purpose changed more than once.",
+    "structure": "A Greek-cross plan, tall portico and dome combine several traditions. Soufflot sought to reconcile classical order with the perceived lightness of Gothic construction. Comparing plan and section clarifies how four massive piers support the central volume."
   },
   "wikipedia": [
     "Panthéon",

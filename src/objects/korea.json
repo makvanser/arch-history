@@ -14,7 +14,8 @@
     "example": "Храм Пульгукса",
     "place": "Кёнджу, Южная Корея",
     "description": "Во дворе перед главным залом стоят разные по силуэту пагоды. У Соккатхап три сдержанных яруса, у Таботхап видны лестницы, балюстрады и открытые промежутки между опорами.",
-    "innovation": "Каменные подпорные стены превращают склон в систему террас. На верхнюю площадку ведут лестницы-мосты, под частью ступеней которых оставлен арочный проём."
+    "innovation": "Каменные подпорные стены превращают склон в систему террас. На верхнюю площадку ведут лестницы-мосты, под частью ступеней которых оставлен арочный проём.",
+    "history": "Пульгукса в Кёнджу связан с расцветом государства Объединённая Силла в VIII веке. Уровни дворов и каменные лестницы организуют переход от внешнего пространства к храмовым залам. Две каменные пагоды в главном дворе различаются пластикой: простая ступенчатая и сложная скульптурная. Значительная часть деревянных зданий восстанавливалась позднее, тогда как каменные элементы сохраняют древние формы."
   },
   "en": {
     "name": "Silla Korea",
@@ -23,7 +24,8 @@
     "example": "Bulguksa Temple",
     "place": "Gyeongju, South Korea",
     "description": "Two pagodas with distinct silhouettes stand in the courtyard before the main hall. Seokgatap has three austere tiers, while Dabotap features stairways, balustrades and open spaces between supports.",
-    "innovation": "Stone retaining walls turn the hillside into a series of terraces. Stair bridges lead to the upper terrace, with an arched opening beneath some of the steps."
+    "innovation": "Stone retaining walls turn the hillside into a series of terraces. Stair bridges lead to the upper terrace, with an arched opening beneath some of the steps.",
+    "history": "Bulguksa at Gyeongju is associated with the flourishing of Unified Silla in the eighth century. Courtyard levels and stone stairs organise the transition from exterior space to temple halls. Two stone pagodas in the main courtyard contrast in form: one relatively simple and stepped, the other sculpturally elaborate. Much of the timber architecture was reconstructed later, while stone elements retain ancient forms."
   },
   "wikipedia": [
     "Bulguksa",
@@ -52,5 +54,16 @@
     "ru": "С 751 г. — строительство комплекса эпохи Силла",
     "en": "Silla-period complex begun in 751",
     "source": "https://whc.unesco.org/uploads/nominations/1277rev.pdf#page=472"
+  },
+  "detail": {
+    "file": "assets/photos/korea-study-detail.webp",
+    "author": "Asadal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%EA%B2%BD%EC%A3%BC_%EB%B6%88%EA%B5%AD%EC%82%AC_%EB%8B%A4%EB%B3%B4%ED%83%91.jpg",
+    "caption": [
+      "Каменная пагода Пульгукса",
+      "Stone pagoda at Bulguksa Temple"
+    ]
   }
 }

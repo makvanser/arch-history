@@ -14,7 +14,8 @@
     "example": "Национальный театр",
     "place": "Лондон, Великобритания",
     "description": "Денис Ласдан разместил на берегу Темзы несколько зрительных залов с общими фойе. Башни сцен возвышаются над открытыми террасами, на которые можно выйти во время антракта.",
-    "innovation": "Видимую поверхность бетона сформировала деревянная опалубка. Отпечатки досок задают фактуру, а выступающие плиты показывают, где проходят уровни этажей."
+    "innovation": "Видимую поверхность бетона сформировала деревянная опалубка. Отпечатки досок задают фактуру, а выступающие плиты показывают, где проходят уровни этажей.",
+    "history": "Национальный театр открылся в 1976 году на южном берегу Темзы. Ласдан организовал комплекс из трёх зрительных залов, фойе, сценических пространств и общественных маршрутов. Террасы продолжают пешеходную набережную на разных уровнях, тогда как сценические башни поднимаются над ними. Здесь брутализм связан с иерархией объёмов и доступностью общественных пространств, а не только с применением необлицованного бетона."
   },
   "en": {
     "name": "Brutalism",
@@ -23,7 +24,8 @@
     "example": "National Theatre",
     "place": "London, United Kingdom",
     "description": "Denys Lasdun grouped several auditoriums around shared foyers on the Thames. Stage towers rise above open terraces where audiences can step outside during the interval.",
-    "innovation": "Timber formwork shaped the exposed concrete. Board marks give the surface its texture, and projecting slabs reveal the floor levels."
+    "innovation": "Timber formwork shaped the exposed concrete. Board marks give the surface its texture, and projecting slabs reveal the floor levels.",
+    "history": "The National Theatre opened in 1976 on the South Bank of the Thames. Lasdun organised three auditoria, foyers, performance spaces and public routes. Terraces extend the riverside pedestrian realm across levels, while stage towers rise above them. Brutalism here concerns the hierarchy of volumes and public space as well as exposed concrete."
   },
   "wikipedia": [
     "Royal National Theatre",
@@ -60,5 +62,16 @@
   "architect": [
     "Денис Ласдан",
     "Denys Lasdun"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/brutalism-study-detail.webp",
+    "author": "Saval",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:19_4_2018_Royal_National_Theatre_axis_view.jpg",
+    "caption": [
+      "National Theatre: бетонные террасы и сценические объёмы",
+      "National Theatre: concrete terraces and stage volumes"
+    ]
+  }
 }

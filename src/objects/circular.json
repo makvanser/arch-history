@@ -14,7 +14,8 @@
     "example": "Куэй-Куортер-Тауэр",
     "place": "Сидней, Австралия",
     "description": "В 2022 году бюро 3XN завершило перестройку офисной высотки 1970-х годов. Новые блоки развёрнуты в сторону гавани, между ними устроены многоэтажные атриумы.",
-    "innovation": "По данным проектировщиков, сохранено 95 % исходного ядра и более 65 % прежних балок, колонн и плит. Новые перекрытия расширили старый каркас, сократив объём демонтажа."
+    "innovation": "По данным проектировщиков, сохранено 95 % исходного ядра и более 65 % прежних балок, колонн и плит. Новые перекрытия расширили старый каркас, сократив объём демонтажа.",
+    "history": "Высотка была преобразована в Сиднее на месте офисного здания AMP Centre. Проект сохранил часть существующей конструкции, увеличив полезную площадь и изменив пространственную организацию этажей. Развёрнутые блоки образуют вертикальные атриумы и открытые террасы; новые части соединены со старым каркасом. Пример показывает, почему оценку цикличности следует основывать на реально сохранённых конструкциях и объёме новых материалов, а не только на фасадном облике."
   },
   "en": {
     "name": "Circular architecture",
@@ -23,7 +24,8 @@
     "example": "Quay Quarter Tower",
     "place": "Sydney, Australia",
     "description": "In 2022, 3XN completed the transformation of a 1970s office tower. New blocks turn towards the harbour, with multistorey atriums between them.",
-    "innovation": "According to the designers, the project retained 95% of the original core and more than 65% of the existing beams, columns and slabs. New floors extended the old frame, reducing demolition."
+    "innovation": "According to the designers, the project retained 95% of the original core and more than 65% of the existing beams, columns and slabs. New floors extended the old frame, reducing demolition.",
+    "history": "The tower was transformed in Sydney on the site of the former AMP Centre. The project retained part of the existing structure while increasing usable space and reorganising the floors. Rotated volumes create vertical atria and terraces; new portions connect to the old frame. Circularity should be assessed through retained structures and quantities of new materials, not facade appearance alone."
   },
   "wikipedia": [
     "Quay Quarter Tower",

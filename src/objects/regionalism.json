@@ -14,7 +14,8 @@
     "example": "Ратуша Сяйнатсало",
     "place": "Ювяскюля, Финляндия",
     "description": "Направление ставит в центр проекта местный рельеф, свет, материалы и привычки. Один из предшественников — ратуша Алвара Аалто, построенная в 1952 году, задолго до появления термина.",
-    "innovation": "Корпуса образуют поднятый над улицей двор. К нему ведут две лестницы, одна с травяными ступенями, а над краснокирпичными стенами возвышается зал совета."
+    "innovation": "Корпуса образуют поднятый над улицей двор. К нему ведут две лестницы, одна с травяными ступенями, а над краснокирпичными стенами возвышается зал совета.",
+    "history": "Ратуша построена в 1949–1952 годах в небольшом промышленном посёлке Сяйнатсало. Алвар Аалто объединил административные помещения, библиотеку и другие местные функции вокруг поднятого двора. Высокий зал совета выделяет общественное значение здания, но жилой масштаб окружающих улиц сохраняется. Сочетание кирпича, дерева, ландшафта и разных путей подъёма помогает понять, как общественный центр может быть связан с конкретным местом."
   },
   "en": {
     "name": "Critical regionalism",
@@ -23,7 +24,8 @@
     "example": "Säynätsalo Town Hall",
     "place": "Jyväskylä, Finland",
     "description": "The movement places local terrain, light, materials and customs at the centre of design. Alvar Aalto’s town hall, completed in 1952 long before the term emerged, was an important forerunner.",
-    "innovation": "The wings enclose a courtyard raised above street level. Two stairways lead up to it, one with grass-covered steps. The council chamber rises above the red-brick walls."
+    "innovation": "The wings enclose a courtyard raised above street level. Two stairways lead up to it, one with grass-covered steps. The council chamber rises above the red-brick walls.",
+    "history": "Built in 1949–1952 in the small industrial community of Säynätsalo, the town hall combines administrative rooms, library and other local functions around a raised court. A tall council chamber expresses civic significance while the surrounding streets retain a domestic scale. Brick, timber, landscape and contrasting approaches demonstrate how a civic centre can be rooted in its site."
   },
   "wikipedia": [
     "Säynätsalo Town Hall",
@@ -68,5 +70,16 @@
   "architect": [
     "Алвар Аалто",
     "Alvar Aalto"
-  ]
+  ],
+  "detail": {
+    "file": "assets/photos/regionalism-study-detail.webp",
+    "author": "Alexignat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:S%C3%A4yn%C3%A4tsalo_town_hall_grass_stairs.jpg",
+    "caption": [
+      "Травяная лестница к поднятому двору",
+      "Grass stair leading to the elevated courtyard"
+    ]
+  }
 }
