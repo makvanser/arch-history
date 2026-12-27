@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "khafre",
+  "year": -2550,
+  "area": "ancient",
+  "source": "https://egymonuments.gov.eg/monuments/pyramid-complex-of-khafre-khefren/",
+  "type": "funerary",
+  "wiki": "Pyramid of Khafre",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:khafre",
+  "ru": {
+    "name": "Пирамида Хефрена",
+    "example": "Пирамида Хефрена",
+    "place": "Гиза, Египет",
+    "period": "XXVI в. до н. э.",
+    "history": "Хафра, известный под греческим именем Хефрен, построил второй царский погребальный комплекс Гизы к юго-западу от пирамиды своего отца Хуфу. Первоначальная высота пирамиды Хафры составляла около 143,5 метра. Она уступала Великой пирамиде примерно три метра, но стояла на более высоком участке плато.",
+    "structure": "К восточному подножию примыкал заупокойный храм. Крытая дорога связывала его с нижним храмом на краю долины. В нижнем храме массивные квадратные столбы из гранита поддерживали каменные балки, а между опорами и стенами стояли статуи царя.",
+    "legacy": "У вершины уцелели гладкие плиты белого известняка, доставленные по воде из Туры. Ниже обнажены ряды местного камня. В нижнем храме археологи нашли знаменитую статую сидящего Хафры, голову которого охраняет сокол Хор.",
+    "region": "Древний мир",
+    "description": "Хафра, известный под греческим именем Хефрен, построил второй царский погребальный комплекс Гизы к юго-западу от пирамиды своего отца Хуфу. Первоначальная высота пирамиды Хафры составляла около 143,5 метра. Она уступала Великой пирамиде примерно три метра, но стояла на более высоком участке плато.",
+    "innovation": "К восточному подножию примыкал заупокойный храм. Крытая дорога связывала его с нижним храмом на краю долины. В нижнем храме массивные квадратные столбы из гранита поддерживали каменные балки, а между опорами и стенами стояли статуи царя."
+  },
+  "en": {
+    "name": "Pyramid of Khafre",
+    "example": "Pyramid of Khafre",
+    "place": "Giza, Egypt",
+    "period": "26th century BCE",
+    "history": "Khafre, known to the Greeks as Khephren, built the second royal funerary complex at Giza southwest of his father Khufu’s pyramid. Khafre’s pyramid originally rose about 143.5 metres. It was roughly three metres shorter than the Great Pyramid but stood on higher ground.",
+    "structure": "A mortuary temple adjoined the pyramid on the east. A covered causeway linked it to the valley temple below. In the valley temple, massive square granite piers carried stone beams, with statues of the king standing between the supports and the walls.",
+    "legacy": "Smooth slabs of white limestone shipped from Tura survive near the summit. Courses of local stone are exposed below. In the valley temple archaeologists found the famous statue of the seated Khafre with the falcon Horus sheltering his head.",
+    "region": "Ancient world",
+    "description": "Khafre, known to the Greeks as Khephren, built the second royal funerary complex at Giza southwest of his father Khufu’s pyramid. Khafre’s pyramid originally rose about 143.5 metres. It was roughly three metres shorter than the Great Pyramid but stood on higher ground.",
+    "innovation": "A mortuary temple adjoined the pyramid on the east. A covered causeway linked it to the valley temple below. In the valley temple, massive square granite piers carried stone beams, with statues of the king standing between the supports and the walls."
+  },
+  "wikipedia": [
+    "Pyramid of Khafre",
+    "Пирамида Хефрена",
+    "Q208358"
+  ],
+  "photo": {
+    "file": "assets/photos/khafre.webp",
+    "author": "M1chu",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Khafre_and_Sphinx,_Giza,_Greater_Cairo,_Egypt.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "giza",
+      "type": "compare",
+      "note": [
+        "Башни и пирамиды удобно сравнивать от основания до вершины. Здесь разница высот двух оснований искажает впечатление о размерах соседних пирамид.",
+        "Compare the two pyramids from base to apex. The difference in ground level affects how tall they appear side by side."
+      ]
+    }
+  ]
+}

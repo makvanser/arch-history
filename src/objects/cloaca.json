@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "cloaca",
+  "year": -100,
+  "source": "https://www.info.roma.it/monumenti_dettaglio.asp?ID_schede=546",
+  "secondary": "https://www.turismoroma.it/en/node/1029",
+  "type": "water",
+  "wiki": "Cloaca Maxima",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:cloaca",
+  "ru": {
+    "name": "Большая клоака",
+    "period": "Устье около 100 г. до н. э.",
+    "region": "Римская республика",
+    "example": "Устье Большой клоаки",
+    "place": "Рим, Италия",
+    "description": "С берега Тибра видны три вложенные друг в друга каменные арки. Они обрамляют выход городского коллектора. Первые работы по осушению долины Форума римляне относили ещё ко времени царей.",
+    "innovation": "Изначально воду отводили по открытому руслу. Позднее участки канала перекрыли каменными сводами. Клинчатые блоки передавали нагрузку на боковые стенки, оставляя проход для воды под улицами и зданиями.",
+    "history": "Большая клоака следовала по низине между римскими холмами от Форума к Тибру. Её извилистый путь через Велабр и Бычий форум повторяет направление естественного стока воды к реке.",
+    "structure": "В боковые стены из каменных блоков выходили устья меньших крытых каналов. На отдельных участках сохранились своды из вулканического камня II–I веков до н. э., а рядом с ними видны следы позднейших ремонтов из кирпича.",
+    "legacy": "Устье расположено у остатков Эмилиева моста. Отдельные участки коллектора продолжают отводить воду, но по возрасту кладки на одном отрезке невозможно датировать всю сеть."
+  },
+  "en": {
+    "name": "Cloaca Maxima",
+    "period": "Outlet c. 100 BCE",
+    "region": "Roman Republic",
+    "example": "Outfall of the Cloaca Maxima",
+    "place": "Rome, Italy",
+    "description": "Three concentric stone arches frame the outlet of the main drain on the bank of the Tiber. The Romans traced the first efforts to drain the Forum valley back to the age of the kings.",
+    "innovation": "Water originally flowed in an open channel. Builders later covered sections of it with stone vaults. Wedge-shaped blocks transferred loads to the sides, leaving a clear path for water beneath streets and buildings.",
+    "history": "The Cloaca Maxima followed low ground between Rome’s hills from the Forum to the Tiber. Its winding course through the Velabrum and the cattle market of the Forum Boarium traces the natural drainage of the valley.",
+    "structure": "Smaller covered drains discharged through openings in the blockwork walls. Some stretches retain vaults of volcanic stone from the second and first centuries BCE alongside later brick repairs.",
+    "legacy": "The outlet lies near the remains of the Pons Aemilius. Parts of the drain still carry water, although masonry on any one stretch cannot date the entire network."
+  },
+  "wikipedia": [
+    "Cloaca Maxima",
+    "Большая Клоака",
+    "Q746102"
+  ],
+  "photo": {
+    "file": "assets/photos/cloaca.webp",
+    "author": "user:Lalupa",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:040227_tevere16CloacaMaxima.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "roman-forum",
+      "note": [
+        "Дренаж помог освоить низину между холмами. Когда площадь застроили, коллектор продолжал отводить воду под полом базилики Эмилия.",
+        "Drainage helped make the valley between the hills usable. As the square filled with buildings, the main drain continued to carry water beneath the floor of the Basilica Aemilia."
+      ]
+    },
+    {
+      "id": "aqueduct",
+      "note": [
+        "Уклон акведука приводит воду в город, а по уклону коллектора сток из долины уходит к реке.",
+        "The slope of an aqueduct brings water into a city. The slope of the drain carries runoff from the valley to the river."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Устье, около 100 г. до н. э. (по Т. Франку)",
+    "en": "Outfall, c. 100 BCE (T. Frank’s dating)",
+    "source": "https://www.academia.edu/103502794/Lapis_Gabinus_Tufo_and_the_Economy_of_Urban_Construction_in_Ancient_Rome"
+  }
+}

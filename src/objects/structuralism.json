@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "structuralism",
+  "year": 1972,
+  "source": "https://www.cultureelerfgoed.nl/onderwerpen/p/post-65-erfgoed/verhalen-en-tijdlijnen/beschrijvingen-post-65-objecten/centraal-beheer-in-apeldoorn",
+  "wiki": "Herman Hertzberger",
+  "era": 18,
+  "culture": "postwar",
+  "geometry": "bob:structuralism",
+  "ru": {
+    "name": "Структурализм",
+    "period": "1960–1980-е годы",
+    "region": "Нидерланды",
+    "example": "Офис «Сентрал Бехер»",
+    "place": "Апелдорн, Нидерланды",
+    "description": "Херман Херцбергер предложил сотрудникам страховой компании подобие небольшого города. Внутренние улицы связывают рабочие островки и общие площадки.",
+    "innovation": "План собран из повторяющихся квадратных ячеек. Верхний свет проникает в промежутки между ними, а рабочие группы могут по-разному обживать свой участок."
+  },
+  "en": {
+    "name": "Structuralism",
+    "period": "1960s–1980s",
+    "region": "Netherlands",
+    "example": "Centraal Beheer offices",
+    "place": "Apeldoorn, Netherlands",
+    "description": "Herman Hertzberger designed a miniature town for the employees of an insurance company. Internal streets connect islands of workstations and shared spaces.",
+    "innovation": "Repeating square units form the plan. Daylight enters from above through the gaps between them, and teams can adapt their own areas in different ways."
+  },
+  "wikipedia": [
+    "Herman Hertzberger",
+    "Структурализм (архитектура)",
+    "Q318319",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/structuralism.webp",
+    "author": "Apdency",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hertzberger_Centraal_Beheer1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "modernism",
+      "note": [
+        "Вместо единого открытого зала общую модульную сетку разбивают на пространства для небольших групп.",
+        "A common modular grid divides the office into spaces for small groups in place of a single open hall."
+      ]
+    }
+  ],
+  "legacyYear": 1959,
+  "date": {
+    "ru": "Открыт в 1972 г.",
+    "en": "Opened in 1972",
+    "source": "https://www.cultureelerfgoed.nl/onderwerpen/p/post-65-erfgoed/verhalen-en-tijdlijnen/beschrijvingen-post-65-objecten/centraal-beheer-in-apeldoorn"
+  }
+}

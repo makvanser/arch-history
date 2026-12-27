@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "mausoleum",
+  "year": -350,
+  "area": "greece",
+  "source": "https://www.ktb.gov.tr/EN-113736/bodrum---halicarnassos-mausoleum.html",
+  "type": "funerary",
+  "wiki": "Mausoleum at Halicarnassus",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:mausoleum",
+  "ru": {
+    "name": "Мавзолей в Галикарнасе",
+    "example": "Мавзолей в Галикарнасе",
+    "place": "Бодрум, Турция",
+    "period": "Около 350 г. до н. э.",
+    "history": "В Галикарнасе, столице Карии на юго-западе Малой Азии, правитель Мавсол выбрал для своей усыпальницы место в самом городе. Вероятно, сооружение начали ещё при его жизни. После смерти Мавсола работами распоряжалась его вдова Артемисия II. Имя правителя со временем стало нарицательным для монументальных гробниц.",
+    "structure": "Облик здания восстанавливают по фрагментам и описанию Плиния Старшего. На прямоугольном основании стояла колоннада из 36 ионических колонн. Над ней 24 ступени пирамидальной кровли вели к скульптурной группе с колесницей, запряжённой четвёркой лошадей. Общую высоту оценивают примерно в 45 метров.",
+    "legacy": "Часть камня разрушенного мавзолея рыцари-госпитальеры использовали при строительстве замка Святого Петра. В Бодруме можно осмотреть основание гробницы. В Британском музее хранятся плиты фриза со сценами сражения греков с амазонками.",
+    "region": "Греческий мир",
+    "description": "В Галикарнасе, столице Карии на юго-западе Малой Азии, правитель Мавсол выбрал для своей усыпальницы место в самом городе. Вероятно, сооружение начали ещё при его жизни. После смерти Мавсола работами распоряжалась его вдова Артемисия II. Имя правителя со временем стало нарицательным для монументальных гробниц.",
+    "innovation": "Облик здания восстанавливают по фрагментам и описанию Плиния Старшего. На прямоугольном основании стояла колоннада из 36 ионических колонн. Над ней 24 ступени пирамидальной кровли вели к скульптурной группе с колесницей, запряжённой четвёркой лошадей. Общую высоту оценивают примерно в 45 метров."
+  },
+  "en": {
+    "name": "Mausoleum at Halicarnassus",
+    "example": "Mausoleum at Halicarnassus",
+    "place": "Bodrum, Türkiye",
+    "period": "Around 350 BCE",
+    "history": "At Halicarnassus, capital of Caria in south-western Asia Minor, the ruler Mausolus chose a site within the city for his tomb. Construction probably began in his lifetime. His widow Artemisia II oversaw work after his death. His name eventually became a common word for monumental tombs.",
+    "structure": "Fragments and an account by Pliny the Elder guide reconstructions of the building. A rectangular podium carried 36 Ionic columns. Above them the 24 steps of a pyramidal roof rose to a sculptural group with a four-horse chariot. Estimates put the overall height at about 45 metres.",
+    "legacy": "The Knights Hospitaller reused stone from the ruined mausoleum in the Castle of St Peter. The foundations of the tomb can still be seen in Bodrum. The British Museum holds slabs of a frieze depicting Greeks fighting Amazons.",
+    "region": "Greek world",
+    "description": "At Halicarnassus, capital of Caria in south-western Asia Minor, the ruler Mausolus chose a site within the city for his tomb. Construction probably began in his lifetime. His widow Artemisia II oversaw work after his death. His name eventually became a common word for monumental tombs.",
+    "innovation": "Fragments and an account by Pliny the Elder guide reconstructions of the building. A rectangular podium carried 36 Ionic columns. Above them the 24 steps of a pyramidal roof rose to a sculptural group with a four-horse chariot. Estimates put the overall height at about 45 metres."
+  },
+  "wikipedia": [
+    "Mausoleum at Halicarnassus",
+    "Мавзолей в Галикарнасе",
+    "Q45368"
+  ],
+  "photo": {
+    "file": "assets/photos/mausoleum.webp",
+    "author": "Jona Lendering",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mausoleum_at_Halicarnassus_at_the_Bodrum_Museum_of_Underwater_Archaeology.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "hellenistic",
+      "type": "compare",
+      "note": [
+        "Высокий цоколь поднимал над городом и карийскую гробницу, и пергамский алтарь. Только в Пергаме парадная лестница приглашала зрителя подняться наверх.",
+        "A high podium raised both the Carian tomb and the Pergamon altar above the city. Only at Pergamon did a monumental stair invite visitors to climb it."
+      ]
+    }
+  ]
+}

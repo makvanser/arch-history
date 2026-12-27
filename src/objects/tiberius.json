@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "tiberius",
+  "year": 14,
+  "area": "rome",
+  "source": "https://riminiturismo.it/cosa-vedere/arte-e-cultura/fontane-ponti-canali/ponte-di-tiberio",
+  "type": "transport",
+  "wiki": "Ponte di Tiberio (Rimini)",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:tiberius",
+  "ru": {
+    "name": "Мост Тиберия",
+    "example": "Мост Тиберия",
+    "place": "Римини, Италия",
+    "period": "14–21 годы н. э.",
+    "history": "По распоряжению Августа на северном выходе из Аримина начали каменную переправу через Мареккью. Строители завершили её при Тиберии в 21 году. Отсюда Эмилиева дорога уходила к Плаценции, а Попилиева вела вдоль Адриатического моря к Равенне. Дальше путь вдоль берега приводил к Аквилее.",
+    "structure": "Пять арок из истрийского камня опираются на устои и четыре речных быка. Под водой основания быков расширяются и соединяются в общую конструкцию на деревянных сваях. Заострённые водорезы повёрнуты по течению, поэтому они стоят под углом к оси проезжей части.",
+    "legacy": "Переправа до сих пор соединяет исторический центр Римини с кварталом Борго-Сан-Джулиано. С набережной видны и наклонные выступы опор, и горизонтальный карниз полотна. По их взаимному положению можно судить о направлении старого русла.",
+    "region": "Древний Рим",
+    "description": "По распоряжению Августа на северном выходе из Аримина начали каменную переправу через Мареккью. Строители завершили её при Тиберии в 21 году. Отсюда Эмилиева дорога уходила к Плаценции, а Попилиева вела вдоль Адриатического моря к Равенне. Дальше путь вдоль берега приводил к Аквилее.",
+    "innovation": "Пять арок из истрийского камня опираются на устои и четыре речных быка. Под водой основания быков расширяются и соединяются в общую конструкцию на деревянных сваях. Заострённые водорезы повёрнуты по течению, поэтому они стоят под углом к оси проезжей части."
+  },
+  "en": {
+    "name": "Bridge of Tiberius",
+    "example": "Bridge of Tiberius",
+    "place": "Rimini, Italy",
+    "period": "14–21 CE",
+    "history": "At the northern exit from Ariminum, Augustus ordered a stone crossing of the Marecchia. Builders completed it under Tiberius in 21 CE. From here the Via Aemilia led to Placentia and the Via Popilia followed the Adriatic coast towards Ravenna. The coastal road continued to Aquileia.",
+    "structure": "Five arches of Istrian stone rest on the abutments and four river piers. Underwater, the pier bases widen and join on a common foundation supported by timber piles. The pointed cutwaters follow the direction of the current, setting them at an angle to the roadway.",
+    "legacy": "The bridge still links central Rimini with Borgo San Giuliano. The riverside promenade offers a view of both the projecting ends of the piers and the horizontal cornice of the deck. Their alignment records the direction of the former river channel.",
+    "region": "Ancient Rome",
+    "description": "At the northern exit from Ariminum, Augustus ordered a stone crossing of the Marecchia. Builders completed it under Tiberius in 21 CE. From here the Via Aemilia led to Placentia and the Via Popilia followed the Adriatic coast towards Ravenna. The coastal road continued to Aquileia.",
+    "innovation": "Five arches of Istrian stone rest on the abutments and four river piers. Underwater, the pier bases widen and join on a common foundation supported by timber piles. The pointed cutwaters follow the direction of the current, setting them at an angle to the roadway."
+  },
+  "wikipedia": [
+    "Ponte di Tiberio (Rimini)",
+    "Мост Тиберия",
+    "Q2063557"
+  ],
+  "photo": {
+    "file": "assets/photos/tiberius.webp",
+    "author": "Heiko Trurnit",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Tiberius-Br%C3%BCcke.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "fabricius",
+      "type": "compare",
+      "note": [
+        "На Тибре паводковую воду пропускали через проём в центральной опоре. В Римини перед опорами поставили косые водорезы.",
+        "The Roman bridge on the Tiber has a flood opening in its central pier. At Rimini angled cutwaters deflect the current."
+      ]
+    }
+  ]
+}

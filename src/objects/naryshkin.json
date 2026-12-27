@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "naryshkin",
+  "year": 1689,
+  "source": "https://qr.gbumac.ru/en/culture-en/church-of-the-protection-of-the-most-holy-theotokos-in-fili",
+  "wiki": "Church of the Intercession at Fili",
+  "era": 5,
+  "culture": "russia",
+  "geometry": "bob:naryshkin",
+  "ru": {
+    "name": "Нарышкинское барокко",
+    "period": "Конец XVII — начало XVIII века",
+    "region": "Россия",
+    "example": "Церковь Покрова в Филях",
+    "place": "Москва, Россия",
+    "description": "Красная кладка подчёркивает белокаменные обрамления окон и карнизы. Объёмы убывают кверху, повторяя очертания друг друга.",
+    "innovation": "Над основным объёмом подняты восьмигранные ярусы, один из которых отведён под звон. Внизу размещён тёплый храм, выше — летний."
+  },
+  "en": {
+    "name": "Naryshkin Baroque",
+    "period": "Late 17th to early 18th century",
+    "region": "Russia",
+    "example": "Church of the Intercession at Fili",
+    "place": "Moscow, Russia",
+    "description": "Red brickwork sets off white stone window surrounds and cornices. Successively smaller volumes echo one another as they rise.",
+    "innovation": "Octagonal tiers rise above the main body, one housing the bells. The heated winter church occupies the lower floor, with the summer church above."
+  },
+  "wikipedia": [
+    "Church of the Intercession at Fili",
+    "Храм Покрова Пресвятой Богородицы в Филях",
+    "Q2154396"
+  ],
+  "photo": {
+    "file": "assets/photos/naryshkin.webp",
+    "author": "Sergey Rodovnichenko from Moscow, Russia",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Protection_of_the_Theotokos_in_Fili_05.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "tent",
+      "note": [
+        "Сохраняется ярусная композиция с восьмериком. Вместо высокой кровли силуэт образуют несколько убывающих объёмов.",
+        "The tiered composition retains its octagon. A succession of diminishing volumes takes the place of the tall roof in shaping the silhouette."
+      ]
+    },
+    {
+      "id": "baroque",
+      "note": [
+        "Европейский ордерный декор обрамляет объёмы московского храма.",
+        "Ornament drawn from European classical orders frames the volumes of a Muscovite church."
+      ]
+    }
+  ],
+  "legacyYear": 1680,
+  "date": {
+    "ru": "Около 1689–1694 гг.",
+    "en": "c. 1689–1694",
+    "source": "https://en.wikipedia.org/wiki/Church_of_the_Intercession_at_Fili"
+  }
+}

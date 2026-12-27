@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "maison-carree",
+  "year": 5,
+  "source": "https://www.nimes.fr/fileadmin/mediatheque/maison-carree/presentation-bien/maison-carree-inscrite-unesco.pdf#page=5",
+  "secondary": "https://whc.unesco.org/en/list/1569/",
+  "type": "temple",
+  "wiki": "Maison Carrée",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:maison-carree",
+  "ru": {
+    "name": "Мезон Карре",
+    "period": "Конец I в. до н. э. — начало I в. н. э.",
+    "region": "Принципат Августа",
+    "example": "Храм Гая и Луция Цезарей",
+    "place": "Ним, Франция",
+    "description": "На форуме римского Немауса лестница поднимается к шести коринфским колоннам. Город посвятил храм внукам и наследникам Августа Гаю и Луцию. Капители покрыты резными листьями аканта.",
+    "innovation": "В глубине портика можно пройти между отдельно стоящими колоннами. Вдоль боковых и задней стен колонны выступают из кладки лишь частично. Такой храм называют псевдопериптером. Ритм опор сохраняется, а место бокового обхода занимает внутренний зал.",
+    "history": "В Нарбонской Галлии храм императорского культа познакомил жителей провинции с архитектурным языком августовского Рима. Имена юных наследников на фасаде связывали городскую святыню с будущим правящей семьи.",
+    "structure": "Высокий подиум отделял внутреннее помещение храма, целлу, от пространства форума. Над колоннами вдоль стен тянулся фриз с непрерывным узором из вьющихся стеблей, хорошо различимым и со стороны площади.",
+    "legacy": "Металлические буквы посвящения исчезли, но в камне остались отверстия для креплений. В 1758 году Жан-Франсуа Сегье нанёс их на чертёж и по расположению штырей восстановил текст надписи."
+  },
+  "en": {
+    "name": "Maison Carrée",
+    "period": "Late 1st century BCE – early 1st century CE",
+    "region": "Principate of Augustus",
+    "example": "Temple of Gaius and Lucius Caesar",
+    "place": "Nîmes, France",
+    "description": "On the forum of Roman Nemausus a staircase leads up to six Corinthian columns. The city dedicated the temple to Gaius and Lucius, the grandsons and heirs of Augustus. Carved acanthus leaves cover the capitals.",
+    "innovation": "At the front, visitors can walk between the freestanding columns of a deep porch. Along the sides and rear the columns project only partway out of the walls. This arrangement, called pseudoperipteral, preserves the rhythm of the colonnade while giving the interior the space of the side aisles.",
+    "history": "In Gallia Narbonensis the temple of the imperial cult introduced provincial audiences to the architecture of Augustan Rome. The names of the young heirs on the façade linked the city’s sanctuary to the future of the ruling family.",
+    "structure": "A high podium raised the inner chamber, or cella, above the surrounding forum. Over the columns a continuous frieze of curling stems ran along the walls, visible from the public square.",
+    "legacy": "The metal letters of the dedication disappeared, leaving the fixing holes in the stone. In 1758 Jean-François Séguier plotted these holes on a drawing and used the pattern of fastenings to reconstruct the text."
+  },
+  "wikipedia": [
+    "Maison carrée",
+    "Мезон Карре",
+    "Q677659"
+  ],
+  "photo": {
+    "file": "assets/photos/maison-carree.webp",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Maison_Carree_in_Nimes_(16).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "archaic",
+      "note": [
+        "В Коринфе вокруг святилища можно пройти под крышей со всех четырёх сторон. В Ниме свободный проход остался только у парадного входа.",
+        "In Corinth a covered walkway surrounded the sanctuary on all four sides. In Nîmes only the entrance porch retains an open passage."
+      ]
+    },
+    {
+      "id": "roman-forum",
+      "note": [
+        "Храм на высоком подиуме обращён лестницей к площади. Такую же связь храма с местом собраний можно увидеть на Римском форуме.",
+        "The staircase of the temple on its high podium faces the square. The same relationship between temple and gathering place can be seen in the Roman Forum."
+      ]
+    },
+    {
+      "id": "aqueduct",
+      "note": [
+        "Немаус, где стоит Мезон Карре, получал воду по акведуку, частью которого был Пон-дю-Гар.",
+        "Nemausus, home to the Maison Carrée, received water from the aqueduct that crossed the Pont du Gard."
+      ]
+    }
+  ],
+  "legacyYear": -10,
+  "date": {
+    "ru": "Начало I в. н. э. (эпоха Августа)",
+    "en": "Early 1st century CE (Augustan period)",
+    "source": "https://whc.unesco.org/en/list/1569"
+  }
+}

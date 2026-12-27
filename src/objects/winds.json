@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "winds",
+  "year": -60,
+  "area": "greece",
+  "source": "https://www.searchculture.gr/aggregator/portal/thematicCollections/winds_tower?language=en",
+  "type": "public",
+  "wiki": "Tower of the Winds",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:winds",
+  "ru": {
+    "name": "Башня Ветров",
+    "example": "Башня Ветров",
+    "place": "Афины, Греция",
+    "period": "I в. до н. э., датировка спорна",
+    "history": "У римской агоры Афин стоит мраморная башня, по которой горожане могли узнавать время и направление ветра. Её создателем античные авторы называют астронома и инженера Андроника из Кирра. Точная дата строительства остаётся предметом дискуссии.",
+    "structure": "Каждая из восьми граней обращена в сторону одного из ветров. Под кровлей мастер вырезал из пентелийского мрамора восемь крылатых фигур и подписал их имена. Вращаясь на вершине крыши, металлический Тритон указывал на фигуру того ветра, который дул в этот момент.",
+    "legacy": "На наружных стенах сохранились линии солнечных часов. Внутри работали водяные часы, которым солнечный свет не требовался. В византийское время башня служила христианской церковью, а в османское здесь собирались на обряды дервиши.",
+    "region": "Греческий мир",
+    "description": "У римской агоры Афин стоит мраморная башня, по которой горожане могли узнавать время и направление ветра. Её создателем античные авторы называют астронома и инженера Андроника из Кирра. Точная дата строительства остаётся предметом дискуссии.",
+    "innovation": "Каждая из восьми граней обращена в сторону одного из ветров. Под кровлей мастер вырезал из пентелийского мрамора восемь крылатых фигур и подписал их имена. Вращаясь на вершине крыши, металлический Тритон указывал на фигуру того ветра, который дул в этот момент."
+  },
+  "en": {
+    "name": "Tower of the Winds",
+    "example": "Tower of the Winds",
+    "place": "Athens, Greece",
+    "period": "1st century BCE, date debated",
+    "history": "Beside the Roman Agora of Athens stands a marble tower that once told passers-by the time and the direction of the wind. Ancient writers attribute its design to the astronomer and engineer Andronikos of Kyrrhos. The precise date of construction remains open to debate.",
+    "structure": "Each of the eight faces looks towards the source of a particular wind. Just below the roof, a sculptor carved eight winged figures in Pentelic marble and inscribed their names. A metal Triton pivoted on the roof to point to the figure of the prevailing wind.",
+    "legacy": "Lines of sundials survive on the outer walls. A water clock inside could keep time without sunlight. The tower later served as a Christian church under Byzantine rule and as a meeting place for dervishes in Ottoman Athens.",
+    "region": "Greek world",
+    "description": "Beside the Roman Agora of Athens stands a marble tower that once told passers-by the time and the direction of the wind. Ancient writers attribute its design to the astronomer and engineer Andronikos of Kyrrhos. The precise date of construction remains open to debate.",
+    "innovation": "Each of the eight faces looks towards the source of a particular wind. Just below the roof, a sculptor carved eight winged figures in Pentelic marble and inscribed their names. A metal Triton pivoted on the roof to point to the figure of the prevailing wind."
+  },
+  "wikipedia": [
+    "Tower of the Winds",
+    "Башня Ветров",
+    "Q372717"
+  ],
+  "photo": {
+    "file": "assets/photos/winds.webp",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Clocktower_of_Andronicus_Cyrrhestes_in_Athens_on_May_6,_2021.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "vitruvius",
+      "type": "compare",
+      "note": [
+        "Витрувий приводит афинскую башню как пример деления горизонта на восемь направлений ветра.",
+        "Vitruvius cites the Athenian tower as an example of dividing the horizon into eight wind directions."
+      ]
+    }
+  ]
+}

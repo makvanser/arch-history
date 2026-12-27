@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "indo-saracenic",
+  "year": 1878,
+  "source": "https://whc.unesco.org/en/list/945/",
+  "wiki": "Chhatrapati Shivaji Terminus",
+  "era": 15,
+  "culture": "south-asia",
+  "geometry": "bob:indo-saracenic",
+  "ru": {
+    "name": "Индо-сарацинский стиль",
+    "period": "Конец XIX — начало XX века",
+    "region": "Британская Индия",
+    "example": "Вокзал Чхатрапати-Шиваджи",
+    "place": "Мумбаи, Индия",
+    "description": "Вокзал соединяет викторианскую неоготику с местными формами башенок, куполов и каменной резьбы. Его часто рассматривают и как памятник индийской готики.",
+    "innovation": "Парадный корпус с центральным куполом скрывает переход к широким навесам перронов. Металлические фермы позволяют перекрыть сразу несколько путей."
+  },
+  "en": {
+    "name": "Indo-Saracenic architecture",
+    "period": "Late 19th to early 20th century",
+    "region": "British India",
+    "example": "Chhatrapati Shivaji Terminus",
+    "place": "Mumbai, India",
+    "description": "The station combines Victorian Gothic Revival architecture with local forms of turrets, domes and carved stonework. It is also widely regarded as an example of Indian Gothic.",
+    "innovation": "The formal front block with its central dome conceals the transition to broad platform canopies. Metal trusses span several tracks at once."
+  },
+  "wikipedia": [
+    "Chhatrapati Shivaji Terminus",
+    "Вокзал Чхатрапати-Шиваджи",
+    "Q235884"
+  ],
+  "photo": {
+    "file": "assets/photos/indo-saracenic.webp",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chhatrapati_shivaji_terminus,_esterno_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "gothic-revival",
+      "note": [
+        "Стрельчатые арки и крутые фронтоны пришли из британской неоготики.",
+        "Pointed arches and steep gables came from the British Gothic Revival."
+      ]
+    },
+    {
+      "id": "mughal",
+      "note": [
+        "Малые купольные павильоны напоминают индийские чхатри.",
+        "The small domed pavilions recall Indian chhatris."
+      ]
+    }
+  ],
+  "legacyYear": 1870,
+  "date": {
+    "ru": "1878–1888",
+    "en": "1878–1888",
+    "source": "https://whc.unesco.org/en/list/945/"
+  }
+}

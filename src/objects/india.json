@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "india",
+  "year": -250,
+  "source": "https://smarthistory.org/the-stupa-sanchi/",
+  "wiki": "Sanchi",
+  "era": 15,
+  "culture": "south-asia",
+  "geometry": "bob:india",
+  "ru": {
+    "name": "Буддийские ступы",
+    "period": "III в. до н. э. — I в. н. э.",
+    "region": "Южная Азия",
+    "example": "Большая ступа в Санчи",
+    "place": "Мадхья-Прадеш, Индия",
+    "description": "Над холмом возвышается полусфера с оградой и каменными зонтами наверху. На четырёх резных воротах, торанах, разворачиваются сцены из жизни Будды и его прошлых рождений.",
+    "innovation": "Священный центр заключён в плотном массиве. Ограды и терраса задают два уровня обхода по часовой стрелке. При каждом повороте меняется вид на ворота и рельефы."
+  },
+  "en": {
+    "name": "Buddhist stupas",
+    "period": "3rd century BC – 1st century AD",
+    "region": "South Asia",
+    "example": "Great Stupa at Sanchi",
+    "place": "Madhya Pradesh, India",
+    "description": "A hemisphere crowned by a railing and stone parasols rises above the hill. Four carved gateways, or toranas, depict scenes from the Buddha’s life and previous births.",
+    "innovation": "A solid mass encloses the sacred centre. Railings and a terrace define clockwise processional routes on two levels. Each turn brings a new view of the gateways and reliefs."
+  },
+  "wikipedia": [
+    "Sanchi Stupa",
+    "Санчи",
+    "Q181123"
+  ],
+  "photo": {
+    "file": "assets/photos/india.webp",
+    "author": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:East_Gateway_-_Stupa_1_-_Sanchi_Hill_2013-02-21_4398.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "java",
+      "note": [
+        "В Боробудуре ритуальный обход превратился в восхождение по целой системе террас.",
+        "At Borobudur the ritual circuit became an ascent through a whole system of terraces."
+      ]
+    },
+    {
+      "id": "japan",
+      "note": [
+        "В Восточной Азии традиция хранения буддийских реликвий получила новую форму многоярусной пагоды.",
+        "In East Asia the tradition of enshrining Buddhist relics took the new form of a multi-storey pagoda."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "III в. до н. э. (первая ступа)",
+    "en": "3rd century BCE (original stupa)",
+    "source": "https://smarthistory.org/south-asia-prehistory-500/"
+  }
+}

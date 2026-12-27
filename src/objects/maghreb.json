@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "maghreb",
+  "year": 836,
+  "source": "https://smarthistory.org/the-great-mosque-of-kairouan/",
+  "wiki": "Great Mosque of Kairouan",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:maghreb",
+  "ru": {
+    "name": "Мечети Магриба",
+    "period": "IX в.",
+    "region": "Северная Африка",
+    "example": "Великая мечеть Кайруана",
+    "place": "Кайруан, Тунис",
+    "description": "С одной стороны двора возвышается квадратный минарет, с другой тянется фасад молитвенного зала. Среди его опор можно увидеть разные античные стволы и капители.",
+    "innovation": "Два прохода шире соседних. Один ведёт прямо к михрабу, второй идёт вдоль стены, обращённой к Мекке. Вместе они образуют букву Т, а пересечение отмечено куполом."
+  },
+  "en": {
+    "name": "Mosques of the Maghreb",
+    "period": "9th century",
+    "region": "North Africa",
+    "example": "Great Mosque of Kairouan",
+    "place": "Kairouan, Tunisia",
+    "description": "A square minaret rises on one side of the courtyard. The prayer hall façade stretches along the other. Its supports include a variety of ancient column shafts and capitals.",
+    "innovation": "Two aisles are wider than their neighbours. One leads straight to the mihrab and the other runs along the wall facing Mecca. Together they form a T, with a dome marking the intersection."
+  },
+  "wikipedia": [
+    "Great Mosque of Kairouan",
+    "Мечеть Укба",
+    "Q1255269"
+  ],
+  "photo": {
+    "file": "assets/photos/maghreb.webp",
+    "author": "MAREK SZAREJKO from CLONMEL, IRELAND - POLAND",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_Panorama_-_Grande_Mosqu%C3%A9e_de_Kairouan_Panorama.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "andalusian",
+      "note": [
+        "В Кордове и Кайруане строители повторно использовали античные колонны для больших молитвенных залов.",
+        "At Córdoba and Kairouan builders reused ancient columns in large prayer halls."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около 836–875 гг. (аглабидская перестройка)",
+    "en": "c. 836–875 (Aghlabid rebuilding)",
+    "source": "https://smarthistory.org/the-great-mosque-of-kairouan/"
+  }
+}

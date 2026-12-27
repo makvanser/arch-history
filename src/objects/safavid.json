@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "safavid",
+  "year": 1611,
+  "source": "https://whc.unesco.org/en/list/115",
+  "wiki": "Shah Mosque (Isfahan)",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:safavid",
+  "ru": {
+    "name": "Архитектура Сефевидов",
+    "period": "XVI–XVIII века",
+    "region": "Иран",
+    "example": "Мечеть Имама",
+    "place": "Исфахан, Иран",
+    "description": "Высокий портал замыкает южную сторону площади Накш-е Джахан. За ним мечеть развёрнута под углом к площади в направлении Мекки.",
+    "innovation": "Переход с поворотом связывает две оси. Из затенённого входа посетитель выходит во двор с четырьмя сводчатыми айванами и видит купол уже прямо перед собой."
+  },
+  "en": {
+    "name": "Safavid architecture",
+    "period": "16th–18th centuries",
+    "region": "Iran",
+    "example": "Imam Mosque",
+    "place": "Isfahan, Iran",
+    "description": "A tall portal closes the southern side of Naqsh-e Jahan Square. Beyond it, the mosque turns away from the square’s axis to face Mecca.",
+    "innovation": "A passage with a bend reconciles the two axes. Visitors emerge from the shaded entrance into a courtyard with four vaulted iwans and see the dome directly ahead."
+  },
+  "wikipedia": [
+    "Shah Mosque (Isfahan)",
+    "Мечеть Имама",
+    "Q643098"
+  ],
+  "photo": {
+    "file": "assets/photos/safavid.webp",
+    "author": "Patrickringgenberg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Isfahan_Royal_Mosque_general_(retouched).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "seljuk",
+      "note": [
+        "Четырёхайванную схему более ранней соборной мечети Исфахана включили в ансамбль новой площади.",
+        "The new square incorporates the four-iwan plan of Isfahan’s earlier congregational mosque."
+      ]
+    }
+  ],
+  "legacyYear": 1501,
+  "date": {
+    "ru": "1611 — около 1630 г.",
+    "en": "1611–c. 1630",
+    "source": "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)"
+  }
+}

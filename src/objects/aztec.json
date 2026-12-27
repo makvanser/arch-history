@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "aztec",
+  "year": 1325,
+  "source": "https://smarthistory.org/templo-mayor-at-tenochtitlan-the-coyolxauhqui-stone-and-an-olmec-mask/",
+  "wiki": "Templo Mayor",
+  "era": 17,
+  "culture": "americas",
+  "geometry": "bob:aztec",
+  "ru": {
+    "name": "Архитектура ацтеков",
+    "period": "XIV–XVI вв.",
+    "region": "Мезоамерика",
+    "example": "Темпло-Майор",
+    "place": "Мехико, Мексика",
+    "description": "Главный храм Теночтитлана объединял два святилища на общей платформе. К каждому вела своя лестница. Одно посвящалось богу дождя Тлалоку, второе покровителю города Уицилопочтли.",
+    "innovation": "Правители расширяли храм, окружая прежнюю постройку новой оболочкой. Под разобранным внешним слоем археологи нашли целые фрагменты ранних лестниц, скульптуры и остатки окраски."
+  },
+  "en": {
+    "name": "Aztec architecture",
+    "period": "14th–16th centuries",
+    "region": "Mesoamerica",
+    "example": "Templo Mayor",
+    "place": "Mexico City, Mexico",
+    "description": "The main temple of Tenochtitlan combined two shrines on a common platform, each with its own stairway. One honoured Tlaloc, the rain god, and the other Huitzilopochtli, the city’s patron.",
+    "innovation": "Rulers enlarged the temple by enclosing the earlier building in a new shell. Beneath the dismantled outer layer archaeologists found intact sections of earlier stairways, sculptures and traces of paint."
+  },
+  "wikipedia": [
+    "Templo Mayor",
+    "Темпло Майор",
+    "Q774021"
+  ],
+  "photo": {
+    "file": "assets/photos/aztec.webp",
+    "author": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_2015_001.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egypt",
+      "note": [
+        "И в Саккаре, и в Теночтитлане ранние этапы постройки сохранились внутри позднейших расширений.",
+        "At both Saqqara and Tenochtitlan later extensions preserved earlier building phases within them."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около 1325–1519 гг., семь основных этапов",
+    "en": "c. 1325–1519, seven main building phases",
+    "source": "https://smarthistory.org/templo-mayor-at-tenochtitlan-the-coyolxauhqui-stone-and-an-olmec-mask/"
+  }
+}

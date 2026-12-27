@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "modernism",
+  "year": 1928,
+  "source": "https://whc.unesco.org/en/list/1052",
+  "wiki": "Villa Tugendhat",
+  "era": 7,
+  "culture": "modernism",
+  "geometry": "villa",
+  "ru": {
+    "name": "Модернизм",
+    "period": "С начала XX века",
+    "region": "Европа и мир",
+    "example": "Вилла Тугендгат",
+    "place": "Брно, Чехия",
+    "description": "Людвиг Мис ван дер Роэ обратил общую жилую комнату к саду на склоне. Стенка из оникса и изогнутая деревянная перегородка выделяют места для отдыха и приёма пищи.",
+    "innovation": "Нагрузки принимает стальной каркас. За счёт этого перегородки можно поставить независимо от опор, а крупные полотна остекления опустить механическим приводом в нижний этаж."
+  },
+  "en": {
+    "name": "Modernism",
+    "period": "From the early 20th century",
+    "region": "Europe and worldwide",
+    "example": "Villa Tugendhat",
+    "place": "Brno, Czechia",
+    "description": "Ludwig Mies van der Rohe turned the shared living space towards the hillside garden. An onyx wall and a curved timber partition define areas for sitting and dining.",
+    "innovation": "A steel frame carries the loads. This allows partitions to stand independently of the supports and large panes of glass to descend mechanically into the floor below."
+  },
+  "wikipedia": [
+    "Villa Tugendhat",
+    "Вилла Тугендхат",
+    "Q457453"
+  ],
+  "photo": {
+    "file": "assets/photos/modernism.webp",
+    "author": "Petr1987",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vila_Tugendhat_exterior_Dvorak2.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "chicago",
+      "note": [
+        "Каркас, освоенный в многоэтажных офисах, позволяет по-новому скомпоновать частный дом.",
+        "The frame developed for multistorey offices opened up new ways to organise a private house."
+      ]
+    },
+    {
+      "id": "palladian",
+      "note": [
+        "Сравните свободное перетекание жилых зон с делением классической виллы на оси и симметричные комнаты.",
+        "Compare the fluid transition between living areas with the axes and symmetrical rooms of a classical villa."
+      ]
+    }
+  ],
+  "legacyYear": 1910,
+  "date": {
+    "ru": "1928–1930",
+    "en": "1928–1930",
+    "source": "https://en.wikipedia.org/wiki/Villa_Tugendhat"
+  }
+}

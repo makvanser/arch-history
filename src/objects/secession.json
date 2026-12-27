@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "secession",
+  "year": 1897,
+  "source": "https://secession.at/en/building",
+  "wiki": "Secession Building",
+  "era": 6,
+  "culture": "art-nouveau",
+  "geometry": "bob:secession",
+  "ru": {
+    "name": "Венский сецессион",
+    "period": "Рубеж XIX–XX веков",
+    "region": "Австрия",
+    "example": "Дом сецессиона",
+    "place": "Вена, Австрия",
+    "description": "Йозеф Мария Ольбрих увенчал почти глухие белые объёмы ажурным шаром из золочёных лавровых листьев. Вход выделен как самостоятельный павильон.",
+    "innovation": "За парадной частью выставочные залы освещаются сверху. Подвижные перегородки позволяют менять маршрут и размеры залов под каждую экспозицию."
+  },
+  "en": {
+    "name": "Vienna Secession",
+    "period": "Turn of the 20th century",
+    "region": "Austria",
+    "example": "Secession Building",
+    "place": "Vienna, Austria",
+    "description": "Joseph Maria Olbrich crowned almost windowless white volumes with an openwork sphere of gilded laurel leaves. The entrance forms a distinct pavilion.",
+    "innovation": "Skylights illuminate the exhibition galleries behind the formal entrance. Movable partitions allow curators to change the route and the size of the rooms for each exhibition."
+  },
+  "wikipedia": [
+    "Secession Building",
+    "Дом сецессиона",
+    "Q265129"
+  ],
+  "photo": {
+    "file": "assets/photos/secession.webp",
+    "author": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Secession_2016,_Vienna.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "art-nouveau",
+      "note": [
+        "Венские мастера помещают растительный орнамент на фоне строгих геометрических объёмов.",
+        "Viennese designers set floral ornament against austere geometric volumes."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "1897–1898",
+    "en": "1897–1898",
+    "source": "https://en.wikipedia.org/wiki/Secession_Building"
+  }
+}

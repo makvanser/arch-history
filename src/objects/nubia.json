@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "nubia",
+  "year": -250,
+  "source": "https://whc.unesco.org/en/list/1336/",
+  "wiki": "Nubian pyramids",
+  "era": 16,
+  "culture": "africa",
+  "geometry": "bob:nubia",
+  "ru": {
+    "name": "Архитектура Куша",
+    "period": "III в. до н. э. — IV в. н. э.",
+    "region": "Северо-Восточная Африка",
+    "example": "Пирамиды Мероэ",
+    "place": "Мероэ, Судан",
+    "description": "На склонах над Нилом стоят группы узких пирамид с крутыми гранями. У подножия многих из них видны маленькие прямоугольные часовни.",
+    "innovation": "Лестница с востока вела под землю к погребальным камерам. Над ними возводили пирамиду, а для приношений оставляли доступную снаружи часовню."
+  },
+  "en": {
+    "name": "Architecture of Kush",
+    "period": "3rd century BC – 4th century AD",
+    "region": "North-East Africa",
+    "example": "Pyramids of Meroë",
+    "place": "Meroë, Sudan",
+    "description": "Clusters of narrow, steep-sided pyramids stand on slopes above the Nile. Small rectangular chapels survive at the foot of many of them.",
+    "innovation": "Steps from the east led down to underground burial chambers. Builders raised a pyramid over them and left a chapel accessible from outside for offerings."
+  },
+  "wikipedia": [
+    "Nubian pyramids",
+    "Нубийские пирамиды",
+    "Q511686"
+  ],
+  "photo": {
+    "file": "assets/photos/nubia.webp",
+    "author": "B N Chagny",
+    "license": "CC BY-SA 1.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sudan_Meroe_Pyramids_2001.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "ethiopia",
+      "note": [
+        "Сопоставьте подземные погребальные камеры Мероэ с открытыми в скале дворами и церквями Лалибэлы.",
+        "Compare the underground burial chambers of Meroë with the courtyards and churches cut into the rock at Lalibela."
+      ]
+    }
+  ],
+  "legacyYear": -300,
+  "date": {
+    "ru": "С III в. до н. э. (царские погребения)",
+    "en": "From the 3rd century BCE (royal burials)",
+    "source": "https://whc.unesco.org/en/list/1336"
+  }
+}

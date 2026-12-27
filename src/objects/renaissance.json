@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "renaissance",
+  "year": 1420,
+  "source": "https://duomo.firenze.it/en/discover/dome",
+  "wiki": "Florence Cathedral",
+  "era": 4,
+  "culture": "renaissance",
+  "geometry": "dome",
+  "ru": {
+    "name": "Возрождение",
+    "period": "XV–XVI века",
+    "region": "Италия",
+    "example": "Купол Санта-Мария-дель-Фьоре",
+    "place": "Флоренция, Италия",
+    "description": "Филиппо Брунеллески пришлось перекрыть огромный восьмигранник уже начатого готического собора. Восемь белых рёбер позволяют прочитать его геометрию даже издалека.",
+    "innovation": "Две кирпичные оболочки соединили рёбрами. Кладка «в ёлочку» помогала удерживать кирпичи в ходе работ, и мастера обошлись без сплошной деревянной опалубки на весь пролёт."
+  },
+  "en": {
+    "name": "Renaissance",
+    "period": "15th–16th centuries",
+    "region": "Italy",
+    "example": "Dome of Santa Maria del Fiore",
+    "place": "Florence, Italy",
+    "description": "Filippo Brunelleschi had to span the vast octagonal crossing of a Gothic cathedral already under construction. Eight white ribs make the dome’s geometry legible from afar.",
+    "innovation": "Ribs tie two brick shells together. Herringbone courses helped hold the bricks in place during construction, allowing the builders to dispense with full-span timber centring."
+  },
+  "wikipedia": [
+    "Florence Cathedral",
+    "Санта-Мария-дель-Фьоре",
+    "Q191739"
+  ],
+  "photo": {
+    "file": "assets/photos/renaissance.webp",
+    "author": "Gary Campbell-Hall",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pantheon",
+      "note": [
+        "Античные своды интересовали Брунеллески. Во Флоренции задача изменилась из-за восьмигранного основания.",
+        "Brunelleschi studied ancient vaults. The octagonal base in Florence presented a different challenge."
+      ]
+    },
+    {
+      "id": "gothic",
+      "note": [
+        "Готический собор задал размеры и форму основания купола.",
+        "The Gothic cathedral determined the size and shape of the dome’s base."
+      ]
+    }
+  ],
+  "legacyYear": 1400,
+  "date": {
+    "ru": "1420–1436, купол",
+    "en": "1420–1436, dome",
+    "source": "https://duomo.firenze.it/en/discover/dome"
+  }
+}

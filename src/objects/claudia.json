@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "claudia",
+  "year": 38,
+  "area": "rome",
+  "source": "https://www.turismoroma.it/en/node/133669",
+  "type": "water",
+  "wiki": "Aqua Claudia",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:claudia",
+  "ru": {
+    "name": "Акведук Клавдия",
+    "example": "Акведук Клавдия",
+    "place": "Долина Аниене и Рим, Италия",
+    "period": "38–52 годы н. э.",
+    "history": "Калигула начал строительство в 38 году, а Клавдий открыл водопровод в 52-м. Вода из родников в долине Аниене шла к высоким кварталам Рима. Античные сведения о длине расходятся. По данным смотрителя водопроводов Фронтина, трасса составляла около 69 километров.",
+    "structure": "После отстойника у седьмой мили Латинской дороги канал выходил на аркаду. По мере понижения рельефа высота опор увеличивалась, сохраняя плавный уклон дна. Сверху по той же аркаде проложили ещё один водовод, Анио Новус, забиравший речную воду.",
+    "legacy": "Оба канала видны над двойной аркой у Порта-Маджоре. Первоначально под ней проходили две дороги. В III веке строители Аврелиановой стены включили эту часть водопровода в оборонительный пояс города, превратив её в ворота. По аркам особой ветви часть воды поступала на Целий.",
+    "region": "Древний Рим",
+    "description": "Калигула начал строительство в 38 году, а Клавдий открыл водопровод в 52-м. Вода из родников в долине Аниене шла к высоким кварталам Рима. Античные сведения о длине расходятся. По данным смотрителя водопроводов Фронтина, трасса составляла около 69 километров.",
+    "innovation": "После отстойника у седьмой мили Латинской дороги канал выходил на аркаду. По мере понижения рельефа высота опор увеличивалась, сохраняя плавный уклон дна. Сверху по той же аркаде проложили ещё один водовод, Анио Новус, забиравший речную воду."
+  },
+  "en": {
+    "name": "Aqua Claudia",
+    "example": "Aqua Claudia",
+    "place": "Aniene Valley and Rome, Italy",
+    "period": "38–52 CE",
+    "history": "Caligula began construction in 38 CE and Claudius opened the aqueduct in 52. It brought spring water from the Aniene valley to the higher districts of Rome. Ancient measurements differ. The figure recorded by Frontinus, the water commissioner, works out at about 69 kilometres.",
+    "structure": "Beyond a settling tank near the seventh milestone of the Via Latina, the channel emerged onto arches. The piers grew taller as the land fell away, maintaining a gentle gradient along the channel bed. A second conduit, the Anio Novus, carried river water above it on the same arches.",
+    "legacy": "Both channels remain visible above the twin arch at Porta Maggiore. Originally two roads passed beneath it. In the third century the builders of the Aurelian Walls turned this part of the aqueduct into a city gate. A separate branch carried some of the water to the Caelian Hill.",
+    "region": "Ancient Rome",
+    "description": "Caligula began construction in 38 CE and Claudius opened the aqueduct in 52. It brought spring water from the Aniene valley to the higher districts of Rome. Ancient measurements differ. The figure recorded by Frontinus, the water commissioner, works out at about 69 kilometres.",
+    "innovation": "Beyond a settling tank near the seventh milestone of the Via Latina, the channel emerged onto arches. The piers grew taller as the land fell away, maintaining a gentle gradient along the channel bed. A second conduit, the Anio Novus, carried river water above it on the same arches."
+  },
+  "wikipedia": [
+    "Aqua Claudia",
+    "Аква-Клавдия",
+    "Q622930"
+  ],
+  "photo": {
+    "file": "assets/photos/claudia.webp",
+    "author": "Chris 73",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aqua_Claudia_04.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "aqueduct",
+      "type": "compare",
+      "note": [
+        "На Гаре три яруса арок держат один канал. У Рима два независимых канала делили один ряд арок.",
+        "Three tiers of arches carry one channel over the Gard. Outside Rome two independent channels shared one arcade."
+      ]
+    }
+  ]
+}

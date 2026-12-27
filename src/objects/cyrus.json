@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "cyrus",
+  "year": -530,
+  "area": "ancient",
+  "source": "https://www.iranicaonline.org/articles/cyrus-v-tomb/",
+  "type": "funerary",
+  "wiki": "Tomb of Cyrus the Great",
+  "era": 10,
+  "culture": "iran",
+  "geometry": "bob:cyrus",
+  "ru": {
+    "name": "Гробница Кира Великого",
+    "example": "Гробница Кира Великого",
+    "place": "Пасаргады, Иран",
+    "period": "Около 540–530 гг. до н. э.",
+    "history": "На равнине Мургаб у древних Пасаргад стоит каменная гробница, которую исследователи связывают с основателем державы Ахеменидов. Её форма и узкий вход в верхнюю камеру совпадают с описаниями Арриана и Страбона. Упомянутая античными авторами эпитафия Кира на памятнике не обнаружена.",
+    "structure": "Над основанием размером 13,35 на 12,3 метра поднимаются шесть уступов, а над ними — камера с двускатной каменной кровлей. Первоначальная высота сооружения достигала примерно 11 метров. Тщательно пригнанные блоки соединяли скобами в форме ласточкина хвоста.",
+    "legacy": "В начале XIII века постройку включили в состав мечети. На юго-западной стене камеры сохранился вырезанный в камне михраб — ниша, указывающая направление молитвы. Утрачена часть камня на коньке крыши.",
+    "region": "Древний мир",
+    "description": "На равнине Мургаб у древних Пасаргад стоит каменная гробница, которую исследователи связывают с основателем державы Ахеменидов. Её форма и узкий вход в верхнюю камеру совпадают с описаниями Арриана и Страбона. Упомянутая античными авторами эпитафия Кира на памятнике не обнаружена.",
+    "innovation": "Над основанием размером 13,35 на 12,3 метра поднимаются шесть уступов, а над ними — камера с двускатной каменной кровлей. Первоначальная высота сооружения достигала примерно 11 метров. Тщательно пригнанные блоки соединяли скобами в форме ласточкина хвоста."
+  },
+  "en": {
+    "name": "Tomb of Cyrus the Great",
+    "example": "Tomb of Cyrus the Great",
+    "place": "Pasargadae, Iran",
+    "period": "C. 540–530 BCE",
+    "history": "On the Murghab plain near ancient Pasargadae stands a stone tomb attributed to the founder of the Achaemenid Empire. Its form and the narrow entrance to its upper chamber match descriptions by Arrian and Strabo. The epitaph quoted by classical writers has never been found on the monument.",
+    "structure": "Six receding tiers rise from a base measuring 13.35 by 12.3 metres. Above them stands a chamber with a pitched stone roof, bringing the original height to about 11 metres. Dovetail clamps held the closely fitted blocks together.",
+    "legacy": "In the early thirteenth century the building became part of a mosque. A mihrab, a niche indicating the direction of prayer, survives on the chamber’s southwest wall. Part of the stone ridge of the roof is missing.",
+    "region": "Ancient world",
+    "description": "On the Murghab plain near ancient Pasargadae stands a stone tomb attributed to the founder of the Achaemenid Empire. Its form and the narrow entrance to its upper chamber match descriptions by Arrian and Strabo. The epitaph quoted by classical writers has never been found on the monument.",
+    "innovation": "Six receding tiers rise from a base measuring 13.35 by 12.3 metres. Above them stands a chamber with a pitched stone roof, bringing the original height to about 11 metres. Dovetail clamps held the closely fitted blocks together."
+  },
+  "wikipedia": [
+    "Tomb of Cyrus the Great",
+    "Гробница Кира",
+    "Q2635530"
+  ],
+  "photo": {
+    "file": "assets/photos/cyrus.webp",
+    "author": "Bernd81",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pasargad_Tomb_Cyrus3.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "persia",
+      "type": "compare",
+      "note": [
+        "В Пасаргадах ступенчатое основание поднимает над равниной единственную камеру. В Персеполе рукотворная терраса несёт целый ансамбль дворцов.",
+        "At Pasargadae a stepped base raises a single chamber above the plain. At Persepolis an artificial terrace supports an entire group of palaces."
+      ]
+    }
+  ]
+}

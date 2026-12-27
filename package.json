@@ -1,0 +1,20 @@
+{
+  "name": "arch-history-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bilingual interactive 3D architecture atlas",
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node qa/authoring.mjs && node qa/recipes.cjs && node src/build.mjs",
+    "qa:models": "node qa/models.cjs",
+    "qa:ui": "node qa/inspect.cjs && node qa/orbit.cjs",
+    "qa:chronology": "node qa/chapters.cjs && node qa/chronology.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.51.0"
+  }
+}

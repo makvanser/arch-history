@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "churrigueresque",
+  "year": 1749,
+  "source": "https://www.analesiie.unam.mx/pdf/58_77-84.pdf",
+  "wiki": "Mexico City Metropolitan Cathedral",
+  "era": 5,
+  "culture": "baroque",
+  "geometry": "bob:churrigueresque",
+  "ru": {
+    "name": "Чурригереско",
+    "period": "Конец XVII — XVIII век",
+    "region": "Испания и Новая Испания",
+    "example": "Саграрио при кафедральном соборе",
+    "place": "Мехико, Мексика",
+    "description": "Рядом с кафедральным собором выделяется приходская церковь с резным каменным порталом. Скульптура и орнамент покрывают фасад, словно алтарную преграду.",
+    "innovation": "Узкая у основания опора «эстипите» расширяется кверху и дробится на призматические части. Их выступы дают резкие тени даже при малой глубине рельефа."
+  },
+  "en": {
+    "name": "Churrigueresque",
+    "period": "Late 17th to 18th century",
+    "region": "Spain and New Spain",
+    "example": "Sagrario Metropolitano",
+    "place": "Mexico City, Mexico",
+    "description": "A carved stone portal distinguishes the parish church beside the cathedral. Sculpture and ornament cover the façade like an elaborate altarpiece.",
+    "innovation": "The estípite, a support narrow at the base, widens towards the top and breaks into prismatic sections. Their projections cast sharp shadows even in shallow relief."
+  },
+  "wikipedia": [
+    "Mexico City Metropolitan Cathedral",
+    "Кафедральный собор в Мехико",
+    "Q610961"
+  ],
+  "photo": {
+    "file": "assets/photos/churrigueresque.webp",
+    "author": "Covadongino",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Parroquia_del_Sagrario.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "baroque",
+      "note": [
+        "Пространственную игру европейского барокко здесь можно увидеть в пределах одной фасадной плоскости.",
+        "The spatial play of European Baroque unfolds across a single façade."
+      ]
+    }
+  ],
+  "legacyYear": 1690,
+  "date": {
+    "ru": "1749–1768",
+    "en": "1749–1768",
+    "source": "https://datosabiertos.unam.mx/IIE%3AAFMT%3ACA6083"
+  }
+}

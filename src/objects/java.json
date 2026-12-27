@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "java",
+  "year": 775,
+  "source": "https://whc.unesco.org/en/list/592/",
+  "wiki": "Borobudur",
+  "era": 15,
+  "culture": "southeast-asia",
+  "geometry": "bob:java",
+  "ru": {
+    "name": "Буддийская Ява",
+    "period": "VIII–IX вв.",
+    "region": "Юго-Восточная Азия",
+    "example": "Боробудур",
+    "place": "Центральная Ява, Индонезия",
+    "description": "На нижних уровнях посетитель идёт между двумя стенами с рельефами. Вверху стены исчезают, и взгляд выходит поверх круглых террас к окружающим горам.",
+    "innovation": "Каменные террасы окружают естественный холм. Над квадратными уровнями устроены три круглых с решётчатыми ступами. Отвод дождевой воды с площадок защищает кладку от размывания."
+  },
+  "en": {
+    "name": "Buddhist Java",
+    "period": "8th–9th centuries",
+    "region": "South-East Asia",
+    "example": "Borobudur",
+    "place": "Central Java, Indonesia",
+    "description": "On the lower levels visitors walk between two walls covered in reliefs. Higher up, the walls disappear and the view opens across circular terraces towards the surrounding mountains.",
+    "innovation": "Stone terraces encircle a natural hill. Three circular levels with perforated stupas rise above the square ones. Draining rainwater from the terraces protects the masonry from erosion."
+  },
+  "wikipedia": [
+    "Borobudur",
+    "Боробудур",
+    "Q42798"
+  ],
+  "photo": {
+    "file": "assets/photos/java.webp",
+    "author": "Heri nugroho",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pradaksina.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "maya",
+      "note": [
+        "Сравните круговые верхние площадки Боробудура с четырьмя прямыми лестницами на пирамиде Кукулькана.",
+        "Compare Borobudur’s circular upper terraces with the four straight stairways of the Pyramid of Kukulcán."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "VIII–IX вв.",
+    "en": "8th–9th centuries",
+    "source": "https://whc.unesco.org/en/list/592/"
+  }
+}

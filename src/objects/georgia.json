@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "georgia",
+  "year": 1010,
+  "source": "https://whc.unesco.org/en/list/708/",
+  "wiki": "Svetitskhoveli Cathedral",
+  "era": 3,
+  "culture": "caucasus",
+  "geometry": "bob:georgia",
+  "ru": {
+    "name": "Средневековая Грузия",
+    "period": "XI–XIII вв.",
+    "region": "Кавказ",
+    "example": "Светицховели",
+    "place": "Мцхета, Грузия",
+    "description": "Собор XI века стоит недалеко от слияния Куры и Арагви. На восточной стене в ряду арок выделяется самая высокая центральная, а по сторонам глубоко врезаны узкие ниши.",
+    "innovation": "Над пересечением продольной и поперечной частей храма возвышается многогранный барабан. Окна между его простенками дают свет центральной части, а простенки передают вес купола на арки ниже."
+  },
+  "en": {
+    "name": "Medieval Georgia",
+    "period": "11th–13th centuries",
+    "region": "Caucasus",
+    "example": "Svetitskhoveli Cathedral",
+    "place": "Mtskheta, Georgia",
+    "description": "This 11th-century cathedral stands near the confluence of the Kura and Aragvi. The central arch rises above the others on the east wall, flanked by narrow, deeply recessed niches.",
+    "innovation": "A polygonal drum rises over the crossing. Windows in the drum light the centre of the church, while the masonry between them carries the weight of the dome down to the arches."
+  },
+  "wikipedia": [
+    "Svetitskhoveli Cathedral",
+    "Светицховели",
+    "Q1152972"
+  ],
+  "photo": {
+    "file": "assets/photos/georgia.webp",
+    "author": "Supanut Arunoprayote",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Svetitskhoveli_Cathedral_09.23_(3).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "byzantine",
+      "note": [
+        "И в Святой Софии, и в Светицховели купол венчает центральный квадрат зала. В Мцхете его подняли на высокий барабан.",
+        "At both Hagia Sophia and Svetitskhoveli a dome crowns the central square of the hall. At Mtskheta it rises on a tall drum."
+      ]
+    }
+  ],
+  "legacyYear": 1000,
+  "date": {
+    "ru": "1010–1029 гг.",
+    "en": "1010–1029",
+    "source": "https://en.wikipedia.org/wiki/Svetitskhoveli_Cathedral"
+  }
+}

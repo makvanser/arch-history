@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "ramesseum",
+  "year": -1260,
+  "area": "ancient",
+  "source": "https://egymonuments.gov.eg/en/monuments/the-ramesseum-the-temple-of-ramses-ii",
+  "type": "temple",
+  "wiki": "Ramesseum",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:ramesseum",
+  "ru": {
+    "name": "Рамессеум",
+    "example": "Рамессеум",
+    "place": "Западные Фивы, Египет",
+    "period": "Правление Рамсеса II, ок. 1279–1213 гг. до н. э.",
+    "history": "Рамсес II построил на западном берегу Нила заупокойный храм, где поддерживали его культ. Гробница царя находилась отдельно, в Долине царей. На внутренней стороне первых ворот рельефы прославляли деяния фараона в битве с хеттами при Кадеше.",
+    "structure": "Два двора поднимаются уступами к колонному залу из песчаника. Вдоль дворов стояли столбы с фигурами царя в облике Осириса. Вокруг храма располагались часовни, кухни, пекарни и длинные ряды складов, где хранили припасы для ежедневных приношений.",
+    "legacy": "Дворы сильно разрушены. У второго пилона лежат обломки гигантской гранитной статуи Рамсеса. На хозяйственных окраинах комплекса местами уцелели своды из необожжённого кирпича, перекрывавшие узкие складские помещения.",
+    "region": "Древний мир",
+    "description": "Рамсес II построил на западном берегу Нила заупокойный храм, где поддерживали его культ. Гробница царя находилась отдельно, в Долине царей. На внутренней стороне первых ворот рельефы прославляли деяния фараона в битве с хеттами при Кадеше.",
+    "innovation": "Два двора поднимаются уступами к колонному залу из песчаника. Вдоль дворов стояли столбы с фигурами царя в облике Осириса. Вокруг храма располагались часовни, кухни, пекарни и длинные ряды складов, где хранили припасы для ежедневных приношений."
+  },
+  "en": {
+    "name": "Ramesseum",
+    "example": "Ramesseum",
+    "place": "Western Thebes, Egypt",
+    "period": "Reign of Ramesses II, c. 1279–1213 BCE",
+    "history": "Ramesses II built this memorial temple on the west bank of the Nile to sustain his cult. His tomb lay separately in the Valley of the Kings. Reliefs inside the entrance gateway celebrated the king’s role in the battle against the Hittites at Kadesh.",
+    "structure": "Two courts rise in steps towards a sandstone columned hall. Piers bearing figures of the king in the guise of Osiris lined the courts. Chapels, kitchens, bakeries and long rows of storerooms for the daily offerings surrounded the temple.",
+    "legacy": "The courts are badly damaged. Fragments of a colossal granite statue of Ramesses lie beside the second gateway. Parts of the mudbrick vaults that roofed the narrow storerooms survive around the edges of the complex.",
+    "region": "Ancient world",
+    "description": "Ramesses II built this memorial temple on the west bank of the Nile to sustain his cult. His tomb lay separately in the Valley of the Kings. Reliefs inside the entrance gateway celebrated the king’s role in the battle against the Hittites at Kadesh.",
+    "innovation": "Two courts rise in steps towards a sandstone columned hall. Piers bearing figures of the king in the guise of Osiris lined the courts. Chapels, kitchens, bakeries and long rows of storerooms for the daily offerings surrounded the temple."
+  },
+  "wikipedia": [
+    "Ramesseum",
+    "Рамессеум",
+    "Q311581"
+  ],
+  "photo": {
+    "file": "assets/photos/ramesseum.webp",
+    "author": "Steve F-E-Cameron",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SFEC_AEH_-ThebesNecropolis-2010-RamsesII-021.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egyptian-temple",
+      "type": "compare",
+      "note": [
+        "За открытыми дворами Рамессеума начинается зал с шестью рядами колонн. Тот же переход от яркого света к полумраку можно увидеть в Карнаке.",
+        "Beyond the open courts of the Ramesseum lies a hall with six rows of columns. Karnak shows a similar transition from sunlight to shade."
+      ]
+    }
+  ]
+}

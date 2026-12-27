@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "social",
+  "year": 2001,
+  "source": "https://www.kerearchitecture.com/work/building/gando-primary-school-3",
+  "wiki": "Gando, Burkina Faso",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:social",
+  "ru": {
+    "name": "Соучастие в проектировании",
+    "period": "Со второй половины XX века",
+    "region": "Западная Африка и мир",
+    "example": "Начальная школа Гандо",
+    "place": "Гандо, Буркина-Фасо",
+    "description": "Франсис Кере строил школу вместе с жителями родного села. Местная глина стала основой стен, а широкий навес защищает классы и площадки рядом с ними.",
+    "innovation": "Металлическая кровля поднята над потолком с отверстиями. Нагретый воздух выходит через потолок в продуваемый зазор, освобождая место для более прохладного воздуха из окон."
+  },
+  "en": {
+    "name": "Participatory design",
+    "period": "From the second half of the 20th century",
+    "region": "West Africa and worldwide",
+    "example": "Gando Primary School",
+    "place": "Gando, Burkina Faso",
+    "description": "Francis Kéré built the school with residents of his home village. Local clay forms the basis of the walls, and a wide canopy shelters classrooms and adjacent outdoor spaces.",
+    "innovation": "A metal roof sits above a perforated ceiling. Hot air rises through the ceiling into a ventilated gap, drawing cooler air in through the windows."
+  },
+  "wikipedia": [
+    "Gando, Burkina Faso",
+    "Кере, Дьебедо Фрэнсис",
+    "Q1493387",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/social.webp",
+    "author": "Schulbausteine at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Primary_School_Gando.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "regionalism",
+      "note": [
+        "К местным материалам и климату добавляется участие самих жителей в строительстве.",
+        "Local residents take part in construction alongside a design approach grounded in local materials and climate."
+      ]
+    },
+    {
+      "id": "sustainable",
+      "note": [
+        "Вентиляция классов использует естественное движение воздуха.",
+        "Classroom ventilation relies on the natural movement of air."
+      ]
+    }
+  ],
+  "legacyYear": 1960,
+  "date": {
+    "ru": "2001, начальная школа",
+    "en": "2001, primary school",
+    "source": "https://www.kerearchitecture.com/work/building/gando-primary-school-3"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "sukiya",
+  "year": 1615,
+  "source": "https://kyoto-gosho.kunaicho.go.jp/en/katsura-rikyu/",
+  "wiki": "Katsura Imperial Villa",
+  "era": 15,
+  "culture": "east-asia",
+  "geometry": "bob:sukiya",
+  "ru": {
+    "name": "Сукия-дзукури",
+    "period": "Конец XVI — XIX век",
+    "region": "Япония",
+    "example": "Императорская вилла Кацура",
+    "place": "Киото, Япония",
+    "description": "Корпуса виллы сдвинуты относительно друг друга, словно ступени. У каждого помещения свой ракурс на пруд, островки и сад.",
+    "innovation": "Лёгкие раздвижные экраны меняют границы комнат. Вынесенная под карниз веранда работает как переход между интерьером и садом."
+  },
+  "en": {
+    "name": "Sukiya-zukuri",
+    "period": "Late 16th to 19th century",
+    "region": "Japan",
+    "example": "Katsura Imperial Villa",
+    "place": "Kyoto, Japan",
+    "description": "The villa’s wings form a staggered sequence like steps. Each room offers a different angle on the pond, islands and garden.",
+    "innovation": "Light sliding screens shift the boundaries of rooms. A veranda beneath the eaves forms a transition between the interior and the garden."
+  },
+  "wikipedia": [
+    "Katsura Imperial Villa",
+    "Киото",
+    "Q1736808",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/sukiya.webp",
+    "author": "KimonBerlin",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Katsura_Rikyu_(3264799678).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "japan",
+      "note": [
+        "Деревянный каркас сохраняется, но в жилой архитектуре особенно важны подвижные перегородки и связь с садом.",
+        "The timber frame remains, while movable partitions and the connection to the garden gain particular importance in domestic architecture."
+      ]
+    }
+  ],
+  "legacyYear": 1580,
+  "date": {
+    "ru": "Примерно 1615–1662, несколько этапов",
+    "en": "c. 1615–1662, in phases",
+    "source": "https://kyoto-gosho.kunaicho.go.jp/en/katsura-rikyu/"
+  }
+}

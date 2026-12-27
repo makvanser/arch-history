@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "philae",
+  "year": -270,
+  "area": "ancient",
+  "source": "https://egymonuments.gov.eg/archaeological-sites/philae/",
+  "type": "temple",
+  "wiki": "Philae",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:philae",
+  "ru": {
+    "name": "Храмы острова Филы",
+    "example": "Храмы острова Филы",
+    "place": "Асуан, Египет",
+    "period": "III в. до н. э. – римская эпоха",
+    "history": "При Птолемее II Филадельфе на острове Филы у первого нильского порога начали возводить храм Исиды. При последующих Птолемеях и римских императорах ансамбль продолжали расширять. Культ Исиды сохранялся здесь до VI века н. э.",
+    "structure": "Между двумя пилонами во дворе храма стоит маммиси — дом рождения, где отмечали появление на свет бога Хора. На рельефе Исида кормит младенца среди зарослей тростника. Ближе к воде стоит павильон Траяна, от которого сохранилась колоннада без кровли.",
+    "legacy": "В 394 году жрец Эсмет-Ахом оставил здесь последнюю известную датированную надпись египетскими иероглифами. Позднее храм Исиды приспособили под церковь. Во время международной кампании по спасению памятников Нубии постройки перенесли с затопляемого острова на соседний Агилкию.",
+    "region": "Древний мир",
+    "description": "При Птолемее II Филадельфе на острове Филы у первого нильского порога начали возводить храм Исиды. При последующих Птолемеях и римских императорах ансамбль продолжали расширять. Культ Исиды сохранялся здесь до VI века н. э.",
+    "innovation": "Между двумя пилонами во дворе храма стоит маммиси — дом рождения, где отмечали появление на свет бога Хора. На рельефе Исида кормит младенца среди зарослей тростника. Ближе к воде стоит павильон Траяна, от которого сохранилась колоннада без кровли."
+  },
+  "en": {
+    "name": "Temples of Philae",
+    "example": "Temples of Philae",
+    "place": "Aswan, Egypt",
+    "period": "3rd century BCE to the Roman period",
+    "history": "Under Ptolemy II Philadelphus work began on the Temple of Isis on Philae, an island near the First Cataract of the Nile. Later Ptolemies and Roman emperors continued to expand the complex. Worship of Isis lasted here into the sixth century CE.",
+    "structure": "In the court between two gateways stands the mammisi, a birth house where priests celebrated the birth of Horus. A relief shows Isis nursing the infant among the reeds. Closer to the water, the columns of Trajan’s Kiosk survive without their roof.",
+    "legacy": "In 394 CE the priest Esmet-Akhom carved the last known dated inscription in Egyptian hieroglyphs here. The Temple of Isis later became a church. During the international campaign to save Nubian monuments, the buildings were moved from the flooded island to nearby Agilkia.",
+    "region": "Ancient world",
+    "description": "Under Ptolemy II Philadelphus work began on the Temple of Isis on Philae, an island near the First Cataract of the Nile. Later Ptolemies and Roman emperors continued to expand the complex. Worship of Isis lasted here into the sixth century CE.",
+    "innovation": "In the court between two gateways stands the mammisi, a birth house where priests celebrated the birth of Horus. A relief shows Isis nursing the infant among the reeds. Closer to the water, the columns of Trajan’s Kiosk survive without their roof."
+  },
+  "wikipedia": [
+    "Philae temple complex",
+    "Филы",
+    "Q1503673",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/philae.webp",
+    "author": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:1977_bis_1980_wurde_die_Tempel_auf_der_Insel_Philae_auf_die_h%C3%B6her_gelegene_Insel_Agilka_versetzt._01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egyptian-temple",
+      "type": "compare",
+      "note": [
+        "В Карнаке и на Филах путь к святилищу отмечен пилонами. На небольшом острове ось процессии меняет направление между воротами.",
+        "At Karnak and Philae monumental gateways mark the way to the sanctuary. On the small island the processional route changes direction between gateways."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "contemporary",
+  "year": 2009,
+  "source": "https://www.rpbw.com/project/the-shard-london-bridge-tower",
+  "wiki": "The Shard",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "tower",
+  "ru": {
+    "name": "Многофункциональные высотки",
+    "period": "Конец XX — XXI век",
+    "region": "Международная практика",
+    "example": "Шард",
+    "place": "Лондон, Великобритания",
+    "description": "Ренцо Пиано собрал рядом с вокзалом Лондон-Бридж вертикальный городской квартал. Восьми наклонным стеклянным граням башня обязана названием «Осколок».",
+    "innovation": "Широкие нижние этажи подходят для офисов, выше расположены рестораны и гостиница, а в узкой части — квартиры. Центральное бетонное ядро объединяет лифты, лестницы и сети."
+  },
+  "en": {
+    "name": "Mixed-use towers",
+    "period": "Late 20th to 21st century",
+    "region": "International practice",
+    "example": "The Shard",
+    "place": "London, United Kingdom",
+    "description": "Renzo Piano created a vertical neighbourhood beside London Bridge station. Eight sloping planes of glass give the tower its name.",
+    "innovation": "Broad lower floors suit offices. Restaurants and a hotel occupy the floors above, with flats in the narrow section. A central concrete core houses lifts, stairs and services."
+  },
+  "wikipedia": [
+    "The Shard",
+    "The Shard",
+    "Q18536"
+  ],
+  "photo": {
+    "file": "assets/photos/contemporary.webp",
+    "author": "© User:Colin / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Shard_at_sunset_2017_(cropped).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "international",
+      "note": [
+        "Сравните постоянное сечение офисной башни с переменным планом здания, где функции меняются по высоте.",
+        "Compare the constant floor plate of an office tower with a plan that changes as different uses occupy different levels."
+      ]
+    },
+    {
+      "id": "high-tech",
+      "note": [
+        "Конструкция и устройство многослойного стеклянного фасада определяют облик башни.",
+        "The structure and detailing of the multilayered glass façade define the tower’s appearance."
+      ]
+    }
+  ],
+  "legacyYear": 1990,
+  "date": {
+    "ru": "2009–2012",
+    "en": "2009–2012",
+    "source": "https://en.wikipedia.org/wiki/The_Shard"
+  }
+}

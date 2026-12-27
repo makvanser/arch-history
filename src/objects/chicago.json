@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "chicago",
+  "year": 1891,
+  "source": "https://www.archdaily.com/127393/ad-classics-wainwright-building-louis-sullivan",
+  "wiki": "Wainwright Building",
+  "era": 6,
+  "culture": "industry",
+  "geometry": "bob:chicago",
+  "ru": {
+    "name": "Чикагская школа",
+    "period": "Конец XIX — начало XX века",
+    "region": "США",
+    "example": "Уэйнрайт-билдинг",
+    "place": "Сент-Луис, США",
+    "description": "Данкмар Адлер и Луис Салливан разбили фасад на торговое основание, ряд конторских этажей и верхний технический пояс. Узкие простенки подчёркивают рост здания вверх.",
+    "innovation": "Стальной скелет берёт на себя вес перекрытий. Наружную стену можно облегчить и прорезать крупными окнами, чтобы дать свет повторяющимся кабинетам."
+  },
+  "en": {
+    "name": "Chicago School",
+    "period": "Late 19th to early 20th century",
+    "region": "United States",
+    "example": "Wainwright Building",
+    "place": "St Louis, United States",
+    "description": "Dankmar Adler and Louis Sullivan divided the façade into a retail base, a stack of office floors and an upper service zone. Narrow piers accentuate the building’s height.",
+    "innovation": "A steel skeleton carries the floors. Lighter exterior walls allow large windows to bring daylight into the repeating rows of offices."
+  },
+  "wikipedia": [
+    "Wainwright Building",
+    "Салливан, Луис Генри",
+    "Q1143548",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/chicago.webp",
+    "author": "w_lemay",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Wainwright_Building,_7th_Street_and_Chestnut_Street,_St._Louis,_MO_-_53051647915.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "industrial",
+      "note": [
+        "Опыт строительства металлических каркасов применили в многоэтажных деловых зданиях.",
+        "Experience with metal frames found a new application in multistorey commercial buildings."
+      ]
+    }
+  ],
+  "legacyYear": 1880,
+  "date": {
+    "ru": "1891",
+    "en": "1891",
+    "source": "https://www.archdaily.com/127393/ad-classics-wainwright-building-louis-sullivan"
+  }
+}

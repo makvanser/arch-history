@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "parametricism",
+  "year": 2013,
+  "source": "https://www.archdaily.com/523598/library-and-learning-centre-university-of-economics-vienna-zaha-hadid-architects",
+  "wiki": "Vienna University of Economics and Business",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:parametricism",
+  "ru": {
+    "name": "Параметризм",
+    "period": "С 2008 года",
+    "region": "Международное направление",
+    "example": "Библиотека Венского экономического университета",
+    "place": "Вена, Австрия",
+    "description": "В 2008 году Патрик Шумахер предложил назвать параметризмом подход, при котором части здания меняются согласованно. В венской библиотеке Zaha Hadid Architects ломаные грани фасада переходят в плавные линии пандусов и мостов вокруг атриума.",
+    "innovation": "В параметрической модели проектировщик задаёт зависимости между элементами. При изменении исходной кривой программа может пересчитать форму связанных с ней ограждений и кромок перекрытий."
+  },
+  "en": {
+    "name": "Parametricism",
+    "period": "From 2008",
+    "region": "International movement",
+    "example": "Library and Learning Center, Vienna University of Economics and Business",
+    "place": "Vienna, Austria",
+    "description": "In 2008 Patrik Schumacher proposed the term Parametricism for an approach in which parts of a building change in concert. At the Vienna library by Zaha Hadid Architects, angular façade planes give way to the flowing lines of ramps and bridges around the atrium.",
+    "innovation": "The designer defines relationships between elements in a parametric model. When a reference curve changes, software can recalculate the shapes of the railings and slab edges linked to it."
+  },
+  "wikipedia": [
+    "Vienna University of Economics and Business",
+    "Венский университет экономики и бизнеса",
+    "Q278044"
+  ],
+  "photo": {
+    "file": "assets/photos/parametricism.webp",
+    "author": "Peter Haas",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Campus_WU_LC_D1_TC_DSC_1440w.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "blob",
+      "note": [
+        "Свободная пластика может быть результатом системы правил, но сама по себе не доказывает применение параметрической модели.",
+        "Rules can generate free-form geometry. Its appearance alone cannot establish that a parametric model was used."
+      ]
+    },
+    {
+      "id": "deconstructivism",
+      "note": [
+        "Цифровое описание сложной формы дополняется проектированием зависимостей между частями.",
+        "Designing relationships between parts adds a new dimension to the digital description of complex forms."
+      ]
+    }
+  ],
+  "legacyYear": 2008,
+  "date": {
+    "ru": "2013",
+    "en": "2013",
+    "source": "https://www.archdaily.com/523598/library-and-learning-centre-university-of-economics-vienna-zaha-hadid-architects"
+  }
+}

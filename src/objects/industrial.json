@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "industrial",
+  "year": 1777,
+  "source": "https://www.english-heritage.org.uk/visit/places/iron-bridge/",
+  "wiki": "The Iron Bridge",
+  "era": 6,
+  "culture": "industry",
+  "geometry": "bob:industrial",
+  "ru": {
+    "name": "Промышленная архитектура",
+    "period": "С конца XVIII века",
+    "region": "Великобритания",
+    "example": "Чугунный мост",
+    "place": "Айронбридж, Великобритания",
+    "description": "Над рекой Северн поднялись ажурные чугунные арки. Первый крупный мост из чугуна показал возможности литых элементов за пределами заводского цеха.",
+    "innovation": "Дуги отлили отдельными частями и собрали на месте. Некоторые узлы повторяют плотницкие соединения, привычные строителям деревянных мостов."
+  },
+  "en": {
+    "name": "Industrial architecture",
+    "period": "From the late 18th century",
+    "region": "Great Britain",
+    "example": "Iron Bridge",
+    "place": "Ironbridge, United Kingdom",
+    "description": "Openwork cast-iron arches span the River Severn. The first major cast-iron bridge demonstrated what cast components could do beyond the factory floor.",
+    "innovation": "The builders cast the arches in sections and assembled them on site. Some joints reproduce carpentry details familiar to timber bridge builders."
+  },
+  "wikipedia": [
+    "The Iron Bridge",
+    "Чугунный мост через Северн",
+    "Q99200"
+  ],
+  "photo": {
+    "file": "assets/photos/industrial.webp",
+    "author": "Tk420",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Iron_Bridge_east_side_in_February_2019_(cropped).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "aqueduct",
+      "note": [
+        "В обоих случаях нагрузку передаёт арка. Вместо каменных клиньев над Северном работают литые рёбра.",
+        "Both structures carry loads through arches. Cast ribs span the Severn in place of stone voussoirs."
+      ]
+    }
+  ],
+  "legacyYear": 1770,
+  "date": {
+    "ru": "1777–1779, открыт в 1781 г.",
+    "en": "1777–1779, opened in 1781",
+    "source": "https://en.wikipedia.org/wiki/The_Iron_Bridge"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "merida",
+  "year": -16,
+  "area": "rome",
+  "source": "https://turismomerida.org/que-ver/teatro-romano/",
+  "type": "spectacle",
+  "wiki": "Roman Theatre (Mérida)",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:merida",
+  "ru": {
+    "name": "Римский театр Мериды",
+    "example": "Римский театр Мериды",
+    "place": "Мерида, Испания",
+    "period": "16–15 годы до н. э., позднейшие перестройки",
+    "history": "Марк Агриппа покровительствовал строительству театра в Августе Эмерите, столице римской Лузитании. В зале под открытым небом помещалось около шести тысяч зрителей. Для разных общественных групп отводились три пояса мест, разделённые проходами и ограждениями. По мере удаления от сцены понижался и общественный ранг занимавшей места публики.",
+    "structure": "Часть рядов опиралась на склон холма. Там, где склон заканчивался, строители возвели бетонные конструкции с облицовкой из тёсаных блоков. Радиальные лестницы расходились от полукруглой орхестры. За сценой возвышались два яруса колонн со статуями богов и обожествлённых императоров.",
+    "legacy": "До начала раскопок в 1910 году над землёй виднелись только семь массивов верхней трибуны. Горожане называли их «Семью стульями». Восстановленный театр вновь принимает зрителей на летних постановках фестиваля классического театра.",
+    "region": "Древний Рим",
+    "description": "Марк Агриппа покровительствовал строительству театра в Августе Эмерите, столице римской Лузитании. В зале под открытым небом помещалось около шести тысяч зрителей. Для разных общественных групп отводились три пояса мест, разделённые проходами и ограждениями. По мере удаления от сцены понижался и общественный ранг занимавшей места публики.",
+    "innovation": "Часть рядов опиралась на склон холма. Там, где склон заканчивался, строители возвели бетонные конструкции с облицовкой из тёсаных блоков. Радиальные лестницы расходились от полукруглой орхестры. За сценой возвышались два яруса колонн со статуями богов и обожествлённых императоров."
+  },
+  "en": {
+    "name": "Roman Theatre of Mérida",
+    "example": "Roman Theatre of Mérida",
+    "place": "Mérida, Spain",
+    "period": "16–15 BCE, with later alterations",
+    "history": "Marcus Agrippa sponsored the theatre in Augusta Emerita, capital of Roman Lusitania. Its open-air auditorium accommodated about six thousand spectators. Three tiers of seating separated by aisles and barriers assigned different social groups their places. The farther a seat was from the stage, the lower the social status of its occupant.",
+    "structure": "Part of the seating rested on a hillside. Where the slope fell away, builders supported the stands with concrete faced in dressed blocks. Radial stairs fanned out from the semicircular orchestra. Two tiers of columns behind the stage framed statues of gods and deified emperors.",
+    "legacy": "Before excavations began in 1910, only seven masses of masonry from the upper stands projected above ground. Local people called them the Seven Chairs. Today the restored theatre once again receives audiences for summer performances at the classical theatre festival.",
+    "region": "Ancient Rome",
+    "description": "Marcus Agrippa sponsored the theatre in Augusta Emerita, capital of Roman Lusitania. Its open-air auditorium accommodated about six thousand spectators. Three tiers of seating separated by aisles and barriers assigned different social groups their places. The farther a seat was from the stage, the lower the social status of its occupant.",
+    "innovation": "Part of the seating rested on a hillside. Where the slope fell away, builders supported the stands with concrete faced in dressed blocks. Radial stairs fanned out from the semicircular orchestra. Two tiers of columns behind the stage framed statues of gods and deified emperors."
+  },
+  "wikipedia": [
+    "Roman Theatre (Mérida)",
+    "Римский театр (Мерида)",
+    "Q2700544"
+  ],
+  "photo": {
+    "file": "assets/photos/merida.webp",
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_in_M%C3%A9rida_2023.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "marcellus",
+      "type": "compare",
+      "note": [
+        "В Мериде нижним рядам помогает склон. Театр Марцелла показывает, как поднять трибуны над ровной городской площадкой.",
+        "A hillside supports the lower seats at Mérida. The Theatre of Marcellus shows how to raise seating on level urban ground."
+      ]
+    }
+  ]
+}

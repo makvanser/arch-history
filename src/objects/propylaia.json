@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "propylaia",
+  "year": -437,
+  "area": "greece",
+  "source": "https://www.ysma.gr/en/monuments/propylaia/",
+  "type": "public",
+  "wiki": "Propylaea (Acropolis of Athens)",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:propylaia",
+  "ru": {
+    "name": "Пропилеи Акрополя",
+    "example": "Пропилеи Акрополя",
+    "place": "Афины, Греция",
+    "period": "437–432 гг. до н. э.",
+    "history": "На западном краю Акрополя архитектор Мнесикл перестроил вход в святилище Афины. Новую ось прохода пришлось согласовать с крутым подъёмом и границами соседних священных участков. Строительство остановилось накануне Пелопоннесской войны, и два запланированных восточных крыла остались на чертеже.",
+    "structure": "В поперечной стене пять дверных проёмов. Снаружи к ней ведут два дорических портика по шесть колонн в каждом. Внутри более глубокого западного портика три пары ионических колонн делят пространство на проходы и несут мраморные балки с кессонными плитами.",
+    "legacy": "За северной боковой колоннадой находился зал, известный по описанию картин у Павсания как Пинакотека. Южный портик почти зеркально повторяет её фасад, но зала за ним нет. Вероятно, строители сохраняли границы святилища Афины Ники.",
+    "region": "Греческий мир",
+    "description": "На западном краю Акрополя архитектор Мнесикл перестроил вход в святилище Афины. Новую ось прохода пришлось согласовать с крутым подъёмом и границами соседних священных участков. Строительство остановилось накануне Пелопоннесской войны, и два запланированных восточных крыла остались на чертеже.",
+    "innovation": "В поперечной стене пять дверных проёмов. Снаружи к ней ведут два дорических портика по шесть колонн в каждом. Внутри более глубокого западного портика три пары ионических колонн делят пространство на проходы и несут мраморные балки с кессонными плитами."
+  },
+  "en": {
+    "name": "Propylaea of Athens",
+    "example": "Propylaea of Athens",
+    "place": "Athens, Greece",
+    "period": "437–432 BCE",
+    "history": "On the western edge of the Acropolis the architect Mnesikles redesigned the entrance to Athena’s sanctuary. A new line of approach had to accommodate the steep ascent and the boundaries of neighbouring sacred precincts. Work stopped on the eve of the Peloponnesian War, leaving two intended eastern wings unbuilt.",
+    "structure": "Five doorways pierce a transverse wall. A six-column Doric porch fronts each side. Inside the deeper western porch three pairs of Ionic columns divide the passage into aisles and carry marble beams supporting a ceiling of recessed panels.",
+    "legacy": "Behind the northern wing’s colonnade stood a hall now called the Pinakotheke after Pausanias’s account of the paintings there. The southern porch almost mirrors its facade but has no room behind it. The builders may have been respecting the boundary of Athena Nike’s sanctuary.",
+    "region": "Greek world",
+    "description": "On the western edge of the Acropolis the architect Mnesikles redesigned the entrance to Athena’s sanctuary. A new line of approach had to accommodate the steep ascent and the boundaries of neighbouring sacred precincts. Work stopped on the eve of the Peloponnesian War, leaving two intended eastern wings unbuilt.",
+    "innovation": "Five doorways pierce a transverse wall. A six-column Doric porch fronts each side. Inside the deeper western porch three pairs of Ionic columns divide the passage into aisles and carry marble beams supporting a ceiling of recessed panels."
+  },
+  "wikipedia": [
+    "Propylaea (Acropolis of Athens)",
+    "Афинский Акрополь",
+    "Q3407649",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/propylaia.webp",
+    "author": "Jsalatas",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Acropolis_in_Athens,_Propylaea.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "greece",
+      "type": "compare",
+      "note": [
+        "В Парфеноне ордера различаются по фризам и колоннам. В Пропилеях смену ордера можно проследить по пути от фасада к проходу.",
+        "At the Parthenon the orders can be distinguished in the friezes and columns. At the Propylaea the change unfolds as one walks from the facade into the passage."
+      ]
+    }
+  ]
+}

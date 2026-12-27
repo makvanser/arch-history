@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "luxor-temple",
+  "year": -1380,
+  "area": "ancient",
+  "source": "https://egymonuments.gov.eg/monuments/luxor-temple",
+  "type": "temple",
+  "wiki": "Luxor Temple",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:luxor-temple",
+  "ru": {
+    "name": "Луксорский храм",
+    "example": "Луксорский храм",
+    "place": "Луксор, Египет",
+    "period": "XIV–XIII вв. до н. э., основные постройки",
+    "history": "Древние египтяне называли храм Южным святилищем. Он стоял примерно в трёх километрах к югу от Карнака, и направление ритуального пути определило ориентацию здания. От времени Хатшепсут сохранилась небольшая часовня, а основную часть комплекса возвели при Аменхотепе III.",
+    "structure": "Две шеренги по семь огромных колонн ведут во двор Аменхотепа III с портиками по периметру. Позже Рамсес II пристроил перед колоннадой ещё один двор и парадные ворота с двумя башнями. Перед воротами поставили пару обелисков высотой около 25 метров.",
+    "legacy": "В конце III века н. э. римляне покрыли рельефы одного из внутренних залов штукатуркой и написали поверх неё портреты Диоклетиана и его соправителей. У входа остался один обелиск. Второй с 1836 года стоит на площади Согласия в Париже.",
+    "region": "Древний мир",
+    "description": "Древние египтяне называли храм Южным святилищем. Он стоял примерно в трёх километрах к югу от Карнака, и направление ритуального пути определило ориентацию здания. От времени Хатшепсут сохранилась небольшая часовня, а основную часть комплекса возвели при Аменхотепе III.",
+    "innovation": "Две шеренги по семь огромных колонн ведут во двор Аменхотепа III с портиками по периметру. Позже Рамсес II пристроил перед колоннадой ещё один двор и парадные ворота с двумя башнями. Перед воротами поставили пару обелисков высотой около 25 метров."
+  },
+  "en": {
+    "name": "Luxor Temple",
+    "example": "Luxor Temple",
+    "place": "Luxor, Egypt",
+    "period": "14th–13th centuries BCE, main buildings",
+    "history": "The ancient Egyptians called this temple the Southern Sanctuary. It stood about three kilometres south of Karnak, and the processional route determined its orientation. A small shrine survives from Hatshepsut’s reign, while Amenhotep III commissioned the core of the complex.",
+    "structure": "Two rows of seven colossal columns lead to the court of Amenhotep III, with porticoes around its perimeter. Ramesses II later added another court and a monumental gateway with two towers in front of the colonnade. Two obelisks about 25 metres tall flanked the entrance.",
+    "legacy": "In the late third century CE, the Romans plastered over reliefs in an inner hall and painted portraits of Diocletian and his fellow rulers. One obelisk still stands at the entrance. The other has stood in the Place de la Concorde in Paris since 1836.",
+    "region": "Ancient world",
+    "description": "The ancient Egyptians called this temple the Southern Sanctuary. It stood about three kilometres south of Karnak, and the processional route determined its orientation. A small shrine survives from Hatshepsut’s reign, while Amenhotep III commissioned the core of the complex.",
+    "innovation": "Two rows of seven colossal columns lead to the court of Amenhotep III, with porticoes around its perimeter. Ramesses II later added another court and a monumental gateway with two towers in front of the colonnade. Two obelisks about 25 metres tall flanked the entrance."
+  },
+  "wikipedia": [
+    "Luxor Temple",
+    "Луксорский храм",
+    "Q319841"
+  ],
+  "photo": {
+    "file": "assets/photos/luxor-temple.webp",
+    "author": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:1550_bis_1070_v._Chr._ca._wurde_der_Tempel_von_Luxor_erbaut._01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egyptian-temple",
+      "type": "compare",
+      "note": [
+        "В праздник Опет процессия соединяла два храма. Изображения Амона, Мут и Хонсу несли из Карнака в Луксор.",
+        "A procession joined the two temples during the Opet festival. Celebrants carried images of Amun, Mut and Khonsu from Karnak to Luxor."
+      ]
+    }
+  ]
+}

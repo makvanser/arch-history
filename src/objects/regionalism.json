@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "regionalism",
+  "year": 1949,
+  "source": "https://visit.alvaraalto.fi/en/destinations/saynatsalo-town-hall/",
+  "wiki": "Säynätsalo Town Hall",
+  "era": 18,
+  "culture": "postwar",
+  "geometry": "bob:regionalism",
+  "ru": {
+    "name": "Критический регионализм",
+    "period": "С 1980-х годов",
+    "region": "Международное направление",
+    "example": "Ратуша Сяйнатсало",
+    "place": "Ювяскюля, Финляндия",
+    "description": "Направление ставит в центр проекта местный рельеф, свет, материалы и привычки. Один из предшественников — ратуша Алвара Аалто, построенная в 1952 году, задолго до появления термина.",
+    "innovation": "Корпуса образуют поднятый над улицей двор. К нему ведут две лестницы, одна с травяными ступенями, а над краснокирпичными стенами возвышается зал совета."
+  },
+  "en": {
+    "name": "Critical regionalism",
+    "period": "From the 1980s",
+    "region": "International movement",
+    "example": "Säynätsalo Town Hall",
+    "place": "Jyväskylä, Finland",
+    "description": "The movement places local terrain, light, materials and customs at the centre of design. Alvar Aalto’s town hall, completed in 1952 long before the term emerged, was an important forerunner.",
+    "innovation": "The wings enclose a courtyard raised above street level. Two stairways lead up to it, one with grass-covered steps. The council chamber rises above the red-brick walls."
+  },
+  "wikipedia": [
+    "Säynätsalo Town Hall",
+    "Аалто, Алвар",
+    "Q2456080",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/regionalism.webp",
+    "author": "Zache",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SaynatsaloTownHall4.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "modernism",
+      "note": [
+        "Аалто совмещает современную планировку с тактильной кирпичной кладкой и рельефом.",
+        "Aalto combines modern planning with textured brickwork and the contours of the site."
+      ]
+    },
+    {
+      "id": "tropical",
+      "note": [
+        "Оба подхода проверяют решения на соответствие конкретному месту и климату.",
+        "Both approaches test design decisions against the particular site and climate."
+      ]
+    }
+  ],
+  "legacyYear": 1981,
+  "date": {
+    "ru": "1949–1952, от конкурса до завершения",
+    "en": "1949–1952, competition to completion",
+    "source": "https://www.alvaraalto.fi/en/architecture/saynatsalo-town-hall/"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "islamic",
+  "year": 691,
+  "source": "https://smarthistory.org/the-dome-of-the-rock-qubbat-al-sakhra/",
+  "wiki": "Dome of the Rock",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:islamic",
+  "ru": {
+    "name": "Ранний ислам",
+    "period": "Конец VII в.",
+    "region": "Левант",
+    "example": "Купол Скалы",
+    "place": "Иерусалим",
+    "description": "Золотой купол отмечает скалу в самом центре восьмигранного святилища. Мозаики и длинные полосы надписей можно рассмотреть, двигаясь вокруг неё.",
+    "innovation": "Внутри наружного восьмиугольника мастера поставили ещё одну восьмигранную аркаду и круг опор под деревянным куполом. Между ними остаются два кольцевых прохода, по которым можно обойти святыню."
+  },
+  "en": {
+    "name": "Early Islam",
+    "period": "Late 7th century",
+    "region": "Levant",
+    "example": "Dome of the Rock",
+    "place": "Jerusalem",
+    "description": "A golden dome marks the rock at the very centre of the octagonal shrine. Visitors can study mosaics and long bands of inscriptions as they walk around it.",
+    "innovation": "Within the outer octagon, builders placed a second octagonal arcade and a ring of supports beneath the timber dome. The two resulting ambulatories allow visitors to circle the sacred rock."
+  },
+  "wikipedia": [
+    "Dome of the Rock",
+    "Купол Скалы",
+    "Q172077"
+  ],
+  "photo": {
+    "file": "assets/photos/islamic.webp",
+    "author": "Ludvig14",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jerusalem_DomeoftheRock_J65_(cropped).JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "umayyad",
+      "note": [
+        "Обе постройки заказали халифы династии Омейядов. В Дамаске мозаики обрамляют путь через двор к залу общей молитвы.",
+        "Umayyad caliphs commissioned both buildings. In Damascus mosaics frame the route across the courtyard to the congregational prayer hall."
+      ]
+    },
+    {
+      "id": "india",
+      "note": [
+        "Путь вокруг святыни встречается в обеих традициях, но в Санчи он проходит снаружи.",
+        "Both traditions provide a path around the shrine. At Sanchi it runs outside."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Завершён в 691/692 г.",
+    "en": "Completed in 691/692",
+    "source": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/where-in-the-world/posts/dome-of-the-rock"
+  }
+}

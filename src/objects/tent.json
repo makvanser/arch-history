@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "tent",
+  "year": 1532,
+  "source": "https://whc.unesco.org/en/list/634/",
+  "wiki": "Kolomenskoye",
+  "era": 5,
+  "culture": "russia",
+  "geometry": "bob:tent",
+  "ru": {
+    "name": "Шатровое зодчество",
+    "period": "XVI–XVII века",
+    "region": "Россия",
+    "example": "Церковь Вознесения в Коломенском",
+    "place": "Москва, Россия",
+    "description": "Высокий каменный шатёр венчает храм на крутом берегу Москвы-реки. Галереи и лестницы образуют широкое подножие башнеобразного объёма.",
+    "innovation": "Над нижним ярусом поставлен восьмерик. Восемь наклонных граней сходятся к малой главе, продолжая подъём стен внутри храма."
+  },
+  "en": {
+    "name": "Tented-roof architecture",
+    "period": "16th–17th centuries",
+    "region": "Russia",
+    "example": "Church of the Ascension at Kolomenskoye",
+    "place": "Moscow, Russia",
+    "description": "A tall masonry tent roof crowns the church on the steep bank of the Moskva River. Galleries and stairways form a broad base for the tower-like structure.",
+    "innovation": "An octagonal stage rises above the lower storey. Eight sloping faces converge on a small cupola, extending the upward sweep of the interior walls."
+  },
+  "wikipedia": [
+    "Kolomenskoye",
+    "Коломенское",
+    "Q652464"
+  ],
+  "photo": {
+    "file": "assets/photos/tent.webp",
+    "author": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kolomenskoe_Ascension_Church_and_the_bell_tower_of_the_George_Church.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "rus",
+      "note": [
+        "Сравните шатёр над восьмериком с главой на барабане у крестово-купольного храма.",
+        "Compare the tent roof above an octagon with the dome on a drum in a cross-in-square church."
+      ]
+    }
+  ],
+  "legacyYear": 1530,
+  "date": {
+    "ru": "1532",
+    "en": "1532",
+    "source": "https://whc.unesco.org/en/list/634/"
+  }
+}

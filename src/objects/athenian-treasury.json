@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "athenian-treasury",
+  "year": -490,
+  "area": "greece",
+  "source": "https://delphi.culture.gr/athenians-treasure/",
+  "type": "public",
+  "wiki": "Athenian Treasury",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:athenian-treasury",
+  "ru": {
+    "name": "Сокровищница афинян",
+    "example": "Сокровищница афинян",
+    "place": "Дельфы, Греция",
+    "period": "Начало V в. до н. э.",
+    "history": "У первого поворота Священной дороги афиняне выбрали для своих приношений место, мимо которого проходили все направлявшиеся к храму Аполлона. Внутри хранили дары и военные трофеи. Павсаний связывал строительство с победой при Марафоне в 490 году до н. э., хотя точная дата остаётся предметом споров.",
+    "structure": "У основания стен здание из паросского мрамора занимает прямоугольник примерно 6,6 на 9,7 метра. Продольные стены выступают перед фасадом и обрамляют две дорические колонны. Тридцать рельефных плит фриза рассказывают о подвигах Геракла и афинского героя Тесея.",
+    "legacy": "В праздничные дни сокровища выставляли на площадке у южной стены, где высечено посвящение после Марафона. Позднее на самом здании записали гимны Аполлону с музыкальными знаками. Оригиналы надписей с музыкой хранятся в Дельфийском музее.",
+    "region": "Греческий мир",
+    "description": "У первого поворота Священной дороги афиняне выбрали для своих приношений место, мимо которого проходили все направлявшиеся к храму Аполлона. Внутри хранили дары и военные трофеи. Павсаний связывал строительство с победой при Марафоне в 490 году до н. э., хотя точная дата остаётся предметом споров.",
+    "innovation": "У основания стен здание из паросского мрамора занимает прямоугольник примерно 6,6 на 9,7 метра. Продольные стены выступают перед фасадом и обрамляют две дорические колонны. Тридцать рельефных плит фриза рассказывают о подвигах Геракла и афинского героя Тесея."
+  },
+  "en": {
+    "name": "Athenian Treasury",
+    "example": "Athenian Treasury",
+    "place": "Delphi, Greece",
+    "period": "Early 5th century BCE",
+    "history": "At the first bend of the Sacred Way, Athens chose a spot for its offerings that everyone approaching the Temple of Apollo would pass. Gifts and spoils of war were stored inside. Pausanias linked construction to the victory at Marathon in 490 BCE, although the precise date remains debated.",
+    "structure": "At the foot of its walls the Parian marble building measures about 6.6 by 9.7 metres. The side walls extend beyond the front wall to frame two Doric columns. Thirty relief panels in the frieze recount the exploits of Heracles and the Athenian hero Theseus.",
+    "legacy": "On festival days the treasures went on display beside the south wall, where an inscription commemorates Marathon. Later generations inscribed hymns to Apollo with musical notation on the building itself. The original stones bearing the music are preserved in the Delphi museum.",
+    "region": "Greek world",
+    "description": "At the first bend of the Sacred Way, Athens chose a spot for its offerings that everyone approaching the Temple of Apollo would pass. Gifts and spoils of war were stored inside. Pausanias linked construction to the victory at Marathon in 490 BCE, although the precise date remains debated.",
+    "innovation": "At the foot of its walls the Parian marble building measures about 6.6 by 9.7 metres. The side walls extend beyond the front wall to frame two Doric columns. Thirty relief panels in the frieze recount the exploits of Heracles and the Athenian hero Theseus."
+  },
+  "wikipedia": [
+    "Athenian Treasury",
+    "Дельфы",
+    "Q478011",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/athenian-treasury.webp",
+    "author": "Smoddy at the English-language Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Treasury_of_Athens_at_Delphi.jpg",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "archaic",
+      "type": "compare",
+      "note": [
+        "Дорический ордер храма в Коринфе встречается и в маленькой сокровищнице. Здесь всего две колонны и нет наружного обхода.",
+        "The Doric order of the Corinthian temple also appears in this small treasury, with just two columns and no surrounding colonnade."
+      ]
+    }
+  ]
+}

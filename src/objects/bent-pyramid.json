@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "bent-pyramid",
+  "year": -2600,
+  "area": "ancient",
+  "source": "https://egymonuments.gov.eg/monuments/the-bent-pyramid",
+  "type": "funerary",
+  "wiki": "Bent Pyramid",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:bent-pyramid",
+  "ru": {
+    "name": "Ломаная пирамида",
+    "example": "Ломаная пирамида",
+    "place": "Дахшур, Египет",
+    "period": "Около 2600 г. до н. э.",
+    "history": "Фараон Снофру, основатель IV династии, возводил в Дахшуре две большие пирамиды. Южную из них легко узнать по перелому каждой грани. Примерно на половине высоты угол наклона к горизонту уменьшается с 54–55° до 43°.",
+    "structure": "Северный вход ведёт в камеру ниже уровня земли, западный открывает путь к другой камере в толще кладки. В обеих строители перекрыли пространство напуском блоков. Каждый следующий ряд выступает над предыдущим, постепенно сокращая пролёт.",
+    "legacy": "Значительная часть известняковой облицовки осталась на месте, поэтому переход между плоскостями виден по всей ширине граней. Возможная причина изменения проекта — опасения за устойчивость кладки. Более пологая вершина уменьшала вес камня над камерами.",
+    "region": "Древний мир",
+    "description": "Фараон Снофру, основатель IV династии, возводил в Дахшуре две большие пирамиды. Южную из них легко узнать по перелому каждой грани. Примерно на половине высоты угол наклона к горизонту уменьшается с 54–55° до 43°.",
+    "innovation": "Северный вход ведёт в камеру ниже уровня земли, западный открывает путь к другой камере в толще кладки. В обеих строители перекрыли пространство напуском блоков. Каждый следующий ряд выступает над предыдущим, постепенно сокращая пролёт."
+  },
+  "en": {
+    "name": "Bent Pyramid",
+    "example": "Bent Pyramid",
+    "place": "Dahshur, Egypt",
+    "period": "Around 2600 BCE",
+    "history": "Sneferu, founder of the Fourth Dynasty, built two large pyramids at Dahshur. A change in slope distinguishes the southern one. About halfway up, the angle of each face to the horizontal decreases from roughly 54–55° to 43°.",
+    "structure": "The northern entrance leads to a chamber below ground, while the western one gives access to another chamber within the masonry. Both have corbelled roofs. Each course projects beyond the one below it, gradually narrowing the span.",
+    "legacy": "Much of the limestone casing remains in place, so the break in slope can be traced across the faces. Concerns over the stability of the masonry may explain the change of plan. A shallower upper section reduced the weight of stone above the chambers.",
+    "region": "Ancient world",
+    "description": "Sneferu, founder of the Fourth Dynasty, built two large pyramids at Dahshur. A change in slope distinguishes the southern one. About halfway up, the angle of each face to the horizontal decreases from roughly 54–55° to 43°.",
+    "innovation": "The northern entrance leads to a chamber below ground, while the western one gives access to another chamber within the masonry. Both have corbelled roofs. Each course projects beyond the one below it, gradually narrowing the span."
+  },
+  "wikipedia": [
+    "Bent Pyramid",
+    "Ломаная пирамида",
+    "Q459608"
+  ],
+  "photo": {
+    "file": "assets/photos/bent-pyramid.webp",
+    "author": "lienyuan lee",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_%E6%9B%B2%E6%8A%98%E9%87%91%E5%AD%97%E5%A1%94_-_panoramio.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egypt",
+      "type": "compare",
+      "note": [
+        "У Джосера силуэт образован уступами. В Дахшуре каменщики выводили гладкие плоскости и изменили их наклон уже в ходе работ.",
+        "Djoser’s monument rises in steps. At Dahshur the masons laid smooth faces and changed their inclination midway through construction."
+      ]
+    }
+  ]
+}

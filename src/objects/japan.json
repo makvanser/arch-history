@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "japan",
+  "year": 700,
+  "source": "https://whc.unesco.org/en/list/660/",
+  "wiki": "Hōryū-ji",
+  "era": 15,
+  "culture": "east-asia",
+  "geometry": "pagoda",
+  "ru": {
+    "name": "Япония эпохи Асука",
+    "period": "Конец VI — начало VIII в.",
+    "region": "Восточная Азия",
+    "example": "Монастырь Хорю-дзи",
+    "place": "Икаруга, Япония",
+    "description": "В западном дворе рядом стоят пятиярусная пагода и главный зал Кондо. Их силуэты уравновешивают друг друга, хотя один вытянут вверх, а другой распластан под широкими крышами.",
+    "innovation": "Деревянные кронштейны на вершинах колонн поддерживают глубокие свесы крыши. Вода с черепицы падает в стороне от подножия стоек, а под карнизом получается укрытый от дождя проход."
+  },
+  "en": {
+    "name": "Asuka Japan",
+    "period": "Late 6th to early 8th century",
+    "region": "East Asia",
+    "example": "Hōryū-ji Temple",
+    "place": "Ikaruga, Japan",
+    "description": "A five-storey pagoda and the main hall, the Kondō, stand side by side in the western courtyard. Their silhouettes balance each other, one soaring upwards and the other spreading out beneath broad roofs.",
+    "innovation": "Timber brackets at the tops of the columns support deep roof overhangs. Rainwater runs off the tiles well clear of the column bases, leaving a sheltered passage beneath the eaves."
+  },
+  "wikipedia": [
+    "Hōryū-ji",
+    "Хорю-дзи",
+    "Q261932"
+  ],
+  "photo": {
+    "file": "assets/photos/japan.webp",
+    "author": "663highland",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Horyu-ji11s3200.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "korea",
+      "note": [
+        "Буддизм пришёл в Японию через Корейский полуостров. Сравните деревянную пагоду Хорю-дзи с двумя каменными пагодами Пульгукса.",
+        "Buddhism reached Japan via the Korean Peninsula. Compare the timber pagoda of Hōryū-ji with the two stone pagodas at Bulguksa."
+      ]
+    }
+  ],
+  "legacyYear": 593,
+  "date": {
+    "ru": "Конец VII — начало VIII в. (сохранившиеся здания)",
+    "en": "Late 7th to early 8th century (surviving structures)",
+    "source": "https://whc.unesco.org/en/list/660/"
+  }
+}

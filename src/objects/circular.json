@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "circular",
+  "year": 2022,
+  "source": "https://www.archdaily.com/1003606/quay-quarter-tower-3xn",
+  "wiki": "Quay Quarter Tower",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:circular",
+  "ru": {
+    "name": "Циркулярная архитектура",
+    "period": "С 2010-х годов",
+    "region": "Австралия и мир",
+    "example": "Куэй-Куортер-Тауэр",
+    "place": "Сидней, Австралия",
+    "description": "В 2022 году бюро 3XN завершило перестройку офисной высотки 1970-х годов. Новые блоки развёрнуты в сторону гавани, между ними устроены многоэтажные атриумы.",
+    "innovation": "По данным проектировщиков, сохранено 95 % исходного ядра и более 65 % прежних балок, колонн и плит. Новые перекрытия расширили старый каркас, сократив объём демонтажа."
+  },
+  "en": {
+    "name": "Circular architecture",
+    "period": "From the 2010s",
+    "region": "Australia and worldwide",
+    "example": "Quay Quarter Tower",
+    "place": "Sydney, Australia",
+    "description": "In 2022, 3XN completed the transformation of a 1970s office tower. New blocks turn towards the harbour, with multistorey atriums between them.",
+    "innovation": "According to the designers, the project retained 95% of the original core and more than 65% of the existing beams, columns and slabs. New floors extended the old frame, reducing demolition."
+  },
+  "wikipedia": [
+    "Quay Quarter Tower",
+    "Сидней",
+    "Q4652698",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/circular.webp",
+    "author": "Chris Olszewski",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Quay_Quarter_Tower,_Governor_Phillip_Tower,_Sydney,_2023,_03.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "adaptive",
+      "note": [
+        "Переустройство целого здания здесь основано на точном учёте пригодных к повторной работе элементов.",
+        "The transformation of an entire building began with a detailed inventory of components suitable for reuse."
+      ]
+    },
+    {
+      "id": "contemporary",
+      "note": [
+        "Вместо строительства башни с нуля архитекторы использовали уже существующее высотное ядро.",
+        "An existing high-rise core gave the architects a starting point for the new tower."
+      ]
+    }
+  ],
+  "legacyYear": 2010,
+  "date": {
+    "ru": "2022, реконструкция башни",
+    "en": "2022, tower redevelopment",
+    "source": "https://www.archdaily.com/1003606/quay-quarter-tower-3xn"
+  }
+}

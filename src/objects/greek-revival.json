@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "greek-revival",
+  "year": 1823,
+  "source": "https://www.britishmuseum.org/sites/default/files/2022-03/Greek_Revival_simplicity_and_splendour_large_print_guide.pdf#page=6",
+  "wiki": "British Museum",
+  "era": 6,
+  "culture": "revival",
+  "geometry": "bob:greek-revival",
+  "ru": {
+    "name": "Греческое возрождение",
+    "period": "Конец XVIII — середина XIX века",
+    "region": "Европа и США",
+    "example": "Британский музей",
+    "place": "Лондон, Великобритания",
+    "description": "На главном фасаде Роберт Смёрк развернул протяжённую ионическую колоннаду. Образ греческого храма обозначил общественное назначение музея.",
+    "innovation": "Колонны поворачивают вместе с боковыми крыльями, очерчивая двор перед входом. Более глубокий портик отмечает ось лестницы и вестибюля."
+  },
+  "en": {
+    "name": "Greek Revival",
+    "period": "Late 18th to mid-19th century",
+    "region": "Europe and the United States",
+    "example": "British Museum",
+    "place": "London, United Kingdom",
+    "description": "Robert Smirke extended an Ionic colonnade across the main façade. The image of a Greek temple signalled the museum’s civic purpose.",
+    "innovation": "The columns turn with the side wings to enclose the entrance court. A deeper portico marks the axis of the steps and entrance hall."
+  },
+  "wikipedia": [
+    "British Museum",
+    "Британский музей",
+    "Q6373"
+  ],
+  "photo": {
+    "file": "assets/photos/greek-revival.webp",
+    "author": "Ham",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "ionic",
+      "note": [
+        "Волюты капителей напрямую отсылают к ионическим образцам.",
+        "The scrolls of the capitals refer directly to Ionic precedents."
+      ]
+    },
+    {
+      "id": "neoclassical",
+      "note": [
+        "Внутри неоклассического движения выделился интерес именно к греческим памятникам.",
+        "A particular interest in Greek monuments emerged within the wider Neoclassical movement."
+      ]
+    }
+  ],
+  "legacyYear": 1780,
+  "date": {
+    "ru": "С 1823 г., восточное крыло",
+    "en": "East wing begun in 1823",
+    "source": "https://www.britishmuseum.org/sites/default/files/2020-08/R2-Collecting-the-World_LPG.pdf#page=32"
+  }
+}

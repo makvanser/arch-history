@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "caral",
+  "year": -3000,
+  "source": "https://whc.unesco.org/en/list/1269/",
+  "wiki": "Caral",
+  "era": 17,
+  "culture": "americas",
+  "geometry": "bob:caral",
+  "ru": {
+    "name": "Ранние города Анд",
+    "period": "III тыс. до н. э.",
+    "region": "Южная Америка",
+    "example": "Караль",
+    "place": "Долина Супе, Перу",
+    "description": "Над зелёной долиной реки на сухой террасе стоят шесть крупных ступенчатых сооружений. У подножия некоторых из них круглые площади утоплены в грунт, и на площадь нужно спускаться.",
+    "innovation": "Для заполнения платформ строители плели из растительного волокна сетчатые мешки, шикры. В них собирали камни и целыми мешками укладывали внутри кладки. Так мелкие камни оставались собраны в отдельные блоки."
+  },
+  "en": {
+    "name": "Early Andean cities",
+    "period": "3rd millennium BC",
+    "region": "South America",
+    "example": "Caral",
+    "place": "Supe Valley, Peru",
+    "description": "Six large stepped structures stand on a dry terrace above the green river valley. At the foot of some, visitors descend into sunken circular plazas.",
+    "innovation": "To fill the platforms, builders wove net bags called shicras from plant fibres. They packed them with stones and laid the bags within the masonry, keeping small stones together in discrete units."
+  },
+  "wikipedia": [
+    "Caral",
+    "Караль",
+    "Q219279"
+  ],
+  "photo": {
+    "file": "assets/photos/caral.webp",
+    "author": "Jon Gudorf Photography",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mayor_Pyramid_and_circular_enclosure._Caral,_Peru.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "neolithic",
+      "note": [
+        "Сопоставьте две независимо возникшие формы общественного пространства. В Карале это заглублённая площадь, в Гёбекли-Тепе каменная ограда с парными столбами.",
+        "Compare two forms of communal space that developed independently. Caral has a sunken plaza and Göbekli Tepe a stone enclosure with paired pillars."
+      ]
+    },
+    {
+      "id": "chimu",
+      "note": [
+        "Сухое побережье Перу сохранило и каменно-земляные платформы Караля, и стены из сырца в Чан-Чане.",
+        "Peru’s arid coast has preserved both the stone and earth platforms of Caral and the mudbrick walls of Chan Chan."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около 3000–1800 гг. до н. э.",
+    "en": "c. 3000–1800 BCE",
+    "source": "https://zonacaral.gob.pe/es/ruta-caral/ciudad-sagrada-de-caral/"
+  }
+}

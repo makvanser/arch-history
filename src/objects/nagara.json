@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "nagara",
+  "year": 1025,
+  "source": "https://whc.unesco.org/en/list/240/",
+  "wiki": "Kandariya Mahadeva Temple",
+  "era": 15,
+  "culture": "south-asia",
+  "geometry": "bob:nagara",
+  "ru": {
+    "name": "Североиндийский стиль нагара",
+    "period": "С VII в.",
+    "region": "Южная Азия",
+    "example": "Храм Кандарья-Махадева",
+    "place": "Кхаджурахо, Индия",
+    "description": "От входа через колонные залы к святилищу Шивы ведёт последовательность всё более высоких помещений. Снаружи её можно прочитать по силуэту храма XI века.",
+    "innovation": "Криволинейная башня над святилищем называется шикхарой. Вокруг неё группируются уменьшенные подобия той же формы. Ряды малых башен подводят взгляд к ребристому диску на вершине."
+  },
+  "en": {
+    "name": "North Indian Nagara style",
+    "period": "From the 7th century",
+    "region": "South Asia",
+    "example": "Kandariya Mahadeva Temple",
+    "place": "Khajuraho, India",
+    "description": "A sequence of increasingly tall spaces leads from the entrance through pillared halls to the sanctuary of Shiva. The silhouette of this 11th-century temple reveals the sequence from outside.",
+    "innovation": "The curving tower above the sanctuary is called a shikhara. Smaller versions of the same form cluster around it. Rows of little towers draw the eye towards the ribbed disc at the summit."
+  },
+  "wikipedia": [
+    "Kandariya Mahadeva Temple",
+    "Кандарья-Махадева",
+    "Q648390"
+  ],
+  "photo": {
+    "file": "assets/photos/nagara.webp",
+    "author": "Itsmalay~commonswiki",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kandariya_Mahadev_General_view.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "delhi",
+      "note": [
+        "Вертикальные рёбра башни храма и каннелюры минарета позволяют сравнить два способа расчленить высокий каменный объём.",
+        "The vertical ribs of the temple tower and the flutes of the minaret illustrate two ways of articulating a tall stone structure."
+      ]
+    }
+  ],
+  "legacyYear": 600,
+  "date": {
+    "ru": "Около 1025–1050 гг.",
+    "en": "c. 1025–1050",
+    "source": "https://en.wikipedia.org/wiki/Kandariya_Mahadeva_Temple"
+  }
+}

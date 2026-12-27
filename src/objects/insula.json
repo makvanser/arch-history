@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "insula",
+  "year": 100,
+  "area": "rome",
+  "source": "https://www.turismoroma.it/en/node/1104",
+  "type": "house",
+  "wiki": "Insula dell'Ara Coeli",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:insula",
+  "ru": {
+    "name": "Инсула у Аракоэли",
+    "example": "Инсула у Аракоэли",
+    "place": "Рим, Италия",
+    "period": "II век н. э.",
+    "history": "У подножия Капитолия сохранилась часть доходного дома. Во II веке на дорогой земле рядом с центром города строители разместили под одной крышей мастерские, лавки и съёмные квартиры. Дом насчитывал по меньшей мере пять уровней. На одном участке могли жить сразу несколько семей с разным достатком.",
+    "structure": "Крупные арки портика выходили на улицу. За ними торговцы могли подняться из лавок в жилые антресоли. Выше находились просторные светлые комнаты, а на верхних ярусах жильцам приходилось довольствоваться небольшими помещениями с долгим подъёмом по лестнице.",
+    "legacy": "Современный тротуар проходит на высоте третьего уровня античного здания. Разницу отметок обнаружили в 1930-х годах, когда здесь разбирали церковь Санта-Рита. Средневековая колокольня и фрагмент фрески над римской кладкой сохранили следы промежуточного этапа застройки.",
+    "region": "Древний Рим",
+    "description": "У подножия Капитолия сохранилась часть доходного дома. Во II веке на дорогой земле рядом с центром города строители разместили под одной крышей мастерские, лавки и съёмные квартиры. Дом насчитывал по меньшей мере пять уровней. На одном участке могли жить сразу несколько семей с разным достатком.",
+    "innovation": "Крупные арки портика выходили на улицу. За ними торговцы могли подняться из лавок в жилые антресоли. Выше находились просторные светлые комнаты, а на верхних ярусах жильцам приходилось довольствоваться небольшими помещениями с долгим подъёмом по лестнице."
+  },
+  "en": {
+    "name": "Insula at Ara Coeli",
+    "example": "Insula at Ara Coeli",
+    "place": "Rome, Italy",
+    "period": "2nd century CE",
+    "history": "Part of a Roman apartment block survives at the foot of the Capitoline Hill. In the second century, builders combined workshops, shops and rental housing on expensive land close to the city centre. The building had at least five levels. The same plot could house several families of different means.",
+    "structure": "Large portico arches faced the street. Behind them, traders could climb from their shops to living quarters on mezzanines. Larger, well-lit apartments occupied the next level, while residents near the roof had smaller rooms and a long climb home.",
+    "legacy": "Today the pavement runs past the third level of the ancient block. The difference in ground levels became visible in the 1930s when the church of Santa Rita was dismantled. A medieval bell tower and part of a fresco above the Roman masonry record an intervening phase of occupation.",
+    "region": "Ancient Rome",
+    "description": "Part of a Roman apartment block survives at the foot of the Capitoline Hill. In the second century, builders combined workshops, shops and rental housing on expensive land close to the city centre. The building had at least five levels. The same plot could house several families of different means.",
+    "innovation": "Large portico arches faced the street. Behind them, traders could climb from their shops to living quarters on mezzanines. Larger, well-lit apartments occupied the next level, while residents near the roof had smaller rooms and a long climb home."
+  },
+  "wikipedia": [
+    "Insula dell'Ara Coeli",
+    "Инсула Арачели",
+    "Q2249182"
+  ],
+  "photo": {
+    "file": "assets/photos/insula.webp",
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Insula_Ara_Coeli_-_Rome_(IT62)_-_2021-08-27_-_2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pompeii",
+      "type": "compare",
+      "note": [
+        "В доме Фавна комнаты одной семьи группировались вокруг дворов. Здесь семьи делили здание по этажам.",
+        "The House of the Faun arranged a single household around courtyards. Here several households shared a building vertically."
+      ]
+    }
+  ]
+}

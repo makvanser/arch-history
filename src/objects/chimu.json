@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "chimu",
+  "year": 850,
+  "source": "https://whc.unesco.org/en/list/366/",
+  "wiki": "Chan Chan",
+  "era": 17,
+  "culture": "americas",
+  "geometry": "bob:chimu",
+  "ru": {
+    "name": "Архитектура чиму",
+    "period": "X–XV вв.",
+    "region": "Южная Америка",
+    "example": "Чан-Чан",
+    "place": "Трухильо, Перу",
+    "description": "Столица царства Чимор разделена на обнесённые стенами комплексы с площадями, помещениями для приёмов и складами. В длинных коридорах повторяются рельефы рыб, птиц и сетей.",
+    "innovation": "Мастера формовали кирпич из влажного грунта и сушили его на солнце. Поверх стены наносили тонкий глиняный слой, в котором можно было моделировать рельеф. Сильные ливни размывают эту оболочку."
+  },
+  "en": {
+    "name": "Chimú architecture",
+    "period": "10th–15th centuries",
+    "region": "South America",
+    "example": "Chan Chan",
+    "place": "Trujillo, Peru",
+    "description": "The capital of the kingdom of Chimor comprises walled compounds with plazas, audience chambers and storerooms. Reliefs of fish, birds and nets repeat along the corridors.",
+    "innovation": "Builders moulded bricks from damp earth and dried them in the sun. They applied a thin layer of clay to the wall and modelled reliefs in it. Heavy downpours erode this outer layer."
+  },
+  "wikipedia": [
+    "Chan Chan",
+    "Чан-Чан",
+    "Q277540"
+  ],
+  "photo": {
+    "file": "assets/photos/chimu.webp",
+    "author": "Håkan Svensson",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chan_chan_view1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "mesopotamia",
+      "note": [
+        "В Уре сырец прикрыт обожжённым кирпичом, а в Чан-Чане поверхность защищает возобновляемая земляная штукатурка.",
+        "Fired bricks protect the mudbrick core at Ur. At Chan Chan a renewable coat of earthen plaster protects the surface."
+      ]
+    }
+  ],
+  "legacyYear": 900,
+  "date": {
+    "ru": "Около 850–900 гг. (первые постройки)",
+    "en": "c. 850–900 (earliest buildings)",
+    "source": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2021/05/resoluciones-ministeriales/rm130-2021-dm-mc-anexo.pdf#page=144"
+  }
+}

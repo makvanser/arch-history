@@ -1,0 +1,180 @@
+[
+  [
+    0,
+    "origins",
+    "Доистория",
+    "Prehistory",
+    [
+      "prehistoric"
+    ]
+  ],
+  [
+    9,
+    "egypt",
+    "Древний Египет",
+    "Ancient Egypt",
+    [
+      "egypt"
+    ]
+  ],
+  [
+    10,
+    "east",
+    "Передняя Азия",
+    "West Asia",
+    [
+      "near-east",
+      "iran"
+    ]
+  ],
+  [
+    11,
+    "aegean",
+    "Эгейский мир",
+    "Aegean world",
+    [
+      "aegean"
+    ]
+  ],
+  [
+    1,
+    "greece",
+    "Древняя Греция",
+    "Ancient Greece",
+    [
+      "greece"
+    ]
+  ],
+  [
+    12,
+    "etruria",
+    "Этрурия",
+    "Etruria",
+    [
+      "etruria"
+    ]
+  ],
+  [
+    2,
+    "rome",
+    "Древний Рим",
+    "Ancient Rome",
+    [
+      "rome"
+    ]
+  ],
+  [
+    13,
+    "byzantium",
+    "Раннее христианство и Византия",
+    "Early Christian and Byzantine",
+    [
+      "byzantium"
+    ]
+  ],
+  [
+    3,
+    "gothic",
+    "Средневековье",
+    "Middle Ages",
+    [
+      "medieval-europe",
+      "caucasus"
+    ]
+  ],
+  [
+    14,
+    "islamic",
+    "Исламский мир",
+    "Islamic world",
+    [
+      "islamic"
+    ]
+  ],
+  [
+    15,
+    "asia",
+    "Южная и Восточная Азия",
+    "South and East Asia",
+    [
+      "south-asia",
+      "east-asia",
+      "southeast-asia"
+    ]
+  ],
+  [
+    16,
+    "africa",
+    "Африка южнее Египта",
+    "Africa beyond Egypt",
+    [
+      "africa"
+    ]
+  ],
+  [
+    17,
+    "americas",
+    "Америка до Колумба",
+    "Pre-Columbian Americas",
+    [
+      "americas"
+    ]
+  ],
+  [
+    4,
+    "renaissance",
+    "Возрождение",
+    "Renaissance",
+    [
+      "renaissance"
+    ]
+  ],
+  [
+    5,
+    "baroque",
+    "Новое время",
+    "Early modern",
+    [
+      "baroque"
+    ]
+  ],
+  [
+    6,
+    "industrial",
+    "Долгий XIX век",
+    "Long 19th century",
+    [
+      "revival",
+      "industry",
+      "art-nouveau"
+    ]
+  ],
+  [
+    7,
+    "modernism",
+    "Авангард и модернизм",
+    "Avant-garde and modernism",
+    [
+      "avant-garde",
+      "modernism"
+    ]
+  ],
+  [
+    18,
+    "postwar",
+    "После 1945 года",
+    "Postwar",
+    [
+      "postwar"
+    ]
+  ],
+  [
+    8,
+    "contemporary",
+    "Современность",
+    "Contemporary",
+    [
+      "contemporary"
+    ]
+  ]
+]

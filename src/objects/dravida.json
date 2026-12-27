@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "dravida",
+  "year": 1003,
+  "source": "https://asi.nic.in/pages/WorldHeritageCholaTemples",
+  "wiki": "Brihadisvara Temple",
+  "era": 15,
+  "culture": "south-asia",
+  "geometry": "bob:dravida",
+  "ru": {
+    "name": "Дравидийский стиль",
+    "period": "С VII в.",
+    "region": "Южная Азия",
+    "example": "Храм Брихадишвара",
+    "place": "Танджавур, Индия",
+    "description": "Над большим двором храма Шивы, построенного при царе Раджарадже I около 1010 года, возвышается башня святилища. Снизу легко проследить её горизонтальные ярусы до округлого завершения.",
+    "innovation": "Каждый следующий ярус занимает меньшую площадь, чем предыдущий. Уступы повторяются в миниатюрных святилищах по краям. Так из множества небольших каменных форм складывается единая пирамида."
+  },
+  "en": {
+    "name": "Dravidian style",
+    "period": "From the 7th century",
+    "region": "South Asia",
+    "example": "Brihadisvara Temple",
+    "place": "Thanjavur, India",
+    "description": "The sanctuary tower rises above the great courtyard of this temple to Shiva, built under King Rajaraja I around 1010. From below it is easy to trace the horizontal tiers up to the rounded crown.",
+    "innovation": "Each tier occupies less space than the one below. Miniature shrines along the edges echo the setbacks. Many small stone forms thus combine into a single pyramid."
+  },
+  "wikipedia": [
+    "Brihadisvara Temple",
+    "Брахадисвара",
+    "Q916943"
+  ],
+  "photo": {
+    "file": "assets/photos/dravida.webp",
+    "author": "Original: Rainer Halama Derivative work: UnpetitproleX",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_(edit).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "nagara",
+      "note": [
+        "У дравидийской башни глаз следует за ярусами, у североиндийской шикхары за непрерывными кривыми рёбрами.",
+        "The eye follows the tiers of a Dravidian tower and the unbroken curving ribs of a northern Indian shikhara."
+      ]
+    },
+    {
+      "id": "khmer",
+      "note": [
+        "В Танджавуре и Ангкоре главная башня отмечает центр культа, но в Ангкоре её окружают четыре угловые.",
+        "At Thanjavur and Angkor the main tower marks the centre of worship. At Angkor four corner towers surround it."
+      ]
+    }
+  ],
+  "legacyYear": 600,
+  "date": {
+    "ru": "Около 1003–1010 гг.",
+    "en": "c. 1003–1010",
+    "source": "https://whc.unesco.org/en/list/250/"
+  }
+}

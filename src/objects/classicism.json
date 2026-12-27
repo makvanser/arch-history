@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "id": "classicism",
+  "year": 1661,
+  "source": "https://en.chateauversailles.fr/one-palace-multi-facetted-history",
+  "wiki": "Palace of Versailles",
+  "era": 5,
+  "culture": "classicism",
+  "geometry": "bob:classicism",
+  "ru": {
+    "name": "Классицизм",
+    "period": "XVII–XVIII века",
+    "region": "Франция",
+    "example": "Версальский дворец",
+    "place": "Версаль, Франция",
+    "description": "Регулярный ритм окон и ордера объединяет длинный садовый фасад. Из центра дворца взгляд проходит через партеры к Большому каналу.",
+    "innovation": "Андре Ленотр выстроил главный вид по продольной оси. Боковые аллеи ведут в боскеты, зелёные «комнаты», скрытые за стрижеными стенами."
+  },
+  "en": {
+    "name": "Classicism",
+    "period": "17th–18th centuries",
+    "region": "France",
+    "example": "Palace of Versailles",
+    "place": "Versailles, France",
+    "description": "A regular rhythm of windows and classical orders unifies the long garden façade. From the palace centre, the eye travels across the parterres to the Grand Canal.",
+    "innovation": "André Le Nôtre aligned the main vista with the long axis. Side avenues lead into bosquets, green rooms concealed behind walls of clipped foliage."
+  },
+  "wikipedia": [
+    "Palace of Versailles",
+    "Версаль",
+    "Q2946"
+  ],
+  "photo": {
+    "file": "assets/photos/classicism.webp",
+    "author": "ToucanWings",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Versailles_Palace_(FRA)_%E2%80%93_Equestrian_Olympic_Venue.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "renaissance",
+      "note": [
+        "Симметрия дворцов Возрождения стала принципом планировки целого ландшафта.",
+        "The symmetry of Renaissance palaces became the organising principle of an entire landscape."
+      ]
+    },
+    {
+      "id": "baroque",
+      "note": [
+        "В одном ансамбле классическая ясность фасада соседствует с барочной режиссурой парадных пространств.",
+        "The classical clarity of the façade coexists with the Baroque staging of ceremonial spaces."
+      ]
+    }
+  ],
+  "legacyYear": 1630,
+  "date": {
+    "ru": "С 1661 г., расширение при Людовике XIV",
+    "en": "From 1661, expansion under Louis XIV",
+    "source": "https://en.chateauversailles.fr/le-notre"
+  },
+  "study": {
+    "original": "Château de Versailles",
+    "lang": "fr",
+    "architect": [
+      "Луи Лево, Франсуа д’Орбе, Жюль Ардуэн-Мансар",
+      "Louis Le Vau, François d’Orbay, Jules Hardouin-Mansart"
+    ],
+    "garden": [
+      "Андре Ленотр",
+      "André Le Nôtre"
+    ],
+    "decor": [
+      "Шарль Лебрен",
+      "Charles Le Brun"
+    ],
+    "date": [
+      "С 1661 года при Людовике XIV. Капелла завершена в 1710 году, опера открыта в 1770-м.",
+      "From 1661 under Louis XIV. Chapel completed in 1710, opera inaugurated in 1770."
+    ],
+    "era": [
+      "Франция XVII–XVIII веков",
+      "17th–18th-century France"
+    ],
+    "style": [
+      "Французский классицизм, барокко",
+      "French Classicism and Baroque"
+    ],
+    "type": [
+      "Дворцово-парковый ансамбль",
+      "Royal palace and gardens"
+    ],
+    "intro": [
+      "У Версаля два разных лица. Со стороны города дворец раскрывается чередой дворов, в глубине которых видны кирпичные стены и высокие кровли старого замка. Из сада тот же дворец кажется единым протяжённым зданием из светлого камня. Разница объясняется тем, как Людовик XIV расширял охотничью резиденцию своего отца Людовика XIII. В центре нового ансамбля сохранился старый замок.",
+      "Versailles has two distinct faces. From the town, a succession of courtyards leads to the brick walls and steep roofs of the old château. From the gardens the same palace appears to be one long building of pale stone. This difference records how Louis XIV enlarged the hunting residence of his father Louis XIII. The earlier château survives at the heart of the new complex."
+    ],
+    "history": [
+      "В 1661 году Людовик XIV поручил Андре Ленотру преобразить сады. После празднеств 1668 года Луи Лево окружил старый замок с трёх сторон новым корпусом, получившим название «оболочка». В нём разместились парадные апартаменты короля и королевы. После смерти Лево в 1670 году работы продолжил Франсуа д’Орбе. Жюль Ардуэн-Мансар возвёл южное и северное крылья и устроил Зеркальную галерею. В 1682 году Версаль стал постоянной резиденцией двора и правительства.",
+      "In 1661 Louis XIV commissioned André Le Nôtre to transform the gardens. After the festivities of 1668, Louis Le Vau wrapped three sides of the earlier château in a new building known as the Envelope. It housed the State Apartments of the king and queen. François d’Orbay continued the work after Le Vau died in 1670. Jules Hardouin-Mansart built the south and north wings and created the Hall of Mirrors. In 1682 the court and government settled at Versailles."
+    ],
+    "composition": [
+      "Подойдите к дворцу с востока. За широким двором открывается Королевский двор, за ним ещё более узкий Мраморный. С западной стороны последовательность обратная. От окон галереи взгляд проходит между двумя бассейнами Водного партера к фонтану Латоны, вдоль Зелёного ковра к фонтану Аполлона и дальше по Большому каналу. Ленотр пересёк эту ось поперечными аллеями. Стоит свернуть за стену зелени, и дальняя перспектива сменяется замкнутым пространством боскета.",
+      "Approach from the east. Beyond a broad forecourt lies the Royal Courtyard and then the narrower Marble Courtyard. To the west the sequence opens out. From the gallery windows the eye travels between the two pools of the Water Parterre towards Latona’s Fountain, down the Royal Way to Apollo’s Fountain and along the Grand Canal. Le Nôtre crossed this axis with transverse walks. A turn behind a clipped hedge exchanges the distant prospect for the enclosure of a grove."
+    ],
+    "materials": [
+      "В Мраморном дворе белокаменные обрамления выделяются на фоне красного кирпича, над карнизом поднимаются крутые скаты под сланцем. На садовом фасаде Лево скрыл низкие кровли за каменной балюстрадой. Иной силуэт у Королевской капеллы. Над двумя уровнями её интерьера поднимается высокая кровля. С верхней трибуны король присутствовал на мессе. Капеллу по проекту Ардуэна-Мансара после его смерти завершил Робер де Кот в 1710 году.",
+      "In the Marble Courtyard white stone dressings stand out against red brick and steep slate roofs rise above the cornice. On the garden side Le Vau concealed low roofs behind a stone balustrade. The Royal Chapel has a distinctive high roof above a two-level interior. The king attended Mass from the upper tribune. After Hardouin-Mansart died, Robert de Cotte completed his design for the chapel in 1710."
+    ],
+    "features": [
+      "В 1678–1684 годах Ардуэн-Мансар заменил открытую террасу между королевскими апартаментами крытой галереей длиной 73 метра. Напротив семнадцати окон он расположил столько же арок с 357 зеркалами. Они отражают сад и повторяют ритм настоящих проёмов. Между арками стоят пилястры из красного мрамора с капителями из золочёной бронзы. На своде Шарль Лебрен в тридцати композициях представил события правления Людовика XIV.",
+      "Between 1678 and 1684 Hardouin-Mansart replaced the open terrace between the royal apartments with a gallery 73 metres long. Opposite seventeen windows he placed seventeen arches containing 357 mirrors. They reflect the garden and repeat the rhythm of the real openings. Red marble pilasters carry gilded bronze capitals. On the vault Charles Le Brun depicted events from the reign of Louis XIV in thirty compositions."
+    ],
+    "impact": [
+      "Версаль показывает, как архитектура организовывала жизнь двора. Галерея связывала апартаменты, служила местом повседневных встреч и могла превращаться в зал дипломатических приёмов. В дни больших торжеств посол проходил почти всю её длину к трону. Парадный маршрут продолжал меняться и при Людовике XV. В северном конце дворца Анж-Жак Габриель построил Королевскую оперу, открытую в 1770 году к свадьбе будущего Людовика XVI и Марии-Антуанетты.",
+      "Versailles shows how architecture shaped court life. The gallery linked the apartments, provided a meeting place on ordinary days and could become a setting for diplomatic receptions. On great occasions an ambassador walked almost its entire length to reach the throne. Ceremonial spaces continued to evolve under Louis XV. At the northern end of the palace Ange-Jacques Gabriel built the Royal Opera, inaugurated in 1770 for the wedding of the future Louis XVI and Marie Antoinette."
+    ],
+    "fact": [
+      "До Зеркальной галереи на этом месте была открытая терраса с видом на сады.",
+      "An open terrace overlooking the gardens occupied the site of the Hall of Mirrors."
+    ],
+    "key": [
+      [
+        "Лево сохранил замок Людовика XIII внутри нового корпуса.",
+        "Ардуэн-Мансар построил галерею и два длинных крыла.",
+        "Ленотр связал дворец и Большой канал общей осью.",
+        "17 зеркальных арок отвечают 17 окнам.",
+        "Лебрен написал цикл росписей свода."
+      ],
+      [
+        "Le Vau retained the château of Louis XIII inside the Envelope.",
+        "Hardouin-Mansart built the gallery and two long wings.",
+        "Le Nôtre aligned the palace and Grand Canal.",
+        "17 mirrored arches face 17 windows.",
+        "Le Brun painted the vault cycle."
+      ]
+    ],
+    "sources": [
+      "https://en.chateauversailles.fr/discover/history/great-characters/louis-vau",
+      "https://en.chateauversailles.fr/discover/history/great-characters/jules-hardouin-mansart",
+      "https://en.chateauversailles.fr/marvels-palace",
+      "https://en.chateauversailles.fr/discover/estate/palace/hall-mirrors",
+      "https://en.chateauversailles.fr/discover/estate/palace/royal-chapel",
+      "https://en.chateauversailles.fr/discover/estate/palace/royal-opera",
+      "https://en.chateauversailles.fr/gardens-and-groves",
+      "https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682",
+      "https://www.chateauversailles.fr/sites/default/files/domaine_2011.pdf"
+    ],
+    "sourceTitles": {
+      "https://en.chateauversailles.fr/one-palace-multi-facetted-history": [
+        "История Версаля",
+        "Palace history"
+      ],
+      "https://en.chateauversailles.fr/le-notre": [
+        "Андре Ленотр",
+        "André Le Nôtre"
+      ],
+      "https://en.chateauversailles.fr/discover/history/great-characters/louis-vau": [
+        "Луи Лево",
+        "Louis Le Vau"
+      ],
+      "https://en.chateauversailles.fr/discover/history/great-characters/jules-hardouin-mansart": [
+        "Жюль Ардуэн-Мансар",
+        "Jules Hardouin-Mansart"
+      ],
+      "https://en.chateauversailles.fr/marvels-palace": [
+        "Фасады дворца",
+        "Palace façades"
+      ],
+      "https://en.chateauversailles.fr/discover/estate/palace/hall-mirrors": [
+        "Зеркальная галерея",
+        "Hall of Mirrors"
+      ],
+      "https://en.chateauversailles.fr/discover/estate/palace/royal-chapel": [
+        "Королевская капелла",
+        "Royal Chapel"
+      ],
+      "https://en.chateauversailles.fr/discover/estate/palace/royal-opera": [
+        "Королевская опера",
+        "Royal Opera"
+      ],
+      "https://en.chateauversailles.fr/gardens-and-groves": [
+        "Сады и боскеты",
+        "Gardens and groves"
+      ],
+      "https://en.chateauversailles.fr/discover/history/key-dates/versailles-capital-kingdom-1682": [
+        "Переезд двора в 1682 году",
+        "The court in 1682"
+      ],
+      "https://www.chateauversailles.fr/sites/default/files/domaine_2011.pdf": [
+        "План ансамбля (PDF)",
+        "Estate plan (PDF)"
+      ]
+    }
+  }
+}

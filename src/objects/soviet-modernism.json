@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "soviet-modernism",
+  "year": 1961,
+  "source": "https://kremlinpalace.org/about",
+  "wiki": "State Kremlin Palace",
+  "era": 18,
+  "culture": "postwar",
+  "geometry": "bob:soviet-modernism",
+  "ru": {
+    "name": "Советский модернизм",
+    "period": "Середина 1950-х — 1991 год",
+    "region": "СССР",
+    "example": "Кремлёвский дворец съездов",
+    "place": "Москва, Россия",
+    "description": "Построенный в 1961 году дворец обращён к Кремлю ритмом светлых пилонов и остекления. Мрамор, стекло и анодированный алюминий задают облик большого общественного здания.",
+    "innovation": "Часть помещений опустили ниже уровня земли, ограничив высоту фасадов. Прозрачный наружный пояс освещает фойе вокруг закрытого зрительного зала."
+  },
+  "en": {
+    "name": "Soviet Modernism",
+    "period": "Mid-1950s to 1991",
+    "region": "USSR",
+    "example": "Kremlin Palace of Congresses",
+    "place": "Moscow, Russia",
+    "description": "Built in 1961, the palace presents a rhythm of pale piers and glazing to the Kremlin. Marble, glass and anodised aluminium define the appearance of this large public building.",
+    "innovation": "Placing some rooms below ground limited the height of the façades. A transparent perimeter brings daylight into foyers surrounding the enclosed auditorium."
+  },
+  "wikipedia": [
+    "State Kremlin Palace",
+    "Государственный Кремлёвский дворец",
+    "Q2033910"
+  ],
+  "photo": {
+    "file": "assets/photos/soviet-modernism.webp",
+    "author": "Валерий Дед",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86_%D1%81%D1%8A%D0%B5%D0%B7%D0%B4%D0%BE%D0%B2_-_panoramio.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "stalinist",
+      "note": [
+        "В парадной архитектуре на смену ордерной декорации приходят крупные плоскости стекла и камня.",
+        "Large planes of glass and stone replace the classical orders in ceremonial architecture."
+      ]
+    },
+    {
+      "id": "international",
+      "note": [
+        "Ровный шаг опор и протяжённое остекление сближают дворец с международным модернизмом.",
+        "Regularly spaced supports and long expanses of glazing connect the palace with international Modernism."
+      ]
+    }
+  ],
+  "legacyYear": 1955,
+  "date": {
+    "ru": "Открыт в 1961 г.",
+    "en": "Opened in 1961",
+    "source": "https://en.wikipedia.org/wiki/State_Kremlin_Palace"
+  }
+}

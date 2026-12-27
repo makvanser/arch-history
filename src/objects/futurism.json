@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "futurism",
+  "year": 1916,
+  "source": "https://dialecticsofmodernity.manchester.ac.uk/essay/809-giacomo-matte-trucco-fiat-lingotto-1915-1926/",
+  "wiki": "Lingotto",
+  "era": 7,
+  "culture": "avant-garde",
+  "geometry": "bob:futurism",
+  "ru": {
+    "name": "Футуризм",
+    "period": "1910–1930-е годы",
+    "region": "Италия",
+    "example": "Завод «Линготто»",
+    "place": "Турин, Италия",
+    "description": "Футуристы представляли город как непрерывное движение машин, лифтов и поездов. Завод Джакомо Матте-Трукко даёт наглядную параллель этим проектам, хотя создавался как производственный комплекс.",
+    "innovation": "Сборка автомобилей продвигалась от нижних этажей к верхним. На крыше готовые машины выходили на испытательный трек с виражами."
+  },
+  "en": {
+    "name": "Futurism",
+    "period": "1910s–1930s",
+    "region": "Italy",
+    "example": "Lingotto factory",
+    "place": "Turin, Italy",
+    "description": "The Futurists imagined a city of machines, lifts and trains in perpetual motion. Giacomo Mattè-Trucco’s factory, designed for industrial production, offers a vivid parallel to those visions.",
+    "innovation": "Car assembly progressed upwards from the lower floors. Finished cars emerged onto a rooftop test track with banked bends."
+  },
+  "wikipedia": [
+    "Lingotto",
+    "Линготто",
+    "Q1478414"
+  ],
+  "photo": {
+    "file": "assets/photos/futurism.webp",
+    "author": "Dgtmedia – Simone",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fiat_Lingotto_veduta-1928.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "industrial",
+      "note": [
+        "Многоэтажное производство превращает движение по технологической цепочке в главный сюжет здания.",
+        "Production across multiple floors makes movement along the assembly line the defining feature of the building."
+      ]
+    }
+  ],
+  "legacyYear": 1914,
+  "date": {
+    "ru": "1916–1923, строительство завода",
+    "en": "1916–1923, factory construction",
+    "source": "https://en.wikipedia.org/wiki/Lingotto"
+  }
+}

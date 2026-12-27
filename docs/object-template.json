@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "id": "constantine",
+  "year": 312,
+  "source": "https://www.turismoroma.it/en/places/arch-costantine",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "constantine",
+  "ru": {
+    "name": "Арка Константина",
+    "period": "315 г. н. э.",
+    "region": "Поздняя античность",
+    "example": "Триумфальная арка Константина",
+    "place": "Рим, Италия",
+    "description": "Сенат посвятил арку Константину спустя три года после победы над Максенцием у Мульвиева моста. Один высокий проезд и два малых открываются на путь, по которому шли триумфальные процессии.",
+    "innovation": "В новую кладку включили рельефы времён Траяна, Адриана и Марка Аврелия. У ряда фигур заново высекли лица, придав им черты Константина. Такие детали, перенесённые из прежних построек, называют сполиями."
+  },
+  "en": {
+    "name": "Arch of Constantine",
+    "period": "315 CE",
+    "region": "Late Antiquity",
+    "example": "Triumphal arch of Constantine",
+    "place": "Rome, Italy",
+    "description": "The Senate dedicated the arch to Constantine three years after his victory over Maxentius at the Milvian Bridge. One tall opening and two smaller ones face the route of triumphal processions.",
+    "innovation": "Builders incorporated reliefs from the reigns of Trajan, Hadrian and Marcus Aurelius into the new masonry. Sculptors recut some faces to resemble Constantine. Elements reused from earlier monuments are called spolia."
+  },
+  "wikipedia": [
+    "Arch of Constantine",
+    "Триумфальная арка Константина",
+    "Q5786"
+  ],
+  "photo": {
+    "file": "assets/photos/constantine.webp",
+    "author": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "colosseum",
+      "note": [
+        "Арка стоит рядом с Колизеем. В амфитеатре ряд равных проёмов распределял зрителей, в памятнике главный проём выделял ось торжественного шествия.",
+        "The arch stands beside the Colosseum. A series of equal openings distributed spectators around the amphitheatre, while the largest opening of the arch marked the axis of the procession."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "312–315 гг. н. э.",
+    "en": "AD 312–315",
+    "source": "https://colosseo.it/en/area/arch-of-constantine-and-meta-sudans/"
+  },
+  "shortName": [
+    "Арка Константина",
+    "Arch of Constantine"
+  ]
+}

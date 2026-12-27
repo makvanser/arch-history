@@ -1,0 +1,114 @@
+{
+  "prehistoric": [
+    "Ранние мегалиты",
+    "Early megaliths"
+  ],
+  "egypt": [
+    "Древний Египет",
+    "Ancient Egypt"
+  ],
+  "near-east": [
+    "Месопотамия",
+    "Mesopotamia"
+  ],
+  "iran": [
+    "Иран и Элам",
+    "Iran and Elam"
+  ],
+  "aegean": [
+    "Эгейский мир",
+    "Bronze Age Aegean"
+  ],
+  "greece": [
+    "Древняя Греция",
+    "Ancient Greece"
+  ],
+  "rome": [
+    "Древний Рим",
+    "Ancient Rome"
+  ],
+  "etruria": [
+    "Этрурия",
+    "Etruria"
+  ],
+  "americas": [
+    "Доколумбова Америка",
+    "Pre-Columbian Americas"
+  ],
+  "africa": [
+    "Нубия, Эфиопия и Зимбабве",
+    "Nubia, Ethiopia and Zimbabwe"
+  ],
+  "south-asia": [
+    "Южная Азия",
+    "South Asia"
+  ],
+  "east-asia": [
+    "Восточная Азия",
+    "East Asia"
+  ],
+  "southeast-asia": [
+    "Юго-Восточная Азия",
+    "Southeast Asia"
+  ],
+  "byzantium": [
+    "Раннее христианство и Византия",
+    "Early Christianity and Byzantium"
+  ],
+  "islamic": [
+    "Исламская архитектура",
+    "Islamic architecture"
+  ],
+  "medieval-europe": [
+    "Средневековая Европа",
+    "Medieval Europe"
+  ],
+  "caucasus": [
+    "Кавказ",
+    "Caucasus"
+  ],
+  "russia": [
+    "Русская архитектура",
+    "Russian architecture"
+  ],
+  "renaissance": [
+    "Возрождение и маньеризм",
+    "Renaissance and Mannerism"
+  ],
+  "baroque": [
+    "Барокко и рококо",
+    "Baroque and Rococo"
+  ],
+  "classicism": [
+    "Классицизм и ампир",
+    "Classicism and Empire"
+  ],
+  "revival": [
+    "Историзм и эклектика",
+    "Historicism and eclecticism"
+  ],
+  "industry": [
+    "Индустриальная архитектура",
+    "Industrial architecture"
+  ],
+  "art-nouveau": [
+    "Модерн",
+    "Art Nouveau"
+  ],
+  "avant-garde": [
+    "Авангард",
+    "Avant-garde"
+  ],
+  "modernism": [
+    "Модернизм и ар-деко",
+    "Modernism and Art Deco"
+  ],
+  "postwar": [
+    "Послевоенные направления",
+    "Postwar movements"
+  ],
+  "contemporary": [
+    "Современные направления",
+    "Contemporary movements"
+  ]
+}

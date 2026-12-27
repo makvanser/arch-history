@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "postmodernism",
+  "year": 1978,
+  "source": "https://www.nyc.gov/site/lpc/about/pr2018/073118.page",
+  "wiki": "550 Madison Avenue",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:postmodernism",
+  "ru": {
+    "name": "Постмодернизм",
+    "period": "С 1960-х годов",
+    "region": "США и Европа",
+    "example": "Бывшая штаб-квартира AT&T",
+    "place": "Нью-Йорк, США",
+    "description": "Филип Джонсон и Джон Бёрджи поставили на вершину небоскрёба разорванный фронтон, похожий на завершение шкафа Чиппендейла. Вход выделяет огромная арка.",
+    "innovation": "За гранитной облицовкой работает современный каркас. Разделение несущей и наружной частей позволяет свободно менять масштаб исторических деталей."
+  },
+  "en": {
+    "name": "Postmodernism",
+    "period": "From the 1960s",
+    "region": "United States and Europe",
+    "example": "Former AT&T headquarters",
+    "place": "New York, United States",
+    "description": "Philip Johnson and John Burgee crowned the skyscraper with a broken pediment resembling the top of a Chippendale cabinet. A monumental arch marks the entrance.",
+    "innovation": "A modern frame supports the tower behind its granite cladding. Separating structure from exterior finish allows historical details to change scale freely."
+  },
+  "wikipedia": [
+    "550 Madison Avenue",
+    "Сони-билдинг",
+    "Q1477826"
+  ],
+  "photo": {
+    "file": "assets/photos/postmodernism.webp",
+    "author": "David Shankbone, кадрирование Beyond My Ken",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Sony_Building_by_David_Shankbone_crop.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "international",
+      "note": [
+        "Джонсон, работавший над строгой башней Сигрем, позже вернул небоскрёбу узнаваемые исторические цитаты.",
+        "Johnson, who worked on the austere Seagram Building, later brought recognisable historical references back to the skyscraper."
+      ]
+    },
+    {
+      "id": "baroque",
+      "note": [
+        "Разорванный фронтон перенесён с архитектурного декора на весь силуэт башни.",
+        "The broken pediment grows from a decorative detail to the defining feature of the tower’s silhouette."
+      ]
+    }
+  ],
+  "legacyYear": 1960,
+  "date": {
+    "ru": "1978–1984",
+    "en": "1978–1984",
+    "source": "https://www.nyc.gov/site/lpc/about/pr2018/073118.page"
+  }
+}

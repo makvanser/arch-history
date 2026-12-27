@@ -62,6 +62,8 @@ cd arch-history
 
 ## Как помочь проекту
 
+**[Участвовать в проекте / Contributing](CONTRIBUTING.md)** · [Рецепты 3D-моделей / Model recipes](docs/model-recipes.md).
+
 Заметили спорную датировку, ошибку в модели или хотите предложить памятник? [Откройте задачу](https://github.com/makvanser/arch-history/issues/new) и приложите ссылку на объект и, по возможности, источник или чертёж.
 
 ## English
@@ -96,6 +98,6 @@ The site runs in a browser using JavaScript and WebGL. The 156 additional models
 - **Original educational content / Оригинальный учебный контент:** [CC BY-SA 4.0](LICENSE-CONTENT.md), including the project's original texts, illustrations and schematic 3D model data, to the extent that the project's rights holders own the relevant rights. Give credit, identify changes and preserve the applicable ShareAlike terms.
 - **Third-party material / Сторонние материалы:** photographs, fonts, source materials and rights in depicted architecture are not relicensed; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-The official project is [Arch History Atlas](https://makvanser.github.io/arch-history/). This repository contains the browser-ready site; the separate modular authoring sources and complete build/model-generation workflow are not yet included in this public repository.
+The official project is [Arch History Atlas](https://makvanser.github.io/arch-history/). The repository contains the browser-ready site and the editable authoring snapshot in [src/](src/), model meshes in [assets/models/](assets/models/), and the build/generation workflow. The authoring preview may contain newer revisions awaiting review and deployment.
 
-Атлас открыт для свободного использования, в том числе коммерческого, на условиях указанных лицензий. Лицензии не отменяют авторские права. Подробные исходники сборки и генерации моделей пока не опубликованы в этом репозитории.
+Атлас открыт для свободного использования, в том числе коммерческого, на условиях указанных лицензий. Лицензии не отменяют авторские права. Редактируемые карточки, исходники сборки и рецепты моделей доступны в [src/](src/); правила участия и проверки описаны в [CONTRIBUTING.md](CONTRIBUTING.md).

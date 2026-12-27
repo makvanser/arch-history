@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "modular",
+  "year": 1964,
+  "source": "https://www.safdiearchitects.com/projects/habitat-67/",
+  "wiki": "Habitat 67",
+  "era": 18,
+  "culture": "postwar",
+  "geometry": "bob:modular",
+  "ru": {
+    "name": "Модульное жильё",
+    "period": "С 1960-х годов",
+    "region": "Канада",
+    "example": "Хабитат-67",
+    "place": "Монреаль, Канада",
+    "description": "Моше Сафди предложил для Всемирной выставки плотную жилую застройку с частными садами. Ступенчатое расположение квартир открыло виды на реку Святого Лаврентия.",
+    "innovation": "Из 365 готовых железобетонных блоков собрали 158 квартир. За счёт сдвига объёмов крыша нижнего блока становится террасой верхнего жилища."
+  },
+  "en": {
+    "name": "Modular housing",
+    "period": "From the 1960s",
+    "region": "Canada",
+    "example": "Habitat 67",
+    "place": "Montreal, Canada",
+    "description": "Moshe Safdie proposed high-density housing with private gardens for the World’s Fair. The stepped arrangement of the flats opened up views of the St Lawrence River.",
+    "innovation": "Builders assembled 158 flats from 365 precast reinforced concrete units. Offsetting the units turns the roof of one into a terrace for the dwelling above."
+  },
+  "wikipedia": [
+    "Habitat 67",
+    "Хабитат 67",
+    "Q1032248"
+  ],
+  "photo": {
+    "file": "assets/photos/modular.webp",
+    "author": "Dllu",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Habitat_67_2019_dllu_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "metabolism",
+      "note": [
+        "Сравните постоянную сборку бетонных блоков с задумкой сменных капсул.",
+        "Compare the permanent assembly of concrete units with the proposal for replaceable capsules."
+      ]
+    },
+    {
+      "id": "brutalism",
+      "note": [
+        "Открытый бетон показывает границы отдельных объёмов и ход сборки.",
+        "Exposed concrete reveals the boundaries of individual volumes and how they fit together."
+      ]
+    }
+  ],
+  "legacyYear": 1960,
+  "date": {
+    "ru": "1964–1967",
+    "en": "1964–1967",
+    "source": "https://en.wikipedia.org/wiki/Habitat_67"
+  }
+}

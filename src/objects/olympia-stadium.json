@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "olympia-stadium",
+  "year": -450,
+  "area": "greece",
+  "source": "https://www.ioa.org.gr/post/the-stadium-of-olympia",
+  "type": "spectacle",
+  "wiki": "Stadium at Olympia",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:olympia-stadium",
+  "ru": {
+    "name": "Стадион в Олимпии",
+    "example": "Стадион в Олимпии",
+    "place": "Олимпия, Греция",
+    "period": "V в. до н. э., третья площадка",
+    "history": "Вход на ранний стадион в Олимпии был обращён к алтарю Зевса. Начиная с VI века до н. э. состязания постепенно переносили всё дальше к востоку. К середине V века беговая дорожка оказалась за пределами Алтиса, священной рощи в центре святилища.",
+    "structure": "Две линии из каменных плит на концах дорожки разделяют 192,28 метра. Это расстояние и составляло один олимпийский стадий. Продольные края дорожки слегка изогнуты, поэтому у концов её ширина меньше 31 метра, а посередине превышает 34 метра.",
+    "legacy": "По обе стороны дорожки зрители располагались прямо на земле. Среди немногих специально устроенных мест выделялись каменная трибуна судей и алтарь, у которого сидела жрица Деметры. Позднее стадион соединили со святилищем сводчатым проходом, часть которого сохранилась.",
+    "region": "Греческий мир",
+    "description": "Вход на ранний стадион в Олимпии был обращён к алтарю Зевса. Начиная с VI века до н. э. состязания постепенно переносили всё дальше к востоку. К середине V века беговая дорожка оказалась за пределами Алтиса, священной рощи в центре святилища.",
+    "innovation": "Две линии из каменных плит на концах дорожки разделяют 192,28 метра. Это расстояние и составляло один олимпийский стадий. Продольные края дорожки слегка изогнуты, поэтому у концов её ширина меньше 31 метра, а посередине превышает 34 метра."
+  },
+  "en": {
+    "name": "Stadium at Olympia",
+    "example": "Stadium at Olympia",
+    "place": "Olympia, Greece",
+    "period": "5th century BCE, third site",
+    "history": "The entrance to the early stadium at Olympia faced the altar of Zeus. From the sixth century BCE the contests moved progressively eastwards. By the mid-fifth century the track lay outside the Altis, the sacred grove at the heart of the sanctuary.",
+    "structure": "The distance between two lines of stone slabs at opposite ends of the track is 192.28 metres. This was the length of one Olympic stadion. The long edges of the track curve slightly outwards, so its width increases from just under 31 metres at either end to over 34 metres halfway along.",
+    "legacy": "Spectators sat on the ground on either side of the track. A stone stand for the judges and the altar where the priestess of Demeter sat were among the few formal provisions for seating. Part of a later vaulted passage linking the stadium to the sanctuary survives.",
+    "region": "Greek world",
+    "description": "The entrance to the early stadium at Olympia faced the altar of Zeus. From the sixth century BCE the contests moved progressively eastwards. By the mid-fifth century the track lay outside the Altis, the sacred grove at the heart of the sanctuary.",
+    "innovation": "The distance between two lines of stone slabs at opposite ends of the track is 192.28 metres. This was the length of one Olympic stadion. The long edges of the track curve slightly outwards, so its width increases from just under 31 metres at either end to over 34 metres halfway along."
+  },
+  "wikipedia": [
+    "Stadium at Olympia",
+    "Стадион в Олимпии",
+    "Q4357227"
+  ],
+  "photo": {
+    "file": "assets/photos/olympia-stadium.webp",
+    "author": "Dwaipayanc",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:OlympicRaceTrackOlympia.JPG",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "colosseum",
+      "type": "compare",
+      "note": [
+        "В Олимпии зрители сидели на земляных откосах вдоль прямой дорожки. В Колизее сводчатые галереи несли замкнутые ярусы вокруг арены.",
+        "At Olympia spectators sat on banks along a straight track. At the Colosseum vaulted galleries supported continuous tiers around an arena."
+      ]
+    }
+  ]
+}

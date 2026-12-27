@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "id": "giza",
+  "year": -2589,
+  "source": "https://egymonuments.gov.eg/en/monuments/the-great-pyramid",
+  "wiki": "Great Pyramid of Giza",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "pyramid",
+  "ru": {
+    "name": "Пирамиды Гизы",
+    "period": "XXVI в. до н. э.",
+    "region": "Северная Африка",
+    "example": "Великая пирамида Хуфу",
+    "place": "Гиза, Египет",
+    "description": "Сегодня грани пирамиды Хеопса кажутся ступенчатыми. Когда-то они были гладкими и светлыми, и глаз мог проследить их линию до самой вершины.",
+    "innovation": "Ядро сложили из местного известняка, а снаружи подогнали друг к другу плиты тонкозернистого белого камня из Туры. Так грубая кладка получила почти непрерывную поверхность."
+  },
+  "en": {
+    "name": "Pyramids of Giza",
+    "period": "26th century BC",
+    "region": "North Africa",
+    "example": "Great Pyramid of Khufu",
+    "place": "Giza, Egypt",
+    "description": "The faces of Khufu’s pyramid look stepped today. Once smooth and pale, they drew the eye in an unbroken line to the summit.",
+    "innovation": "Builders used local limestone for the core and closely fitted slabs of fine-grained white stone from Tura for the casing. This gave the rough masonry an almost continuous surface."
+  },
+  "study": {
+    "original": "هرم خوفو",
+    "lang": "ar",
+    "architect": [
+      "Руководство работами предположительно связывают с визирем Хемиуном",
+      "Possibly overseen by the vizier Hemiunu"
+    ],
+    "style": [
+      "Гладкостенная пирамида Древнего царства",
+      "Old Kingdom smooth-sided pyramid"
+    ],
+    "type": [
+      "Царская гробница и поминальный комплекс",
+      "Royal tomb and mortuary complex"
+    ],
+    "era": [
+      "Древнее царство, IV династия",
+      "Old Kingdom, Fourth Dynasty"
+    ],
+    "date": [
+      "Около 2589–2566 гг. до н. э.",
+      "C. 2589–2566 BCE"
+    ],
+    "intro": [
+      "Великая пирамида занимает северо-восточную часть царского некрополя Гизы. Каждая сторона квадратного основания имеет длину около 230 метров, первоначальная высота достигала 146,5 метра. Эти две величины позволяют восстановить наклон утраченной облицовки. В разрезе через вершину и середины противоположных сторон горизонтальный катет равен половине ширины основания. Угол подъёма грани получается близким к 52°.",
+      "The Great Pyramid occupies the northeast of the royal cemetery at Giza. Each side of its square base measures about 230 metres. Its original height was 146.5 metres. These dimensions give the slope of the lost casing. In a section through the apex and the midpoints of opposite sides, the horizontal run is half the base width. The face rises at nearly 52°."
+    ],
+    "history": [
+      "Хуфу, которого греческие авторы называли Хеопсом, унаследовал престол после Снофру. При его отце в Дахшуре уже научились выводить гладкие грани на всю высоту пирамиды. На новом участке в Гизе требовалось организовать добычу и доставку камня в гораздо большем объёме. В папирусах из порта Вади-эль-Джарф инспектор Мерер по дням записал рейсы своей команды с грузом известняка из Туры к комплексу Хуфу.",
+      "Khufu, known to Greek writers as Cheops, succeeded his father Sneferu. Builders at Dahshur had already achieved smooth faces from base to apex under Sneferu. The Giza project demanded quarrying and transport on a larger scale. In papyri from the port of Wadi el-Jarf, Inspector Merer recorded his crew’s daily progress shipping limestone from Tura to Khufu’s complex."
+    ],
+    "composition": [
+      "Стороны основания ориентированы по сторонам света. У восточной грани находился верхний храм, от которого дорога спускалась к долине Нила. Вход в саму пирамиду устроен с севера. Нисходящий ход ведёт к незавершённой камере в скале. От этого хода ответвляется подъём к двум помещениям внутри кладки, известным под условными названиями Камеры царицы и Камеры царя.",
+      "The base aligns with the cardinal directions. A causeway descended from the temple at the east face towards the Nile valley. The pyramid entrance faces north. A descending passage leads to an unfinished chamber in the bedrock. A branch rises to two rooms within the masonry, conventionally called the Queen’s Chamber and the King’s Chamber."
+    ],
+    "materials": [
+      "Основной объём сложен из местного известняка. Плотный белый камень из Туры образовывал наружную оболочку. Для верхней погребальной камеры строители выбрали гранит. Её плоский потолок составлен из девяти массивных балок, над которыми оставлены пять низких полостей. Сверху наклонные известняковые плиты образуют двускатное покрытие, передающее часть нагрузки на кладку по сторонам камеры.",
+      "Local limestone forms the core. Fine white stone from Tura covered the exterior. The builders chose granite for the upper burial chamber. Nine massive beams form its flat ceiling, with five low voids above. At the top, inclined limestone slabs form a gabled roof that diverts part of the load into the masonry on either side."
+    ],
+    "features": [
+      "Особенно ясно работа кладки видна в Большой галерее длиной около 47 метров. Её пол круто поднимается к предкамере царского погребения. На высоте свыше двух метров боковые стены начинают сходиться. Семь последовательных напусков камня с каждой стороны настолько сокращают пролёт, что верх галереи можно перекрыть сравнительно короткими плитами.",
+      "The Grand Gallery, about 47 metres long, exposes the masonry technique particularly clearly. Its floor rises steeply towards the royal antechamber. More than two metres above the floor the walls begin to converge. Seven projecting courses on each side reduce the span enough for comparatively short slabs to bridge the gap."
+    ],
+    "impact": [
+      "Восточнее пирамиды возникли малые пирамиды цариц, а по обе стороны комплекса вытянулись регулярные ряды мастаб знати. План царской стройки тем самым определил устройство целого кладбища. Сын Хуфу Хафра и внук Менкаура разместили собственные пирамиды дальше к юго-западу вдоль края плато. Каждая получила свой храм и отдельную дорогу к долине.",
+      "Smaller queens’ pyramids rose to the east, while rows of elite mastabas extended on either side of the complex. The royal project thus shaped the cemetery plan. Khufu’s son Khafre and grandson Menkaure built their pyramids farther southwest along the plateau, each with its own temple and causeway."
+    ],
+    "key": [
+      [
+        "Сторона основания около 230 м",
+        "Первоначальная высота 146,5 м",
+        "Наклон грани около 52°",
+        "Вход с севера, поминальный храм с востока",
+        "Большая галерея перекрыта напуском кладки",
+        "Пять разгрузочных полостей над Камерой царя"
+      ],
+      [
+        "Base about 230 m on each side",
+        "Original height 146.5 m",
+        "Face angle about 52°",
+        "North entrance, east mortuary temple",
+        "Corbelled roof over the Grand Gallery",
+        "Five relieving spaces above the King’s Chamber"
+      ]
+    ],
+    "fact": [
+      "В 2023 году исследователи измерили за каменными плитами северной грани полость длиной около девяти метров. Её очертания получили по потоку мюонов — частиц, которые возникают в атмосфере под действием космических лучей и способны пройти сквозь толщу камня. Назначение полости остаётся предметом исследования.",
+      "In 2023 researchers measured a void about nine metres long behind the stone slabs of the north face. They mapped it using cosmic-ray muons, particles that can penetrate thick masonry. Its purpose is still under investigation."
+    ],
+    "sources": [
+      "https://egymonuments.gov.eg/en/monuments/the-great-pyramid",
+      "https://www.nature.com/articles/s41598-026-49962-6",
+      "https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/",
+      "https://www.nature.com/articles/s41467-023-36351-0",
+      "https://madainproject.com/great_pyramid_of_giza",
+      "https://giza.fas.harvard.edu/ancientpeople/1186/full/"
+    ]
+  },
+  "wikipedia": [
+    "Great Pyramid of Giza",
+    "Пирамида Хеопса",
+    "Q37200"
+  ],
+  "photo": {
+    "file": "assets/photos/giza.webp",
+    "author": "Douwe C. van der Zee",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "nubia",
+      "type": "compare",
+      "note": [
+        "В царстве Куш сохранилась идея пирамиды над погребением, но изменились наклон граней и пропорции.",
+        "The kingdom of Kush retained the idea of a pyramid above a burial, changing the slope of its faces and its proportions."
+      ]
+    },
+    {
+      "id": "egyptian-temple",
+      "type": "compare",
+      "note": [
+        "Сравните массив царской гробницы с пространством храма, расчленённым рядами колонн.",
+        "Compare the solid mass of a royal tomb with a temple interior divided by rows of columns."
+      ]
+    }
+  ],
+  "legacyYear": -2580,
+  "date": {
+    "ru": "Около 2589–2566 гг. до н. э.",
+    "en": "C. 2589–2566 BCE",
+    "source": "https://egymonuments.gov.eg/en/monuments/the-great-pyramid"
+  },
+  "shortName": [
+    "Гиза",
+    "Giza"
+  ]
+}

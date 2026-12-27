@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "streamline",
+  "year": 1935,
+  "source": "https://historicengland.org.uk/listing/the-list/list-entry/1352840",
+  "wiki": "De La Warr Pavilion",
+  "era": 7,
+  "culture": "modernism",
+  "geometry": "bob:streamline",
+  "ru": {
+    "name": "Стримлайн",
+    "period": "1930–1940-е годы",
+    "region": "Европа и США",
+    "example": "Павильон Де Ла Варр",
+    "place": "Бексхилл-он-Си, Великобритания",
+    "description": "Застеклённая лестница и длинные балконы павильона напоминают палубы пассажирского лайнера. В приморском здании Эриха Мендельсона и Сержа Чермаева особенно заметен обтекаемый язык модернизма.",
+    "innovation": "Стальной каркас освобождает закруглённый торец от массивной несущей стены. Сквозь стекло снаружи виден спиральный подъём лестницы."
+  },
+  "en": {
+    "name": "Streamline Moderne",
+    "period": "1930s–1940s",
+    "region": "Europe and the United States",
+    "example": "De La Warr Pavilion",
+    "place": "Bexhill-on-Sea, United Kingdom",
+    "description": "A glazed staircase and long balconies recall the decks of an ocean liner. Erich Mendelsohn and Serge Chermayeff’s seaside pavilion gives particularly clear expression to the streamlined forms of Modernism.",
+    "innovation": "A steel frame frees the rounded end from the need for a massive load-bearing wall. From outside, visitors can see the stairs spiral upwards behind glass."
+  },
+  "wikipedia": [
+    "De La Warr Pavilion",
+    "Мендельсон, Эрих",
+    "Q1180081",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/streamline.webp",
+    "author": "Alan Stanton",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:De_La_Warr_Pavilion,_Bexhill.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "expressionism",
+      "note": [
+        "У Мендельсона сохраняется пластика непрерывного движения, но её теперь передают металл и стекло.",
+        "Mendelsohn continued to explore continuous movement, now through metal and glass."
+      ]
+    },
+    {
+      "id": "art-deco",
+      "note": [
+        "Обтекаемая ветвь дизайна 1930-х заменяет угловатый декор протяжёнными полосами.",
+        "The streamlined strand of 1930s design replaced angular ornament with long horizontal bands."
+      ]
+    }
+  ],
+  "legacyYear": 1930,
+  "date": {
+    "ru": "1935",
+    "en": "1935",
+    "source": "https://en.wikipedia.org/wiki/De_La_Warr_Pavilion"
+  }
+}

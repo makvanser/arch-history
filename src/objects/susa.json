@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "susa",
+  "year": -510,
+  "area": "ancient",
+  "source": "https://www.iranicaonline.org/articles/susa-iii-the-achaemenid-period/",
+  "type": "palace",
+  "wiki": "Palace of Darius in Susa",
+  "era": 10,
+  "culture": "iran",
+  "geometry": "bob:susa",
+  "ru": {
+    "name": "Дворец Дария в Сузах",
+    "example": "Дворец Дария в Сузах",
+    "place": "Сузы, Иран",
+    "period": "Конец VI – начало V в. до н. э.",
+    "history": "Дарий I устроил царскую резиденцию в Сузах, одном из старейших городов Элама. Дворец объединял помещения для приёмов и обширные жилые покои. В IV веке до н. э. Артаксеркс II перестроил парадный зал, о чём сообщают надписи на основаниях его колонн.",
+    "structure": "Жилая часть занимала около 3,8 гектара. К царским покоям у западного двора вели коридоры с многочисленными поворотами и дверями. Севернее стояла ападана с центральным залом шириной 58 метров и открытыми портиками с трёх сторон.",
+    "legacy": "Дворец ещё использовали при Александре Македонском в 325 году до н. э. На месте плохо сохранились кирпичные стены, зато уцелели части их облицовки. Фриз со львами из глазурованного кирпича, украшавший восточный двор, хранится в Лувре.",
+    "region": "Древний мир",
+    "description": "Дарий I устроил царскую резиденцию в Сузах, одном из старейших городов Элама. Дворец объединял помещения для приёмов и обширные жилые покои. В IV веке до н. э. Артаксеркс II перестроил парадный зал, о чём сообщают надписи на основаниях его колонн.",
+    "innovation": "Жилая часть занимала около 3,8 гектара. К царским покоям у западного двора вели коридоры с многочисленными поворотами и дверями. Севернее стояла ападана с центральным залом шириной 58 метров и открытыми портиками с трёх сторон."
+  },
+  "en": {
+    "name": "Palace of Darius at Susa",
+    "example": "Palace of Darius at Susa",
+    "place": "Susa, Iran",
+    "period": "Late 6th–early 5th century BCE",
+    "history": "Darius I established a royal residence at Susa, one of the oldest cities of Elam. His palace combined reception spaces with extensive living quarters. In the fourth century BCE Artaxerxes II rebuilt the audience hall, as inscriptions on its column bases record.",
+    "structure": "The residential palace occupied about 3.8 hectares. A succession of doors and turning passages restricted access to the royal apartments by the western court. To the north stood the apadana, with a central hall 58 metres wide and open porticoes on three sides.",
+    "legacy": "The palace was still in use under Alexander the Great in 325 BCE. Its brick walls survive poorly, but parts of their facing remain. The Louvre holds the glazed brick lion frieze that once adorned the eastern courtyard.",
+    "region": "Ancient world",
+    "description": "Darius I established a royal residence at Susa, one of the oldest cities of Elam. His palace combined reception spaces with extensive living quarters. In the fourth century BCE Artaxerxes II rebuilt the audience hall, as inscriptions on its column bases record.",
+    "innovation": "The residential palace occupied about 3.8 hectares. A succession of doors and turning passages restricted access to the royal apartments by the western court. To the north stood the apadana, with a central hall 58 metres wide and open porticoes on three sides."
+  },
+  "wikipedia": [
+    "Palace of Darius in Susa",
+    "Дворец Дария в Сузах",
+    "Q1729938"
+  ],
+  "photo": {
+    "file": "assets/photos/susa.webp",
+    "author": "Ziegler175",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:IranSusaDariusPalast1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "persia",
+      "type": "compare",
+      "note": [
+        "В приёмных залах Суз и Персеполя повторяется сетка из 36 колонн. В Сузах рядом с залом располагалась жилая часть с тремя дворами.",
+        "The audience halls at Susa and Persepolis share a grid of 36 columns. At Susa a residential palace with three courtyards stood beside the hall."
+      ]
+    }
+  ]
+}

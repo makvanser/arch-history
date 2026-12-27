@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "prairie",
+  "year": 1908,
+  "source": "https://flwright.org/explore/robie-house",
+  "wiki": "Robie House",
+  "era": 7,
+  "culture": "modernism",
+  "geometry": "bob:prairie",
+  "ru": {
+    "name": "Школа прерий",
+    "period": "1900–1910-е годы",
+    "region": "США",
+    "example": "Дом Роби",
+    "place": "Чикаго, США",
+    "description": "Фрэнк Ллойд Райт подчеркнул горизонталь длинными карнизами и рядами окон. Из-за сильного выноса кровли жилой этаж кажется ниже, чем он есть.",
+    "innovation": "Стальные балки поддерживают кровлю далеко за линией наружных стен. Каминное ядро разделяет гостиную и столовую, оставляя свободный проход вокруг."
+  },
+  "en": {
+    "name": "Prairie School",
+    "period": "1900s–1910s",
+    "region": "United States",
+    "example": "Robie House",
+    "place": "Chicago, United States",
+    "description": "Frank Lloyd Wright stressed the horizontal with long eaves and bands of windows. The deep roof overhang makes the main living floor appear lower than it is.",
+    "innovation": "Steel beams carry the roof far beyond the exterior walls. A central fireplace separates the living and dining rooms while allowing free movement around it."
+  },
+  "wikipedia": [
+    "Robie House",
+    "Дом Роби",
+    "Q929965"
+  ],
+  "photo": {
+    "file": "assets/photos/prairie.webp",
+    "author": "Teemu08",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Frederick_C._Robie_House.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "arts-crafts",
+      "note": [
+        "Встроенная мебель, витражи и отделка проектируются как часть общего интерьера.",
+        "Built-in furniture, art glass and finishes form part of a unified interior design."
+      ]
+    },
+    {
+      "id": "sukiya",
+      "note": [
+        "Сравните роль широкого карниза и промежуточных пространств на пути из комнаты в сад.",
+        "Compare the role of broad eaves and transitional spaces on the way from a room into the garden."
+      ]
+    }
+  ],
+  "legacyYear": 1900,
+  "date": {
+    "ru": "1908–1910, проект и строительство",
+    "en": "1908–1910, design and construction",
+    "source": "https://flwright.org/explore/robie-house"
+  }
+}

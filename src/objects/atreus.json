@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "atreus",
+  "year": -1250,
+  "area": "greece",
+  "source": "https://www.hh.gr/en/destinations/mycenae/",
+  "type": "funerary",
+  "wiki": "Treasury of Atreus",
+  "era": 11,
+  "culture": "aegean",
+  "geometry": "bob:atreus",
+  "ru": {
+    "name": "Сокровищница Атрея",
+    "example": "Сокровищница Атрея",
+    "place": "Микены, Греция",
+    "period": "Около 1250 г. до н. э.",
+    "history": "За пределами микенской цитадели в склон холма врезана царская гробница. Её сооружение обычно относят ко времени расширения крепости и строительства Львиных ворот. Названия «Сокровищница Атрея» и «Гробница Агамемнона» связывают памятник с героями эпоса, но имя погребённого неизвестно.",
+    "structure": "Открытый коридор между каменными стенами ведёт к высокой двери. За ней круглая камера диаметром около 14,5 метра поднимается на 13,5 метра. Каждый горизонтальный ряд камней чуть нависает над предыдущим, пока наверху не остаётся отверстие, которое можно закрыть одной плитой.",
+    "legacy": "У входа сохранились следы креплений утраченного убранства. Гладкую кривую внутри получили, обтёсывая выступающие края блоков. Снаружи насыпь прячет почти весь объём камеры, и только пройдя через узкую дверь, посетитель видит полный размах перекрытия.",
+    "region": "Греческий мир",
+    "description": "За пределами микенской цитадели в склон холма врезана царская гробница. Её сооружение обычно относят ко времени расширения крепости и строительства Львиных ворот. Названия «Сокровищница Атрея» и «Гробница Агамемнона» связывают памятник с героями эпоса, но имя погребённого неизвестно.",
+    "innovation": "Открытый коридор между каменными стенами ведёт к высокой двери. За ней круглая камера диаметром около 14,5 метра поднимается на 13,5 метра. Каждый горизонтальный ряд камней чуть нависает над предыдущим, пока наверху не остаётся отверстие, которое можно закрыть одной плитой."
+  },
+  "en": {
+    "name": "Treasury of Atreus",
+    "example": "Treasury of Atreus",
+    "place": "Mycenae, Greece",
+    "period": "c. 1250 BCE",
+    "history": "A royal tomb cuts into a hillside outside the citadel of Mycenae. Its construction is usually assigned to the period when the fortifications were enlarged and the Lion Gate was built. The names Treasury of Atreus and Tomb of Agamemnon associate the monument with epic heroes, but the occupant remains unidentified.",
+    "structure": "An open passage between stone walls leads to a tall doorway. Beyond it a circular chamber about 14.5 metres across rises to a height of 13.5 metres. Each horizontal course projects slightly beyond the one below until a single slab can close the opening at the top.",
+    "legacy": "Holes around the entrance record the lost architectural decoration. Trimming the projecting edges of the blocks gave the interior its smooth curve. Outside, a mound conceals most of the chamber, so the full span of the roof comes into view only after the visitor passes through the narrow doorway.",
+    "region": "Greek world",
+    "description": "A royal tomb cuts into a hillside outside the citadel of Mycenae. Its construction is usually assigned to the period when the fortifications were enlarged and the Lion Gate was built. The names Treasury of Atreus and Tomb of Agamemnon associate the monument with epic heroes, but the occupant remains unidentified.",
+    "innovation": "An open passage between stone walls leads to a tall doorway. Beyond it a circular chamber about 14.5 metres across rises to a height of 13.5 metres. Each horizontal course projects slightly beyond the one below until a single slab can close the opening at the top."
+  },
+  "wikipedia": [
+    "Treasury of Atreus",
+    "Сокровищница Атрея",
+    "Q1262524"
+  ],
+  "photo": {
+    "file": "assets/photos/atreus.webp",
+    "author": "Ken Russell Salvador",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Treasury_of_Atreus_Mycenae.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "mycenaean",
+      "type": "compare",
+      "note": [
+        "Над входом и здесь, и у Львиных ворот оставлен треугольный промежуток, который отводит нагрузку от середины каменной перемычки.",
+        "A triangular gap above the doorway here and at the Lion Gate diverts weight away from the middle of the stone lintel."
+      ]
+    }
+  ]
+}

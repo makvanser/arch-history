@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "euryalus",
+  "year": -400,
+  "area": "greece",
+  "source": "https://parchiarcheologici.regione.sicilia.it/siracusa-eloro-villa-tellaro-akrai/siti-archeologici/castello-di-eurialo/",
+  "type": "fort",
+  "wiki": "Euryalus fortress",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:euryalus",
+  "ru": {
+    "name": "Крепость Эвриал",
+    "example": "Крепость Эвриал",
+    "place": "Сиракузы, Италия",
+    "period": "Начало IV — III в. до н. э.",
+    "history": "В начале IV века до н. э. Дионисий I окружил стенами плато Эпиполы над греческими Сиракузами. Протяжённость всей линии обороны превышала 27 километров. Крепость Эвриал закрыла удобный сухопутный подход к вершине плато, где рельеф хуже всего защищал город.",
+    "structure": "Путь к главному укреплению пересекали три рва. За вторым стояло передовое укрепление, а над третьим сохранились три опоры подъёмного моста. На дне последнего рва открывались галереи, по которым защитники могли переходить между участками крепости и выходить за её пределы.",
+    "legacy": "Агафокл и Гиерон II перестраивали оборонительный комплекс. Поэтому пять башен переднего фронта и сеть подземных ходов следует читать как результат нескольких кампаний. Три большие цистерны позволяли гарнизону запасать воду на время осады.",
+    "region": "Греческий мир",
+    "description": "В начале IV века до н. э. Дионисий I окружил стенами плато Эпиполы над греческими Сиракузами. Протяжённость всей линии обороны превышала 27 километров. Крепость Эвриал закрыла удобный сухопутный подход к вершине плато, где рельеф хуже всего защищал город.",
+    "innovation": "Путь к главному укреплению пересекали три рва. За вторым стояло передовое укрепление, а над третьим сохранились три опоры подъёмного моста. На дне последнего рва открывались галереи, по которым защитники могли переходить между участками крепости и выходить за её пределы."
+  },
+  "en": {
+    "name": "Euryalus Fortress",
+    "example": "Euryalus Fortress",
+    "place": "Syracuse, Italy",
+    "period": "Early 4th to 3rd century BCE",
+    "history": "In the early 4th century BCE Dionysius I enclosed the Epipolae plateau above the Greek city of Syracuse. The defences extended for more than 27 kilometres. Euryalus guarded the easy land approach to the summit, where the terrain offered the city the least natural protection.",
+    "structure": "Three ditches crossed the approach to the main fort. An outwork stood beyond the second ditch, and three piers survive from a drawbridge over the third. Galleries opening at the bottom of the last ditch let defenders move between sectors of the fort and reach the ground outside.",
+    "legacy": "Agathocles and Hiero II altered the defences. The five towers along the front and the network of tunnels belong to a complex shaped by several building campaigns. Three large cisterns allowed the garrison to store water for a siege.",
+    "region": "Greek world",
+    "description": "In the early 4th century BCE Dionysius I enclosed the Epipolae plateau above the Greek city of Syracuse. The defences extended for more than 27 kilometres. Euryalus guarded the easy land approach to the summit, where the terrain offered the city the least natural protection.",
+    "innovation": "Three ditches crossed the approach to the main fort. An outwork stood beyond the second ditch, and three piers survive from a drawbridge over the third. Galleries opening at the bottom of the last ditch let defenders move between sectors of the fort and reach the ground outside."
+  },
+  "wikipedia": [
+    "Euryalus fortress",
+    "Сиракузы",
+    "Q538394",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/euryalus.webp",
+    "author": "Giovanni Crupi",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Crupi,_Giovanni_(1861-1925)_-_n._0398_-_Epipoli_-_Siracusa.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "mycenaean",
+      "type": "compare",
+      "note": [
+        "В Микенах путь сужается у ворот между стеной и выступом бастиона. В Сиракузах препятствия начинаются задолго до ворот.",
+        "At Mycenae the approach narrows between the wall and a bastion at the gate. At Syracuse obstacles begin well before the gate."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "neoclassical",
+  "year": 1758,
+  "source": "https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon",
+  "wiki": "Panthéon",
+  "era": 5,
+  "culture": "classicism",
+  "geometry": "bob:neoclassical",
+  "ru": {
+    "name": "Неоклассицизм",
+    "period": "Середина XVIII — начало XIX века",
+    "region": "Европа и Америка",
+    "example": "Парижский Пантеон",
+    "place": "Париж, Франция",
+    "description": "Жак-Жермен Суффло задумал церковь Святой Женевьевы в форме греческого креста. После Французской революции она стала усыпальницей выдающихся людей страны.",
+    "innovation": "Внутренние ряды колонн оставляют открытыми дальние виды между рукавами креста. В кладку включены железные связи, усиливающие каменные части конструкции."
+  },
+  "en": {
+    "name": "Neoclassicism",
+    "period": "Mid-18th to early 19th century",
+    "region": "Europe and the Americas",
+    "example": "Panthéon",
+    "place": "Paris, France",
+    "description": "Jacques-Germain Soufflot conceived the Church of Sainte-Geneviève on a Greek-cross plan. After the French Revolution it became a mausoleum for distinguished figures in French history.",
+    "innovation": "Rows of columns preserve long sightlines between the arms of the cross. Iron ties embedded in the masonry strengthen the stone structure."
+  },
+  "wikipedia": [
+    "Panthéon",
+    "Пантеон (Париж)",
+    "Q188856"
+  ],
+  "photo": {
+    "file": "assets/photos/neoclassical.webp",
+    "author": "Moonik",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pantheon_of_Paris_007.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "classicism",
+      "note": [
+        "Новое поколение обращается к обмерам древних памятников в поисках более строгих форм.",
+        "A new generation sought more austere forms in measured surveys of ancient monuments."
+      ]
+    },
+    {
+      "id": "gothic",
+      "note": [
+        "Суффло стремился соединить зрительную лёгкость готических соборов с классическим ордером.",
+        "Soufflot aimed to combine the visual lightness of Gothic cathedrals with the classical orders."
+      ]
+    }
+  ],
+  "legacyYear": 1750,
+  "date": {
+    "ru": "1758–1790",
+    "en": "1758–1790",
+    "source": "https://en.wikipedia.org/wiki/Panth%C3%A9on"
+  }
+}

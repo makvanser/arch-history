@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "id": "archaic",
+  "year": -540,
+  "source": "https://www.corinthcomputerproject.org/records/temple-apollo/",
+  "secondary": "https://metis.ascsa.edu.gr/resource/d23c1031e55ca26c865db9adf51ac69c",
+  "type": "temple",
+  "wiki": "Ancient Corinth",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "corinth",
+  "ru": {
+    "name": "Греческая архаика",
+    "period": "VII — начало V в. до н. э.",
+    "region": "Эгейский мир",
+    "example": "Храм Аполлона",
+    "place": "Коринф, Греция",
+    "description": "Семь дорических колонн сохранились от храма, построенного около 540 года до н. э. Выемки под фундаменты в скале помогли археологам восстановить план. На коротких сторонах стояло по шесть колонн, на длинных по пятнадцать.",
+    "innovation": "Каждый ствол высекли из одной глыбы местного известняка. Колонны отодвинули от стен святилища, оставив между ними крытый проход. Храм с одним рядом колонн по всему периметру называют периптером.",
+    "history": "На Храмовом холме Коринфа под постройкой VI века до н. э. обнаружены следы более раннего святилища VII века. Посвящение позднейшего здания Аполлону археологи установили по косвенным данным. Описание города у древнегреческого путешественника Павсания сопоставили с найденной поблизости табличкой, посвящённой богу.",
+    "structure": "За портиками по торцам находилась целла, длинное помещение с двумя рядами внутренних колонн. Поперечная стена делила её на две части. По одной реконструкции, в западную комнату входили только снаружи. Если же в стене была дверь, эта комната могла служить внутренним святилищем с ограниченным доступом.",
+    "legacy": "Первоначально на холм поднимались по широкой лестнице с юго-востока. В римском Коринфе новые здания перекрыли старый путь, и к храму стали подходить с запада. Часть снятых внутренних колонн археологи опознали у западного конца Южной стои."
+  },
+  "en": {
+    "name": "Archaic Greece",
+    "period": "7th to early 5th century BCE",
+    "region": "Aegean world",
+    "example": "Temple of Apollo",
+    "place": "Corinth, Greece",
+    "description": "Seven Doric columns survive from a temple built around 540 BCE. Foundation cuttings in the bedrock helped archaeologists reconstruct its plan. Six columns stood across each end and fifteen along each side.",
+    "innovation": "Each shaft was cut from a single block of local limestone. The gap between the columns and the sanctuary walls formed a covered walkway. A temple surrounded on all four sides by a single row of columns is called peripteral.",
+    "history": "On Temple Hill in Corinth, traces of a seventh-century BCE sanctuary survive beneath the sixth-century building. Archaeologists identified Apollo as the likely recipient of the later temple from indirect evidence. They compared the Greek traveller Pausanias’ account of the city with a small plaque dedicated to the god found nearby.",
+    "structure": "Behind the porches at either end lay the cella, a long chamber with two rows of columns. A cross wall divided it in two. One reconstruction gives the western room a separate entrance from outside. If a door pierced the dividing wall, the room could have served as an inner sanctuary with restricted access.",
+    "legacy": "Visitors originally climbed a broad staircase from the south-east. In Roman Corinth construction blocked that route, and the approach shifted to the west. Archaeologists have identified some of the columns removed from the interior near the west end of the South Stoa."
+  },
+  "study": {
+    "original": "Ναός του Απόλλωνα στην Αρχαία Κόρινθο",
+    "lang": "el",
+    "architect": [
+      "Имя архитектора неизвестно",
+      "Architect unknown"
+    ],
+    "style": [
+      "Архаический дорический ордер",
+      "Archaic Doric order"
+    ],
+    "type": [
+      "Храм, шестиколонный периптер",
+      "Temple, hexastyle peripteros"
+    ],
+    "era": [
+      "Древняя Греция, архаика",
+      "Ancient Greece, Archaic period"
+    ],
+    "date": [
+      "Середина VI в. до н. э., около 540 г. до н. э.",
+      "Mid-6th century BCE, around 540 BCE"
+    ],
+    "intro": [
+      "Над руинами римского форума в Коринфе стоят семь дорических колонн. Вместе с вырубками в скале они дают достаточно данных, чтобы восстановить размеры и план греческого храма. Сохранившиеся опоры показывают профиль и пропорции ордера, а выемки под утраченные блоки фундамента обозначают линии стен и места внутренних колонн.",
+      "Seven Doric columns stand above the ruins of the Roman forum at Corinth. Together with cuttings in the bedrock they provide enough evidence to recover the plan and dimensions of a Greek temple. The surviving supports preserve the profile and proportions of the order. Sockets for missing foundation blocks mark the lines of walls and the positions of interior columns."
+    ],
+    "history": [
+      "Первый известный храм на этом холме относится к VII веку до н. э. Около середины следующего столетия на месте разрушенного святилища коринфяне возвели новое. На вершину поднимались по парадной лестнице с юго-востока. Посвящение Аполлону обосновано косвенно. Во II веке н. э. путешественник Павсаний упомянул храм Аполлона с бронзовой статуей справа от дороги, ведущей с форума в сторону Сикиона. Положение уцелевшего здания согласуется с этим маршрутом.",
+      "The first known temple on the hill dates to the seventh century BCE. After its destruction the Corinthians built a new sanctuary around the middle of the next century. A monumental staircase approached the summit from the south-east. Evidence for the dedication to Apollo is indirect. In the second century CE the traveller Pausanias described a temple of Apollo with a bronze statue on his right as he left the forum towards Sikyon. The ruins fit that itinerary."
+    ],
+    "composition": [
+      "Стилобат, верхняя ступень основания под колоннами, имеет размеры 21,48 на 53,82 метра. Внешняя колоннада образует крытый обход. По торцам стояло по шесть колонн, по длинным сторонам по пятнадцать. У каждого торца две дополнительные колонны между выступами боковых стен, антами, отмечали портик. Внутри целлы поперечная стена отделяла восточный зал с восемью опорами от западного с четырьмя. В обоих помещениях колонны шли в два продольных ряда, сокращая пролёт перекрытия.",
+      "The stylobate, the top step beneath the columns, measures 21.48 by 53.82 metres. The outer colonnade enclosed a covered walk, with six columns at either end and fifteen along either side. Two more columns between projecting wall ends, or antae, defined each porch. Inside the cella a cross wall separated an eastern hall with eight supports from a western room with four. In both chambers two longitudinal rows of columns reduced the span of the roof structure."
+    ],
+    "materials": [
+      "Для каждого наружного ствола в соседней известняковой гряде вырубали одну цельную заготовку. Капитель изготовляли отдельно. Её нижняя часть, эхин, резко расширяется кверху и переходит в квадратную плиту, абаку. На абаку опирались концы каменных балок архитрава. Так ширина опорной поверхности увеличивалась именно там, где соседние балки сходились над колонной.",
+      "Each exterior shaft came from a single block quarried in a nearby limestone ridge. The capital was cut separately. Its lower part, the echinus, flares sharply outwards beneath a square slab, the abacus. The abacus provided a broad bearing surface where the ends of two stone architrave beams met over the column."
+    ],
+    "features": [
+      "При нижнем диаметре около 1,65 метра полная высота колонны составляет примерно 7,24 метра, или 4,4 диаметра. Этим соотношением объясняется приземистый силуэт опор. При этом строители тонко меняли геометрию фасада. Стилобат слегка приподнят в середине, а крайние пролёты наружной колоннады сокращены. Эти приёмы встречаются здесь примерно за столетие до строительства афинского Парфенона.",
+      "With a base diameter of about 1.65 metres, the column stands approximately 7.24 metres tall, or 4.4 diameters. This gives the supports their stocky proportions. The builders also made subtle adjustments to the elevation. The stylobate rises slightly in the centre and the outermost bays are narrower. Both refinements appear here about a century before construction of the Athenian Parthenon."
+    ],
+    "impact": [
+      "В римскую эпоху новая застройка преградила путь к старой лестнице, и главный подход перенесли на запад. Внутренние колонны разобрали, часть из них использовали у западного конца Южной стои. С 1896 года Американская школа классических исследований в Афинах ведёт раскопки в Коринфе. Храмовый холм стал одним из главных ориентиров для исследования застройки разных эпох.",
+      "In Roman times new buildings blocked the old staircase and the main approach shifted west. The interior columns were removed and some reused near the west end of the South Stoa. Since 1896 the American School of Classical Studies at Athens has excavated Corinth, using Temple Hill as a landmark for investigating successive phases of the city."
+    ],
+    "key": [
+      [
+        "План наружной колоннады даёт 38 опор с учётом общих углов.",
+        "Длина стилобата примерно в 2,5 раза больше ширины.",
+        "Ствол каждой наружной колонны монолитный, капитель отдельная.",
+        "Высота колонны составляет около 4,4 нижнего диаметра.",
+        "Два портика устроены по схеме «две колонны между антами».",
+        "Восточный зал имел восемь внутренних опор, западный четыре."
+      ],
+      [
+        "The outer colonnade had 38 supports, counting shared corners once.",
+        "The stylobate is about 2.5 times as long as it is wide.",
+        "Each exterior shaft is monolithic with a separate capital.",
+        "Each column measures about 4.4 base diameters in height.",
+        "Both porches had two columns between antae.",
+        "The east hall had eight internal supports and the west room four."
+      ]
+    ],
+    "fact": [
+      "Назначение западного помещения зависит от детали, которую раскопки не прояснили. Если в поперечной стене была дверь, за ней мог находиться адитон, священное помещение с ограниченным доступом. В реконструкции со сплошной стеной в западный зал попадали только снаружи.",
+      "The use of the western room hinges on a detail that excavation has yet to resolve. A doorway in the dividing wall could have led to an adyton, an inner shrine with restricted access. In the reconstruction with a solid wall, the western room was entered only from outside."
+    ],
+    "sources": [
+      "https://www.corinthcomputerproject.org/records/temple-apollo/",
+      "https://metis.ascsa.edu.gr/resource/d23c1031e55ca26c865db9adf51ac69c",
+      "https://ecpfe.oasp.gr/sites/default/files/files/14.Complete_Report_ENG_v2.pdf#page=133",
+      "https://www.ascsa.edu.gr/uploads/media/hesperia/4134886.pdf#page=1",
+      "https://www.ascsa.edu.gr/excavations/ancient-corinth/about-the-excavations-1"
+    ]
+  },
+  "wikipedia": [
+    "Ancient Corinth",
+    "Древний Коринф",
+    "Q1363688",
+    "both"
+  ],
+  "photo": {
+    "file": "assets/photos/archaic.webp",
+    "author": "MM",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:CorintoScaviTempioApollo.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "mycenaean",
+      "type": "compare",
+      "source": "https://assets.cambridge.org/97811084/99477/excerpt/9781108499477_excerpt.pdf#page=5",
+      "note": [
+        "В микенском дворце в главный зал, мегарон, входили через портик по длинной оси здания. Похожий план встречается в греческих храмах. Непрерывную передачу этой схемы от дворца к храму проследить пока не удалось.",
+        "A porch on the long axis of a Mycenaean palace led to the main hall, or megaron. A similar plan appears in Greek temples. An unbroken line of descent from palace to temple has yet to be established."
+      ]
+    },
+    {
+      "id": "egyptian-temple",
+      "type": "contact",
+      "source": "https://academic.oup.com/reference/62365/reference-article-abstract/554617711",
+      "note": [
+        "С конца VII века до н. э. греки торговали в Навкратисе в дельте Нила. Ионийские мастера могли перенять у египтян приёмы каменной кладки. Считать колонны Карнака прямым образцом для Коринфа оснований нет.",
+        "From the late 7th century BCE Greeks traded at Naukratis in the Nile Delta. Ionian builders may have learned masonry techniques from the Egyptians. There is no evidence that the columns of Karnak served as a direct model for Corinth."
+      ]
+    },
+    {
+      "id": "assyria",
+      "type": "contact",
+      "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Assyria_to_Iberia_at_the_Dawn_of_the_Classical_Age.pdf#page=147",
+      "note": [
+        "На бронзовом диске из Идейской пещеры на Крите два крылатых духа ассирийского типа окружают местное божество. Это пример того, как мастера Эгейского мира приспосабливали ближневосточные образы к своим культам.",
+        "On a bronze disc from the Idaean Cave on Crete, two winged spirits of Assyrian type flank a local deity. Here Aegean craftspeople adapted imagery from the Near East to their own religious practices."
+      ]
+    },
+    {
+      "id": "persia",
+      "type": "contact",
+      "source": "https://www.iranicaonline.org/articles/greece-vii/",
+      "note": [
+        "Мастера перемещались и на восток. Надпись Дария I в Сузах упоминает ионийских каменотёсов, а в каменоломне у Персеполя найдены греческие надписи. С ионийской традицией связывают вертикальные желобки на стволах персидских колонн.",
+        "Craftspeople also travelled east. A building inscription of Darius I at Susa mentions Ionian stonemasons, and Greek inscriptions survive in a quarry near Persepolis. Scholars have linked the vertical fluting of Persian columns to the Ionian tradition."
+      ]
+    },
+    {
+      "id": "ionic",
+      "type": "continuity",
+      "source": "https://www.metmuseum.org/essays/architecture-in-ancient-greece",
+      "note": [
+        "В архаическую эпоху параллельно складывались дорический и ионический ордера. В Коринфе колонна стоит прямо на площадке. В ионической традиции, которую позже продолжили строители Эрехтейона, у колонны есть база и капитель с двумя завитками.",
+        "The Doric and Ionic orders developed in parallel during the Archaic period. At Corinth the column stands directly on the platform. In the Ionic tradition, later taken up by the builders of the Erechtheion, the column has a separate base and a capital with two scrolls."
+      ]
+    },
+    {
+      "id": "greece",
+      "type": "continuity",
+      "source": "https://www.ysma.gr/en/monuments/parthenon/",
+      "note": [
+        "Создатели Парфенона развили тип дорического периптера. В Коринфе на торце шесть колонн, вдоль здания пятнадцать. Афинские зодчие изменили пропорции, поставив по торцам восемь колонн, а по длинным сторонам семнадцать.",
+        "The architects of the Parthenon developed the Doric peripteral temple further. Corinth had six columns across each end and fifteen along each side. The Athenian architects changed the proportions to eight across the ends and seventeen along the sides."
+      ]
+    }
+  ],
+  "legacyYear": -700,
+  "date": {
+    "ru": "Середина VI в. до н. э., около 540 г. до н. э.",
+    "en": "Mid-6th century BCE, around 540 BCE",
+    "source": "https://www.corinthcomputerproject.org/records/temple-apollo/"
+  },
+  "shortName": [
+    "Коринф",
+    "Corinth"
+  ]
+}

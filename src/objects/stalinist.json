@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "stalinist",
+  "year": 1949,
+  "source": "https://www.museum.msu.ru/novosti/543-zvezda-glavnogo-zdaniya-mgu-nasledie-v-obektive",
+  "wiki": "Main building of Moscow State University",
+  "era": 18,
+  "culture": "postwar",
+  "geometry": "bob:stalinist",
+  "ru": {
+    "name": "Сталинская архитектура",
+    "period": "1930-е — середина 1950-х годов",
+    "region": "СССР",
+    "example": "Главное здание МГУ",
+    "place": "Москва, Россия",
+    "description": "На Воробьёвых горах университет стал одной из высотных доминант Москвы. Центральная башня со шпилем окружена симметричными крыльями с учебными и жилыми помещениями.",
+    "innovation": "Стальной каркас принимает нагрузки высотной части. Ступенчатая композиция понижает масштаб здания от вершины к периферийным корпусам."
+  },
+  "en": {
+    "name": "Stalinist architecture",
+    "period": "1930s to mid-1950s",
+    "region": "USSR",
+    "example": "Main Building of Moscow State University",
+    "place": "Moscow, Russia",
+    "description": "The university on Sparrow Hills became one of the defining landmarks of the Moscow skyline. Symmetrical wings containing teaching and residential spaces flank the central tower and spire.",
+    "innovation": "A steel frame supports the high-rise section. A series of setbacks reduces the scale of the building from its summit to the outer wings."
+  },
+  "wikipedia": [
+    "Main building of Moscow State University",
+    "Главное здание МГУ",
+    "Q2387534"
+  ],
+  "photo": {
+    "file": "assets/photos/stalinist.webp",
+    "author": "Dmitry A. Mottl (cropped by King of Hearts )",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Moscow_State_University_crop.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "empire",
+      "note": [
+        "Осевая симметрия и государственная эмблематика заново интерпретируют имперский парадный язык.",
+        "Axial symmetry and state emblems reinterpret the ceremonial language of the Empire style."
+      ]
+    },
+    {
+      "id": "art-deco",
+      "note": [
+        "У московских высоток и американских небоскрёбов можно сравнить ступенчатый силуэт и акцент на завершении.",
+        "Compare the stepped profiles and prominent crowns of Moscow’s towers and American skyscrapers."
+      ]
+    }
+  ],
+  "legacyYear": 1932,
+  "date": {
+    "ru": "1949–1953",
+    "en": "1949–1953",
+    "source": "https://en.wikipedia.org/wiki/Main_building_of_Moscow_State_University"
+  }
+}

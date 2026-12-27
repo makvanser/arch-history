@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "vettii",
+  "year": -20,
+  "area": "rome",
+  "source": "https://pompeiisites.org/wp-content/uploads/Guida_agli_scavi_di_Pompeii.pdf#page=66",
+  "type": "house",
+  "wiki": "House of the Vettii",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:vettii",
+  "ru": {
+    "name": "Дом Веттиев",
+    "example": "Дом Веттиев",
+    "place": "Помпеи, Италия",
+    "period": "Эпоха Августа — 79 год н. э.",
+    "history": "Дом в северной части Помпей связывают с двумя вольноотпущенниками, Авлом Веттием Реститутом и Авлом Веттием Конвивой. О том, кем они приходились друг другу, судят по косвенным данным. Справа от входа посетителя встречал Приап, божество плодородия и достатка.",
+    "structure": "При перестройке эпохи Августа исчез таблинум, где хозяин обычно принимал посетителей. Освободившееся место занял сад с колоннадой и фонтанами в виде скульптур. Сюда выходили богато расписанные парадные залы. Второй атрий связывал служебные помещения с кухней и домашним святилищем.",
+    "legacy": "При раскопках 1890-х годов открыли фриз с амурами за работой. Крылатые фигурки продают вино, чистят ткани и готовят благовония. Роспись сохранила изображения инструментов и приёмов, которыми пользовались настоящие помпейские ремесленники. На том же фризе можно увидеть сбор винограда и работу ювелиров.",
+    "region": "Древний Рим",
+    "description": "Дом в северной части Помпей связывают с двумя вольноотпущенниками, Авлом Веттием Реститутом и Авлом Веттием Конвивой. О том, кем они приходились друг другу, судят по косвенным данным. Справа от входа посетителя встречал Приап, божество плодородия и достатка.",
+    "innovation": "При перестройке эпохи Августа исчез таблинум, где хозяин обычно принимал посетителей. Освободившееся место занял сад с колоннадой и фонтанами в виде скульптур. Сюда выходили богато расписанные парадные залы. Второй атрий связывал служебные помещения с кухней и домашним святилищем."
+  },
+  "en": {
+    "name": "House of the Vettii",
+    "example": "House of the Vettii",
+    "place": "Pompeii, Italy",
+    "period": "Augustan period to 79 CE",
+    "history": "Two freedmen, Aulus Vettius Restitutus and Aulus Vettius Conviva, are associated with this house in northern Pompeii. The evidence for their exact relationship is indirect. A painting on the right of the entrance greeted visitors with Priapus, a god of fertility and prosperity.",
+    "structure": "An Augustan remodelling removed the tablinum, the room where a householder might receive callers. The space went to a garden with a colonnade and sculptural fountains. Elaborately painted reception rooms opened onto it. A second atrium connected service quarters with a kitchen and household shrine.",
+    "legacy": "Excavations in the 1890s revealed a frieze of cupids at work. The winged figures sell wine, clean cloth and prepare perfumes. The painter recorded tools and techniques used by actual Pompeian artisans. The same frieze shows the grape harvest and goldsmiths at work.",
+    "region": "Ancient Rome",
+    "description": "Two freedmen, Aulus Vettius Restitutus and Aulus Vettius Conviva, are associated with this house in northern Pompeii. The evidence for their exact relationship is indirect. A painting on the right of the entrance greeted visitors with Priapus, a god of fertility and prosperity.",
+    "innovation": "An Augustan remodelling removed the tablinum, the room where a householder might receive callers. The space went to a garden with a colonnade and sculptural fountains. Elaborately painted reception rooms opened onto it. A second atrium connected service quarters with a kitchen and household shrine."
+  },
+  "wikipedia": [
+    "House of the Vettii",
+    "Помпеи#Дом Веттиев",
+    "Q1590855"
+  ],
+  "photo": {
+    "file": "assets/photos/vettii.webp",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Antigua_ciudad_de_Pompeya,_Italia,_2023-03-27,_DD_210.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pompeii",
+      "type": "compare",
+      "note": [
+        "На пути из атрия в сад в доме Фавна есть кабинет хозяина. У Веттиев место кабинета отдали саду.",
+        "The House of the Faun has a reception room between atrium and garden. The Vettii gave that space to the garden."
+      ]
+    }
+  ]
+}

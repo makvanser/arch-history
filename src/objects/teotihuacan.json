@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "teotihuacan",
+  "year": 200,
+  "source": "https://whc.unesco.org/en/list/414/",
+  "wiki": "Pyramid of the Sun",
+  "era": 17,
+  "culture": "americas",
+  "geometry": "bob:teotihuacan",
+  "ru": {
+    "name": "Теотиуакан",
+    "period": "I–VII вв.",
+    "region": "Мезоамерика",
+    "example": "Пирамида Солнца",
+    "place": "Теотиуакан, Мексика",
+    "description": "Пирамида стоит сбоку от главной городской оси, Дороги мёртвых. Лестница обращена к ней, а за спиной поднимающегося постепенно открывается сетка улиц и дворов древнего города.",
+    "innovation": "Ступенчатую платформу строили из грунта, песка и сырцового кирпича. Каменная облицовка формирует уступы и удерживает внешнюю поверхность. Нынешний силуэт частично связан с реставрацией начала XX века."
+  },
+  "en": {
+    "name": "Teotihuacan",
+    "period": "1st–7th centuries AD",
+    "region": "Mesoamerica",
+    "example": "Pyramid of the Sun",
+    "place": "Teotihuacan, Mexico",
+    "description": "The pyramid stands to one side of the city’s main axis, the Avenue of the Dead. Its stairway faces the avenue. As visitors climb, the grid of streets and courtyards gradually comes into view behind them.",
+    "innovation": "Builders used earth, sand and mudbrick for the stepped platform. Stone facing forms the terraces and holds the outer surface in place. The present silhouette owes something to restoration in the early 20th century."
+  },
+  "wikipedia": [
+    "Pyramid of the Sun",
+    "Пирамида Солнца",
+    "Q29238"
+  ],
+  "photo": {
+    "file": "assets/photos/teotihuacan.webp",
+    "author": "Burkhard Mücke",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pir%C3%A1mide_del_Sol.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "maya",
+      "note": [
+        "Подъём на пирамиду Солнца организован с одной стороны. В Чичен-Ице к вершине ведут четыре лестницы.",
+        "The Pyramid of the Sun has a single approach up one side. At Chichén Itzá four stairways lead to the summit."
+      ]
+    },
+    {
+      "id": "caral",
+      "note": [
+        "В Карале и Теотиуакане ступенчатые платформы связаны с большими открытыми пространствами.",
+        "At Caral and Teotihuacan stepped platforms adjoin large open spaces."
+      ]
+    },
+    {
+      "id": "aztec",
+      "note": [
+        "Ацтеки посещали древний Теотиуакан и включили его в собственные предания о происхождении мира.",
+        "The Aztecs visited ancient Teotihuacan and wove it into their own accounts of the origins of the world."
+      ]
+    }
+  ],
+  "legacyYear": 1,
+  "date": {
+    "ru": "Завершена около 200 г. н. э.",
+    "en": "Completed c. 200 CE",
+    "source": "https://www.metmuseum.org/es/essays/teotihuacan-pyramids-of-the-sun-and-the-moon"
+  }
+}

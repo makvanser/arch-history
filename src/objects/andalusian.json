@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "andalusian",
+  "year": 786,
+  "source": "https://islamicart.museumwnf.org/database_item.php?id=monument%3Bisl%3Bes%3Bmon01%3B1%3Ben",
+  "wiki": "Mosque–Cathedral of Córdoba",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:andalusian",
+  "ru": {
+    "name": "Омейяды Кордовы",
+    "period": "VIII–X вв.",
+    "region": "Аль-Андалус",
+    "example": "Большая мечеть Кордовы",
+    "place": "Кордова, Испания",
+    "description": "Красные и светлые полосы арок уходят в глубину зала. С каждым расширением мечети этот ритм продолжался. В центре бывшей мечети позднее вырос неф христианского собора.",
+    "innovation": "Поверх сравнительно коротких колонн мастера поставили столбы. Нижние подковообразные арки связывают опоры, верхние несут кровлю. Два яруса позволили увеличить высоту зала, сохранив старые колонны."
+  },
+  "en": {
+    "name": "Umayyads of Córdoba",
+    "period": "8th–10th centuries",
+    "region": "Al-Andalus",
+    "example": "Great Mosque of Córdoba",
+    "place": "Córdoba, Spain",
+    "description": "Red and pale bands of arches recede into the hall. Each extension of the mosque continued this rhythm. The nave of a Christian cathedral later rose in the centre of the former mosque.",
+    "innovation": "Builders set piers on relatively short columns. Lower horseshoe arches tie the supports together and upper arches carry the roof. Two tiers allowed builders to raise the hall while retaining the old columns."
+  },
+  "wikipedia": [
+    "Mosque–Cathedral of Córdoba",
+    "Мескита",
+    "Q33200"
+  ],
+  "photo": {
+    "file": "assets/photos/andalusian.webp",
+    "author": "Toni Castillo Quero",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "nasrid",
+      "note": [
+        "В Кордове арки заполняют молитвенный зал, в Гранаде тонкие аркады обрамляют открытые дворики.",
+        "In Córdoba arches fill the prayer hall. In Granada slender arcades frame open courtyards."
+      ]
+    },
+    {
+      "id": "aqueduct",
+      "note": [
+        "У римского моста и кордовской мечети легко сравнить способ наращивания высоты ярусами арок.",
+        "The Roman bridge and the mosque at Córdoba offer a useful comparison of how tiers of arches add height."
+      ]
+    }
+  ],
+  "legacyYear": 785,
+  "date": {
+    "ru": "С 786 г.",
+    "en": "From 786",
+    "source": "https://smarthistory.org/the-great-mosque-of-cordoba"
+  }
+}

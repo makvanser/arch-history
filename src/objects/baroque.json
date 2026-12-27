@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "baroque",
+  "year": 1638,
+  "source": "https://turismoroma.it/it/itinerari/i-luoghi-di-borromini",
+  "wiki": "San Carlo alle Quattro Fontane",
+  "era": 5,
+  "culture": "baroque",
+  "geometry": "bob:baroque",
+  "ru": {
+    "name": "Барокко",
+    "period": "XVII — середина XVIII века",
+    "region": "Европа",
+    "example": "Сан-Карло-алле-Куаттро-Фонтане",
+    "place": "Рим, Италия",
+    "description": "Франческо Борромини вписал храм в тесный участок на перекрёстке. Выпуклые и вогнутые участки фасада создают волнообразный силуэт.",
+    "innovation": "Над сложным контуром стен арки и паруса образуют опору для овального купола. Размер кессонов уменьшается к фонарю, зрительно увеличивая высоту."
+  },
+  "en": {
+    "name": "Baroque",
+    "period": "17th to mid-18th century",
+    "region": "Europe",
+    "example": "San Carlo alle Quattro Fontane",
+    "place": "Rome, Italy",
+    "description": "Francesco Borromini fitted the church onto a tight corner site. Alternating convex and concave sections give the façade its undulating profile.",
+    "innovation": "Arches and pendentives support an oval dome above the complex outline of the walls. The coffers shrink towards the lantern, making the dome appear taller."
+  },
+  "wikipedia": [
+    "San Carlo alle Quattro Fontane",
+    "Сан-Карло алле Куатро Фонтане",
+    "Q867329"
+  ],
+  "photo": {
+    "file": "assets/photos/baroque.webp",
+    "author": "Architas",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "mannerism",
+      "note": [
+        "Опыты с нарушением ордерных ожиданий переходят в работу с кривизной всей стены.",
+        "Experiments that challenged expectations of the classical orders extend to the curvature of the entire wall."
+      ]
+    }
+  ],
+  "legacyYear": 1600,
+  "date": {
+    "ru": "1638–1641, основной объём церкви",
+    "en": "1638–1641, main body of the church",
+    "source": "https://en.wikipedia.org/wiki/San_Carlo_alle_Quattro_Fontane"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "arkadiko",
+  "year": -1250,
+  "area": "greece",
+  "source": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700016253",
+  "type": "transport",
+  "wiki": "Arkadiko Bridge",
+  "era": 11,
+  "culture": "aegean",
+  "geometry": "bob:arkadiko",
+  "ru": {
+    "name": "Мост у Аркадико",
+    "example": "Мост у Аркадико",
+    "place": "Арголида, Греция",
+    "period": "Вероятно, XIII в. до н. э.",
+    "history": "Рядом с современной дорогой из Нафплиона в Эпидавр сохранился один из мостов микенской дорожной сети Арголиды. По названию местности его называют также мостом Казармы. Постройку относят к позднему бронзовому веку, когда от центров Арголидской равнины прокладывали дороги в горы на востоке.",
+    "structure": "Массив каменной кладки длиной около 22 метров пересекает русло небольшого водотока. В нижней части строители оставили проём для воды. Они укладывали крупные глыбы с двух сторон так, чтобы каждый следующий ряд выступал чуть дальше над руслом. Небольшой промежуток сверху удалось перекрыть одним камнем.",
+    "legacy": "По гребню проходит дорога шириной около двух с половиной метров, достаточной для колёсного транспорта. Мост и сегодня можно перейти пешком. Снизу хорошо видно, как сильно различаются ширина проезда и просвет водопропускного отверстия.",
+    "region": "Греческий мир",
+    "description": "Рядом с современной дорогой из Нафплиона в Эпидавр сохранился один из мостов микенской дорожной сети Арголиды. По названию местности его называют также мостом Казармы. Постройку относят к позднему бронзовому веку, когда от центров Арголидской равнины прокладывали дороги в горы на востоке.",
+    "innovation": "Массив каменной кладки длиной около 22 метров пересекает русло небольшого водотока. В нижней части строители оставили проём для воды. Они укладывали крупные глыбы с двух сторон так, чтобы каждый следующий ряд выступал чуть дальше над руслом. Небольшой промежуток сверху удалось перекрыть одним камнем."
+  },
+  "en": {
+    "name": "Arkadiko Bridge",
+    "example": "Arkadiko Bridge",
+    "place": "Argolis, Greece",
+    "period": "Probably 13th century BCE",
+    "history": "Close to the modern road from Nafplio to Epidaurus, a bridge survives from the Mycenaean road network of the Argolid. Its alternative name, Kazarma Bridge, refers to the locality. It dates to the Late Bronze Age, when roads led eastwards from the centres of the Argive plain into the hills.",
+    "structure": "About 22 metres of masonry cross the bed of a small stream. The builders left an opening for water near the bottom. Working from both sides, they set large blocks so that each successive course projected a little further over the channel. A single stone could span the narrow gap at the top.",
+    "legacy": "The roadway along the top measures about two and a half metres across, enough for wheeled traffic. People can still cross on foot. A view from below shows how much wider the roadway is than the opening left for the stream.",
+    "region": "Greek world",
+    "description": "Close to the modern road from Nafplio to Epidaurus, a bridge survives from the Mycenaean road network of the Argolid. Its alternative name, Kazarma Bridge, refers to the locality. It dates to the Late Bronze Age, when roads led eastwards from the centres of the Argive plain into the hills.",
+    "innovation": "About 22 metres of masonry cross the bed of a small stream. The builders left an opening for water near the bottom. Working from both sides, they set large blocks so that each successive course projected a little further over the channel. A single stone could span the narrow gap at the top."
+  },
+  "wikipedia": [
+    "Arkadiko Bridge",
+    "Мост Аркадико",
+    "Q254087"
+  ],
+  "photo": {
+    "file": "assets/photos/arkadiko.webp",
+    "author": "Flausa123",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Arkadiko_Mycenaean_Bridge_II.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "fabricius",
+      "type": "compare",
+      "note": [
+        "В Аркадико камни выступают над руслом уступами. В римском мосту Фабриция блоки повёрнуты по радиусу и передают усилие вдоль дуги.",
+        "At Arkadiko the stones project over the stream in steps. In Rome’s Pons Fabricius the blocks radiate from a centre and carry forces along the curve of the arch."
+      ]
+    }
+  ]
+}

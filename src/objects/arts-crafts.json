@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "arts-crafts",
+  "year": 1860,
+  "source": "https://www.nationaltrust.org.uk/visit/london/red-house",
+  "wiki": "Red House, Bexleyheath",
+  "era": 6,
+  "culture": "revival",
+  "geometry": "bob:arts-crafts",
+  "ru": {
+    "name": "Искусства и ремёсла",
+    "period": "Вторая половина XIX — начало XX века",
+    "region": "Великобритания",
+    "example": "Красный дом",
+    "place": "Бекслихит, Великобритания",
+    "description": "Филип Уэбб спроектировал дом для Уильяма Морриса. Кирпич, черепица, росписи и мебель составили единое произведение труда архитекторов и ремесленников.",
+    "innovation": "Расположение комнат определяет рисунок окон и форму дворового фасада. Угловой план позволяет окружить часть сада жилыми помещениями."
+  },
+  "en": {
+    "name": "Arts and Crafts",
+    "period": "Late 19th to early 20th century",
+    "region": "Great Britain",
+    "example": "Red House",
+    "place": "Bexleyheath, United Kingdom",
+    "description": "Philip Webb designed the house for William Morris. Brickwork, tiles, murals and furniture form a single work created jointly by architects and craftspeople.",
+    "innovation": "The arrangement of rooms determines the pattern of windows and the shape of the courtyard façade. An L-shaped plan lets the living spaces wrap around part of the garden."
+  },
+  "wikipedia": [
+    "Red House, Bexleyheath",
+    "Красный дом (Лондон)",
+    "Q3422736"
+  ],
+  "photo": {
+    "file": "assets/photos/arts-crafts.webp",
+    "author": "Ethan Doyle White",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Philip_Webb%27s_Red_House_in_Upton.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "gothic-revival",
+      "note": [
+        "Интерес к средневековью распространился с силуэтов зданий на устройство ремесленной мастерской.",
+        "An interest in the Middle Ages extended from the silhouettes of buildings to the organisation of craft workshops."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Завершён в 1860 г.",
+    "en": "Completed in 1860",
+    "source": "https://www.nationaltrust.org.uk/visit/london/red-house"
+  }
+}

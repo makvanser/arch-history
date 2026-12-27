@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "rococo",
+  "year": 1745,
+  "source": "https://whc.unesco.org/en/list/271/",
+  "wiki": "Wieskirche",
+  "era": 5,
+  "culture": "baroque",
+  "geometry": "bob:rococo",
+  "ru": {
+    "name": "Рококо",
+    "period": "XVIII век",
+    "region": "Центральная Европа",
+    "example": "Паломническая церковь Вис",
+    "place": "Штайнгаден, Германия",
+    "description": "За скромным сельским фасадом открывается светлый овальный зал. Лепные завитки переходят в роспись, размывая границу между стеной и небом на потолке.",
+    "innovation": "Лёгкая оштукатуренная конструкция свода служит основой для иллюзионистической живописи. Нарисованная перспектива продолжает реальные карнизы вверх."
+  },
+  "en": {
+    "name": "Rococo",
+    "period": "18th century",
+    "region": "Central Europe",
+    "example": "Pilgrimage Church of Wies",
+    "place": "Steingaden, Germany",
+    "description": "A modest rural exterior opens into a luminous oval hall. Stucco scrolls blend into painted decoration, blurring the boundary between the walls and the sky overhead.",
+    "innovation": "A lightweight plastered vault provides the surface for illusionistic painting. Painted perspective extends the actual cornices upwards."
+  },
+  "wikipedia": [
+    "Wieskirche",
+    "Паломническая церковь в Висе",
+    "Q156675"
+  ],
+  "photo": {
+    "file": "assets/photos/rococo.webp",
+    "author": "Mattana",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Wieskirche_003.JPG",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "baroque",
+      "note": [
+        "Игра с восприятием высоты сохраняется, но главную роль получают светлая лепнина и живопись.",
+        "The play on perceived height continues, with pale stucco and painting taking the lead."
+      ]
+    }
+  ],
+  "legacyYear": 1715,
+  "date": {
+    "ru": "1745–1754, ансамбль",
+    "en": "1745–1754, complex",
+    "source": "https://whc.unesco.org/en/list/271/"
+  }
+}

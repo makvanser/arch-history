@@ -1,0 +1,20 @@
+// Structural check of every recipe without an external Bob executable.
+const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const path = require('node:path')
+const ids = require('../src/bob/ids.json')
+const {compile} = require('../src/bob/generate.cjs')
+assert.equal(new Set(ids).size, ids.length)
+const root = path.resolve(__dirname, '..')
+for (const [i,id] of ids.entries()) {
+  const recipe = require(i < 55 ? '../src/bob/ancient.cjs' : i < 107 ? '../src/bob/middle.cjs' : '../src/bob/modern.cjs')
+  const script = compile(i,recipe)
+  assert(script.trim().startsWith('p0 = '),id)
+  const card = JSON.parse(fs.readFileSync(path.join(root,'src/objects',id+'.json'),'utf8'))
+  assert.equal(card.id,id)
+  assert.equal(card.geometry,'bob:'+id)
+  const mesh=fs.readFileSync(path.join(root,'assets/models',id+'.mesh'))
+  const vertices=mesh.readUInt16LE(0),faces=mesh.readUInt16LE(2)
+  assert(vertices>=4 && vertices<32768 && faces>=4 && mesh.length===4+6*(vertices+faces),id)
+}
+console.log('Recipes checked:',ids.length)

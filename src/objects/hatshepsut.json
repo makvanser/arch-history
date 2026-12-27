@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "hatshepsut",
+  "year": -1465,
+  "area": "ancient",
+  "source": "https://egymonuments.gov.eg/monuments/hatshepsut-temple/",
+  "type": "temple",
+  "wiki": "Mortuary temple of Hatshepsut",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:hatshepsut",
+  "ru": {
+    "name": "Храм Хатшепсут",
+    "example": "Храм Хатшепсут",
+    "place": "Дейр-эль-Бахри, Египет",
+    "period": "Около 1473–1458 гг. до н. э.",
+    "history": "Хатшепсут возвела свой заупокойный храм напротив Карнака, на западной стороне Нила у подножия фиванских скал. Древнее название Джесер-Джесеру означает «Святая святых». Наряду с культом самой Хатшепсут здесь совершали обряды в честь её отца Тутмоса I, Амона, Хатхор и Анубиса.",
+    "structure": "Широкие пандусы соединяют три террасы. За портиком со статуями Хатшепсут в облике Осириса открывается верхний двор. На его дальней стороне главная ось храма уходит в скалу, где строители вырубили святилище Амона.",
+    "legacy": "Рельефы среднего яруса сохранили подробности морской экспедиции в страну Пунт, вплоть до перевозки живых деревьев. Нынешний облик верхней террасы во многом сложился в ходе реставрации. В солнечном дворе исследователи укрепили древние стены и восполнили утраченные участки кладки.",
+    "region": "Древний мир",
+    "description": "Хатшепсут возвела свой заупокойный храм напротив Карнака, на западной стороне Нила у подножия фиванских скал. Древнее название Джесер-Джесеру означает «Святая святых». Наряду с культом самой Хатшепсут здесь совершали обряды в честь её отца Тутмоса I, Амона, Хатхор и Анубиса.",
+    "innovation": "Широкие пандусы соединяют три террасы. За портиком со статуями Хатшепсут в облике Осириса открывается верхний двор. На его дальней стороне главная ось храма уходит в скалу, где строители вырубили святилище Амона."
+  },
+  "en": {
+    "name": "Temple of Hatshepsut",
+    "example": "Temple of Hatshepsut",
+    "place": "Deir el-Bahari, Egypt",
+    "period": "C. 1473–1458 BCE",
+    "history": "Hatshepsut built her mortuary temple opposite Karnak, at the foot of the cliffs west of the Nile. Its ancient name, Djeser-Djeseru, means Holy of Holies. The temple housed cults of Hatshepsut herself, her father Thutmose I, Amun, Hathor and Anubis.",
+    "structure": "Broad ramps connect three terraces. Beyond a portico bearing statues of Hatshepsut as Osiris lies the upper court. At its far end the temple’s central axis continues into the cliff, where builders cut the sanctuary of Amun.",
+    "legacy": "Reliefs on the middle level record a voyage to Punt in such detail that even the transport of live trees is visible. Restoration has shaped much of the upper terrace as seen today. In the solar court conservators reinforced ancient walls and replaced missing sections of masonry.",
+    "region": "Ancient world",
+    "description": "Hatshepsut built her mortuary temple opposite Karnak, at the foot of the cliffs west of the Nile. Its ancient name, Djeser-Djeseru, means Holy of Holies. The temple housed cults of Hatshepsut herself, her father Thutmose I, Amun, Hathor and Anubis.",
+    "innovation": "Broad ramps connect three terraces. Beyond a portico bearing statues of Hatshepsut as Osiris lies the upper court. At its far end the temple’s central axis continues into the cliff, where builders cut the sanctuary of Amun."
+  },
+  "wikipedia": [
+    "Mortuary temple of Hatshepsut",
+    "Заупокойный храм Хатшепсут в Дейр-эль-Бахри",
+    "Q660692"
+  ],
+  "photo": {
+    "file": "assets/photos/hatshepsut.webp",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut,_Luxor,_Egipto,_2022-04-03,_DD_13.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egyptian-temple",
+      "type": "compare",
+      "note": [
+        "В Карнаке каменные опоры несут кровлю огромного зала. У Хатшепсут ряды опор отмечают границы открытых террас.",
+        "At Karnak stone supports carry the roof of a vast hall. At Hatshepsut’s temple, rows of supports mark the edges of open terraces."
+      ]
+    }
+  ]
+}

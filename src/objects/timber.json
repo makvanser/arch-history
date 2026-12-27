@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "timber",
+  "year": 2019,
+  "source": "https://prod.moelven.com/contentassets/45063567b84944dab52c6d890dceb38f/wcte2023-mjostarnet.-the-worlds-tallest-timber-building.pdf#page=2",
+  "wiki": "Mjøstårnet",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:timber",
+  "ru": {
+    "name": "Высотное строительство из дерева",
+    "period": "С 1990-х годов",
+    "region": "Северная Европа",
+    "example": "Мьёсторнет",
+    "place": "Брумунндаль, Норвегия",
+    "description": "В норвежской башне за деревянной облицовкой видны крупные диагональные связи. В одном объёме собраны гостиничные номера, квартиры и офисы.",
+    "innovation": "Колонны и раскосы из клеёной древесины образуют четыре фасадные фермы, воспринимающие ветер. Бетонные перекрытия верхних этажей увеличивают массу и помогают ограничить ускорения при раскачивании."
+  },
+  "en": {
+    "name": "Tall timber buildings",
+    "period": "From the 1990s",
+    "region": "Northern Europe",
+    "example": "Mjøstårnet",
+    "place": "Brumunddal, Norway",
+    "description": "Large diagonal braces are visible behind the timber cladding of this Norwegian tower. The building houses hotel rooms, flats and offices.",
+    "innovation": "Glued laminated timber columns and braces form four façade trusses that resist wind loads. Concrete floors on the upper levels add mass, helping to limit acceleration as the tower sways."
+  },
+  "wikipedia": [
+    "Mjøstårnet",
+    "Mjøstårnet",
+    "Q56409092"
+  ],
+  "photo": {
+    "file": "assets/photos/timber.webp",
+    "author": "Øyvind Holmstad",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Narsot%C3%A5rnet_ved_Mj%C3%B8sa_02.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "chicago",
+      "note": [
+        "Каркасная схема высотного дома получила новое воплощение в крупноразмерных клеёных элементах.",
+        "Large glulam members give the high-rise structural frame a new material form."
+      ]
+    },
+    {
+      "id": "sustainable",
+      "note": [
+        "Выбор материала влияет на углеродный след здания ещё до начала эксплуатации.",
+        "Material choices affect the building’s carbon footprint before it even enters use."
+      ]
+    }
+  ],
+  "legacyYear": 1990,
+  "date": {
+    "ru": "Открыт в 2019 г.",
+    "en": "Opened in 2019",
+    "source": "https://prod.moelven.com/no/aktuelt-og-nyheter/nyhetsarkiv/2019/na-er-verdens-hoyeste-trehus-apnet/"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "inca",
+  "year": 1450,
+  "source": "https://whc.unesco.org/en/list/274/",
+  "wiki": "Machu Picchu",
+  "era": 17,
+  "culture": "americas",
+  "geometry": "bob:inca",
+  "ru": {
+    "name": "Архитектура инков",
+    "period": "XV–XVI века",
+    "region": "Анды",
+    "example": "Мачу-Пикчу",
+    "place": "Регион Куско, Перу",
+    "description": "На горном гребне храмовые и жилые постройки соседствуют с сельскохозяйственными террасами. Естественные выходы скалы включены в кладку и обрядовые площадки.",
+    "innovation": "Подпорные стены разбивают склон на ступени. Водопроницаемые слои под грунтом отводят дождевую воду, уменьшая давление на стенки террас."
+  },
+  "en": {
+    "name": "Inca architecture",
+    "period": "15th–16th centuries",
+    "region": "Andes",
+    "example": "Machu Picchu",
+    "place": "Cusco Region, Peru",
+    "description": "Temples and dwellings share a mountain ridge with agricultural terraces. Natural rock outcrops form part of the masonry and ceremonial spaces.",
+    "innovation": "Retaining walls divide the slope into steps. Permeable layers beneath the soil drain rainwater and reduce pressure on the terrace walls."
+  },
+  "wikipedia": [
+    "Machu Picchu",
+    "Мачу-Пикчу",
+    "Q676203"
+  ],
+  "photo": {
+    "file": "assets/photos/inca.webp",
+    "author": "Draceane",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "chimu",
+      "note": [
+        "Сравните работу с рельефом и камнем в Андах с глинобитными оградами на тихоокеанском побережье.",
+        "Compare how Andean builders worked with stone and terrain with the earthen enclosures of the Pacific coast."
+      ]
+    }
+  ],
+  "legacyYear": 1430,
+  "date": {
+    "ru": "Около 1450–1470 гг.",
+    "en": "c. 1450–1470",
+    "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "id": "constantine",
+  "year": 312,
+  "source": "https://www.turismoroma.it/en/places/arch-costantine",
+  "wiki": "Arch of Constantine",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "constantine",
+  "ru": {
+    "name": "Арка Константина",
+    "period": "315 г. н. э.",
+    "region": "Поздняя античность",
+    "example": "Триумфальная арка Константина",
+    "place": "Рим, Италия",
+    "description": "Сенат посвятил арку Константину спустя три года после победы над Максенцием у Мульвиева моста. Один высокий проезд и два малых открываются на путь, по которому шли триумфальные процессии.",
+    "innovation": "В новую кладку включили рельефы времён Траяна, Адриана и Марка Аврелия. У ряда фигур заново высекли лица, придав им черты Константина. Такие детали, перенесённые из прежних построек, называют сполиями."
+  },
+  "en": {
+    "name": "Arch of Constantine",
+    "period": "315 CE",
+    "region": "Late Antiquity",
+    "example": "Triumphal arch of Constantine",
+    "place": "Rome, Italy",
+    "description": "The Senate dedicated the arch to Constantine three years after his victory over Maxentius at the Milvian Bridge. One tall opening and two smaller ones face the route of triumphal processions.",
+    "innovation": "Builders incorporated reliefs from the reigns of Trajan, Hadrian and Marcus Aurelius into the new masonry. Sculptors recut some faces to resemble Constantine. Elements reused from earlier monuments are called spolia."
+  },
+  "study": {
+    "original": "Arcus Constantini",
+    "lang": "la",
+    "architect": [
+      "Имя зодчего неизвестно",
+      "Designer unknown"
+    ],
+    "style": [
+      "Позднеримская классическая традиция",
+      "Late Roman classical tradition"
+    ],
+    "era": [
+      "Поздняя Античность",
+      "Late Antiquity"
+    ],
+    "type": [
+      "Трёхпролётная триумфальная арка",
+      "Triple-bay triumphal arch"
+    ],
+    "date": [
+      "312–315 гг. н. э.",
+      "AD 312–315"
+    ],
+    "intro": [
+      "Арка Константина стоит между Колизеем и Палатином на пути, по которому триумфальные процессии входили в центр Рима. Постройку можно прочитать с двух расстояний. Издали видна иерархия трёх проёмов с высоким центральным проходом. Вблизи различимы сцены сражений, охоты, жертвоприношений и обращения императора к горожанам. Во время движения сквозь арку зритель сам оказывается внутри этого повествования.",
+      "The Arch of Constantine stands between the Colosseum and the Palatine on the route followed by triumphal processions into central Rome. The building addresses viewers at two distances. From afar one sees the hierarchy of three openings dominated by the tall central passage. Closer inspection reveals battles, hunts, sacrifices and the emperor addressing the citizens. Visitors walking through the arch enter the narrative themselves."
+    ],
+    "history": [
+      "В 312 году Константин разбил войско Максенция у Мульвиева моста. Победитель гражданской войны должен был объяснить, почему поражение других римлян достойно триумфа. В посвятительной надписи от имени сената и народа Рима противник назван тираном. Ко времени посвящения арки в 315 году для её оформления собрали рельефы с памятников Траяна, Адриана и Марка Аврелия.",
+      "Constantine defeated Maxentius at the Milvian Bridge in 312. The victor of a civil war had to explain why defeating fellow Romans deserved a triumph. In the dedicatory inscription, the Senate and People of Rome call his opponent a tyrant. By the time the arch was dedicated in 315, its designers had assembled reliefs from monuments of Trajan, Hadrian and Marcus Aurelius."
+    ],
+    "composition": [
+      "Ширина главного фасада около 26 м, высота около 21 м, глубина сооружения около 10 м. При такой глубине каждый проём превращается в короткую сводчатую галерею. Четыре отдельно стоящие коринфские колонны на пьедесталах отмечают положение устоев. Над каждой колонной антаблемент выступает вперёд. Эти выступы служат постаментами для фигур пленных даков и продолжают вертикальное членение фасада на высоту аттика — стены над венчающим карнизом.",
+      "The main elevation measures approximately 26 m across and 21 m high. At a depth of about 10 m each opening becomes a short vaulted gallery. Four freestanding Corinthian columns on pedestals mark the positions of the piers. Above each column the entablature projects forward. These projections support statues of captive Dacians, carrying the vertical divisions of the elevation up through the attic, the wall rising above the crowning cornice."
+    ],
+    "materials": [
+      "Конструктивную схему легче всего понять в поперечном разрезе проходов. Три цилиндрических свода опираются на четыре массивных устоя из мраморных блоков. Пролёт среднего свода составляет около 6,6 м, боковых — по 3,4 м. На промежуточных устоях горизонтальные составляющие распора соседних сводов направлены навстречу друг другу и частично уравновешиваются. Крайним устоям приходится воспринимать односторонний распор. Колонны перед стеной несут выступы антаблемента и скульптуру.",
+      "A section across the passages explains the structure. Three barrel vaults spring from four massive piers built of marble blocks. The middle vault spans about 6.6 m and each side vault about 3.4 m. On the intermediate piers the horizontal thrusts of the adjoining vaults act in opposite directions and partly balance one another. The outer piers have to resist thrust from one side. The columns in front of the wall carry the projecting entablature and the statues above."
+    ],
+    "features": [
+      "Сравните круглые рельефы времени Адриана с узким фризом под ними. В медальонах повороты тел и глубокие складки передают движение в пространстве. На фризе IV века, в сцене речи на Форуме, зритель сразу находит фронтальную фигуру правителя. Плотные ряды слушателей по обе стороны от него подчинены почти зеркальной симметрии.",
+      "Compare the Hadrianic roundels with the narrow frieze below them. In the roundels, turning bodies and deeply cut folds describe movement in depth. In the fourth-century scene of the speech at the Forum, the viewer immediately locates the ruler facing forward. Close rows of listeners form an almost mirror-symmetrical arrangement on either side."
+    ],
+    "impact": [
+      "Арка показывает, как повторное применение архитектурных деталей и скульптуры могло менять смысл целого памятника. Такие детали называют сполиями. Мастера заново высекли на некоторых старых рельефах лица императоров. Благодаря этому зритель узнавал Константина в сценах, первоначально прославлявших других правителей. Историческая преемственность власти получила зримое выражение в самой архитектуре.",
+      "The arch shows how the reuse of architectural and sculptural elements, known as spolia, could change the meaning of an entire monument. Sculptors recut imperial portraits on some of the earlier reliefs. Viewers could consequently recognise Constantine in scenes originally celebrating other rulers. The architecture itself gave visible expression to a claim of political continuity."
+    ],
+    "key": [
+      [
+        "Рим, 315 год. Посвящение последовало за победой 312 года.",
+        "Три цилиндрических свода опираются на четыре устоя.",
+        "Центральный пролёт почти вдвое шире бокового.",
+        "Коринфские колонны вынесены перед плоскостью стены.",
+        "Рельефы II века включены в композицию IV века как сполии.",
+        "Сцену речи на Форуме отличают фронтальность и симметрия."
+      ],
+      [
+        "Rome, AD 315. The dedication followed the victory of 312.",
+        "Four piers carry three barrel vaults.",
+        "The centre spans almost twice the width of each side bay.",
+        "Corinthian columns stand forward of the wall.",
+        "Second-century reliefs serve as spolia in a fourth-century composition.",
+        "Frontality and symmetry distinguish the Forum address."
+      ]
+    ],
+    "fact": [
+      "Сравните рельефы на главных фасадах со стенками центрального прохода. Части одного большого фриза времени Траяна сегодня находятся внутри прохода и на двух коротких сторонах аттика.",
+      "Look inside the central passage and then at the short sides of the attic. Sections of a single large Trajanic frieze now occupy these four separate positions."
+    ],
+    "sources": [
+      "https://colosseo.it/en/area/arch-of-constantine-and-meta-sudans/",
+      "https://smarthistory.org/arch-of-constantine-rome/",
+      "https://www.rct.uk/collection/910780/arch-of-constantine-rome",
+      "https://www.witpress.com/Secure/elibrary/papers/STR93/STR93032FU.pdf"
+    ]
+  },
+  "wikipedia": [
+    "Arch of Constantine",
+    "Триумфальная арка Константина",
+    "Q5786"
+  ],
+  "photo": {
+    "file": "assets/photos/constantine.webp",
+    "author": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "detail": {
+    "file": "assets/photos/constantine-detail.webp",
+    "author": "David Castor",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Constantinian_frieze,_North_east,_Oratio.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": [
+      "Речь на Форуме. Фриз IV века",
+      "Address at the Forum. Fourth-century frieze"
+    ]
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "colosseum",
+      "note": [
+        "Арка стоит рядом с Колизеем. В амфитеатре ряд равных проёмов распределял зрителей, в памятнике главный проём выделял ось торжественного шествия.",
+        "The arch stands beside the Colosseum. A series of equal openings distributed spectators around the amphitheatre, while the largest opening of the arch marked the axis of the procession."
+      ]
+    },
+    {
+      "id": "hadrian-villa",
+      "note": [
+        "Круглые рельефы со сценами охоты относятся к правлению Адриана, когда строилась вилла в Тиволи. Из какой именно постройки их сняли, точно неизвестно.",
+        "The circular hunting reliefs date from the reign of Hadrian, when the villa at Tivoli was being built. The building they originally adorned remains uncertain."
+      ]
+    }
+  ],
+  "legacyYear": 315,
+  "date": {
+    "ru": "312–315 гг. н. э.",
+    "en": "AD 312–315",
+    "source": "https://colosseo.it/en/area/arch-of-constantine-and-meta-sudans/"
+  },
+  "shortName": [
+    "Арка Константина",
+    "Arch of Constantine"
+  ]
+}

@@ -1,0 +1,65 @@
+/* Осмотр занимает ту же сцену, что и граф. Центр проекции задаёт graph.js. */
+.inspecting{--dock:55%;--rail:clamp(78px,10vh,105px)}
+.inspecting #panel,.inspecting #guide,.inspecting #legend,.inspecting.wide #article{display:none}
+.inspecting:not(.wide) #tools{left:calc(var(--margin) - 10px);right:auto;top:50%;bottom:auto;transform:translateY(-50%)}
+.inspecting:not(.wide) #tools:before{right:auto;left:-3px}
+#article.inspection[open]{position:fixed;z-index:1;inset:var(--rail) var(--margin) calc(var(--base) + 15px) var(--dock);width:auto;height:auto;max-width:none;max-height:none;margin:0;overflow:auto;overflow-x:hidden;outline:none;overscroll-behavior:contain;scrollbar-color:#578782 transparent;background:linear-gradient(130deg,#102524eb,#0c191aec 74%);border:1px solid #689b965c;border-top-color:#82bfb391;box-shadow:inset 1px 0 #7fafaa1f;animation:arrive .5s cubic-bezier(.2,.8,.15,1) both;--pad:clamp(22px,2.5vw,48px)}
+.inspectBar{font:500 11px/1.2 var(--mono);letter-spacing:.13em;text-transform:uppercase;position:sticky;top:0;z-index:3;background:#102221f7;color:#b0cfca;display:flex;align-items:center;height:45px;padding-left:var(--pad);border-bottom:1px solid var(--line)}
+.inspectBar:before{content:'';width:15px;height:2px;background:var(--ice);margin-right:11px}
+.inspectBar i{position:absolute;bottom:-1px;left:0;right:0;height:1px;background:var(--ice);transform:scaleX(0);transform-origin:left}
+.inspectBar .close{position:static;margin-left:auto;width:46px;height:100%;color:var(--fg);background:none;border-radius:0;border-left:1px solid var(--line);outline-offset:-4px}
+.inspectBar .close:hover{color:var(--ice);background:#ffac6911}
+.inspection .story{font-size:clamp(15px,1.1vw,18px);padding:clamp(20px,2.1vw,38px) var(--pad) 48px;overflow-wrap:anywhere}
+.inspection h1{font:400 clamp(28px,2.85vw,55px)/1.02 var(--display);text-transform:uppercase;letter-spacing:.015em;margin:0;text-wrap:balance}
+.original{font-size:.98em;color:#9abeb8;letter-spacing:.01em;margin-top:7px}
+.inspection dl{display:grid;grid-template-columns:minmax(102px,30%) 1fr;gap:7px 16px;margin:22px 0 16px;font-size:.94em;line-height:1.43}
+.inspection dd{margin:0}
+.inspection dt,.wikiLinks,.asideFact strong{font:500 clamp(10px,.8vw,13px)/1.5 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:#91b0a9}
+.inspection dt{padding-top:.2em}
+.wikiLinks,.references{display:flex;gap:8px 23px;flex-wrap:wrap;align-items:center}
+.wikiLinks a,.references a{color:#9edfdb;text-decoration:none;min-height:32px}
+.wikiLinks a:hover,.references a:hover{color:var(--ice);text-decoration:underline}
+.inspection h3{font:560 clamp(18px,1.42vw,26px)/1.21 Geist,sans-serif;letter-spacing:-.012em;margin:29px 0 12px;text-wrap:balance}
+.inspection .chapterBlock{margin-top:21px;border-top:1px solid var(--line)}
+.inspection .chapterBlock h3{display:flex;align-items:baseline;gap:13px;margin-top:20px}
+.chapterBlock h3 b{color:var(--ice);font:400 16px/1 var(--display);letter-spacing:.04em}
+.inspection .story p{margin:0;font-weight:395;color:#d0ded8;line-height:1.6}
+.inspection .story ul{padding-left:20px;margin:10px 0}
+.inspection li{padding:3px 0 3px 6px}
+.inspection li::marker{color:#ffad71}
+.inspection .asideFact{border-left:2px solid var(--ice);padding-left:18px;margin:24px 0}
+.inspection .asideFact strong{display:block;color:var(--ice);margin-bottom:4px}
+.inspection figure{margin:28px 0}
+#article.inspection .hero{height:auto;aspect-ratio:1.53}
+.inspection .hero img{display:block}
+.inspection .detailPhoto .hero img{object-fit:contain;background:#0c1414}
+.inspection .original[lang=ar]{text-align:left;font:400 20px/1.5 Arial,sans-serif}
+.inspection .hero small{left:15px;bottom:12px}
+.inspection .citation{margin-left:0}
+.references{font-size:14px}
+@keyframes arrive{from{opacity:0;transform:translateX(38px)}to{opacity:1;transform:none}}
+@media(max-width:960px) and (orientation:portrait){
+ .inspecting{--dock:14px;--rail:41.5dvh}
+ #article.inspection[open]{right:14px;bottom:calc(var(--base) + 4px);--pad:18px;animation-name:rise}
+ .inspecting:not(.wide) #space:after{display:none}
+ .inspecting:not(.wide) #tools{display:grid;left:auto;right:6px;top:calc(20.75dvh + 30px);gap:0}
+ .inspecting:not(.wide) #tools button{width:38px;height:clamp(30px,5.1vh,42px);margin:0}
+ .inspectBar{height:39px;font-size:10px}
+ .inspection .story{padding-top:17px}
+ .inspection dl{gap:6px 12px;grid-template-columns:33% 1fr;margin:16px 0 10px;font-size:14px}
+ .inspection h1{font-size:clamp(23px,6.1vw,34px)}
+ .original{font-size:14px}
+ .wikiLinks{gap:5px 14px}
+ .inspection .chapterBlock{margin-top:14px}
+ .inspection .chapterBlock h3{margin-top:16px}
+ .inspection .related img{width:42px;height:42px}
+}
+@media(max-height:620px) and (orientation:landscape){
+ .inspecting{--rail:48px;--dock:51%}
+ #article.inspection[open]{--pad:16px;right:12px;bottom:var(--base)}
+ .inspectBar{height:34px}
+ .inspection h1{font-size:22px}
+ .inspection dl{grid-template-columns:32% 1fr;gap:5px 12px;font-size:13px}
+}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#article.inspection[open],.inspecting:not(.wide) #space:after{animation:none}}

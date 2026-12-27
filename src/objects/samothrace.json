@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "samothrace",
+  "year": -280,
+  "area": "greece",
+  "source": "https://www.samothrace.emory.edu/rotunda-of-arsinoe-ii/",
+  "type": "temple",
+  "wiki": "Samothrace temple complex",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:samothrace",
+  "ru": {
+    "name": "Святилище Великих богов",
+    "example": "Святилище Великих богов",
+    "place": "Самофракия, Греция",
+    "period": "Ротонда, 288–270 гг. до н. э.",
+    "history": "В святилище Великих богов у конца Священной дороги стояла ротонда. Надпись над дверью сохранила имя дарительницы, Арсинои II, но часть с именем супруга утрачена. Отсюда две возможные даты строительства, во время её брака с Лисимахом или позднее, при Птолемее II.",
+    "structure": "На глубоком фундаменте из известняка возвели цилиндрическое здание диаметром около 20 метров. Нижние две трети гладкой стены из фасосского мрамора венчал ярус с дорическими пилястрами снаружи и коринфскими полуколоннами изнутри. Между ними на плитах повторялись розетки и изображения бычьих черепов.",
+    "legacy": "Сохранившиеся основания и резные фрагменты позволяют восстановить членение стен. О назначении свободного внутреннего пространства известно меньше. Среди возможных объяснений археологи называют собрания участников праздника и жертвоприношения, но уверенно связать постройку с определённым обрядом пока нельзя.",
+    "region": "Греческий мир",
+    "description": "В святилище Великих богов у конца Священной дороги стояла ротонда. Надпись над дверью сохранила имя дарительницы, Арсинои II, но часть с именем супруга утрачена. Отсюда две возможные даты строительства, во время её брака с Лисимахом или позднее, при Птолемее II.",
+    "innovation": "На глубоком фундаменте из известняка возвели цилиндрическое здание диаметром около 20 метров. Нижние две трети гладкой стены из фасосского мрамора венчал ярус с дорическими пилястрами снаружи и коринфскими полуколоннами изнутри. Между ними на плитах повторялись розетки и изображения бычьих черепов."
+  },
+  "en": {
+    "name": "Sanctuary of the Great Gods",
+    "example": "Sanctuary of the Great Gods",
+    "place": "Samothrace, Greece",
+    "period": "Rotunda, 288–270 BCE",
+    "history": "A rotunda stood near the end of the Sacred Way in the Sanctuary of the Great Gods. The inscription over the door identifies the donor as Arsinoe II, but the section naming her husband is missing. The gift could date from her marriage to Lysimachus or from her later marriage to Ptolemy II.",
+    "structure": "A deep limestone foundation carried a cylindrical building about 20 metres across. A smooth drum of Thasian marble rose through the lower two thirds of the elevation. The upper tier had Doric pilasters outside and Corinthian half-columns inside, with panels of rosettes and ox skulls between them.",
+    "legacy": "Foundations and carved fragments allow archaeologists to reconstruct the arrangement of the walls. The purpose of the open interior is less clear. Festival gatherings and sacrifices have both been proposed, but the building cannot yet be assigned to a particular rite.",
+    "region": "Greek world",
+    "description": "A rotunda stood near the end of the Sacred Way in the Sanctuary of the Great Gods. The inscription over the door identifies the donor as Arsinoe II, but the section naming her husband is missing. The gift could date from her marriage to Lysimachus or from her later marriage to Ptolemy II.",
+    "innovation": "A deep limestone foundation carried a cylindrical building about 20 metres across. A smooth drum of Thasian marble rose through the lower two thirds of the elevation. The upper tier had Doric pilasters outside and Corinthian half-columns inside, with panels of rosettes and ox skulls between them."
+  },
+  "wikipedia": [
+    "Samothrace temple complex",
+    "Храмовый комплекс Самофракии",
+    "Q1791563"
+  ],
+  "photo": {
+    "file": "assets/photos/samothrace.webp",
+    "author": "No machine-readable author provided. Marsyas assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Samothraki_Hieron.jpg",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pantheon",
+      "type": "compare",
+      "note": [
+        "В ротонде Арсинои и в Пантеоне круглая стена освобождает середину зала от колонн. У здания на Самофракии форма кровли восстановлена предположительно.",
+        "In the Rotunda of Arsinoe and the Pantheon a circular wall leaves the centre clear of columns. The roof form on Samothrace remains conjectural."
+      ]
+    }
+  ]
+}

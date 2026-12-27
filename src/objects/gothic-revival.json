@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "gothic-revival",
+  "year": 1840,
+  "source": "https://www.parliament.uk/about/living-heritage/building/palace/architecture/",
+  "wiki": "Palace of Westminster",
+  "era": 6,
+  "culture": "revival",
+  "geometry": "bob:gothic-revival",
+  "ru": {
+    "name": "Неоготика",
+    "period": "XVIII — начало XX века",
+    "region": "Великобритания и мир",
+    "example": "Вестминстерский дворец",
+    "place": "Лондон, Великобритания",
+    "description": "Чарльз Барри и Огастес Пьюджин выбрали для нового парламента язык английской готики. Шпили и башни отмечают разные по назначению части здания.",
+    "innovation": "Средневековую пластику совместили с регулярным планом. На оси центрального вестибюля разнесены палаты общин и лордов, а световые дворы освещают помещения в глубине."
+  },
+  "en": {
+    "name": "Gothic Revival",
+    "period": "18th to early 20th century",
+    "region": "Britain and worldwide",
+    "example": "Palace of Westminster",
+    "place": "London, United Kingdom",
+    "description": "Charles Barry and Augustus Pugin chose English Gothic for the new Houses of Parliament. Towers and spires distinguish parts of the building with different functions.",
+    "innovation": "Medieval forms accompany a regular plan. The Commons and Lords chambers stand on opposite sides of the Central Lobby along a common axis. Light wells bring daylight deep into the building."
+  },
+  "wikipedia": [
+    "Palace of Westminster",
+    "Вестминстерский дворец",
+    "Q62408"
+  ],
+  "photo": {
+    "file": "assets/photos/gothic-revival.webp",
+    "author": "ThatsTheBoss",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "gothic",
+      "note": [
+        "Стрельчатые проёмы, каменные переплёты и пинакли воспроизводят формы средневековых построек.",
+        "Pointed openings, stone tracery and pinnacles revive medieval forms."
+      ]
+    }
+  ],
+  "legacyYear": 1740,
+  "date": {
+    "ru": "С 1840 г., около 30 лет строительства",
+    "en": "From 1840, about 30 years of construction",
+    "source": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+  }
+}

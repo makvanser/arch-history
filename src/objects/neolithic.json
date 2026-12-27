@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "id": "neolithic",
+  "year": -9600,
+  "source": "https://whc.unesco.org/en/list/1572/",
+  "wiki": "Göbekli Tepe",
+  "era": 0,
+  "culture": "prehistoric",
+  "geometry": "gobekli",
+  "ru": {
+    "name": "Докерамический неолит",
+    "period": "9600–8200 гг. до н. э.",
+    "region": "Анатолия",
+    "example": "Гёбекли-Тепе",
+    "place": "Шанлыурфа, Турция",
+    "description": "Внутри овальных оград стоят пары высоких каменных фигур. На некоторых различимы руки, пояса и набедренные повязки. Для каких именно обрядов собирались здесь люди, пока неизвестно.",
+    "innovation": "Строители высекали Т-образные столбы целиком из местного известняка. Меньшие столбы встраивали в ограду, а два самых высоких задавали центр пространства."
+  },
+  "en": {
+    "name": "Pre-Pottery Neolithic",
+    "period": "9600–8200 BC",
+    "region": "Anatolia",
+    "example": "Göbekli Tepe",
+    "place": "Şanlıurfa, Türkiye",
+    "description": "Pairs of tall stone figures stand inside oval enclosures. Arms, belts and loincloths can still be made out on some of them. We do not yet know what rituals brought people together here.",
+    "innovation": "Builders carved each T-shaped pillar from a single piece of local limestone. They set the smaller pillars into the enclosure wall, while the two tallest marked the centre."
+  },
+  "study": {
+    "original": "Göbekli Tepe",
+    "lang": "tr",
+    "architect": [
+      "Имена строителей неизвестны",
+      "Builders unknown"
+    ],
+    "date": [
+      "Около 9600–8200 гг. до н. э.",
+      "c. 9600–8200 BCE"
+    ],
+    "era": [
+      "Докерамический неолит",
+      "Pre-Pottery Neolithic"
+    ],
+    "style": [
+      "Мегалитическая архитектура Верхней Месопотамии",
+      "Upper Mesopotamian megalithic architecture"
+    ],
+    "type": [
+      "Поселение с монументальными постройками",
+      "Settlement with monumental buildings"
+    ],
+    "intro": [
+      "На известняковом плато близ Шанлыурфы сохранились основания крупных круглых и овальных построек. В каждой из наиболее известных оград пару высоких каменных столбов окружают меньшие, включённые в кладку стены. Даже без сохранившейся кровли понятна основная пространственная идея. Внимание человека, стоящего у края ограды, направлено к двум вертикальным фигурам в центре.",
+      "Large round and oval buildings survive at foundation level on a limestone plateau near Şanlıurfa. In the best-known enclosures a pair of tall stone pillars is surrounded by smaller ones incorporated into a masonry wall. While the roof has not survived, the main spatial idea is legible. For a person standing at the edge of the enclosure, attention is directed towards the two upright figures in the middle."
+    ],
+    "history": [
+      "Комплекс формировался в эпоху, когда сообщества Юго-Западной Азии меняли способы добычи и приготовления пищи. На памятнике найдены тысячи каменных орудий для растирания и дробления продуктов. Рядом с монументальными сооружениями археологи исследуют помещения гораздо меньшего размера. Эти находки важны для интерпретации ансамбля. Выделить особые места для собраний по архитектуре можно увереннее, чем реконструировать конкретный обряд или определить число участников.",
+      "The complex developed as communities in Southwest Asia were changing how they obtained and prepared food. Thousands of stone implements used for grinding and pounding have been found at the site. Alongside the monumental structures, archaeologists have investigated much smaller rooms. This evidence matters when interpreting the ensemble. The architecture allows us to distinguish special gathering places with greater confidence than we can reconstruct a particular ceremony or establish the number of participants."
+    ],
+    "composition": [
+      "Диаметр крупных сооружений достигает примерно 20 м, высота отдельных столбов — 5,5 м. Низкие каменные скамьи следуют изгибу внутренней поверхности стен. Ритм пристенных опор делит непрерывный периметр на короткие участки. В плане господствует округлый контур, но два центральных монолита задают направление. Такая композиция сочетает сосредоточенность вокруг центра с отчётливой ориентацией главных фигур.",
+      "The larger structures reach about 20 metres in diameter, with individual pillars up to 5.5 metres high. Low stone benches follow the curve of the inner face of the walls. The rhythm of the engaged uprights divides the continuous perimeter into short intervals. The curved outline dominates the plan, yet the two central monoliths establish direction. The design combines a focus on the centre with a distinct orientation of the principal figures."
+    ],
+    "materials": [
+      "Поблизости сохранились следы добычи известняка. Мастера высекали вертикальный ствол и выступающее поперечное завершение столба из одной глыбы. Стены между столбами складывали из более мелких камней. Для установки крупного монолита необходимо было заранее согласовать место основания, направление длинной стороны и расстояние до соседних опор. Схему перекрытия исследователи обсуждают, поэтому высоту и форму возможной кровли нельзя считать установленными.",
+      "Traces of limestone extraction survive nearby. Craftspeople carved the upright shaft and its projecting transverse head from a single block. Smaller pieces of stone filled the walls between pillars. Erecting a large monolith required decisions in advance about its footing, the direction of its long axis and the spacing of neighbouring uprights. Scholars continue to debate how these structures were covered, leaving the height and shape of a possible roof uncertain."
+    ],
+    "features": [
+      "Узнаваемый силуэт напоминает букву Т. На боковых гранях некоторых столбов рельефные руки спускаются к поясу и сходятся на узкой передней грани. Так мастер обозначил человеческое тело без изображения лица. Фигуры животных и абстрактные знаки занимают разные стороны камня. Чтобы увидеть изображения целиком, зритель должен менять положение относительно опоры.",
+      "The characteristic silhouette resembles a capital T. On the sides of some pillars, arms carved in relief descend towards a belt, with hands meeting on the narrow front face. This device evokes a human body without depicting a face. Animals and abstract signs occupy different sides of the stone. To take in the full sequence of images a viewer has to move around the upright."
+    ],
+    "impact": [
+      "Памятник меняет представление о том, какие коллективные работы были доступны ранним сообществам неолита. Уже задолго до появления городов строители умели выделять пространство общего назначения, согласовывать масштаб отдельных частей и соединять архитектуру со скульптурой. Для истории конструкции особенно важно различать форму столба и его предполагаемую работу под нагрузкой. Антропоморфный облик подтверждён рельефами, несущая функция каждой опоры требует отдельного доказательства.",
+      "The site changes our understanding of the collective undertakings open to early Neolithic communities. Long before towns emerged, builders could set apart communal space, coordinate the scale of its parts and integrate architecture with sculpture. For construction history it is particularly important to distinguish the shape of a pillar from its presumed behaviour under load. The reliefs support an anthropomorphic reading, while the structural role of each upright requires separate evidence."
+    ],
+    "key": [
+      [
+        "Юго-восток современной Турции, докерамический неолит.",
+        "Диаметр крупных построек достигает 20 м.",
+        "Пару центральных столбов окружает ряд меньших.",
+        "Т-образную опору высекали из одной глыбы известняка.",
+        "Рельефы рук и поясов позволяют увидеть в столбах фигуры людей.",
+        "Вопрос об устройстве перекрытия остаётся открытым."
+      ],
+      [
+        "Southeastern Türkiye, Pre-Pottery Neolithic.",
+        "The larger buildings reach 20 m in diameter.",
+        "Smaller pillars surround a central pair.",
+        "Each T-shaped upright was cut from one limestone block.",
+        "Arms and belts suggest human figures.",
+        "The form of the roof remains debated."
+      ]
+    ],
+    "fact": [
+      "Сравните Гёбекли-Тепе и Стоунхендж в разрезе. В первом случае поперечная часть принадлежит одному монолиту, во втором самостоятельный камень перекрывает промежуток между двумя опорами.",
+      "Compare Göbekli Tepe and Stonehenge in section. In the former the transverse head belongs to a single monolith. In the latter a separate stone bridges two uprights."
+    ],
+    "sources": [
+      "https://whc.unesco.org/en/list/1572/",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0215214",
+      "https://www.dainst.org/fileadmin/Media/Publikationen__PDFs_/DAI_Orient_Forschungsprojekte_der_Orient-Abteilung_2012_englisch.pdf#page=28"
+    ]
+  },
+  "wikipedia": [
+    "Göbekli Tepe",
+    "Гёбекли-Тепе",
+    "Q214944"
+  ],
+  "photo": {
+    "file": "assets/photos/neolithic.webp",
+    "author": "Teomancimit",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "malta",
+      "note": [
+        "На обоих памятниках крупные камни очерчивают округлые пространства. Их разделяют тысячелетия.",
+        "At both sites, thousands of years apart, large stones define rounded spaces."
+      ]
+    },
+    {
+      "id": "megalith",
+      "note": [
+        "В Гёбекли-Тепе верх столба составляет с ним одно целое, в Стоунхендже перекладина соединяет две опоры.",
+        "At Göbekli Tepe the top of each pillar is integral to the shaft. At Stonehenge a lintel spans two uprights."
+      ]
+    },
+    {
+      "id": "egypt",
+      "type": "compare",
+      "note": [
+        "В Гёбекли-Тепе каменные столбы очерчивают пространство внутри ограды, в Саккаре каменные блоки образуют сплошную ступенчатую массу. Между ними почти семь тысячелетий.",
+        "At Göbekli Tepe stone pillars define the space within the enclosure. At Saqqara stone blocks form a solid stepped mass. Nearly seven millennia separate the two."
+      ]
+    },
+    {
+      "id": "mesopotamia",
+      "type": "compare",
+      "note": [
+        "В Гёбекли-Тепе центр выделяет пара столбов, в Уре святилище поднято на искусственную платформу. Это два способа обозначить особое место.",
+        "A pair of pillars marks the centre at Göbekli Tepe, while at Ur a shrine stands on a raised platform. Both arrangements set a special place apart."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около 9600–8200 гг. до н. э.",
+    "en": "c. 9600–8200 BCE",
+    "source": "https://whc.unesco.org/en/list/1572/"
+  },
+  "shortName": [
+    "Гёбекли-Тепе",
+    "Göbekli Tepe"
+  ]
+}

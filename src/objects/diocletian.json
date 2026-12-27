@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "diocletian",
+  "year": 295,
+  "area": "rome",
+  "source": "https://visitsplit.com/index.php/en/448/diocletian-palace",
+  "type": "palace",
+  "wiki": "Diocletian's Palace",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:diocletian",
+  "ru": {
+    "name": "Дворец Диоклетиана",
+    "example": "Дворец Диоклетиана",
+    "place": "Сплит, Хорватия",
+    "period": "Рубеж III–IV веков н. э.",
+    "history": "Диоклетиан выбрал для своей резиденции берег Адриатики неподалёку от римской Салоны. В 305 году он отказался от императорской власти и удалился сюда. Дворец соединял устройство военного лагеря с удобствами приморской виллы. В северной части находились склады и помещения для охраны и прислуги.",
+    "structure": "В ограде размером примерно 215 на 180 метров ворота прорезали каждую сторону. Две главные улицы делили территорию на четыре части. Южные покои выходили к морю через протяжённую галерею. Под ними сводчатые залы выравнивали уклон берега и создавали ровную площадку для жилого этажа.",
+    "legacy": "Внутри стен постепенно вырос исторический центр Сплита. Мавзолей императора стал кафедральным собором, а парадный двор с колоннадами служит городской площадью. По сохранившимся нижним залам можно частично восстановить план исчезнувших покоев над ними.",
+    "region": "Древний Рим",
+    "description": "Диоклетиан выбрал для своей резиденции берег Адриатики неподалёку от римской Салоны. В 305 году он отказался от императорской власти и удалился сюда. Дворец соединял устройство военного лагеря с удобствами приморской виллы. В северной части находились склады и помещения для охраны и прислуги.",
+    "innovation": "В ограде размером примерно 215 на 180 метров ворота прорезали каждую сторону. Две главные улицы делили территорию на четыре части. Южные покои выходили к морю через протяжённую галерею. Под ними сводчатые залы выравнивали уклон берега и создавали ровную площадку для жилого этажа."
+  },
+  "en": {
+    "name": "Diocletian’s Palace",
+    "example": "Diocletian’s Palace",
+    "place": "Split, Croatia",
+    "period": "Around 300 CE",
+    "history": "Diocletian chose a site on the Adriatic coast near Roman Salona for his residence. In 305 he relinquished imperial power and retired here. The palace combined the organisation of a military camp with the amenities of a seaside villa. The northern half housed stores and quarters for guards and servants.",
+    "structure": "A gate opened in each side of an enclosure measuring about 215 by 180 metres. Two principal streets divided the site into four quarters. The southern apartments faced the sea across a long gallery. Vaulted rooms beneath them compensated for the sloping shore and provided a level platform for the residential floor.",
+    "legacy": "The historic centre of Split gradually developed within the walls. The imperial mausoleum became the cathedral and the colonnaded ceremonial court serves as a public square. The surviving substructures preserve a partial record of the lost apartments above.",
+    "region": "Ancient Rome",
+    "description": "Diocletian chose a site on the Adriatic coast near Roman Salona for his residence. In 305 he relinquished imperial power and retired here. The palace combined the organisation of a military camp with the amenities of a seaside villa. The northern half housed stores and quarters for guards and servants.",
+    "innovation": "A gate opened in each side of an enclosure measuring about 215 by 180 metres. Two principal streets divided the site into four quarters. The southern apartments faced the sea across a long gallery. Vaulted rooms beneath them compensated for the sloping shore and provided a level platform for the residential floor."
+  },
+  "wikipedia": [
+    "Diocletian's Palace",
+    "Дворец Диоклетиана",
+    "Q322287"
+  ],
+  "photo": {
+    "file": "assets/photos/diocletian.webp",
+    "author": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Croatia-01239_-_The_Peristil_(9551533404).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "hadrian-villa",
+      "type": "compare",
+      "note": [
+        "У Адриана павильоны рассеяны среди садов. В Сплите жилые и парадные помещения собраны в укреплённом прямоугольнике.",
+        "Hadrian’s pavilions are dispersed among gardens. At Split a fortified rectangle contains both living quarters and ceremonial spaces."
+      ]
+    }
+  ]
+}

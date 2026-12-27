@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "organic",
+  "year": 1936,
+  "source": "https://fallingwater.org/media-resources/fallingwater-facts/",
+  "wiki": "Fallingwater",
+  "era": 7,
+  "culture": "modernism",
+  "geometry": "bob:organic",
+  "ru": {
+    "name": "Органическая архитектура",
+    "period": "С начала XX века",
+    "region": "США",
+    "example": "Дом над водопадом",
+    "place": "Милл-Ран, США",
+    "description": "Фрэнк Ллойд Райт расположил дом непосредственно над потоком. Шум воды проникает в комнаты, а уступ скалы выступает у камина.",
+    "innovation": "Железобетонные консоли выносят террасы над руслом без опор по краю. Каменные вертикали связывают перекрытия с берегом и повторяют фактуру скал."
+  },
+  "en": {
+    "name": "Organic architecture",
+    "period": "From the early 20th century",
+    "region": "United States",
+    "example": "Fallingwater",
+    "place": "Mill Run, United States",
+    "description": "Frank Lloyd Wright placed the house directly over a stream. The sound of water fills the rooms, and a rock ledge projects beside the fireplace.",
+    "innovation": "Reinforced concrete cantilevers extend the terraces over the stream without supports at their edges. Vertical stone walls anchor the floors to the bank and echo the texture of the rocks."
+  },
+  "wikipedia": [
+    "Fallingwater",
+    "Дом над водопадом",
+    "Q463179"
+  ],
+  "photo": {
+    "file": "assets/photos/organic.webp",
+    "author": "lachrimae72",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "prairie",
+      "note": [
+        "Горизонтальные выносы домов прерий превратились в каскад террас над водой.",
+        "The horizontal projections of the Prairie houses became a cascade of terraces above the water."
+      ]
+    }
+  ],
+  "legacyYear": 1900,
+  "date": {
+    "ru": "1936–1938, главный дом. Гостевой дом — 1939 г.",
+    "en": "1936–1938, main house. Guest house in 1939",
+    "source": "https://fallingwater.org/media-resources/fallingwater-facts/"
+  }
+}

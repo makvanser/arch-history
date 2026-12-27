@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "abu-simbel",
+  "year": -1264,
+  "area": "ancient",
+  "source": "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel",
+  "type": "temple",
+  "wiki": "Abu Simbel temples",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:abu-simbel",
+  "ru": {
+    "name": "Храмы Абу-Симбела",
+    "example": "Храмы Абу-Симбела",
+    "place": "Нижняя Нубия, Египет",
+    "period": "XIII в. до н. э.",
+    "history": "При Рамсесе II в нубийских скалах высекли два храма. Четыре сидящие статуи царя обрамляют вход в Большой храм. Соседний Малый храм посвящён Хатхор и царице Нефертари. На его фасаде фигуры царицы равны по высоте изображениям фараона.",
+    "structure": "В Большом храме ряды стоящих колоссов ведут к святилищу со статуями Амона-Ра, Ра-Хорахти, Птаха и обожествлённого Рамсеса. Дважды в год лучи восходящего солнца проходят вдоль оси залов и достигают сидящих в глубине фигур.",
+    "legacy": "Один из фасадных колоссов обрушился ещё в древности. Когда строительство Асуанской плотины грозило затопить оба храма, их разрезали на блоки и собрали выше по склону. В 1968 году перенос завершили, сохранив и обломки у ног колосса.",
+    "region": "Древний мир",
+    "description": "При Рамсесе II в нубийских скалах высекли два храма. Четыре сидящие статуи царя обрамляют вход в Большой храм. Соседний Малый храм посвящён Хатхор и царице Нефертари. На его фасаде фигуры царицы равны по высоте изображениям фараона.",
+    "innovation": "В Большом храме ряды стоящих колоссов ведут к святилищу со статуями Амона-Ра, Ра-Хорахти, Птаха и обожествлённого Рамсеса. Дважды в год лучи восходящего солнца проходят вдоль оси залов и достигают сидящих в глубине фигур."
+  },
+  "en": {
+    "name": "Abu Simbel temples",
+    "example": "Abu Simbel temples",
+    "place": "Lower Nubia, Egypt",
+    "period": "13th century BCE",
+    "history": "Under Ramesses II workers cut two temples into the cliffs of Nubia. Four seated statues of the king frame the entrance to the Great Temple. The neighbouring Small Temple honours Hathor and Queen Nefertari. On its façade the queen’s statues are as tall as those of the king.",
+    "structure": "Rows of standing colossi lead to the inner sanctuary of the Great Temple, with images of Amun-Ra, Ra-Horakhty, Ptah and the deified Ramesses. Twice a year the rising sun shines along the axis of the halls and reaches the seated group at the back.",
+    "legacy": "One of the façade colossi collapsed in antiquity. When the Aswan High Dam threatened to flood both temples, engineers cut them into blocks and reassembled them higher up the slope. The move, completed in 1968, preserved even the fallen fragments at the colossus’s feet.",
+    "region": "Ancient world",
+    "description": "Under Ramesses II workers cut two temples into the cliffs of Nubia. Four seated statues of the king frame the entrance to the Great Temple. The neighbouring Small Temple honours Hathor and Queen Nefertari. On its façade the queen’s statues are as tall as those of the king.",
+    "innovation": "Rows of standing colossi lead to the inner sanctuary of the Great Temple, with images of Amun-Ra, Ra-Horakhty, Ptah and the deified Ramesses. Twice a year the rising sun shines along the axis of the halls and reaches the seated group at the back."
+  },
+  "wikipedia": [
+    "Abu Simbel",
+    "Абу-Симбел",
+    "Q134140"
+  ],
+  "photo": {
+    "file": "assets/photos/abu-simbel.webp",
+    "author": "youssef_alam",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egyptian-temple",
+      "type": "compare",
+      "note": [
+        "В Карнаке строители собирали зал из каменных блоков. В Абу-Симбеле они выбирали камень вокруг будущих опор, сохраняя их связь с потолком.",
+        "At Karnak builders assembled the hall from stone blocks. At Abu Simbel they cut rock away from the future supports, leaving them joined to the ceiling."
+      ]
+    }
+  ]
+}

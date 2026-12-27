@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "maya",
+  "year": 1000,
+  "source": "https://www.inah.gob.mx/foto-del-dia/el-castillo-de-chichen-itza-arquitectura-astronomia-y-tiempo",
+  "wiki": "El Castillo, Chichen Itza",
+  "era": 17,
+  "culture": "americas",
+  "geometry": "bob:maya",
+  "ru": {
+    "name": "Архитектура майя",
+    "period": "III–XVI вв.",
+    "region": "Мезоамерика",
+    "example": "Пирамида Кукулькана",
+    "place": "Чичен-Ица, Мексика",
+    "description": "На каждой из четырёх сторон пирамиды к храму ведёт лестница. У подножия северной лестницы высечены головы змей. При низком солнце на её парапете появляется зигзаг света и тени.",
+    "innovation": "Серия из девяти уступов отбрасывает треугольные тени на наклонную плоскость парапета. Рисунок меняется с высотой солнца. Точная календарная интерпретация памятника остаётся предметом дискуссии."
+  },
+  "en": {
+    "name": "Maya architecture",
+    "period": "3rd–16th centuries AD",
+    "region": "Mesoamerica",
+    "example": "Pyramid of Kukulcán",
+    "place": "Chichén Itzá, Mexico",
+    "description": "A stairway on each of the four sides leads up to the temple. Carved serpent heads flank the foot of the north stairway. When the sun is low, a zigzag of light and shade appears on its parapet.",
+    "innovation": "Nine terraces cast triangular shadows on the sloping parapet. The pattern changes with the height of the sun. The monument’s precise calendrical significance remains a matter of debate."
+  },
+  "wikipedia": [
+    "El Castillo, Chichen Itza",
+    "Пирамида Кукулькана",
+    "Q1128327"
+  ],
+  "photo": {
+    "file": "assets/photos/maya.webp",
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "aztec",
+      "note": [
+        "В Чичен-Ице лестницы окружают одну постройку на вершине, в Теночтитлане рядом восходят две лестницы к двум святилищам.",
+        "At Chichén Itzá the stairways surround a single summit building. At Tenochtitlan two stairways rise side by side to two shrines."
+      ]
+    }
+  ],
+  "legacyYear": 250,
+  "date": {
+    "ru": "Нынешняя пирамида, около 1000–1200 гг.",
+    "en": "Present pyramid, c. 1000–1200",
+    "source": "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/chichen_itza.htm"
+  }
+}

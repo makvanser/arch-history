@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "delhi",
+  "year": 1199,
+  "source": "https://asi.nic.in/pages/WorldHeritageQutbMinar",
+  "wiki": "Qutb Minar",
+  "era": 15,
+  "culture": "south-asia",
+  "geometry": "bob:delhi",
+  "ru": {
+    "name": "Делийский султанат",
+    "period": "Конец XII — начало XVI в.",
+    "region": "Южная Азия",
+    "example": "Кутб-Минар",
+    "place": "Дели, Индия",
+    "description": "У мечети Кувват-уль-Ислам возвышается минарет, начатый на рубеже XII и XIII веков. Нижние ярусы покрыты чередующимися округлыми и угловатыми выступами и поясами надписей.",
+    "innovation": "Ствол постепенно сужается кверху. Кольцевые балконы опираются на выступающие из стены ряды резных каменных кронштейнов, поэтому под ними не понадобились колонны до земли."
+  },
+  "en": {
+    "name": "Delhi Sultanate",
+    "period": "Late 12th to early 16th century",
+    "region": "South Asia",
+    "example": "Qutb Minar",
+    "place": "Delhi, India",
+    "description": "Beside the Quwwat-ul-Islam Mosque stands a minaret begun around 1200. Alternating rounded and angular projections and bands of inscriptions cover the lower storeys.",
+    "innovation": "The shaft tapers towards the top. Rings of carved stone brackets project from the wall to support the circular balconies, removing the need for columns rising from the ground."
+  },
+  "wikipedia": [
+    "Qutb Minar",
+    "Кутб-Минар",
+    "Q187635"
+  ],
+  "photo": {
+    "file": "assets/photos/delhi.webp",
+    "author": "Wasir kasab",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_2022.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "seljuk",
+      "note": [
+        "В Исфахане и Дели геометрические рельефы и надписи выделяют отдельные части здания. В первом случае мастера работают с кирпичом, во втором с песчаником.",
+        "At Isfahan and Delhi geometric reliefs and inscriptions pick out individual parts of the building. The craftsmen worked in brick at Isfahan and sandstone at Delhi."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Заложен в 1199 г.",
+    "en": "Founded in 1199",
+    "source": "https://delhitourism.gov.in/tourist_place/qutab_minar.html"
+  }
+}

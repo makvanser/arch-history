@@ -1,0 +1,15 @@
+{
+  "docs/inspection.md": "23796a0320c9d66bb3bc137f962980ef52ee3d323b2c930df1052e8b526c0c9f",
+  "src/index.html": "367566e4c67fe2c6c81009da93453c48fbdf232abeb81c403895fa8bcec6d1f9",
+  "src/inspection.js": "adf535d69b5b1ca96a0bcd7b724028358be37d50e0eb44f465d2895c825ce1e8",
+  "src/inspection.css": "6bc5213a1ae8b4c374aa76f73a5e300c931944c87afd7835c7d951598c90f5b5",
+  "src/style.css": "ee012665751fdf07d5ee74b1f94a2e0c5442f292dd86456c0af4b8607865085e",
+  "src/app.js": "0998c89891fd49b166a73d02e22169e5cb8f636d00df0c24749ab83c055fe6c1",
+  "src/graph.js": "cbd0480f4d1b5d814e617cad73109bc00239ccfc23e2303d3f4e7d80bd5f2623",
+  "src/chronology.js": "1b633132837a4e0ebe3bf77dc93cdda19493425dbbccecdd6c5e65819dbffef3",
+  "src/chapters.json": "57e1a905c29c0f4552cd43c176ec027e41611b45c5fe4fa91ea1aa9fd1a26004",
+  "src/hologram.js": "6c9ff064edc3fcb8a6fce63b7750a5016a55c65211038136110658e9ce43eb52",
+  "src/i18n.js": "b44b079b3d04de605cf02d4f3c76fc4915afb98d21f077d414dfb775a50ff557",
+  "src/corpus.mjs": "647e187bca34cba853fc0d29fe4021f3b33454460d6fa5ff6ddbb7ab17103523",
+  "qa/inspect.cjs": "47f344b5cf47c180e5945dc1c523396489fe07cab20fdff46f1c9ef1d0fe22c3"
+}

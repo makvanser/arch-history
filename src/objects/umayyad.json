@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "umayyad",
+  "year": 708,
+  "source": "https://smarthistory.org/mosque-damascus/",
+  "wiki": "Umayyad Mosque",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:umayyad",
+  "ru": {
+    "name": "Мечети Омейядов",
+    "period": "Начало VIII в.",
+    "region": "Левант",
+    "example": "Большая мечеть Дамаска",
+    "place": "Дамаск, Сирия",
+    "description": "Из двора с мозаичными пейзажами открывается фасад молитвенного зала. В центре над ним поднимается купол. Ансамбль занял место древнего священного участка города.",
+    "innovation": "Строители использовали часть ограды римского храма. Внутри три продольных нефа, параллельных стене молитвенного направления, пересекает более высокий проход, который ведёт от двора к михрабу."
+  },
+  "en": {
+    "name": "Umayyad mosques",
+    "period": "Early 8th century",
+    "region": "Levant",
+    "example": "Great Mosque of Damascus",
+    "place": "Damascus, Syria",
+    "description": "The courtyard with its mosaic landscapes opens onto the façade of the prayer hall. A dome rises above its centre. The complex occupies the site of an ancient sacred precinct.",
+    "innovation": "Builders reused part of the enclosure of a Roman temple. Inside, three aisles parallel to the qibla wall intersect a taller passage leading from the courtyard to the mihrab."
+  },
+  "wikipedia": [
+    "Umayyad Mosque",
+    "Мечеть Омейядов",
+    "Q183562"
+  ],
+  "photo": {
+    "file": "assets/photos/umayyad.webp",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque,_Damascus.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "maghreb",
+      "note": [
+        "В Кайруане центральный проход к михрабу снова выделен, а поперечный помещён у дальней стены.",
+        "At Kairouan the central aisle leading to the mihrab is again prominent, with a transverse aisle along the far wall."
+      ]
+    },
+    {
+      "id": "andalusian",
+      "note": [
+        "Омейяды продолжили традицию строительства больших соборных мечетей с двором в своей новой столице на Пиренейском полуострове.",
+        "The Umayyads continued the tradition of building large congregational mosques with courtyards in their new capital on the Iberian Peninsula."
+      ]
+    },
+    {
+      "id": "abbasid",
+      "note": [
+        "Сравните вытянутый молитвенный зал Дамаска с огромной прямоугольной оградой в Самарре.",
+        "Compare the elongated prayer hall at Damascus with the enormous rectangular enclosure at Samarra."
+      ]
+    }
+  ],
+  "legacyYear": 705,
+  "date": {
+    "ru": "708–715 гг.",
+    "en": "708–715",
+    "source": "https://smarthistory.org/mosque-damascus/"
+  }
+}

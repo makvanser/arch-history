@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "constructivism",
+  "year": 1928,
+  "source": "https://garagemca.org/en/event/manifesto-for-a-new-life-the-narkomfin-building",
+  "wiki": "Narkomfin building",
+  "era": 7,
+  "culture": "avant-garde",
+  "geometry": "bob:constructivism",
+  "ru": {
+    "name": "Конструктивизм",
+    "period": "1920–1930-е годы",
+    "region": "СССР",
+    "example": "Дом Наркомфина",
+    "place": "Москва, Россия",
+    "description": "Моисей Гинзбург и Игнатий Милинис проверяли, какие домашние функции можно сделать общими. К жилому корпусу ведёт переход из коммунального блока с помещениями для совместного досуга и питания.",
+    "innovation": "В секции дома жилые ячейки разных уровней входят одна в другую. Это позволило сделать гостиные выше подсобных помещений и обойтись коридорами лишь на части этажей."
+  },
+  "en": {
+    "name": "Constructivism",
+    "period": "1920s–1930s",
+    "region": "USSR",
+    "example": "Narkomfin Building",
+    "place": "Moscow, Russia",
+    "description": "Moisei Ginzburg and Ignaty Milinis explored which domestic activities residents could share. A passage connects the residential wing to a communal block with dining and recreation spaces.",
+    "innovation": "In section, split-level flats interlock. This gives living rooms higher ceilings than service rooms and allows corridors to serve several levels."
+  },
+  "wikipedia": [
+    "Narkomfin building",
+    "Дом Наркомфина",
+    "Q671311"
+  ],
+  "photo": {
+    "file": "assets/photos/constructivism.webp",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Moscow,_Narkomfin_building_in_May_2021_03.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "modernism",
+      "note": [
+        "Каркас и ленточные окна использованы в эксперименте с коллективным жильём.",
+        "A structural frame and ribbon windows form part of an experiment in collective housing."
+      ]
+    }
+  ],
+  "legacyYear": 1920,
+  "date": {
+    "ru": "1928–1930",
+    "en": "1928–1930",
+    "source": "https://garagemca.org/en/event/manifesto-for-a-new-life-the-narkomfin-building"
+  }
+}

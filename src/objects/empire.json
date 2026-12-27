@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "empire",
+  "year": 1806,
+  "source": "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe",
+  "wiki": "Arc de Triomphe",
+  "era": 6,
+  "culture": "classicism",
+  "geometry": "arch",
+  "ru": {
+    "name": "Ампир",
+    "period": "Начало XIX века",
+    "region": "Франция и Европа",
+    "example": "Триумфальная арка",
+    "place": "Париж, Франция",
+    "description": "Наполеон заказал арку в честь побед своей армии. Увеличенный до городского масштаба римский мотив замыкает перспективу Елисейских Полей.",
+    "innovation": "Большой свод пересечён меньшим поперечным проходом. Благодаря ему арка читается с четырёх направлений, а массивные устои служат фоном скульптурным группам."
+  },
+  "en": {
+    "name": "Empire style",
+    "period": "Early 19th century",
+    "region": "France and wider Europe",
+    "example": "Arc de Triomphe",
+    "place": "Paris, France",
+    "description": "Napoleon commissioned the arch to celebrate his army’s victories. A Roman motif enlarged to the scale of the city closes the vista along the Champs-Élysées.",
+    "innovation": "A smaller transverse passage cuts across the great vault. This makes the arch legible from four directions, while the massive piers provide a backdrop for sculptural groups."
+  },
+  "wikipedia": [
+    "Arc de Triomphe",
+    "Триумфальная арка (Париж)",
+    "Q64436"
+  ],
+  "photo": {
+    "file": "assets/photos/empire.webp",
+    "author": "ZeusUpsistos",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "constantine",
+      "note": [
+        "Римский тип триумфальных ворот стал знаком политической преемственности.",
+        "The Roman triumphal gateway became a symbol of political continuity."
+      ]
+    },
+    {
+      "id": "neoclassical",
+      "note": [
+        "Строгость геометрии сочетается с военными эмблемами и государственной символикой.",
+        "Austere geometry combines with military emblems and symbols of state."
+      ]
+    }
+  ],
+  "legacyYear": 1800,
+  "date": {
+    "ru": "1806–1836",
+    "en": "1806–1836",
+    "source": "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe"
+  }
+}

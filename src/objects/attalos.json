@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "attalos",
+  "year": -150,
+  "area": "greece",
+  "source": "https://archaeologicalmuseums.gr/en/museum/5df34af3deca5e2d79e8c180/museum-of-ancient-agora",
+  "type": "public",
+  "wiki": "Stoa of Attalos",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:attalos",
+  "ru": {
+    "name": "Стоя Аттала",
+    "example": "Стоя Аттала",
+    "place": "Афины, Греция",
+    "period": "159–138 гг. до н. э.",
+    "history": "Пергамский царь Аттал II в молодости учился в Афинах. В благодарность городу он подарил стою, крытую галерею вдоль восточной стороны агоры. Здесь встречались знакомые, заключали торговые сделки, а в дни Великих Панафиней с галереи можно было смотреть на праздничное шествие.",
+    "structure": "Два этажа здания длиной около 120 метров устроены сходным образом. На каждом два ряда колонн делят галерею на параллельные проходы. В глубине за ними открывались двери 21 лавки, которые город сдавал купцам внаём.",
+    "legacy": "После набега герулов в 267 году н. э. уцелевшие части здания вошли в линию городских укреплений. Нынешняя стоя представляет собой полную реконструкцию 1953–1956 годов. С 1957 года здесь работает музей с находками из раскопок агоры.",
+    "region": "Греческий мир",
+    "description": "Пергамский царь Аттал II в молодости учился в Афинах. В благодарность городу он подарил стою, крытую галерею вдоль восточной стороны агоры. Здесь встречались знакомые, заключали торговые сделки, а в дни Великих Панафиней с галереи можно было смотреть на праздничное шествие.",
+    "innovation": "Два этажа здания длиной около 120 метров устроены сходным образом. На каждом два ряда колонн делят галерею на параллельные проходы. В глубине за ними открывались двери 21 лавки, которые город сдавал купцам внаём."
+  },
+  "en": {
+    "name": "Stoa of Attalos",
+    "example": "Stoa of Attalos",
+    "place": "Athens, Greece",
+    "period": "159–138 BCE",
+    "history": "Attalos II of Pergamon studied in Athens as a young man. In gratitude he gave the city a stoa, a covered walk along the east side of the Agora. People met friends and did business here. During the Great Panathenaia, the galleries offered a fine view of the procession.",
+    "structure": "The two floors of the building, about 120 metres long, follow a similar plan. Two rows of columns divide each gallery into parallel aisles. At the back of each floor, doors opened into 21 shops that the city leased to merchants.",
+    "legacy": "After the Herulian raid of 267 CE, surviving parts of the building became part of the city’s defences. The stoa standing today is a full reconstruction built between 1953 and 1956. Since 1957 it has housed a museum of finds from the Agora excavations.",
+    "region": "Greek world",
+    "description": "Attalos II of Pergamon studied in Athens as a young man. In gratitude he gave the city a stoa, a covered walk along the east side of the Agora. People met friends and did business here. During the Great Panathenaia, the galleries offered a fine view of the procession.",
+    "innovation": "The two floors of the building, about 120 metres long, follow a similar plan. Two rows of columns divide each gallery into parallel aisles. At the back of each floor, doors opened into 21 shops that the city leased to merchants."
+  },
+  "wikipedia": [
+    "Stoa of Attalos",
+    "Стоя Аттала",
+    "Q1263335"
+  ],
+  "photo": {
+    "file": "assets/photos/attalos.webp",
+    "author": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_22_View_from_Acropolis_Hill_-_Museum_of_Ancient_Agora.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "hellenistic",
+      "type": "compare",
+      "note": [
+        "Пергамские цари по-разному использовали колоннаду. У алтаря она обрамляла двор, в Афинах вытянулась вдоль городской площади.",
+        "The kings of Pergamon used colonnades to frame a courtyard at the altar and to line the edge of a public square in Athens."
+      ]
+    }
+  ]
+}

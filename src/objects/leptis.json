@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "leptis",
+  "year": 203,
+  "area": "rome",
+  "source": "https://www.livius.org/articles/place/lepcis-magna/photos/lepcis-magna-arch-of-septimius-severus/",
+  "type": "monument",
+  "wiki": "Arch of Septimius Severus (Leptis Magna)",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:leptis",
+  "ru": {
+    "name": "Арка Септимия Севера в Лептис-Магне",
+    "example": "Арка Септимия Севера в Лептис-Магне",
+    "place": "Аль-Хумс, Ливия",
+    "period": "Рубеж II–III веков н. э.",
+    "history": "Жители Лептис-Магны посвятили почётную арку земляку, ставшему в 193 году императором. Строительство часто связывают с приездом Септимия Севера в город в 203 году. Точная последовательность работ остаётся спорной, и замысел мог возникнуть за несколько лет до визита.",
+    "structure": "Четыре массивные опоры стоят по углам квадрата на перекрёстке. Арки между ними образуют четыре равноправных фасада. Над колоннами концы разорванных фронтонов направляют взгляд к рельефам верхнего яруса. На них показаны императорская семья, ритуалы и торжественная процессия.",
+    "legacy": "При раскопках 1920-х годов открыли фундаменты и часть надземной конструкции. Фрагменты резьбы находили в разных частях города. Нынешняя арка во многом представляет собой реконструкцию, поэтому положение отдельных деталей нельзя считать окончательно установленным. Местонахождение некоторых утраченных частей по-прежнему неизвестно.",
+    "region": "Древний Рим",
+    "description": "Жители Лептис-Магны посвятили почётную арку земляку, ставшему в 193 году императором. Строительство часто связывают с приездом Септимия Севера в город в 203 году. Точная последовательность работ остаётся спорной, и замысел мог возникнуть за несколько лет до визита.",
+    "innovation": "Четыре массивные опоры стоят по углам квадрата на перекрёстке. Арки между ними образуют четыре равноправных фасада. Над колоннами концы разорванных фронтонов направляют взгляд к рельефам верхнего яруса. На них показаны императорская семья, ритуалы и торжественная процессия."
+  },
+  "en": {
+    "name": "Arch of Septimius Severus at Leptis Magna",
+    "example": "Arch of Septimius Severus at Leptis Magna",
+    "place": "Al-Khums, Libya",
+    "period": "Around 200 CE",
+    "history": "The people of Leptis Magna dedicated this honorary arch to a native of their city who became emperor in 193. Construction is often associated with the visit of Septimius Severus in 203. Its precise sequence remains uncertain, and planning may have begun several years before his arrival.",
+    "structure": "Four massive piers stand at the corners of a square at a crossroads. Arches between them form four principal faces. Above the columns, the ends of broken pediments direct attention towards the reliefs on the upper register. These show the imperial family, ritual scenes and a ceremonial procession.",
+    "legacy": "Excavations in the 1920s exposed the foundations and part of the superstructure. Fragments of carving turned up elsewhere in the city. Much of the standing arch is a reconstruction, so the placement of individual pieces remains open to question. The whereabouts of some missing pieces remain unknown.",
+    "region": "Ancient Rome",
+    "description": "The people of Leptis Magna dedicated this honorary arch to a native of their city who became emperor in 193. Construction is often associated with the visit of Septimius Severus in 203. Its precise sequence remains uncertain, and planning may have begun several years before his arrival.",
+    "innovation": "Four massive piers stand at the corners of a square at a crossroads. Arches between them form four principal faces. Above the columns, the ends of broken pediments direct attention towards the reliefs on the upper register. These show the imperial family, ritual scenes and a ceremonial procession."
+  },
+  "wikipedia": [
+    "Arch of Septimius Severus (Leptis Magna)",
+    "Арка Септимия Севера (Лептис Магна)",
+    "Q3621792"
+  ],
+  "photo": {
+    "file": "assets/photos/leptis.webp",
+    "author": "Daviegunn",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Leptis_Magna_Arch_of_Septimius_Severus.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "constantine",
+      "type": "compare",
+      "note": [
+        "В Риме арка выделяет одну ось движения. В Лептис-Магне памятник обращён сразу к четырём подходам.",
+        "In Rome the arch marks a single route. At Leptis Magna the monument faces four approaches."
+      ]
+    }
+  ]
+}

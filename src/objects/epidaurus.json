@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "epidaurus",
+  "year": -330,
+  "area": "greece",
+  "source": "https://www.aefestival.gr/en/ancient-theatre-epidaurus",
+  "type": "spectacle",
+  "wiki": "Ancient Theatre of Epidaurus",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:epidaurus",
+  "ru": {
+    "name": "Театр Эпидавра",
+    "example": "Театр Эпидавра",
+    "place": "Эпидавр, Греция",
+    "period": "Конец IV — середина II в. до н. э.",
+    "history": "Театр при святилище Асклепия построили на северном склоне горы Кинортион. В IV веке до н. э. актёры играли на уровне круглой площадки для хора, орхестры. Во II веке до н. э. над ней появилась приподнятая сцена, а зрительный зал расширили вверх по склону.",
+    "structure": "К нижним 34 рядам скамей добавили ещё 21 ряд выше широкого поперечного прохода. Центральные сектора очерчены дугами из центра орхестры диаметром 19,5 метра. Для крайних секторов центры дуг сместили, поэтому очертания зала слегка расходятся с правильной окружностью.",
+    "legacy": "Вода со ступеней по краю орхестры попадает в открытый кольцевой водосток. Римляне сохранили греческую схему театра без крупной перестройки. Сегодня здесь вновь ставят античные драмы, и древний проход между ярусами по-прежнему распределяет публику по секторам.",
+    "region": "Греческий мир",
+    "description": "Театр при святилище Асклепия построили на северном склоне горы Кинортион. В IV веке до н. э. актёры играли на уровне круглой площадки для хора, орхестры. Во II веке до н. э. над ней появилась приподнятая сцена, а зрительный зал расширили вверх по склону.",
+    "innovation": "К нижним 34 рядам скамей добавили ещё 21 ряд выше широкого поперечного прохода. Центральные сектора очерчены дугами из центра орхестры диаметром 19,5 метра. Для крайних секторов центры дуг сместили, поэтому очертания зала слегка расходятся с правильной окружностью."
+  },
+  "en": {
+    "name": "Theatre of Epidaurus",
+    "example": "Theatre of Epidaurus",
+    "place": "Epidaurus, Greece",
+    "period": "Late 4th to mid-2nd century BCE",
+    "history": "The theatre at the sanctuary of Asklepios occupies the north slope of Mount Kynortion. In the 4th century BCE actors played at the level of the orchestra, the circular floor used by the chorus. In the 2nd century BCE the actors gained a raised stage and the auditorium grew uphill.",
+    "structure": "Above a broad cross aisle, 21 rows of benches were added to the original 34. The central seating sections follow arcs drawn from the centre of the 19.5-metre orchestra. In the outer sections the builders shifted the centres of the arcs, giving the auditorium a subtly different curve.",
+    "legacy": "Rainwater from the steps drains into an open channel around the orchestra. The theatre escaped major remodelling under Roman rule. Greek dramas are performed here again today, and the ancient cross aisle still distributes the audience among the seating sections.",
+    "region": "Greek world",
+    "description": "The theatre at the sanctuary of Asklepios occupies the north slope of Mount Kynortion. In the 4th century BCE actors played at the level of the orchestra, the circular floor used by the chorus. In the 2nd century BCE the actors gained a raised stage and the auditorium grew uphill.",
+    "innovation": "Above a broad cross aisle, 21 rows of benches were added to the original 34. The central seating sections follow arcs drawn from the centre of the 19.5-metre orchestra. In the outer sections the builders shifted the centres of the arcs, giving the auditorium a subtly different curve."
+  },
+  "wikipedia": [
+    "Ancient Theatre of Epidaurus",
+    "Театр в Эпидавре",
+    "Q608198"
+  ],
+  "photo": {
+    "file": "assets/photos/epidaurus.webp",
+    "author": "Carole Raddato from FRANKFURT, Germany",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus,_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC,_Sanctuary_of_Asklepeios_at_Epidaurus,_Greece_(14015010416).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "marcellus",
+      "type": "compare",
+      "note": [
+        "В Эпидавре ряды мест опираются на склон горы. В Риме строители театра Марцелла сами возвели под зрительными местами многоярусное основание.",
+        "At Epidaurus the seating rests on a hillside. In Rome the builders of the Theatre of Marcellus constructed a multi-storey support for the auditorium."
+      ]
+    }
+  ]
+}

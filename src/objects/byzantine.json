@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "byzantine",
+  "year": 532,
+  "source": "https://smarthistory.org/innovative-architecture-in-the-age-of-justinian/",
+  "wiki": "Hagia Sophia",
+  "era": 13,
+  "culture": "byzantium",
+  "geometry": "byzantine",
+  "ru": {
+    "name": "Византия",
+    "period": "IV–XV вв.",
+    "region": "Восточное Средиземноморье",
+    "example": "Святая София",
+    "place": "Стамбул, Турция",
+    "description": "В 532–537 годах по заказу Юстиниана Анфимий из Тралл и Исидор из Милета возвели храм в Константинополе. Кольцо окон у основания купола стирает видимую границу между ним и опорами.",
+    "innovation": "Криволинейные треугольники, паруса, соединяют круглое основание купола с четырьмя арками над квадратом. По продольной оси к ним примыкают полукупола. Они помогают воспринимать распор и продолжают центральный зал."
+  },
+  "en": {
+    "name": "Byzantium",
+    "period": "4th–15th centuries AD",
+    "region": "Eastern Mediterranean",
+    "example": "Hagia Sophia",
+    "place": "Istanbul, Türkiye",
+    "description": "Anthemius of Tralles and Isidore of Miletus built this church in Constantinople for Justinian in AD 532–537. A ring of windows at the base of the dome blurs the boundary between the dome and its supports.",
+    "innovation": "Curved triangles called pendentives connect the circular base of the dome to four arches over a square. Semi-domes adjoin the arches along the longitudinal axis, helping to resist thrust and extending the central hall."
+  },
+  "wikipedia": [
+    "Hagia Sophia",
+    "Собор Святой Софии (Константинополь)",
+    "Q12506"
+  ],
+  "photo": {
+    "file": "assets/photos/byzantine.webp",
+    "author": "Adli Wahid",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "islamic",
+      "note": [
+        "В ранних исламских святынях мастера переосмыслили позднеантичную традицию купольных зданий и золотой мозаики.",
+        "Builders of early Islamic shrines reinterpreted the late antique tradition of domed buildings and gold mosaics."
+      ]
+    },
+    {
+      "id": "rus",
+      "note": [
+        "На Руси получила развитие византийская схема храма с куполом над четырьмя опорами.",
+        "In Rus’ the Byzantine church plan with a dome on four supports developed further."
+      ]
+    },
+    {
+      "id": "armenia",
+      "note": [
+        "В конце X века армянский зодчий Трдат участвовал в восстановлении Святой Софии после землетрясения.",
+        "In the late 10th century the Armenian architect Trdat helped restore Hagia Sophia after an earthquake."
+      ]
+    }
+  ],
+  "legacyYear": 330,
+  "date": {
+    "ru": "532–537 гг.",
+    "en": "532–537 CE",
+    "source": "https://smarthistory.org/hagia-sophia-istanbul/"
+  }
+}

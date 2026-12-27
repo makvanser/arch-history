@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "pompeii",
+  "year": -150,
+  "source": "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=56",
+  "wiki": "House of the Faun",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:pompeii",
+  "ru": {
+    "name": "Дом Фавна",
+    "period": "II в. до н. э.",
+    "region": "Кампания эпохи Республики",
+    "example": "Главный атрий дома Фавна",
+    "place": "Помпеи, Италия",
+    "description": "В самнитских Помпеях богатая семья заняла целый квартал. За входом скрывались два атрия и два сада с колоннадами. Маленькая бронзовая фигура танцующего Фавна дала дому современное имя.",
+    "innovation": "Скаты кровли направляли дождь к отверстию над атрием. Внизу воду принимал неглубокий бассейн, имплювий. Один и тот же проём освещал комнаты в глубине квартала и собирал воду с крыши."
+  },
+  "en": {
+    "name": "House of the Faun",
+    "period": "2nd century BCE",
+    "region": "Campania in the Republican period",
+    "example": "Main atrium of the House of the Faun",
+    "place": "Pompeii, Italy",
+    "description": "In Samnite Pompeii one wealthy household occupied an entire block. Beyond the entrance lay two atria and two gardens with colonnades. A small bronze figure of a dancing faun gave the house its modern name.",
+    "innovation": "The roof sloped inward to channel rain through an opening over the atrium. Below it, a shallow pool called the impluvium caught the water. The same opening brought daylight deep into the block and collected runoff from the roof."
+  },
+  "wikipedia": [
+    "House of the Faun",
+    "Дом Фавна",
+    "Q1547308"
+  ],
+  "photo": {
+    "file": "assets/photos/pompeii.webp",
+    "author": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:House_of_the_Faun_(Pompeii).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "hadrian-villa",
+      "note": [
+        "Дворы помпейского дома связывали комнаты одного квартала. На вилле Адриана цепочки дворов и садов соединяли уже отдельные здания.",
+        "Courts in the Pompeian house connected rooms within a single block. At Hadrian’s Villa, sequences of courtyards and gardens linked separate buildings."
+      ]
+    },
+    {
+      "id": "vitruvius",
+      "note": [
+        "В шестой книге Витрувий различает типы атриев по устройству кровли и опор. В доме Фавна можно сопоставить два варианта под одной крышей.",
+        "In Book VI Vitruvius classifies atria by the way their roofs are supported. The House of the Faun brings two variants together in one home."
+      ]
+    }
+  ],
+  "legacyYear": -180,
+  "date": {
+    "ru": "II в. до н. э. (первоначальный план)",
+    "en": "2nd century BCE (original layout)",
+    "source": "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=56"
+  }
+}

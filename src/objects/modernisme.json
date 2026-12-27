@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "modernisme",
+  "year": 1904,
+  "source": "https://www.casabatllo.es/en/news/casa-batllo-the-house-of-light/",
+  "wiki": "Casa Batlló",
+  "era": 6,
+  "culture": "art-nouveau",
+  "geometry": "bob:modernisme",
+  "ru": {
+    "name": "Каталонский модерн",
+    "period": "Конец XIX — начало XX века",
+    "region": "Каталония",
+    "example": "Дом Бальо",
+    "place": "Барселона, Испания",
+    "description": "Антони Гауди перестроил существующий жилой дом. За волнистым фасадом скрывается двор с глазурованной плиткой от бледно-голубой до густой синей.",
+    "innovation": "У верхних этажей плитка темнее, а окна меньше. Внизу крупные окна и светлая отделка помогают распределить дневной свет по высоте колодца."
+  },
+  "en": {
+    "name": "Catalan Modernisme",
+    "period": "Late 19th to early 20th century",
+    "region": "Catalonia",
+    "example": "Casa Batlló",
+    "place": "Barcelona, Spain",
+    "description": "Antoni Gaudí remodelled an existing apartment building. Behind the undulating façade lies a courtyard lined with glazed tiles ranging from pale to deep blue.",
+    "innovation": "Higher up, the tiles darken and the windows shrink. Larger windows and paler finishes below help distribute daylight throughout the light well."
+  },
+  "wikipedia": [
+    "Casa Batlló",
+    "Каса-Батльо",
+    "Q461371"
+  ],
+  "photo": {
+    "file": "assets/photos/modernisme.webp",
+    "author": "ChristianSchd",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "art-nouveau",
+      "note": [
+        "Обе школы объединяют ремесло и работу с текучей линией, но у Гауди особенно важны цвет и пространственная геометрия.",
+        "Both movements combine craftsmanship with flowing lines. Colour and spatial geometry play a particularly important role in Gaudí’s work."
+      ]
+    }
+  ],
+  "legacyYear": 1880,
+  "date": {
+    "ru": "1904–1906, перестройка Гауди",
+    "en": "1904–1906, remodelling by Gaudí",
+    "source": "https://www.casabatllo.es/en/antoni-gaudi/casa-batllo/history/"
+  }
+}

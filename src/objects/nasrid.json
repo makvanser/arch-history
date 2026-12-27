@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "nasrid",
+  "year": 1238,
+  "source": "https://www.alhambra-patronato.es/en/edificios-lugares/the-hall-of-the-two-sisters",
+  "wiki": "Alhambra",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:nasrid",
+  "ru": {
+    "name": "Дворцы Насридов",
+    "period": "XIII–XV вв.",
+    "region": "Аль-Андалус",
+    "example": "Альгамбра",
+    "place": "Гранада, Испания",
+    "description": "Из затенённых залов открываются виды на дворы с бассейнами и фонтанами. В Зале двух сестёр взгляд переходит от геометрии керамической облицовки к узору свода над головой.",
+    "innovation": "Свод разбит на множество мелких ячеек, мукарн. Они расходятся ярусами от центральной звезды. Боковой свет из окон дробится на выступах и углублениях, меняя видимый рисунок в течение дня."
+  },
+  "en": {
+    "name": "Nasrid palaces",
+    "period": "13th–15th centuries",
+    "region": "Al-Andalus",
+    "example": "Alhambra",
+    "place": "Granada, Spain",
+    "description": "Shaded halls overlook courtyards with pools and fountains. In the Hall of the Two Sisters the eye moves from the geometry of the tilework to the intricate pattern of the vault overhead.",
+    "innovation": "The vault consists of many small cells known as muqarnas. They spread out in tiers from a central star. Light entering from the side catches projections and recesses, changing the visible pattern throughout the day."
+  },
+  "wikipedia": [
+    "Alhambra",
+    "Альгамбра",
+    "Q47476"
+  ],
+  "photo": {
+    "file": "assets/photos/nasrid.webp",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "seljuk",
+      "note": [
+        "Сравните крупные угловые переходы под куполами Исфахана с дробным ячеистым сводом Альгамбры.",
+        "Compare the large corner transitions beneath the domes of Isfahan with the finely divided cellular vault of the Alhambra."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "С 1238 г. (дворцовый город Насридов)",
+    "en": "From 1238 (Nasrid palace city)",
+    "source": "https://www.alhambra-patronato.es/wp-content/uploads/2021/03/plano-alhambra.pdf#page=1"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "pyramid",
+  "year": -18,
+  "area": "rome",
+  "source": "https://www.turismoroma.it/en/node/1070",
+  "type": "funerary",
+  "wiki": "Pyramid of Cestius",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:pyramid",
+  "ru": {
+    "name": "Пирамида Цестия",
+    "example": "Пирамида Цестия",
+    "place": "Рим, Италия",
+    "period": "18–12 годы до н. э.",
+    "history": "После присоединения Египта к Риму у Остийской дороги появилась пирамида для погребения Гая Цестия. Надпись перечисляет его должности, в том числе членство в жреческой коллегии устроителей священных пиров. Наследникам по завещанию отводилось всего 330 дней на строительство гробницы.",
+    "structure": "При стороне основания около 30 метров вершина поднимается на 36,4 метра. Крутые грани покрыты белым лунским мрамором. Внутри находится небольшая камера под цилиндрическим сводом. На светлом фоне её стен и потолка ещё различимы тонкие росписи с нимфами и крылатыми Викториями.",
+    "legacy": "В III веке пирамиду включили в городскую стену рядом с Остийскими воротами. Судя по пролому на северной стороне, грабители проникли внутрь, вероятно, ещё в Средние века. Урна с прахом и часть росписей утрачены.",
+    "region": "Древний Рим",
+    "description": "После присоединения Египта к Риму у Остийской дороги появилась пирамида для погребения Гая Цестия. Надпись перечисляет его должности, в том числе членство в жреческой коллегии устроителей священных пиров. Наследникам по завещанию отводилось всего 330 дней на строительство гробницы.",
+    "innovation": "При стороне основания около 30 метров вершина поднимается на 36,4 метра. Крутые грани покрыты белым лунским мрамором. Внутри находится небольшая камера под цилиндрическим сводом. На светлом фоне её стен и потолка ещё различимы тонкие росписи с нимфами и крылатыми Викториями."
+  },
+  "en": {
+    "name": "Pyramid of Cestius",
+    "example": "Pyramid of Cestius",
+    "place": "Rome, Italy",
+    "period": "18–12 BCE",
+    "history": "After Rome annexed Egypt, a pyramid rose beside the Via Ostiensis to house the remains of Gaius Cestius. An inscription lists his offices, including membership of the priestly college responsible for sacred banquets. Under his will, his heirs had just 330 days to build the tomb.",
+    "structure": "The square base measures about 30 metres on each side and the apex rises 36.4 metres. White marble from Luna covers the steep faces. A small burial chamber occupies the interior beneath a barrel vault. Delicate paintings of nymphs and winged Victories survive against a pale ground.",
+    "legacy": "In the third century the pyramid became part of the city wall beside the Ostian Gate. A tunnel on its north side suggests robbers broke in, probably during the Middle Ages. The cinerary urn and parts of the painted decoration are lost.",
+    "region": "Ancient Rome",
+    "description": "After Rome annexed Egypt, a pyramid rose beside the Via Ostiensis to house the remains of Gaius Cestius. An inscription lists his offices, including membership of the priestly college responsible for sacred banquets. Under his will, his heirs had just 330 days to build the tomb.",
+    "innovation": "The square base measures about 30 metres on each side and the apex rises 36.4 metres. White marble from Luna covers the steep faces. A small burial chamber occupies the interior beneath a barrel vault. Delicate paintings of nymphs and winged Victories survive against a pale ground."
+  },
+  "wikipedia": [
+    "Pyramid of Cestius",
+    "Пирамида Цестия",
+    "Q725404"
+  ],
+  "photo": {
+    "file": "assets/photos/pyramid.webp",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Piramide_Cestia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "concrete",
+      "type": "compare",
+      "note": [
+        "Мраморные плиты Цестия позволяют представить, что скрывало бетонные ядра римских гробниц до утраты облицовки.",
+        "The marble slabs on this pyramid show how Roman tomb builders could conceal a concrete core."
+      ]
+    }
+  ]
+}

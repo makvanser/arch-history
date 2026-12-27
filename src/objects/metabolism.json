@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "metabolism",
+  "year": 1970,
+  "source": "https://www.archdaily.com/1006528/where-are-the-23-modules-saved-from-the-demolished-nakagin-capsule-tower-now",
+  "wiki": "Nakagin Capsule Tower",
+  "era": 18,
+  "culture": "postwar",
+  "geometry": "bob:metabolism",
+  "ru": {
+    "name": "Метаболизм",
+    "period": "1960–1970-е годы",
+    "region": "Япония",
+    "example": "Капсульная башня «Накагин»",
+    "place": "Токио, Япония",
+    "description": "Кисё Курокава предложил разделить здание на долговечные ядра и сменные жилые блоки. Построенную в 1972 году башню разобрали в 2022 году, часть капсул сохранили.",
+    "innovation": "Каждый заводской блок с круглым окном крепился болтами к железобетонному ядру. План регулярной замены капсул так и не удалось осуществить."
+  },
+  "en": {
+    "name": "Metabolism",
+    "period": "1960s–1970s",
+    "region": "Japan",
+    "example": "Nakagin Capsule Tower",
+    "place": "Tokyo, Japan",
+    "description": "Kisho Kurokawa proposed separating long-lasting cores from replaceable living units. Built in 1972, the tower was dismantled in 2022. Some capsules survive.",
+    "innovation": "Bolts secured each prefabricated unit with its round window to a reinforced concrete core. The planned cycle of capsule replacement never took place."
+  },
+  "wikipedia": [
+    "Nakagin Capsule Tower",
+    "Nakagin Capsule Tower",
+    "Q1633586"
+  ],
+  "photo": {
+    "file": "assets/photos/metabolism.webp",
+    "author": "Jordy Meow",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nakagin.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "constructivism",
+      "note": [
+        "Жилая ячейка становится самостоятельным изделием с оборудованием и мебелью.",
+        "The housing unit becomes a self-contained product complete with equipment and furniture."
+      ]
+    },
+    {
+      "id": "structuralism",
+      "note": [
+        "Повторяемый модуль даёт два сценария развития здания — группировку помещений и замену отдельных блоков.",
+        "A repeating module offers two ways for a building to evolve, by regrouping rooms or replacing individual units."
+      ]
+    }
+  ],
+  "legacyYear": 1960,
+  "date": {
+    "ru": "1970–1972, снесена в 2022 г.",
+    "en": "1970–1972, demolished in 2022",
+    "source": "https://en.wikipedia.org/wiki/Nakagin_Capsule_Tower"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "rus",
+  "year": 1158,
+  "source": "https://whc.unesco.org/en/list/633/",
+  "wiki": "Church of the Intercession on the Nerl",
+  "era": 3,
+  "culture": "russia",
+  "geometry": "bob:rus",
+  "ru": {
+    "name": "Владимиро-суздальская Русь",
+    "period": "XII–XIII вв.",
+    "region": "Восточная Европа",
+    "example": "Церковь Покрова на Нерли",
+    "place": "Боголюбово, Россия",
+    "description": "Небольшой белокаменный храм стоит на заливном лугу. Вертикальные выступы делят каждую стену на три части, завершённые полукружиями. Высоко над окнами видна резьба по камню.",
+    "innovation": "Строители подняли церковь над уровнем весенних разливов. На глубоком основании возвели нижние участки стен и засыпали их грунтом. Так вокруг храма появился искусственный холм."
+  },
+  "en": {
+    "name": "Vladimir-Suzdal Rus’",
+    "period": "12th–13th centuries",
+    "region": "Eastern Europe",
+    "example": "Church of the Intercession on the Nerl",
+    "place": "Bogolyubovo, Russia",
+    "description": "A small white stone church stands in a water meadow. Vertical projections divide each wall into three bays with semicircular heads. Stone carvings appear high above the windows.",
+    "innovation": "Builders raised the church above the spring floodwaters. They built the lower sections of the walls on deep foundations and buried them in earth, creating an artificial mound around the church."
+  },
+  "wikipedia": [
+    "Church of the Intercession on the Nerl",
+    "Церковь Покрова на Нерли",
+    "Q1051458"
+  ],
+  "photo": {
+    "file": "assets/photos/rus.webp",
+    "author": "A.Savin",
+    "license": "FAL",
+    "url": "https://commons.wikimedia.org/wiki/File:Bogolyubovo_asv2019-01_img06_Intercession_Church.jpg",
+    "licenseUrl": "https://artlibre.org/licence/lal/en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "georgia",
+      "note": [
+        "У обоих храмов узкие окна и вытянутые вертикальные членения зрительно увеличивают высоту фасада.",
+        "In both churches narrow windows and elongated vertical divisions make the façade appear taller."
+      ]
+    },
+    {
+      "id": "romanesque",
+      "note": [
+        "Резные рельефы и пояса малых арок дают повод сопоставить белокаменные храмы Руси и романскую пластику.",
+        "Carved reliefs and bands of small arches invite comparison between the white stone churches of Rus’ and Romanesque sculpture."
+      ]
+    }
+  ],
+  "legacyYear": 1150,
+  "date": {
+    "ru": "1158 или 1165 г., датировка спорна",
+    "en": "1158 or 1165, date disputed",
+    "source": "https://land.lib33.ru/site/publication/4090"
+  }
+}

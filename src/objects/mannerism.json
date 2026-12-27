@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "mannerism",
+  "year": 1524,
+  "source": "https://daily.jstor.org/lessons-in-mannerism-at-the-palazzo-del-te/",
+  "wiki": "Palazzo del Te",
+  "era": 4,
+  "culture": "renaissance",
+  "geometry": "bob:mannerism",
+  "ru": {
+    "name": "Маньеризм",
+    "period": "XVI век",
+    "region": "Италия",
+    "example": "Палаццо дель Те",
+    "place": "Мантуя, Италия",
+    "description": "Джулио Романо строит загородный дворец как череду зрительных неожиданностей. Во дворе отдельные триглифы словно выскальзывают из фриза.",
+    "innovation": "Художник нарушает привычный шаг ордера и смещает части каменного декора. Глаз считывает мнимую потерю равновесия, хотя кладка остаётся устойчивой."
+  },
+  "en": {
+    "name": "Mannerism",
+    "period": "16th century",
+    "region": "Italy",
+    "example": "Palazzo del Te",
+    "place": "Mantua, Italy",
+    "description": "Giulio Romano designed this country palace as a sequence of visual surprises. In the courtyard, individual triglyphs seem to slip out of the frieze.",
+    "innovation": "Romano interrupted the regular spacing of the classical order and shifted elements of the stone ornament. The composition appears to lose its balance even as the masonry remains stable."
+  },
+  "wikipedia": [
+    "Palazzo del Te",
+    "Палаццо дель Те",
+    "Q1261544"
+  ],
+  "photo": {
+    "file": "assets/photos/mannerism.webp",
+    "author": "FrDr",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mantova_104.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "renaissance",
+      "note": [
+        "Зритель замечает намеренное нарушение пропорций, если знаком с правилами ренессансного ордера.",
+        "Familiarity with the rules of Renaissance orders makes the deliberate departures from proportion visible."
+      ]
+    }
+  ],
+  "legacyYear": 1520,
+  "date": {
+    "ru": "1524–1534",
+    "en": "1524–1534",
+    "source": "https://en.wikipedia.org/wiki/Palazzo_del_Te"
+  }
+}

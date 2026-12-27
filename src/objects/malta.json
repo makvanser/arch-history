@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "malta",
+  "year": -3600,
+  "source": "https://heritagemalta.mt/explore/hagar-qim-and-mnajdra-archaeological-park/",
+  "wiki": "Ħaġar Qim",
+  "era": 0,
+  "culture": "prehistoric",
+  "geometry": "bob:malta",
+  "ru": {
+    "name": "Мегалиты Мальты",
+    "period": "IV–III тыс. до н. э.",
+    "region": "Средиземноморье",
+    "example": "Хаджьяр-Им",
+    "place": "Кренди, Мальта",
+    "description": "За вогнутым фасадом открывается группа округлых камер. По сторонам прохода стены расходятся полукружиями, как лепестки.",
+    "innovation": "Мастера ставили огромные известняковые плиты на ребро. Для некоторых дверей они прорубали прямоугольное отверстие в одной плите, оставляя проём и его обрамление единым блоком."
+  },
+  "en": {
+    "name": "Megalithic Malta",
+    "period": "4th–3rd millennia BC",
+    "region": "Mediterranean",
+    "example": "Ħaġar Qim",
+    "place": "Qrendi, Malta",
+    "description": "A group of rounded chambers opens up behind a concave façade. On either side of the passage the walls curve outwards like petals.",
+    "innovation": "Builders stood huge limestone slabs on edge. For some doorways they cut a rectangular opening through a single slab, leaving the opening and its surround in one block."
+  },
+  "wikipedia": [
+    "Ħaġar Qim",
+    "Хаджар-Ким",
+    "Q343053"
+  ],
+  "photo": {
+    "file": "assets/photos/malta.webp",
+    "author": "Hamelin de Guettelet",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Facade_Hagar_Qim.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "mycenaean",
+      "note": [
+        "Сравните дверной проём в цельной плите с воротами из отдельных стоек и массивной перемычки.",
+        "Compare a doorway cut through a single slab with a gateway built of separate uprights and a massive lintel."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около 3600–3200 гг. до н. э.",
+    "en": "c. 3600–3200 BCE",
+    "source": "https://heritagemalta.mt/news/hagar-qim-mnajdra-temples-open-for-free-on-saturday-10th-february/"
+  }
+}

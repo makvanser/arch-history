@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "pnyx",
+  "year": -500,
+  "area": "greece",
+  "source": "https://www.searchculture.gr/aggregator/portal/thematicCollections/pnyx_hill?language=en",
+  "type": "public",
+  "wiki": "Pnyx",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:pnyx",
+  "ru": {
+    "name": "Пникс",
+    "example": "Пникс",
+    "place": "Афины, Греция",
+    "period": "Конец VI — середина IV в. до н. э.",
+    "history": "На холме к западу от Акрополя афиняне устроили постоянную площадку для экклесии, народного собрания. Здесь взрослые мужчины, обладавшие правами граждан, слушали выступления, обсуждали предложения и голосовали. Перед началом заседания совершали жертвоприношение у алтаря Зевса Агорея.",
+    "structure": "С конца VI до середины IV века до н. э. площадка прошла три этапа строительства. При расширении склона со стороны обрыва возвели мощную подпорную стену из крупных каменных блоков. За ней насыпали грунт, так что для слушателей стало больше места.",
+    "legacy": "В скале ещё можно различить ступени, по которым оратор поднимался на трибуну. Вместе с подпорной стеной и остатками портиков она позволяет представить последнюю планировку площадки. В римское время здесь почитали Зевса Гипсиста, к которому обращались за исцелением.",
+    "region": "Греческий мир",
+    "description": "На холме к западу от Акрополя афиняне устроили постоянную площадку для экклесии, народного собрания. Здесь взрослые мужчины, обладавшие правами граждан, слушали выступления, обсуждали предложения и голосовали. Перед началом заседания совершали жертвоприношение у алтаря Зевса Агорея.",
+    "innovation": "С конца VI до середины IV века до н. э. площадка прошла три этапа строительства. При расширении склона со стороны обрыва возвели мощную подпорную стену из крупных каменных блоков. За ней насыпали грунт, так что для слушателей стало больше места."
+  },
+  "en": {
+    "name": "Pnyx",
+    "example": "Pnyx",
+    "place": "Athens, Greece",
+    "period": "Late 6th to mid-4th century BCE",
+    "history": "On a hill west of the Acropolis the Athenians laid out a permanent meeting ground for the ekklesia, the Assembly. Adult male citizens gathered here to hear speeches, debate proposals and vote. Each session began with a sacrifice at the altar of Zeus Agoraios.",
+    "structure": "Between the late sixth and the mid-fourth centuries BCE the meeting ground went through three building phases. To extend the hillside, builders raised an imposing retaining wall of large stone blocks along its lower edge. Earth piled behind the wall gave the audience more room.",
+    "legacy": "Steps cut in the bedrock still lead up to the speaker’s platform. Together with the retaining wall and remains of the porticoes, the platform gives a sense of the final layout. Under Roman rule worshippers came here to seek healing from Zeus Hypsistos.",
+    "region": "Greek world",
+    "description": "On a hill west of the Acropolis the Athenians laid out a permanent meeting ground for the ekklesia, the Assembly. Adult male citizens gathered here to hear speeches, debate proposals and vote. Each session began with a sacrifice at the altar of Zeus Agoraios.",
+    "innovation": "Between the late sixth and the mid-fourth centuries BCE the meeting ground went through three building phases. To extend the hillside, builders raised an imposing retaining wall of large stone blocks along its lower edge. Earth piled behind the wall gave the audience more room."
+  },
+  "wikipedia": [
+    "Pnyx",
+    "Пникс",
+    "Q1125096"
+  ],
+  "photo": {
+    "file": "assets/photos/pnyx.webp",
+    "author": "Tomisti",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pnyx_Bema_2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "roman-forum",
+      "type": "compare",
+      "note": [
+        "На римском Форуме оратор выступал среди храмов и судебных зданий. На Пниксе целый склон отвели для слушателей народного собрания.",
+        "At the Roman Forum speakers addressed crowds among temples and law courts. On the Pnyx an entire hillside accommodated the Athenian Assembly."
+      ]
+    }
+  ]
+}

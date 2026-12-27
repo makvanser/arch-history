@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "alcantara",
+  "year": 103,
+  "area": "rome",
+  "source": "https://alcantara.es/municipio/historia",
+  "type": "transport",
+  "wiki": "Alcántara Bridge",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:alcantara",
+  "ru": {
+    "name": "Алькантарский мост",
+    "example": "Алькантарский мост",
+    "place": "Алькантара, Испания",
+    "period": "Конец I — начало II века н. э.",
+    "history": "Несколько общин римской Лузитании участвовали в устройстве переправы через Тахо. Важная для вывоза металлов дорога шла от Норбы Цезарины в сторону современного Визеу. Посвящённую Траяну арку над дорогой относят к 103–106 годам. Отдельные части ансамбля могут быть старше.",
+    "structure": "Узкая часть ущелья позволила поставить высокие опоры близко друг к другу. Пять речных быков несут шесть полуциркульных арок разного пролёта. Самые широкие перекрывают главное русло, оставляя место для подъёма воды во время паводков. У въезда стоит маленький храм.",
+    "legacy": "Надпись у храма связывает сооружение с Гаем Юлием Лацером. Во время войн переправу неоднократно повреждали, прерывая движение. В XIX веке один из разрушенных пролётов временно перекрыли деревом, прежде чем восстановить каменную арку. Временная деревянная переправа сгорела в 1836 году.",
+    "region": "Древний Рим",
+    "description": "Несколько общин римской Лузитании участвовали в устройстве переправы через Тахо. Важная для вывоза металлов дорога шла от Норбы Цезарины в сторону современного Визеу. Посвящённую Траяну арку над дорогой относят к 103–106 годам. Отдельные части ансамбля могут быть старше.",
+    "innovation": "Узкая часть ущелья позволила поставить высокие опоры близко друг к другу. Пять речных быков несут шесть полуциркульных арок разного пролёта. Самые широкие перекрывают главное русло, оставляя место для подъёма воды во время паводков. У въезда стоит маленький храм."
+  },
+  "en": {
+    "name": "Alcántara Bridge",
+    "example": "Alcántara Bridge",
+    "place": "Alcántara, Spain",
+    "period": "Late 1st to early 2nd century CE",
+    "history": "Several communities in Roman Lusitania contributed to a crossing of the Tagus. The road from Norba Caesarina towards modern Viseu served the trade in metals. The arch dedicated to Trajan above the roadway dates to 103–106 CE. Other parts of the ensemble may be older.",
+    "structure": "A constriction in the gorge allowed the tall piers to stand comparatively close together. Five piers support six semicircular arches of different spans. The widest cross the main channel, leaving room for rising floodwater. A small temple stands at the approach.",
+    "legacy": "An inscription at the temple associates the work with Gaius Julius Lacer. Wars repeatedly damaged the crossing and interrupted traffic. During the nineteenth century timber temporarily bridged a broken span before the stone arch was rebuilt. The temporary timber crossing burned in 1836.",
+    "region": "Ancient Rome",
+    "description": "Several communities in Roman Lusitania contributed to a crossing of the Tagus. The road from Norba Caesarina towards modern Viseu served the trade in metals. The arch dedicated to Trajan above the roadway dates to 103–106 CE. Other parts of the ensemble may be older.",
+    "innovation": "A constriction in the gorge allowed the tall piers to stand comparatively close together. Five piers support six semicircular arches of different spans. The widest cross the main channel, leaving room for rising floodwater. A small temple stands at the approach."
+  },
+  "wikipedia": [
+    "Alcántara Bridge",
+    "Алькантарский мост",
+    "Q996197"
+  ],
+  "photo": {
+    "file": "assets/photos/alcantara.webp",
+    "author": "CHIRIBEJE",
+    "license": "CC BY-SA 3.0 es",
+    "url": "https://commons.wikimedia.org/wiki/File:Puente_de_Alc%C3%A1ntara_tomada_desde_la_muralla_de_Alc%C3%A1ntara.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "fabricius",
+      "type": "compare",
+      "note": [
+        "Для переправы на Тибрский остров хватило двух больших арок. В ущелье Тахо размеры шести пролётов меняются вместе с рельефом.",
+        "Two large arches sufficed to reach Tiber Island. In the Tagus gorge the spans of six arches vary with the terrain."
+      ]
+    }
+  ]
+}

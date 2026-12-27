@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "seljuk",
+  "year": 1086,
+  "source": "https://smarthistory.org/the-great-mosque-or-masjid-e-jameh-of-isfahan/",
+  "wiki": "Jameh Mosque of Isfahan",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:seljuk",
+  "ru": {
+    "name": "Сельджукская архитектура",
+    "period": "XI–XII вв.",
+    "region": "Иранское нагорье",
+    "example": "Пятничная мечеть Исфахана",
+    "place": "Исфахан, Иран",
+    "description": "Мечеть перестраивали больше тысячи лет. В сельджукское время здесь появились два больших кирпичных купола, а двор постепенно приобрёл четыре глубоких сводчатых портала, айвана.",
+    "innovation": "Чтобы поставить круглый купол над квадратным залом, каменщики перекрыли углы малыми арками, тромпами. Квадрат перешёл в восьмиугольник, а следующие ярусы кладки ещё ближе подвели опоры к окружности."
+  },
+  "en": {
+    "name": "Seljuk architecture",
+    "period": "11th–12th centuries",
+    "region": "Iranian Plateau",
+    "example": "Friday Mosque of Isfahan",
+    "place": "Isfahan, Iran",
+    "description": "Builders have remodelled the mosque for over a thousand years. Two large brick domes date from the Seljuk period, and the courtyard gradually acquired four deep vaulted portals called iwans.",
+    "innovation": "To support a circular dome over a square hall, masons spanned the corners with small arches called squinches. This turned the square into an octagon. Further courses of masonry brought the supports closer to a circle."
+  },
+  "wikipedia": [
+    "Jameh Mosque of Isfahan",
+    "Мечеть Джами в Исфахане",
+    "Q1256501"
+  ],
+  "photo": {
+    "file": "assets/photos/seljuk.webp",
+    "author": "Hamidespanani",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20180301124354_IMG_4179And6more_Interior_3.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "byzantine",
+      "note": [
+        "Тромп перекидывает арку через угол, парус заполняет его криволинейным треугольником. Обе схемы подводят квадрат к кругу.",
+        "A squinch spans a corner with an arch, while a pendentive fills it with a curved triangle. Both ease the transition from square to circle."
+      ]
+    }
+  ],
+  "legacyYear": 1037,
+  "date": {
+    "ru": "Купол над южной частью мечети заказан в 1086 г.",
+    "en": "The qibla dome was commissioned in 1086",
+    "source": "https://smarthistory.org/the-great-mosque-or-masjid-e-jameh-of-isfahan/"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "expressionism",
+  "year": 1921,
+  "source": "https://www.aip.de/en/institute/locations/einstein-tower/",
+  "wiki": "Einstein Tower",
+  "era": 7,
+  "culture": "avant-garde",
+  "geometry": "bob:expressionism",
+  "ru": {
+    "name": "Экспрессионизм",
+    "period": "1910–1930-е годы",
+    "region": "Центральная Европа",
+    "example": "Башня Эйнштейна",
+    "place": "Потсдам, Германия",
+    "description": "Эрих Мендельсон придал солнечной обсерватории вид единой вылепленной массы. Окна, лестницы и башня переходят друг в друга без привычных карнизов.",
+    "innovation": "Зеркала на вершине направляют солнечный свет вниз к приборам. Гладкая штукатурка объединяет участки кирпичной кладки и железобетона в непрерывную поверхность."
+  },
+  "en": {
+    "name": "Expressionism",
+    "period": "1910s–1930s",
+    "region": "Central Europe",
+    "example": "Einstein Tower",
+    "place": "Potsdam, Germany",
+    "description": "Erich Mendelsohn gave this solar observatory the appearance of a single sculpted mass. The windows, stairs and tower flow into one another without conventional cornices.",
+    "innovation": "Mirrors at the top direct sunlight down to the instruments. Smooth render unites sections of brickwork and reinforced concrete into a continuous surface."
+  },
+  "wikipedia": [
+    "Einstein Tower",
+    "Башня Эйнштейна",
+    "Q321789"
+  ],
+  "photo": {
+    "file": "assets/photos/expressionism.webp",
+    "author": "A.Savin",
+    "license": "FAL",
+    "url": "https://commons.wikimedia.org/wiki/File:Potsdam_Telegrafenberg_asv2023-09_img4.jpg",
+    "licenseUrl": "https://artlibre.org/licence/lal/en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "art-nouveau",
+      "note": [
+        "Пластика текучей линии переносится с деталей фасада на форму всего здания.",
+        "The flowing line extends from individual façade details to the form of the entire building."
+      ]
+    }
+  ],
+  "legacyYear": 1910,
+  "date": {
+    "ru": "1921, строительство обсерватории",
+    "en": "1921, construction of the observatory",
+    "source": "https://www.aip.de/en/institute/history/timeline/"
+  }
+}

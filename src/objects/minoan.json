@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "minoan",
+  "year": -1950,
+  "source": "https://smarthistory.org/knossos/",
+  "secondary": "https://knossosdocumenta.gr/en/the-palace-of-knossos/",
+  "type": "palace",
+  "wiki": "Knossos",
+  "era": 11,
+  "culture": "aegean",
+  "geometry": "knossos",
+  "ru": {
+    "name": "Минойские дворцы",
+    "period": "Около 1900–1450 гг. до н. э.",
+    "region": "Эгейский мир",
+    "example": "Кносский дворец",
+    "place": "Крит, Греция",
+    "description": "Парадные залы, лестницы и длинные кладовые группируются вокруг прямоугольного двора. Яркие колонны и часть верхних этажей относятся к реконструкциям XX века.",
+    "innovation": "Между помещениями оставляли открытые сверху световые дворы. В нижние комнаты многоэтажного комплекса через них попадали свет и воздух.",
+    "history": "Холм Кефала близ нынешнего Ираклиона был обитаем уже в неолите. Около 1900 года до н. э. на выровненной вершине возвели первый дворец. Его строители сразу предусмотрели подвод и отвод воды. После разрушения около 1700 года до н. э. на том же месте появился более обширный комплекс.",
+    "structure": "Новый дворец занимал около 22 тысяч квадратных метров. На западе располагались святилища и склады, на севере и юге работали ремесленники. В некоторых залах целую стену заменял ряд дверей между столбами. Открывая сразу несколько створок, можно было объединить соседние комнаты.",
+    "legacy": "Когда около 1450 года до н. э. другие дворцы Крита погибли, Кносс продолжал действовать под властью микенцев. В 1878 году критский торговец Минос Калокеринос начал здесь раскопки. С 1900 года Артур Эванс и его сотрудники исследовали дворец и окружающий город."
+  },
+  "en": {
+    "name": "Minoan palaces",
+    "period": "c. 1900–1450 BC",
+    "region": "Aegean",
+    "example": "Palace of Knossos",
+    "place": "Crete, Greece",
+    "description": "State rooms, staircases and long storerooms cluster around a rectangular courtyard. The brightly coloured columns and parts of the upper storeys are 20th-century reconstructions.",
+    "innovation": "Light wells open to the sky between rooms brought daylight and fresh air to the lower levels of the multi-storey complex.",
+    "history": "People had lived on Kephala hill near modern Heraklion since the Neolithic. Around 1900 BCE builders levelled the summit for the first palace. They provided for both water supply and drainage from the outset. A larger complex rose on the same site after the destruction of about 1700 BCE.",
+    "structure": "The new palace covered some 22,000 square metres. Shrines and storehouses occupied the west wing, with workshops to the north and south. In some halls a row of doorways between piers took the place of an entire wall. Opening several doors at once brought adjoining rooms together.",
+    "legacy": "After the destruction of other Cretan palaces around 1450 BCE, Knossos continued to function under Mycenaean rule. The Cretan merchant Minos Kalokairinos began excavating here in 1878. From 1900 Arthur Evans and his team investigated the palace and the surrounding town."
+  },
+  "wikipedia": [
+    "Knossos",
+    "Кносс",
+    "Q173527"
+  ],
+  "photo": {
+    "file": "assets/photos/minoan.webp",
+    "author": "Frederic Boissonnas",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:KnossosNorthEntranceCropped.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "mycenaean",
+      "type": "compare",
+      "note": [
+        "На Крите помещения группировались вокруг двора, в Микенах путь к дворцу начинался у ворот цитадели.",
+        "On Crete rooms clustered around a courtyard. At Mycenae the approach to the palace began at the citadel gate."
+      ]
+    },
+    {
+      "id": "egyptian-temple",
+      "type": "contact",
+      "source": "https://www.metmuseum.org/de/essays/africans-in-ancient-greek-art",
+      "note": [
+        "Минойский Крит торговал с Египтом. Контакты подтверждают находки обменных товаров, но из них нельзя вывести план Кносского дворца из устройства египетского храма.",
+        "Minoan Crete traded with Egypt. Finds of traded goods confirm contact, but cannot establish that the plan of Knossos derived from that of an Egyptian temple."
+      ]
+    }
+  ],
+  "shortName": [
+    "Кносс",
+    "Knossos"
+  ],
+  "legacyYear": -1900,
+  "date": {
+    "ru": "Около 1950–1800 гг. до н. э. (первый дворец)",
+    "en": "c. 1950–1800 BCE (first palace)",
+    "source": "https://smarthistory.org/knossos/"
+  }
+}

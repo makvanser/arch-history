@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "etruscan",
+  "year": -850,
+  "source": "https://whc.unesco.org/en/list/1158/",
+  "secondary": "https://smarthistory.org/tomb-of-the-reliefs/",
+  "type": "funerary",
+  "wiki": "Necropolis of the Banditaccia",
+  "era": 12,
+  "culture": "etruria",
+  "geometry": "bob:etruscan",
+  "ru": {
+    "name": "Этрусская архитектура",
+    "period": "VIII–III вв. до н. э.",
+    "region": "Апеннины",
+    "example": "Некрополь Бандитачча",
+    "place": "Черветери, Италия",
+    "description": "Между курганами и кубическими гробницами проходят улицы. Внутри некоторых погребений комнаты, двери и скамьи повторяют устройство жилого дома.",
+    "innovation": "Мастера вынимали мягкий вулканический туф, оставляя в потолке имитацию стропил и балок. Благодаря этому можно представить деревянные детали давно исчезнувших жилищ.",
+    "history": "Одну из семейных усыпальниц Бандитаччи, Гробницу рельефов, устроили в конце IV или начале III века до н. э. Надпись на каменном столбике называет её создателем Вела Метунаса, сына Лариса. В глубине скалы нашлось место для нескольких десятков погребений.",
+    "structure": "Крутой коридор спускается в почти квадратный зал с двумя опорами. Вдоль стен чередуются ниши в форме пиршественных лож и плоские выступы с капителями в виде завитков. Центральное место у дальней стены выделено подставкой для ног. Возможно, здесь покоились старшие члены семьи.",
+    "legacy": "На опорах и стенах словно развешаны щиты, шлемы, чаши и ситечки для вина. Мастера вырезали их в низком рельефе, покрыли штукатуркой и расписали. Под центральной нишей среди предметов домашнего обихода можно разглядеть Цербера, стража подземного мира."
+  },
+  "en": {
+    "name": "Etruscan architecture",
+    "period": "8th–3rd centuries BC",
+    "region": "Italian Peninsula",
+    "example": "Banditaccia Necropolis",
+    "place": "Cerveteri, Italy",
+    "description": "Streets run between burial mounds and cube-shaped tombs. In some tombs the rooms, doorways and benches reproduce the layout of a house.",
+    "innovation": "Craftsmen cut away the soft volcanic tuff, leaving imitations of rafters and beams in the ceiling. These suggest what the timber details of long-lost houses looked like.",
+    "history": "One family burial chamber at Banditaccia, the Tomb of the Reliefs, dates to the late fourth or early third century BCE. An inscription on a small stone pillar names its founder as Vel Metunas, son of Laris. The chamber deep in the rock accommodated several dozen burials.",
+    "structure": "A steep passage descends into a nearly square room with two piers. Niches shaped like dining couches alternate with shallow pilasters crowned by scrolls. A footstool marks the central place along the far wall. It may have been reserved for the heads of the family.",
+    "legacy": "Shields, helmets, cups and wine strainers appear to hang from the walls and piers. Craftsmen carved them in low relief, then applied stucco and paint. Beneath the central niche, among the household objects, stands Cerberus, guardian of the underworld."
+  },
+  "wikipedia": [
+    "Cerveteri#Necropolis of the Banditaccia",
+    "Черветери#Археологические достопримечательности",
+    "Q242505"
+  ],
+  "photo": {
+    "file": "assets/photos/etruscan.webp",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cerveteri,_necropoli_della_banditaccia,_via_sepolcrale_principale,_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egypt",
+      "note": [
+        "Саккара и Черветери сохраняют в камне облик построек из менее долговечных материалов.",
+        "Saqqara and Cerveteri preserve in stone the appearance of buildings made from less durable materials."
+      ]
+    },
+    {
+      "id": "concrete",
+      "note": [
+        "В Черветери вулканическая порода служила материалом для высекания камер, в Риме её использовали в составе бетона.",
+        "At Cerveteri builders cut chambers into volcanic rock. In Rome they used it as an ingredient in concrete."
+      ]
+    }
+  ],
+  "legacyYear": -800,
+  "date": {
+    "ru": "С IX в. до н. э.",
+    "en": "From the 9th century BCE",
+    "source": "https://whc.unesco.org/en/list/1158/"
+  }
+}

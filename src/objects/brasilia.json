@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "brasilia",
+  "year": 1958,
+  "source": "https://www.mdpi.com/2075-5309/14/7/1916",
+  "wiki": "Cathedral of Brasília",
+  "era": 7,
+  "culture": "modernism",
+  "geometry": "bob:brasilia",
+  "ru": {
+    "name": "Бразильский модернизм",
+    "period": "1930–1970-е годы",
+    "region": "Бразилия",
+    "example": "Кафедральный собор Бразилиа",
+    "place": "Бразилиа, Бразилия",
+    "description": "Оскар Нимейер спроектировал зал, над которым раскрывается венец из белых рёбер. Посетитель проходит по затемнённому спуску и попадает в зал, залитый цветным светом.",
+    "innovation": "Шестнадцать изогнутых железобетонных опор сходятся у вершины и вновь расходятся. Промежутки между ними заняты стеклом, поэтому граница стены и кровли исчезает."
+  },
+  "en": {
+    "name": "Brazilian Modernism",
+    "period": "1930s–1970s",
+    "region": "Brazil",
+    "example": "Cathedral of Brasília",
+    "place": "Brasília, Brazil",
+    "description": "Oscar Niemeyer designed a hall crowned by a ring of white ribs that flare out above it. Visitors descend through a dark passage and enter a space flooded with coloured light.",
+    "innovation": "Sixteen curved reinforced concrete supports converge near the top and then spread apart again. Glass fills the gaps between them, dissolving the distinction between wall and roof."
+  },
+  "wikipedia": [
+    "Cathedral of Brasília",
+    "Кафедральный собор (Бразилиа)",
+    "Q201720"
+  ],
+  "photo": {
+    "file": "assets/photos/brasilia.webp",
+    "author": "Tissiana de A. de Souza",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_Brasilia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "modernism",
+      "note": [
+        "Пластичность железобетона позволяет выйти за пределы прямоугольной сетки.",
+        "The plasticity of reinforced concrete allows the structure to break free of the rectangular grid."
+      ]
+    },
+    {
+      "id": "gothic",
+      "note": [
+        "Сравните работу рёбер и светопрозрачного заполнения в двух конструктивных системах.",
+        "Compare the roles of ribs and translucent infill in the two structural systems."
+      ]
+    }
+  ],
+  "legacyYear": 1930,
+  "date": {
+    "ru": "1958–1970",
+    "en": "1958–1970",
+    "source": "https://en.wikipedia.org/wiki/Cathedral_of_Bras%C3%ADlia"
+  }
+}

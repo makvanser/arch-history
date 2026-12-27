@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "manueline",
+  "year": 1514,
+  "source": "https://whc.unesco.org/en/list/263/",
+  "wiki": "Belém Tower",
+  "era": 3,
+  "culture": "medieval-europe",
+  "geometry": "bob:manueline",
+  "ru": {
+    "name": "Мануэлино",
+    "period": "Конец XV — начало XVI века",
+    "region": "Португалия",
+    "example": "Башня Белен",
+    "place": "Лиссабон, Португалия",
+    "description": "У входа в порт Лиссабона сторожевая башня соединена с низким бастионом. В резьбе по камню можно разглядеть канаты и армиллярные сферы.",
+    "innovation": "Нижний ярус с пушечными амбразурами позволяет вести огонь у самой воды. С верхних площадок виден фарватер Тежу."
+  },
+  "en": {
+    "name": "Manueline",
+    "period": "Late 15th to early 16th century",
+    "region": "Portugal",
+    "example": "Belém Tower",
+    "place": "Lisbon, Portugal",
+    "description": "At the entrance to Lisbon’s harbour, a watchtower joins a low bastion. Coiled ropes and armillary spheres appear in the carved stonework.",
+    "innovation": "Gunports on the lower level allowed cannon fire just above the water. The upper platforms overlook the shipping channel of the Tagus."
+  },
+  "wikipedia": [
+    "Belém Tower",
+    "Торри-ди-Белен",
+    "Q215003"
+  ],
+  "photo": {
+    "file": "assets/photos/manueline.webp",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "gothic",
+      "note": [
+        "Позднеготическая резьба здесь пополнилась образами мореплавания.",
+        "Maritime motifs enrich the late Gothic carving."
+      ]
+    }
+  ],
+  "legacyYear": 1490,
+  "date": {
+    "ru": "Около 1514–1519 гг.",
+    "en": "c. 1514–1519",
+    "source": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower"
+  }
+}

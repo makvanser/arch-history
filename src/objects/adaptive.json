@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "adaptive",
+  "year": 1998,
+  "source": "https://www.herzogdemeuron.com/projects/126-tate-modern/",
+  "wiki": "Tate Modern",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:adaptive",
+  "ru": {
+    "name": "Адаптивное использование",
+    "period": "Со второй половины XX века",
+    "region": "Международная практика",
+    "example": "Тейт Модерн",
+    "place": "Лондон, Великобритания",
+    "description": "Herzog & de Meuron превратили электростанцию Бэнксайд в музей. Кирпичный фасад и дымовая труба помогают узнать прежнее назначение здания.",
+    "innovation": "Турбинный зал сохранили как внутреннюю улицу и площадку для крупных инсталляций. В бывшей котельной устроили несколько уровней выставочных помещений."
+  },
+  "en": {
+    "name": "Adaptive reuse",
+    "period": "From the second half of the 20th century",
+    "region": "International practice",
+    "example": "Tate Modern",
+    "place": "London, United Kingdom",
+    "description": "Herzog & de Meuron converted Bankside Power Station into a museum. The brick façade and chimney still reveal the building’s former purpose.",
+    "innovation": "The architects retained the Turbine Hall as an indoor street and a venue for large installations. Several levels of galleries occupy the former boiler house."
+  },
+  "wikipedia": [
+    "Tate Modern",
+    "Современная галерея Тейт",
+    "Q193375"
+  ],
+  "photo": {
+    "file": "assets/photos/adaptive.webp",
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tate_Modern_-_Bankside_Power_Station.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "industrial",
+      "note": [
+        "Габариты, рассчитанные на машины, позволили разместить монументальные произведения искусства.",
+        "Dimensions originally dictated by machinery made room for monumental artworks."
+      ]
+    },
+    {
+      "id": "sustainable",
+      "note": [
+        "Повторное использование оболочки и конструкций снижает потребность в новых материалах.",
+        "Reusing the building envelope and structure reduces demand for new materials."
+      ]
+    }
+  ],
+  "legacyYear": 1960,
+  "date": {
+    "ru": "1998–2000, переустройство электростанции",
+    "en": "1998–2000, power station conversion",
+    "source": "https://www.herzogdemeuron.com/projects/126-tate-modern/"
+  }
+}

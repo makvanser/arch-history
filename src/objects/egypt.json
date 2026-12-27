@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "id": "egypt",
+  "year": -2667,
+  "source": "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser",
+  "wiki": "Pyramid of Djoser",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "djoser",
+  "ru": {
+    "name": "Египет Древнего царства",
+    "period": "XXVII в. до н. э.",
+    "region": "Северная Африка",
+    "example": "Ступенчатая пирамида Джосера",
+    "place": "Саккара, Египет",
+    "description": "Шесть гигантских уступов поднимаются над дворами и часовнями погребального комплекса. Вход в него устроен как длинный коридор между рядами каменных колонн.",
+    "innovation": "Гробницу несколько раз расширяли и надстраивали, превратив низкое основание в ступенчатую пирамиду. В известняке строители воспроизвели даже детали лёгких сооружений, от связок тростника до деревянных балок."
+  },
+  "en": {
+    "name": "Old Kingdom Egypt",
+    "period": "27th century BC",
+    "region": "North Africa",
+    "example": "Step Pyramid of Djoser",
+    "place": "Saqqara, Egypt",
+    "description": "Six giant steps rise above the courtyards and chapels of the funerary complex. A long passage flanked by stone columns forms the entrance.",
+    "innovation": "Builders repeatedly enlarged the tomb and added to its height, turning a low base into a stepped pyramid. In limestone they reproduced even the details of lightweight structures, from bundles of reeds to timber beams."
+  },
+  "study": {
+    "original": "هرم زوسر المدرج",
+    "lang": "ar",
+    "architect": [
+      "Имхотеп, по принятой атрибуции",
+      "Attributed to Imhotep"
+    ],
+    "style": [
+      "Ступенчатая пирамида Древнего царства",
+      "Old Kingdom step pyramid"
+    ],
+    "type": [
+      "Царский погребальный комплекс",
+      "Royal funerary complex"
+    ],
+    "era": [
+      "Древнее царство, III династия",
+      "Old Kingdom, Third Dynasty"
+    ],
+    "date": [
+      "Около 2667–2648 гг. до н. э.",
+      "C. 2667–2648 BCE"
+    ],
+    "intro": [
+      "В Саккаре, у края пустынного плато к западу от Мемфиса, фараон Джосер объединил свою гробницу и место поминальных церемоний внутри одной ограды. Над дворами поднимается шестиступенчатая пирамида высотой около 62 метров. В её разрезе видно, как несколько раз менялся проект. Первоначально строители рассчитывали завершить гробницу гораздо ниже, на уровне первых уступов.",
+      "At Saqqara, on the desert plateau west of Memphis, Djoser brought his tomb and the setting for his memorial ceremonies within one enclosure. A six-stepped pyramid about 62 metres high rises above the courts. A section through it reveals several changes of plan. The builders originally intended a much lower monument."
+    ],
+    "history": [
+      "В Абидосе, где хоронили предшественников Джосера, царскую могилу и обнесённый стеной ритуальный двор разделяли километры. В Саккаре отправной точкой стала местная традиция мастаб, низких надземных построек над подземным погребением. Мастера начали с квадратного каменного объёма, расширили его, затем возвели над ним четыре уступа. После очередного расширения основания добавили ещё два. Руководство работами связывают с сановником Имхотепом, чьё имя сохранилось на постаменте царской статуи.",
+      "At Abydos, where Djoser’s predecessors were buried, several kilometres separated royal graves from their walled ritual courts. At Saqqara the builders drew on the local tradition of mastabas, low structures over underground graves. They enlarged a square stone mass, developed it into a four-step pyramid and extended the base again to accommodate six steps. The project is attributed to Imhotep, an official named on a royal statue base."
+    ],
+    "composition": [
+      "От входа у юго-восточного угла посетитель движется между рядами колонн. Узкий крытый проход выводит в широкий Южный двор. Здесь приходится повернуть направо, чтобы увидеть пирамиду перед собой во всю ширину. Восточнее лежит двор праздника Хеб-сед, посвящённого обновлению царской власти. Вдоль него стоят ряды часовен. Многие из них представляют собой сплошные массивы кладки с тщательно оформленными фасадами.",
+      "From the entrance near the southeast corner, a visitor walks between rows of columns. The narrow roofed passage opens into the wide South Court. A right turn brings the full width of the pyramid into view. To the east lies the court for the Heb Sed festival of royal renewal. Many chapels lining it are solid masses of masonry with carefully articulated façades."
+    ],
+    "materials": [
+      "В теле пирамиды слои известняковой кладки наклонены внутрь, к ядру. Входная колоннада показывает, как мастера осваивали возможности камня. Ствол каждой колонны соединён с боковой стеной узкой поперечной стенкой. Вертикальные выпуклые рёбра на поверхности напоминают стебли, стянутые в пучок, а на потолке каменные плиты повторяют форму уложенных вплотную деревянных брёвен.",
+      "Layers of limestone masonry incline towards the pyramid’s core. The entrance colonnade shows how the builders explored the properties of stone. A narrow cross wall ties each column to the side wall. Rounded vertical ribs recall bundles of plant stems, while the stone ceiling slabs reproduce the shape of closely laid timber logs."
+    ],
+    "features": [
+      "Под центром пирамиды шахта глубиной около 28 метров заканчивается гранитной погребальной камерой. От неё расходится целая система коридоров, кладовых и помещений, которые воспроизводят обстановку царского дворца. В нескольких комнатах уцелели участки облицовки из бирюзовых фаянсовых плиток. Рисунок этой облицовки повторяет плетение тростниковых циновок, которыми в жилых постройках отделывали стены.",
+      "Beneath the centre of the pyramid, a shaft about 28 metres deep ends at a granite burial chamber. A network of passages, storerooms and rooms evoking a royal palace surrounds it. Sections of turquoise faience tiling survive in several rooms. The pattern imitates the woven reed mats that lined walls in domestic buildings."
+    ],
+    "impact": [
+      "Саккара дала последующим поколениям строителей образец царского комплекса, в котором каменная надстройка определяла силуэт всего некрополя. При Снофру в Дахшуре на смену уступам пришли гладкие грани. Представление о первоначальном виде ансамбля Джосера во многом опирается на многолетние обмеры, раскопки и восстановление отдельных зданий, которыми занимался французский архитектор Жан-Филипп Лауэр.",
+      "Saqqara established a model for a royal complex in which a stone superstructure dominated the skyline of a burial ground. Under Sneferu at Dahshur, smooth faces replaced the steps. Much of our understanding of Djoser’s complex rests on decades of survey, excavation and partial reconstruction by the French architect Jean-Philippe Lauer."
+    ],
+    "key": [
+      [
+        "Саккара, некрополь Мемфиса",
+        "III династия, царствование Джосера",
+        "Шесть уступов высотой в сумме около 62 м",
+        "Единственный проход в ограде у юго-восточного угла",
+        "Колонны связаны со стенами поперечными перегородками",
+        "Погребение на глубине около 28 м"
+      ],
+      [
+        "Saqqara, necropolis of Memphis",
+        "Third Dynasty, reign of Djoser",
+        "Six steps rising about 62 m in total",
+        "Single entrance near the southeast corner",
+        "Columns connected to side walls by stone partitions",
+        "Burial about 28 m below ground"
+      ]
+    ],
+    "fact": [
+      "У северной грани стоял сердаб — закрытая каменная камера со статуей Джосера. Два отверстия в стене позволяли изображению царя «видеть» совершаемые снаружи обряды.",
+      "A serdab, a sealed stone chamber containing Djoser’s statue, stood by the north face. Two holes in its wall allowed the king’s image to “see” the rites outside."
+    ],
+    "sources": [
+      "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser",
+      "https://egymonuments.gov.eg/news/a-virtual-tour-through-the-step-pyramid-complex-of-djoser/",
+      "https://madainproject.com/pyramid_complex_of_djoser",
+      "https://egymonuments.gov.eg/monuments/the-southern-tomb/",
+      "https://egymonuments.gov.eg/museums/imhotep-museum/"
+    ]
+  },
+  "wikipedia": [
+    "Pyramid of Djoser",
+    "Пирамида Джосера",
+    "Q192418"
+  ],
+  "photo": {
+    "file": "assets/photos/egypt.webp",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "detail": {
+    "file": "assets/photos/egypt-detail.webp",
+    "author": "Daniel Mayer",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Saqqara_-_Step_Pyramid_and_Great_South_Court_panorama.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": [
+      "Вид со стороны южного двора",
+      "View from the South Court"
+    ]
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "giza",
+      "type": "continuity",
+      "note": [
+        "Следующие поколения египетских строителей научились сводить уступы пирамиды в единую наклонную плоскость.",
+        "Later generations of Egyptian builders learnt to turn the steps on each face of a pyramid into a single sloping plane."
+      ]
+    },
+    {
+      "id": "mesopotamia",
+      "type": "compare",
+      "note": [
+        "Похожий силуэт скрывает разные задачи. Пирамида отмечала гробницу, зиккурат служил основанием святилища.",
+        "Similar silhouettes served different purposes. A pyramid marked a tomb, while a ziggurat supported a shrine."
+      ]
+    }
+  ],
+  "legacyYear": -2650,
+  "date": {
+    "ru": "Около 2667–2648 гг. до н. э.",
+    "en": "C. 2667–2648 BCE",
+    "source": "https://egymonuments.gov.eg/en/monuments/the-step-pyramid-complex-of-djoser"
+  },
+  "shortName": [
+    "Саккара",
+    "Saqqara"
+  ]
+}

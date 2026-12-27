@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "china",
+  "year": 857,
+  "source": "https://whc.unesco.org/en/list/1279/",
+  "wiki": "Foguang Temple",
+  "era": 15,
+  "culture": "east-asia",
+  "geometry": "bob:china",
+  "ru": {
+    "name": "Китай эпохи Тан",
+    "period": "618–907 гг.",
+    "region": "Восточная Азия",
+    "example": "Восточный зал храма Фогуан",
+    "place": "Утайшань, Китай",
+    "description": "Деревянный зал 857 года стоит на горном склоне. Низкая широкая кровля нависает над площадкой перед входом. Под её краем видны несколько рядов фигурных деревянных деталей.",
+    "innovation": "Система доугун состоит из опорных колодок и горизонтальных кронштейнов. Каждый ряд выступает немного дальше нижнего, передавая вес черепичной крыши на колонны и позволяя вынести карниз далеко за стену."
+  },
+  "en": {
+    "name": "Tang China",
+    "period": "618–907",
+    "region": "East Asia",
+    "example": "East Hall of Foguang Temple",
+    "place": "Mount Wutai, China",
+    "description": "This timber hall dating from 857 stands on a mountainside. Its broad, low roof overhangs the terrace in front of the entrance. Several rows of shaped timber elements are visible beneath the eaves.",
+    "innovation": "The dougong system consists of bearing blocks and horizontal brackets. Each tier projects slightly beyond the one below, transferring the weight of the tiled roof to the columns and allowing the eaves to project well beyond the wall."
+  },
+  "wikipedia": [
+    "Foguang Temple",
+    "Фогуан",
+    "Q44615"
+  ],
+  "photo": {
+    "file": "assets/photos/china.webp",
+    "author": "Patrick20242023",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E5%85%89%E5%AF%BA%E4%B8%9C%E5%A4%A7%E6%AE%BF%E5%B7%A6%E4%BE%A7%E9%9D%A2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "japan",
+      "note": [
+        "Храмы Японии восприняли материковую традицию деревянного каркаса. Здания Хорю-дзи старше сохранившегося зала Фогуан.",
+        "Japanese temples adopted the mainland tradition of timber framing. The buildings at Hōryū-ji predate the surviving hall at Foguang."
+      ]
+    },
+    {
+      "id": "korea",
+      "note": [
+        "Сравните тяжёлую каркасную крышу в Китае с деревянными залами над каменными террасами корейского комплекса.",
+        "Compare the heavy framed roof in China with the timber halls above the stone terraces of the Korean complex."
+      ]
+    }
+  ],
+  "legacyYear": 618,
+  "date": {
+    "ru": "Восточный зал, 857 г.",
+    "en": "East Hall, 857 CE",
+    "source": "https://en.wikipedia.org/wiki/Foguang_Temple"
+  }
+}

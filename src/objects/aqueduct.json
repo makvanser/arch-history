@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "id": "aqueduct",
+  "year": 50,
+  "source": "https://whc.unesco.org/en/list/344/",
+  "secondary": "https://pontdugard.fr/sites/default/files/2025-06/Dossier%20de%20Presse%20Pont%20du%20Gard%20GB.pdf#page=4",
+  "type": "water",
+  "wiki": "Pont du Gard",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "aqueduct",
+  "ru": {
+    "name": "Римские акведуки",
+    "period": "С IV в. до н. э.",
+    "region": "Римский мир",
+    "example": "Пон-дю-Гар",
+    "place": "Вер-Пон-дю-Гар, Франция",
+    "description": "Через долину реки Гар три яруса арок несут водовод римского Немауса, современного Нима. Небольшой уклон канала позволял воде идти самотёком.",
+    "innovation": "Клинчатые камни арки давят друг на друга и передают усилие к опорам. У соседних арок горизонтальные усилия направлены навстречу друг другу. Мелкие пролёты верхнего яруса поддерживают канал по всей длине.",
+    "history": "В I веке н. э. строители выбрали для Нима источник Эр у подножия города Юзес. Между источником и распределительным бассейном в городе перепад высот составлял всего около 12 метров. Водовод огибал возвышенности, и его длина достигла примерно 50 километров.",
+    "structure": "Около девяти десятых пути канал проходил под землёй. В долине Гардона его пришлось поднять почти на 49 метров над рекой. Шесть арок нижнего ряда и одиннадцать среднего сложили из местного известняка. Пролёт главной арки достигает 24,5 метра.",
+    "legacy": "С III века обслуживание трассы стало менее регулярным. Минеральные отложения постепенно сужали русло и сокращали подачу воды. К началу VI века водопровод вышел из употребления. Дорожный мост рядом с античной кладкой появился значительно позже, в XVIII столетии."
+  },
+  "en": {
+    "name": "Roman aqueducts",
+    "period": "From the 4th century BC",
+    "region": "Roman world",
+    "example": "Pont du Gard",
+    "place": "Vers-Pont-du-Gard, France",
+    "description": "Three tiers of arches carry the water channel across the Gard valley to Roman Nemausus, modern Nîmes. A slight gradient allowed water to flow by gravity.",
+    "innovation": "The wedge-shaped stones of an arch press against one another and transfer loads to the supports. Adjacent arches exert opposing horizontal thrusts. The short spans of the upper tier support the channel along its entire length.",
+    "history": "In the first century CE engineers chose the Eure spring at the foot of Uzès to supply Nîmes. The source stood only about twelve metres above the distribution tank in the city. Winding around higher ground, the aqueduct followed a route of roughly fifty kilometres.",
+    "structure": "About nine tenths of the channel ran underground. In the Gardon valley it had to cross almost 49 metres above the river. Builders used local limestone for the six arches of the lower tier and eleven of the middle one. The main arch spans 24.5 metres.",
+    "legacy": "Maintenance became less regular from the third century onwards. Mineral deposits gradually narrowed the channel and reduced its discharge. By the early sixth century the aqueduct had fallen out of use. The road bridge beside the ancient masonry came much later, in the eighteenth century."
+  },
+  "wikipedia": [
+    "Pont du Gard",
+    "Пон-дю-Гар",
+    "Q189764"
+  ],
+  "photo": {
+    "file": "assets/photos/aqueduct.webp",
+    "author": "Benh LIEU SONG ( Flickr )",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pantheon",
+      "note": [
+        "В акведуке арки видны снаружи. В Пантеоне кирпичные арки скрыты в толще стены и разгружают ниши.",
+        "The aqueduct’s arches are visible from outside. In the Pantheon brick arches concealed within the wall relieve the load over niches."
+      ]
+    },
+    {
+      "id": "romanesque",
+      "note": [
+        "Полукруглая арка акведука даёт представление о том, как кладка передаёт усилия на устои в соборе.",
+        "The semicircular arch of the aqueduct illustrates how masonry transfers forces to the supports of a cathedral."
+      ]
+    }
+  ],
+  "legacyYear": -312,
+  "date": {
+    "ru": "Середина I в. н. э.",
+    "en": "Mid-1st century CE",
+    "source": "https://whc.unesco.org/en/list/344/"
+  },
+  "shortName": [
+    "Акведуки",
+    "Aqueducts"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "id": "greece",
+  "year": -447,
+  "source": "https://www.theacropolismuseum.gr/en/sculptural-decoration/frieze",
+  "secondary": "https://www.ysma.gr/en/monuments/parthenon/",
+  "type": "temple",
+  "wiki": "Parthenon",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "temple",
+  "ru": {
+    "name": "Греческая классика",
+    "period": "V–IV вв. до н. э.",
+    "region": "Эгейский мир",
+    "example": "Парфенон",
+    "place": "Афины, Греция",
+    "description": "Снаружи святилище Афины окружает дорическая колоннада. За ней высоко на стене тянулась непрерывная полоса ионического фриза с изображением праздничной процессии.",
+    "innovation": "Каменные балки перекрывают промежутки между колоннами. Над ними плиты с тремя вертикальными полосами, триглифы, чередуются с квадратными рельефами, метопами. Так ритм опор можно прочитать и по верхнему краю храма.",
+    "history": "Афиняне построили Парфенон на месте более раннего храма, пострадавшего при персидском вторжении. Проект приписывают Иктину и Калликрату, скульптурой руководил Фидий. Сам храм возвели в 447–438 годах до н. э., а фигуры фронтонов закончили лишь в 432 году до н. э.",
+    "structure": "По торцам стоят восемь колонн, по длинным сторонам их семнадцать. Верхняя ступень основания чуть поднимается к середине, а угловые колонны поставлены теснее соседних. В восточном зале двухъярусная колоннада с трёх сторон охватывала статую Афины из золота и слоновой кости. В западной комнате хранили городскую казну.",
+    "legacy": "За века здание успело послужить церковью и мечетью. При венецианской осаде Акрополя в 1687 году обстрел вызвал взрыв хранившегося внутри пороха. Именно тогда обрушилась значительная часть центрального объёма храма."
+  },
+  "en": {
+    "name": "Classical Greece",
+    "period": "5th–4th centuries BC",
+    "region": "Aegean",
+    "example": "Parthenon",
+    "place": "Athens, Greece",
+    "description": "A Doric colonnade surrounds the sanctuary of Athena. Behind it, high on the wall, a continuous Ionic frieze depicted a festive procession.",
+    "innovation": "Stone beams span the gaps between columns. Above them, tablets with three vertical bands, called triglyphs, alternate with square relief panels called metopes. The rhythm of the supports thus repeats along the top of the temple.",
+    "history": "The Athenians built the Parthenon on the site of an earlier temple damaged in the Persian invasion. Iktinos and Kallikrates are credited with the design, while Pheidias oversaw the sculpture. Construction ran from 447 to 438 BCE, and the pediment figures took until 432 BCE to complete.",
+    "structure": "Eight columns span each end and seventeen line each long side. The top step rises slightly towards the middle, and columns stand closer together at the corners. A two-storey colonnade enclosed the gold and ivory Athena on three sides in the eastern hall. The west room housed the city treasury.",
+    "legacy": "Over the centuries the building served as a church and a mosque. During the Venetian siege of the Acropolis in 1687, bombardment ignited gunpowder stored inside. Much of the central part of the temple collapsed in the explosion."
+  },
+  "study": {
+    "original": "Παρθενώνας",
+    "lang": "el",
+    "architect": [
+      "Иктин и Калликрат. Скульптурная программа Фидия",
+      "Iktinos and Kallikrates. Sculptural programme by Pheidias"
+    ],
+    "style": [
+      "Дорический ордер с ионическими элементами",
+      "Doric order with Ionic elements"
+    ],
+    "type": [
+      "Храм Афины, восьмиколонный периптер",
+      "Temple of Athena, octastyle peripteros"
+    ],
+    "era": [
+      "Древняя Греция, высокая классика",
+      "Ancient Greece, High Classical period"
+    ],
+    "date": [
+      "447–438 гг. до н. э., фронтоны завершены к 432 г. до н. э.",
+      "447–438 BCE, pediments completed by 432 BCE"
+    ],
+    "intro": [
+      "У Парфенона на Афинском акрополе два разных по масштабу скульптурных пояса. С открытой площадки перед храмом виден дорический фриз, разделённый на отдельные сцены. Чтобы рассмотреть непрерывный ионический рельеф, нужно подойти к колоннаде и заглянуть за неё. Это различие в условиях обзора помогает понять, как архитекторы связали две ордерные системы в одном здании.",
+      "The Parthenon on the Athenian Acropolis has two bands of sculpture at different scales. From the open ground outside, visitors see the Doric frieze as a sequence of separate scenes. To see the continuous Ionic relief, a visitor must approach the colonnade and look beyond it. These different viewing distances help explain how the architects brought two orders together."
+    ],
+    "history": [
+      "В 447 году до н. э. афиняне начали строительство на месте храма, разрушенного при персидском вторжении. Проект приписывают Иктину и Калликрату. Фидий руководил работой скульпторов и создал для восточного зала статую Афины Парфенос из золота и слоновой кости. В 438 году храм был готов, а над фигурами фронтонов мастера работали ещё шесть лет. Позднее здесь помещались христианская церковь и мечеть. В 1687 году при венецианском обстреле взорвался хранившийся внутри порох и обрушилась середина здания.",
+      "In 447 BCE the Athenians began building on the site of a temple destroyed during the Persian invasion. The design is attributed to Iktinos and Kallikrates. Pheidias directed the sculptors and made the gold and ivory Athena Parthenos for the eastern hall. Construction ended in 438 BCE, but the pediment figures took another six years. The building later served as a church and a mosque. In 1687 Venetian bombardment ignited gunpowder stored inside, destroying the central section."
+    ],
+    "composition": [
+      "По периметру площадки размером около 31 на 70 метров проходит один ряд колонн, восемь по торцам и семнадцать по длинным сторонам. За каждым торцевым рядом расположен портик из шести колонн. Поперечная стена без двери делит целлу, закрытую часть храма, на два неравных зала. С востока входили в больший зал, где двухъярусная дорическая колоннада с трёх сторон обрамляла статую. В западном зале четыре ионические колонны поддерживали потолок. С 433 года до н. э. здесь хранили городскую казну.",
+      "A single colonnade surrounds a platform roughly 31 by 70 metres, with eight columns across each end and seventeen along each side. Behind each end stands a six-column porch. An unbroken cross wall divides the cella, the enclosed core, into two unequal halls. In the larger hall, entered from the east, two tiers of Doric columns framed the statue on three sides. Four Ionic columns supported the ceiling of the western hall, which housed the city treasury from 433 BCE."
+    ],
+    "materials": [
+      "Блоки белого пентелийского мрамора укладывали насухо. Нагрузку передавали через тщательно пригнанные поверхности, а вертикальные швы соседних рядов смещали друг относительно друга. Камни в одном ряду связывали железными скобами. В зазор между скобой и стенками гнезда заливали расплавленный свинец, который защищал железо от коррозии.",
+      "Builders laid blocks of white Pentelic marble without mortar. Carefully dressed contact surfaces transferred loads, and vertical joints were staggered between courses. Iron clamps tied adjacent blocks together. Molten lead poured into the space around each clamp protected the iron from corrosion."
+    ],
+    "features": [
+      "Сетка опор лишь на первый взгляд регулярна. В углах расстояние между осями колонн уменьшается. Стилобат, верхняя ступень основания, плавно поднимается к середине каждой стороны. Линии антаблемента над колоннами также выгнуты вверх. В продольном разрезе колонны заметен энтазис, небольшая выпуклость его сужающегося кверху профиля. При обмере здания эти отклонения важно отличать от позднейших деформаций кладки.",
+      "The grid of supports appears regular at first glance. Column centres draw closer together at the corners. The stylobate, the uppermost step, rises gently towards the middle of each side. The entablature above the columns also curves upwards. A slight swelling in the tapering profile of each shaft is called entasis. A measured survey must distinguish these refinements from later distortions."
+    ],
+    "impact": [
+      "В Нэшвилле к выставке 1897 года воспроизвели Парфенон в натуральную величину. Позже временный павильон перестроили в бетоне и в 1931 году открыли как городской музей. Сравнение двух зданий показывает, какие свойства ордера можно передать через размеры и пропорции, а какие зависят от обработки и сборки отдельных мраморных деталей.",
+      "Nashville built a full-scale replica for its 1897 exposition. The temporary pavilion was rebuilt in concrete and opened as a city museum in 1931. Comparing the buildings reveals which qualities of the order can be reproduced through dimensions and proportions and which depend on the cutting and assembly of individual marble pieces."
+    ],
+    "key": [
+      [
+        "В наружной колоннаде 46 опор, угловые считаются один раз.",
+        "Каждый из двух внутренних портиков имеет шесть колонн.",
+        "В восточном зале колонны огибали статую с трёх сторон.",
+        "Западный зал имел отдельный вход и четыре ионические опоры.",
+        "Угловые пролёты сужены, середина стилобата приподнята.",
+        "Блоки ионического фриза входили в кладку целлы."
+      ],
+      [
+        "The outer colonnade has 46 supports, counting the corner columns once.",
+        "Each of the two inner porches has six columns.",
+        "In the east hall columns framed the statue on three sides.",
+        "The west hall had its own entrance and four Ionic supports.",
+        "Corner bays narrow and the centre of the stylobate rises.",
+        "The Ionic frieze blocks formed part of the cella masonry."
+      ]
+    ],
+    "fact": [
+      "На 160-метровом ионическом фризе шествие разделяется у юго-западного угла. Две группы огибают здание с разных сторон и встречаются над главным входом на востоке. Сцену обычно связывают с праздником Великих Панафиней.",
+      "On the 160-metre Ionic frieze the procession divides at the south-west corner. Two groups travel around opposite sides of the building to meet above the main entrance in the east. The scene is usually associated with the Great Panathenaia."
+    ],
+    "sources": [
+      "https://www.ysma.gr/en/monuments/parthenon/",
+      "https://www.ysma.gr/wp-content/uploads/2018/07/ParthenonSculpture_ENG.pdf#page=8",
+      "https://www.theacropolismuseum.gr/en/sculptural-decoration/frieze",
+      "https://learnmore.ancienttemple.ysma.gr/wp-content/uploads/2020/11/Acropolis_Greek_Temple_construction.pdf#page=6",
+      "https://www.nashvilleparthenon.com/history"
+    ]
+  },
+  "wikipedia": [
+    "Parthenon",
+    "Парфенон",
+    "Q10288"
+  ],
+  "photo": {
+    "file": "assets/photos/greece.webp",
+    "author": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "detail": {
+    "file": "assets/photos/greece-detail.webp",
+    "author": "Io Herodotus",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Parthenon_plan.png",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": [
+      "План Парфенона",
+      "Plan of the Parthenon"
+    ]
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "ionic",
+      "note": [
+        "Парфенон сочетает детали двух ордеров, в Эрехтейоне ведущая роль у ионического.",
+        "The Parthenon combines elements of two orders. The Ionic order predominates at the Erechtheion."
+      ]
+    },
+    {
+      "id": "pantheon",
+      "note": [
+        "Римские мастера соединили узнаваемый греческий портик с круглым залом под бетонным куполом.",
+        "Roman builders combined a familiar Greek portico with a circular hall under a concrete dome."
+      ]
+    }
+  ],
+  "legacyYear": -480,
+  "date": {
+    "ru": "447–438 гг. до н. э., фронтоны завершены к 432 г. до н. э.",
+    "en": "447–438 BCE, pediments completed by 432 BCE",
+    "source": "https://www.ysma.gr/en/monuments/parthenon/"
+  },
+  "shortName": [
+    "Парфенон",
+    "Parthenon"
+  ]
+}

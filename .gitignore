@@ -1,0 +1,15 @@
+node_modules/
+exports/
+.env
+.env.*
+!.env.example
+qa/bob/*
+!qa/bob/.gitkeep
+qa/corpus/*
+!qa/corpus/.gitkeep
+qa/chronology/*
+!qa/chronology/.gitkeep
+qa/*.png
+qa/*.jpg
+qa/*.json
+*.log

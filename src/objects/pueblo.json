@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "pueblo",
+  "year": 1190,
+  "source": "https://home.nps.gov/meve/learn/historyculture/cliff_palace.htm",
+  "wiki": "Cliff Palace",
+  "era": 17,
+  "culture": "americas",
+  "geometry": "bob:pueblo",
+  "ru": {
+    "name": "Поселения предков пуэбло",
+    "period": "Конец XII–XIII вв.",
+    "region": "Северная Америка",
+    "example": "Скальный дворец",
+    "place": "Меса-Верде, США",
+    "description": "Под естественным навесом скалы помещается поселение в несколько этажей. Прямоугольные комнаты обращены к площадкам с круглыми углублёнными залами, кивами, где проходили собрания и церемонии.",
+    "innovation": "Блоки песчаника обрабатывали более твёрдым камнем. В швы с раствором из грунта, воды и золы вдавливали мелкие осколки, заполняя зазоры. Деревянные балки несли перекрытия."
+  },
+  "en": {
+    "name": "Ancestral Pueblo settlements",
+    "period": "Late 12th–13th centuries",
+    "region": "North America",
+    "example": "Cliff Palace",
+    "place": "Mesa Verde, USA",
+    "description": "A multi-storey settlement fits beneath a natural rock overhang. Rectangular rooms face terraces with sunken circular chambers called kivas, where people gathered for meetings and ceremonies.",
+    "innovation": "Builders dressed sandstone blocks with harder stone. They pressed small chips into joints filled with mortar made from earth, water and ash to close the gaps. Timber beams supported the floors."
+  },
+  "wikipedia": [
+    "Cliff Palace",
+    "Клифф-Пэлас",
+    "Q2979068"
+  ],
+  "photo": {
+    "file": "assets/photos/pueblo.webp",
+    "author": "Tobi 87",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "chimu",
+      "note": [
+        "Мастера обоих поселений применяли земляную штукатурку, хотя основа стен различается.",
+        "Builders in both settlements used earthen plaster over different wall materials."
+      ]
+    },
+    {
+      "id": "ethiopia",
+      "note": [
+        "В Меса-Верде жильё встроено в природную нишу, в Лалибэле нишу пришлось вырубить вместе со зданием.",
+        "At Mesa Verde dwellings occupy a natural recess. At Lalibela workers had to cut out the recess along with the building."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "1190–1280 гг.",
+    "en": "1190–1280",
+    "source": "https://www.nps.gov/meve/planyourvisit/cliff_dwelling_tours.htm"
+  }
+}

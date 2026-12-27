@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "minimalism",
+  "year": 1989,
+  "source": "https://www.archdaily.com/101260/ad-classics-church-of-the-light-tadao-ando",
+  "wiki": "Church of the Light",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:minimalism",
+  "ru": {
+    "name": "Минимализм",
+    "period": "Со второй половины XX века",
+    "region": "Япония и мир",
+    "example": "Церковь Света",
+    "place": "Ибараки, Япония",
+    "description": "Тадао Андо пересёк прямоугольный бетонный зал косой стеной. Входящий обходит её и разворачивается к освещённому торцу.",
+    "innovation": "Две узкие прорези пропускают дневной свет в форме креста. На фоне тёмного интерьера изменение яркости неба становится частью восприятия алтаря."
+  },
+  "en": {
+    "name": "Minimalism",
+    "period": "From the second half of the 20th century",
+    "region": "Japan and worldwide",
+    "example": "Church of the Light",
+    "place": "Ibaraki, Japan",
+    "description": "Tadao Ando inserted a diagonal wall across a rectangular concrete hall. Visitors walk around it and turn towards the illuminated end wall.",
+    "innovation": "Two narrow slots admit daylight in the shape of a cross. Against the dark interior, changes in the brightness of the sky alter how the altar appears."
+  },
+  "wikipedia": [
+    "Church of the Light",
+    "Часовня Света",
+    "Q1655766"
+  ],
+  "photo": {
+    "file": "assets/photos/minimalism.webp",
+    "author": "Bergmann",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ibaraki_Kasugaoka_Church_light_cross.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "brutalism",
+      "note": [
+        "Бетон остаётся открытым, но на первый план выходят гладкость поверхности и точность стыка.",
+        "The concrete remains exposed, with particular emphasis on smooth surfaces and precisely formed joints."
+      ]
+    },
+    {
+      "id": "sukiya",
+      "note": [
+        "Оба подхода направляют внимание с помощью последовательности проходов и дозированного света.",
+        "Both approaches direct attention through a sequence of passages and carefully controlled light."
+      ]
+    }
+  ],
+  "legacyYear": 1960,
+  "date": {
+    "ru": "1989",
+    "en": "1989",
+    "source": "https://en.wikipedia.org/wiki/Church_of_the_Light"
+  }
+}

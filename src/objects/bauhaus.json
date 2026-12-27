@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "bauhaus",
+  "year": 1925,
+  "source": "https://bauhaus-dessau.de/en/venues/bauhaus-building/",
+  "wiki": "Bauhaus Dessau",
+  "era": 7,
+  "culture": "avant-garde",
+  "geometry": "bob:bauhaus",
+  "ru": {
+    "name": "Баухаус",
+    "period": "1919–1933 годы",
+    "region": "Германия",
+    "example": "Здание Баухауса",
+    "place": "Дессау, Германия",
+    "description": "Вальтер Гропиус разделил учебные помещения, мастерские и общежитие по отдельным крыльям. Чтобы увидеть все части школы, здание приходится обойти.",
+    "innovation": "Стеклянная стена мастерских подвешена перед несущим каркасом. Колонны отступают внутрь, поэтому на углу стекло непрерывно переходит с одной стороны на другую."
+  },
+  "en": {
+    "name": "Bauhaus",
+    "period": "1919–1933",
+    "region": "Germany",
+    "example": "Bauhaus Building",
+    "place": "Dessau, Germany",
+    "description": "Walter Gropius placed classrooms, workshops and student accommodation in separate wings. To see every part of the school, visitors must walk around it.",
+    "innovation": "The glass curtain wall of the workshops hangs in front of the structural frame. The columns stand back from the façade, allowing the glazing to wrap continuously around the corner."
+  },
+  "wikipedia": [
+    "Bauhaus Dessau",
+    "Баухаус",
+    "Q516770",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/bauhaus.webp",
+    "author": "A.Savin",
+    "license": "FAL",
+    "url": "https://commons.wikimedia.org/wiki/File:Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg",
+    "licenseUrl": "https://artlibre.org/licence/lal/en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "arts-crafts",
+      "note": [
+        "Школа продолжила идею совместной работы художника и ремесленника, включив в неё промышленное производство.",
+        "The school extended the collaboration between artists and craftspeople to industrial production."
+      ]
+    },
+    {
+      "id": "modernism",
+      "note": [
+        "Различие функций определяет и построение плана, и облик каждого крыла.",
+        "Different functions determine both the plan and the appearance of each wing."
+      ]
+    }
+  ],
+  "legacyYear": 1919,
+  "date": {
+    "ru": "1925–1926",
+    "en": "1925–1926",
+    "source": "https://en.wikipedia.org/wiki/Bauhaus_Dessau"
+  }
+}

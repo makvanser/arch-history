@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "mycenaean",
+  "year": -1300,
+  "source": "https://smarthistory.org/lion-gate-mycenae/",
+  "secondary": "https://www.argolisculture.gr/en/list-of-monuments/acropolis-of-mycenae/",
+  "type": "fort",
+  "wiki": "Lion Gate",
+  "era": 11,
+  "culture": "aegean",
+  "geometry": "gate",
+  "ru": {
+    "name": "Микенские цитадели",
+    "period": "XIV–XIII вв. до н. э.",
+    "region": "Эгейский мир",
+    "example": "Львиные ворота",
+    "place": "Микены, Греция",
+    "description": "Тесный подход между стенами выводит к воротам с парой львов по сторонам колонны. Стены крепости сложены из таких крупных блоков, что греки позднейших веков приписывали их циклопам.",
+    "innovation": "Над перемычкой ряды кладки постепенно сдвигали навстречу друг другу. Вес верхней стены уходил к краям проёма, а оставшийся треугольник заняла плита с рельефом.",
+    "history": "Задолго до строительства Львиных ворот у подножия микенского акрополя уже хоронили представителей местной знати. Самые ранние богатые погребения в могильном круге Б относятся примерно к 1700 году до н. э. К возведению сохранившихся дворцовых укреплений на вершине холма приступили лишь около 1350 года до н. э.",
+    "structure": "Спустя столетие строители перенесли западную и южную стены ниже по склону. Вместе с новым входом появился выступающий бастион, с которого защитники могли наблюдать за подступами. Внутри крепости теперь оказались святилища и могильный круг А. Древние захоронения привели в порядок и сделали местом почитания предков.",
+    "legacy": "Около 1200 года до н. э. очередное расширение на северо-восток защитило доступ к подземному источнику воды. Укрепления пережили дворцовую культуру на много веков. В эллинистическую эпоху поселенцы из Аргоса вновь отремонтировали доисторические стены."
+  },
+  "en": {
+    "name": "Mycenaean citadels",
+    "period": "14th–13th centuries BC",
+    "region": "Aegean",
+    "example": "Lion Gate",
+    "place": "Mycenae, Greece",
+    "description": "A narrow approach between walls leads to a gate with two lions flanking a column. The fortifications consist of blocks so large that later Greeks attributed them to the Cyclopes.",
+    "innovation": "Above the lintel, successive courses of masonry project inwards from either side. This directed the weight of the wall towards the sides of the opening, leaving a triangle for a carved relief slab.",
+    "history": "Long before the Lion Gate was built, local elites buried their dead at the foot of the citadel of Mycenae. The earliest rich burials in Grave Circle B date to about 1700 BCE. Construction of the surviving palace fortifications on the hill began only around 1350 BCE.",
+    "structure": "A century later builders moved the western and southern walls further downhill. A bastion projected beside the new entrance, giving defenders a view of the approach. The circuit now enclosed the religious centre and Grave Circle A. The community refurbished these ancient graves as a place of ancestor worship.",
+    "legacy": "Around 1200 BCE a further extension to the north-east protected access to an underground water supply. The fortifications outlived the palace culture by many centuries. In the Hellenistic period settlers from Argos repaired the prehistoric walls once again."
+  },
+  "wikipedia": [
+    "Lion Gate",
+    "Львиные ворота",
+    "Q1450403"
+  ],
+  "photo": {
+    "file": "assets/photos/mycenaean.webp",
+    "author": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lion_Gate_-_Mycenae_by_Joy_of_Museums.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "greece",
+      "type": "compare",
+      "note": [
+        "Колонна над входом в Микены служит мотивом рельефа, в Парфеноне целый ряд колонн формирует фасад.",
+        "At Mycenae a column features in the relief above the entrance. At the Parthenon a whole row of columns forms the façade."
+      ]
+    }
+  ],
+  "legacyYear": -1400,
+  "date": {
+    "ru": "Около 1300–1250 гг. до н. э.",
+    "en": "c. 1300–1250 BCE",
+    "source": "https://smarthistory.org/lion-gate-mycenae/"
+  },
+  "shortName": [
+    "Микены",
+    "Mycenae"
+  ]
+}

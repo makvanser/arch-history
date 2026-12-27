@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "early-christian",
+  "year": 422,
+  "source": "https://smarthistory.org/santa-sabina/",
+  "wiki": "Santa Sabina",
+  "era": 13,
+  "culture": "byzantium",
+  "geometry": "bob:early-christian",
+  "ru": {
+    "name": "Раннехристианская базилика",
+    "period": "IV–VI вв.",
+    "region": "Средиземноморье",
+    "example": "Санта-Сабина",
+    "place": "Рим, Италия",
+    "description": "Две аркады ведут взгляд от входа до полукруглой апсиды. Подобные вытянутые залы служили римлянам для гражданских собраний. Христиане приспособили эту форму для общей молитвы.",
+    "innovation": "Крыши боковых нефов расположены ниже кровли центрального. Над арками остаётся полоса стены с окнами, которые освещают центральный проход по всей длине."
+  },
+  "en": {
+    "name": "Early Christian basilica",
+    "period": "4th–6th centuries AD",
+    "region": "Mediterranean",
+    "example": "Santa Sabina",
+    "place": "Rome, Italy",
+    "description": "Two arcades draw the eye from the entrance to the semicircular apse. Romans used similar elongated halls for civic assemblies. Christians adapted the form for communal prayer.",
+    "innovation": "The aisle roofs sit below the nave roof. This leaves a band of wall above the arches for clerestory windows that light the full length of the nave."
+  },
+  "wikipedia": [
+    "Santa Sabina",
+    "Базилика Святой Сабины на Авентинском холме",
+    "Q592244"
+  ],
+  "photo": {
+    "file": "assets/photos/early-christian.webp",
+    "author": "ThePhotografer",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Santa_Sabina_(Roma)_-_Interior.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "byzantine",
+      "note": [
+        "Зодчие Святой Софии совместили продольную ось базилики с центральным подкупольным пространством.",
+        "The architects of Hagia Sophia combined the longitudinal axis of a basilica with a central space beneath a dome."
+      ]
+    },
+    {
+      "id": "romanesque",
+      "note": [
+        "В Шпайере сохранилась схема трёх нефов, но над ними возвели каменные своды.",
+        "Speyer retained the arrangement of a nave and two aisles, covering them with stone vaults."
+      ]
+    }
+  ],
+  "legacyYear": 313,
+  "date": {
+    "ru": "422–432 гг.",
+    "en": "422–432 CE",
+    "source": "https://smarthistory.org/santa-sabina/"
+  }
+}

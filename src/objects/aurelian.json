@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "aurelian",
+  "year": 271,
+  "area": "rome",
+  "source": "https://www.turismoroma.it/en/places/aurelian-walls",
+  "type": "fort",
+  "wiki": "Aurelian Walls",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:aurelian",
+  "ru": {
+    "name": "Стены Аврелиана",
+    "example": "Стены Аврелиана",
+    "place": "Рим, Италия",
+    "period": "С 271 года н. э.",
+    "history": "К III веку Рим давно перерос старые городские укрепления. В 271 году, когда участились вторжения в Италию, Аврелиан начал возводить новый оборонительный пояс. Работы продолжились после смерти императора и завершились при Пробе. Облицовку длинных участков между башнями выполнили из кирпича.",
+    "structure": "Длина пояса достигала примерно 19 километров. Квадратные башни ставили с шагом около ста римских футов, то есть 30 метров. У важнейших дорог парные арочные проезды обрамляли полукруглые башни. Для ускорения работ строители включали в стену существующие сооружения, от акведуков до гробниц.",
+    "legacy": "В начале V века при Гонории стены надстроили, а часть ворот перестроили. У ворот Сан-Себастьяно сохранились башни и крытый боевой ход. Отсюда можно проследить трассу Аппиевой дороги, выходившей на юг из города.",
+    "region": "Древний Рим",
+    "description": "К III веку Рим давно перерос старые городские укрепления. В 271 году, когда участились вторжения в Италию, Аврелиан начал возводить новый оборонительный пояс. Работы продолжились после смерти императора и завершились при Пробе. Облицовку длинных участков между башнями выполнили из кирпича.",
+    "innovation": "Длина пояса достигала примерно 19 километров. Квадратные башни ставили с шагом около ста римских футов, то есть 30 метров. У важнейших дорог парные арочные проезды обрамляли полукруглые башни. Для ускорения работ строители включали в стену существующие сооружения, от акведуков до гробниц."
+  },
+  "en": {
+    "name": "Aurelian Walls",
+    "example": "Aurelian Walls",
+    "place": "Rome, Italy",
+    "period": "From 271 CE",
+    "history": "By the third century Rome had long outgrown its earlier defences. In 271, as incursions into Italy became more frequent, Aurelian began a new circuit of fortifications. Construction continued after his death and reached completion under Probus. The builders faced long sections between towers in brick.",
+    "structure": "The circuit extended for about 19 kilometres. Square towers stood roughly one hundred Roman feet, or 30 metres, apart. On major roads semicircular towers framed paired arched openings. To speed construction the builders incorporated existing structures ranging from aqueducts to tombs.",
+    "legacy": "Under Honorius in the early fifth century the walls were raised and some gates remodelled. Towers and a covered wall walk survive at Porta San Sebastiano. From the gate one can follow the Appian Way south out of the city.",
+    "region": "Ancient Rome",
+    "description": "By the third century Rome had long outgrown its earlier defences. In 271, as incursions into Italy became more frequent, Aurelian began a new circuit of fortifications. Construction continued after his death and reached completion under Probus. The builders faced long sections between towers in brick.",
+    "innovation": "The circuit extended for about 19 kilometres. Square towers stood roughly one hundred Roman feet, or 30 metres, apart. On major roads semicircular towers framed paired arched openings. To speed construction the builders incorporated existing structures ranging from aqueducts to tombs."
+  },
+  "wikipedia": [
+    "Aurelian Walls",
+    "Стена Аврелиана",
+    "Q625149"
+  ],
+  "photo": {
+    "file": "assets/photos/aurelian.webp",
+    "author": "Apaleutos25",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aurelian_Walls.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "appian-way",
+      "type": "compare",
+      "note": [
+        "Аппиева дорога старше укреплений на несколько веков. Линию стены пришлось согласовать с существующим въездом в город.",
+        "The Appian Way predates the defences by centuries. The new wall had to accommodate an existing approach to Rome."
+      ]
+    }
+  ]
+}

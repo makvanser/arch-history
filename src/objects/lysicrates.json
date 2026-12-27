@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "lysicrates",
+  "year": -334,
+  "area": "greece",
+  "source": "https://penelope.uchicago.edu/~grout/encyclopaedia_romana/imperialfora/augustus/lysicrates.html",
+  "type": "monument",
+  "wiki": "Choragic Monument of Lysicrates",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:lysicrates",
+  "ru": {
+    "name": "Памятник Лисикрата",
+    "example": "Памятник Лисикрата",
+    "place": "Афины, Греция",
+    "period": "335/334 г. до н. э.",
+    "history": "На улице Треножников, которая вела от агоры к театру Диониса, афиняне выставляли награды победителей хоровых состязаний. В 335/334 году до н. э. победу одержал хор мальчиков, подготовку которого оплатил Лисикрат. Для бронзового треножника хорег, то есть устроитель хора, заказал особый постамент.",
+    "structure": "На высоком квадратном цоколе стоит мраморный цилиндр. Шесть коринфских колонн закрывают стыки изогнутых стеновых плит. Из единой глыбы мастер вырезал коническую крышу с узором из лавровых листьев. Каменные завитки на вершине служили опорой для ножек награды.",
+    "legacy": "Над посвятительной надписью проходит фриз с историей Диониса и пиратов, превращённых в дельфинов. Сам треножник утрачен. В XVII веке монахи-капуцины включили памятник в здание монастыря и приспособили тесное внутреннее помещение для чтения.",
+    "region": "Греческий мир",
+    "description": "На улице Треножников, которая вела от агоры к театру Диониса, афиняне выставляли награды победителей хоровых состязаний. В 335/334 году до н. э. победу одержал хор мальчиков, подготовку которого оплатил Лисикрат. Для бронзового треножника хорег, то есть устроитель хора, заказал особый постамент.",
+    "innovation": "На высоком квадратном цоколе стоит мраморный цилиндр. Шесть коринфских колонн закрывают стыки изогнутых стеновых плит. Из единой глыбы мастер вырезал коническую крышу с узором из лавровых листьев. Каменные завитки на вершине служили опорой для ножек награды."
+  },
+  "en": {
+    "name": "Choragic Monument of Lysicrates",
+    "example": "Choragic Monument of Lysicrates",
+    "place": "Athens, Greece",
+    "period": "335/334 BCE",
+    "history": "On the Street of the Tripods, which led from the Agora to the Theatre of Dionysus, Athenians displayed prizes won in choral competitions. In 335/334 BCE a boys’ chorus financed by Lysicrates took first place. As choregos, the sponsor responsible for training the chorus, he commissioned a special base for its bronze tripod.",
+    "structure": "A marble cylinder rises from a tall square plinth. Six Corinthian columns mask the joints between curved wall panels. A craftsman carved the conical roof from a single block and covered it with a pattern of laurel leaves. Stone scrolls at its apex supported the feet of the prize.",
+    "legacy": "Above the dedicatory inscription runs a frieze showing Dionysus and the pirates transformed into dolphins. The tripod itself is lost. In the seventeenth century Capuchin friars incorporated the monument into their monastery and used the small space inside as a reading room.",
+    "region": "Greek world",
+    "description": "On the Street of the Tripods, which led from the Agora to the Theatre of Dionysus, Athenians displayed prizes won in choral competitions. In 335/334 BCE a boys’ chorus financed by Lysicrates took first place. As choregos, the sponsor responsible for training the chorus, he commissioned a special base for its bronze tripod.",
+    "innovation": "A marble cylinder rises from a tall square plinth. Six Corinthian columns mask the joints between curved wall panels. A craftsman carved the conical roof from a single block and covered it with a pattern of laurel leaves. Stone scrolls at its apex supported the feet of the prize."
+  },
+  "wikipedia": [
+    "Choragic Monument of Lysicrates",
+    "Памятник Лисикрата",
+    "Q1160691"
+  ],
+  "photo": {
+    "file": "assets/photos/lysicrates.webp",
+    "author": "C messier",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%BD%CE%B7%CE%BC%CE%B5%CE%AF%CE%BF_%CF%84%CE%BF%CF%85_%CE%9B%CF%85%CF%83%CE%B9%CE%BA%CF%81%CE%AC%CF%84%CE%B7_6122.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "ionic",
+      "type": "compare",
+      "note": [
+        "У Эрехтейона завитки капителей обращены к зрителю перед портиком. На круглом памятнике Лисикрата коринфские капители можно рассматривать с разных сторон.",
+        "At the Erechtheion the scrolls of the capitals face the viewer in front of the porch. The Corinthian capitals on Lysicrates’ round monument can be seen from many directions."
+      ]
+    }
+  ]
+}

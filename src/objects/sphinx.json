@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "sphinx",
+  "year": -2540,
+  "area": "ancient",
+  "source": "https://aeraweb.org/khafres-monuments/",
+  "type": "monument",
+  "wiki": "Great Sphinx of Giza",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:sphinx",
+  "ru": {
+    "name": "Большой сфинкс",
+    "example": "Большой сфинкс",
+    "place": "Гиза, Египет",
+    "period": "XXVI в. до н. э., вероятная датировка",
+    "history": "На восточной окраине плато Гизы у дороги к пирамиде Хафры лежит колосс с телом льва и головой царя. Его обычно относят ко времени этого фараона. Датировка опирается в том числе на последовательность строительства соседних храмов.",
+    "structure": "Фигуру длиной около 73 метров высекли в коренной породе. К востоку от передних лап расположен храм Сфинкса. Геологи сопоставили слои известняка в его стенах с пластами в выемке вокруг статуи и установили, откуда происходила часть блоков.",
+    "legacy": "Мягкие прослойки известняка выветриваются быстрее твёрдых, и на туловище образовались глубокие горизонтальные борозды. Между лапами сохранилась «Стела сна» Тутмоса IV. Надпись рассказывает, как царевичу во сне явился бог и попросил освободить статую от песка.",
+    "region": "Древний мир",
+    "description": "На восточной окраине плато Гизы у дороги к пирамиде Хафры лежит колосс с телом льва и головой царя. Его обычно относят ко времени этого фараона. Датировка опирается в том числе на последовательность строительства соседних храмов.",
+    "innovation": "Фигуру длиной около 73 метров высекли в коренной породе. К востоку от передних лап расположен храм Сфинкса. Геологи сопоставили слои известняка в его стенах с пластами в выемке вокруг статуи и установили, откуда происходила часть блоков."
+  },
+  "en": {
+    "name": "Great Sphinx",
+    "example": "Great Sphinx",
+    "place": "Giza, Egypt",
+    "period": "Probably 26th century BCE",
+    "history": "At the eastern edge of the Giza plateau, a colossal lion with a king’s head lies beside the causeway to Khafre’s pyramid. Scholars generally attribute the monument to Khafre’s reign. The construction sequence of the adjoining temples helps establish this date.",
+    "structure": "Workers carved the roughly 73-metre figure from bedrock. The Sphinx Temple stands east of its forepaws. Geologists matched limestone layers in the temple walls with strata in the hollow around the statue, identifying the source of some of its blocks.",
+    "legacy": "Softer beds of limestone weather faster than harder ones, leaving deep horizontal grooves on the body. The Dream Stela of Thutmose IV survives between the paws. Its inscription tells how a god appeared to the prince in a dream and asked him to clear away the sand.",
+    "region": "Ancient world",
+    "description": "At the eastern edge of the Giza plateau, a colossal lion with a king’s head lies beside the causeway to Khafre’s pyramid. Scholars generally attribute the monument to Khafre’s reign. The construction sequence of the adjoining temples helps establish this date.",
+    "innovation": "Workers carved the roughly 73-metre figure from bedrock. The Sphinx Temple stands east of its forepaws. Geologists matched limestone layers in the temple walls with strata in the hollow around the statue, identifying the source of some of its blocks."
+  },
+  "wikipedia": [
+    "Great Sphinx of Giza",
+    "Большой сфинкс",
+    "Q130958"
+  ],
+  "photo": {
+    "file": "assets/photos/sphinx.webp",
+    "author": "Hesham Ebaid",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "giza",
+      "type": "compare",
+      "note": [
+        "Для пирамиды камень извлекали из скалы и укладывали рядами. Тело сфинкса оставили на месте, выбирая известняк вокруг него.",
+        "Workers quarried stone and laid it in courses for the pyramid. They left the Sphinx’s body in place and cut away the limestone around it."
+      ]
+    }
+  ]
+}

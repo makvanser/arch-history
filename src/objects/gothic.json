@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "gothic",
+  "year": 1194,
+  "source": "https://smarthistory.org/cathedral-of-notre-dame-de-chartres-part-1-of-3/",
+  "wiki": "Chartres Cathedral",
+  "era": 3,
+  "culture": "medieval-europe",
+  "geometry": "gothic",
+  "ru": {
+    "name": "Готика",
+    "period": "XII–XVI вв.",
+    "region": "Западная Европа",
+    "example": "Шартрский собор",
+    "place": "Шартр, Франция",
+    "description": "После пожара 1194 года строители сохранили часть старого западного фасада и возвели за ним высокий неф. В его верхней части почти всю ширину каждой ячейки занимают витражи.",
+    "innovation": "Рёбра свода, нервюры, проходят по границам тонких каменных участков. Снаружи арки-аркбутаны перекинуты над боковыми нефами и передают распор на массивные контрфорсы. В стене между опорами остаётся место для окон."
+  },
+  "en": {
+    "name": "Gothic",
+    "period": "12th–16th centuries",
+    "region": "Western Europe",
+    "example": "Chartres Cathedral",
+    "place": "Chartres, France",
+    "description": "After the fire of 1194 builders retained part of the old west front and raised a lofty nave behind it. High in the nave, stained glass fills almost the entire width of each bay.",
+    "innovation": "Vault ribs trace the edges of thin stone webs. Outside, flying buttresses span the aisles and transfer thrust to massive buttress piers. This leaves room for windows between the supports."
+  },
+  "wikipedia": [
+    "Chartres Cathedral",
+    "Шартрский собор",
+    "Q180274"
+  ],
+  "photo": {
+    "file": "assets/photos/gothic.webp",
+    "author": "Olvr",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Chartres.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "armenia",
+      "note": [
+        "Стрельчатые арки и составные опоры можно увидеть и в более раннем Ани. Само сходство не доказывает прямого заимствования.",
+        "Pointed arches and compound piers also appear at the earlier cathedral of Ani. Resemblance alone does not establish direct borrowing."
+      ]
+    }
+  ],
+  "legacyYear": 1140,
+  "date": {
+    "ru": "Основной готический объём — после пожара 1194 г.",
+    "en": "Main Gothic fabric rebuilt after the fire of 1194",
+    "source": "https://smarthistory.org/cathedral-of-notre-dame-de-chartres-part-1-of-3/"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "aegina",
+  "year": -500,
+  "area": "greece",
+  "source": "https://www.hh.gr/en/destinations/aphaia-temple/",
+  "type": "temple",
+  "wiki": "Temple of Aphaia",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:aegina",
+  "ru": {
+    "name": "Храм Афайи",
+    "example": "Храм Афайи",
+    "place": "Эгина, Греция",
+    "period": "Около 500–490 гг. до н. э.",
+    "history": "На возвышенности в северо-восточной части Эгины стояло святилище местной богини Афайи. После пожара в конце VI века до н. э. жители острова возвели здесь новый храм из известняка. В те годы скульпторы искали способы убедительно передать вес и движение человеческого тела.",
+    "structure": "Верхняя ступень основания под колоннами имеет размеры около 28,8 на 13,7 метра. По торцам поставили по шесть колонн, по сторонам по двенадцать, считая угловые в обоих направлениях. Одни стволы высекли целиком, другие собрали из отдельных каменных цилиндров, барабанов.",
+    "legacy": "Из 32 наружных колонн сегодня стоят 24. Найденные в 1811 году скульптуры фронтонов можно увидеть в мюнхенской Глиптотеке. Присмотритесь к раненым воинам в углах фронтонов. Их полулежащие тела точно вписаны в узкое пространство под скатом крыши.",
+    "region": "Греческий мир",
+    "description": "На возвышенности в северо-восточной части Эгины стояло святилище местной богини Афайи. После пожара в конце VI века до н. э. жители острова возвели здесь новый храм из известняка. В те годы скульпторы искали способы убедительно передать вес и движение человеческого тела.",
+    "innovation": "Верхняя ступень основания под колоннами имеет размеры около 28,8 на 13,7 метра. По торцам поставили по шесть колонн, по сторонам по двенадцать, считая угловые в обоих направлениях. Одни стволы высекли целиком, другие собрали из отдельных каменных цилиндров, барабанов."
+  },
+  "en": {
+    "name": "Temple of Aphaia",
+    "example": "Temple of Aphaia",
+    "place": "Aegina, Greece",
+    "period": "Around 500–490 BCE",
+    "history": "A sanctuary dedicated to the local goddess Aphaia stood on high ground in north-eastern Aegina. After a fire in the late sixth century BCE the islanders built a new limestone temple here. Sculptors of the period were exploring ways to convey the weight and movement of the human body.",
+    "structure": "The uppermost step supporting the columns measures approximately 28.8 by 13.7 metres. Six columns stand across each end and twelve along each side, counting the corner columns in both directions. Some shafts were cut in one piece, others assembled from individual stone cylinders known as drums.",
+    "legacy": "Of the 32 exterior columns, 24 still stand. The pediment sculptures discovered in 1811 are on view at the Glyptothek in Munich. Look closely at the wounded warriors in the corners. Their reclining bodies fit the diminishing space beneath the slope of the roof.",
+    "region": "Greek world",
+    "description": "A sanctuary dedicated to the local goddess Aphaia stood on high ground in north-eastern Aegina. After a fire in the late sixth century BCE the islanders built a new limestone temple here. Sculptors of the period were exploring ways to convey the weight and movement of the human body.",
+    "innovation": "The uppermost step supporting the columns measures approximately 28.8 by 13.7 metres. Six columns stand across each end and twelve along each side, counting the corner columns in both directions. Some shafts were cut in one piece, others assembled from individual stone cylinders known as drums."
+  },
+  "wikipedia": [
+    "Temple of Aphaia",
+    "Храм Афайи",
+    "Q596988"
+  ],
+  "photo": {
+    "file": "assets/photos/aegina.webp",
+    "author": "Paweł 'pbm' Szubert (talk)",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aegina_-_Temple_of_Aphaia_03.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "archaic",
+      "type": "compare",
+      "note": [
+        "При одинаковом числе колонн на фасаде у храма в Коринфе по бокам по пятнадцать колонн, а на Эгине по двенадцать. Так менялись пропорции дорического периптера.",
+        "Both temples have six columns across the front. The long sides have fifteen at Corinth and twelve on Aegina, giving the Doric peripteral temple different proportions."
+      ]
+    }
+  ]
+}

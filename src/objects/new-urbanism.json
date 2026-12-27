@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "new-urbanism",
+  "year": 1981,
+  "source": "https://www.cnu.org/what-we-do/build-great-places/seaside",
+  "wiki": "Seaside, Florida",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:new-urbanism",
+  "ru": {
+    "name": "Новый урбанизм",
+    "period": "С 1980-х годов",
+    "region": "США",
+    "example": "Сисайд",
+    "place": "Флорида, США",
+    "description": "Андрес Дуани и Элизабет Платер-Зиберк спланировали поселение с центром, до которого удобно дойти пешком. Это движение в градостроительстве допускает разные стили домов.",
+    "innovation": "Правила застройки определяют положение домов, крылец и оград относительно улицы. Короткие кварталы и сквозные проходы связывают жильё с магазинами и пляжем."
+  },
+  "en": {
+    "name": "New Urbanism",
+    "period": "From the 1980s",
+    "region": "United States",
+    "example": "Seaside",
+    "place": "Florida, United States",
+    "description": "Andrés Duany and Elizabeth Plater-Zyberk planned a town with a centre within easy walking distance. This urban design movement accommodates a variety of house styles.",
+    "innovation": "The building code sets the positions of houses, porches and fences relative to the street. Short blocks and through passages link homes to shops and the beach."
+  },
+  "wikipedia": [
+    "Seaside, Florida",
+    "Сисайд (Флорида)",
+    "Q612989"
+  ],
+  "photo": {
+    "file": "assets/photos/new-urbanism.webp",
+    "author": "paigeh",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Seaside,_Florida.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "georgian",
+      "note": [
+        "Сравните общие правила оформления улицы в Сисайде и единый проект парадного фасада в Бате.",
+        "Compare Seaside’s shared rules for the street with the unified design of the formal frontage in Bath."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "С 1981 г.",
+    "en": "From 1981",
+    "source": "https://www.cnu.org/what-we-do/build-great-places/seaside"
+  }
+}

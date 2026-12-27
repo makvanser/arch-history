@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "id": "marcellus",
+  "year": -13,
+  "source": "https://turismoroma.it/en/places/theatre-marcellus",
+  "secondary": "https://sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/teatro_di_marcello",
+  "type": "spectacle",
+  "wiki": "Theatre of Marcellus",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "marcellus",
+  "ru": {
+    "name": "Театр Марцелла",
+    "period": "Открыт в 13 или 11 г. до н. э.",
+    "region": "Принципат Августа",
+    "example": "Театр Марцелла на Марсовом поле",
+    "place": "Рим, Италия",
+    "description": "Юлий Цезарь начал проект, а Август расширил театр и посвятил его рано умершему племяннику Марцеллу. Очертания полукруглого зрительного зала до сих пор читаются под стенами позднейшего дворца.",
+    "innovation": "Два сохранившихся яруса фасада сложены из травертина. Арки опираются на массивные столбы. На их лицевой стороне полуколонны задают порядок фасада, дорический внизу и ионический выше.",
+    "history": "У храма Аполлона на Марсовом поле сценические представления устраивали ещё до возведения каменного театра. Новое здание, возможно, уже использовалось во время Вековых игр 17 года до н. э., за несколько лет до официального посвящения.",
+    "structure": "Диаметр полукружия составлял около 130 метров. Поднимающиеся ряды опирались на систему радиальных стен и сводов, поэтому строителям удалось разместить театр на ровном участке у реки вдали от естественного склона.",
+    "legacy": "В Средние века высокие стены над Тибром приспособили под крепость. В XVI столетии Бальдассаре Перуцци возвёл на античных конструкциях дворец для семьи Савелли, который позднее приобрели Орсини."
+  },
+  "en": {
+    "name": "Theatre of Marcellus",
+    "period": "Opened in 13 or 11 BCE",
+    "region": "Principate of Augustus",
+    "example": "Theatre of Marcellus on the Campus Martius",
+    "place": "Rome, Italy",
+    "description": "Julius Caesar began the project. Augustus enlarged the theatre and dedicated it to his nephew Marcellus, who died young. The semicircular auditorium is still visible beneath the walls of a later palace.",
+    "innovation": "The two surviving tiers of the facade are built of travertine. Massive piers carry the arches. Engaged columns on the faces of the piers articulate the two tiers, Doric below and Ionic above.",
+    "history": "Performances took place near the Temple of Apollo on the Campus Martius before the stone theatre was built. The new structure may already have been in use for the Secular Games of 17 BCE, several years before its formal dedication.",
+    "structure": "The semicircle measured about 130 metres across. Radial walls and vaults supported the rising seats, allowing the builders to place the theatre on level ground by the river, away from a natural hillside.",
+    "legacy": "In the Middle Ages the high walls overlooking the Tiber became a fortress. In the sixteenth century Baldassarre Peruzzi built a palace on the Roman structure for the Savelli family, later acquired by the Orsini."
+  },
+  "wikipedia": [
+    "Theatre of Marcellus",
+    "Театр Марцелла",
+    "Q659138"
+  ],
+  "photo": {
+    "file": "assets/photos/marcellus.webp",
+    "author": "Fiat 500e",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Teatro_di_Marcello_intero.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "colosseum",
+      "note": [
+        "У театра ряды арок опоясывают полукруг зрительских мест, в Колизее тот же приём охватывает целый овал.",
+        "Rows of arches wrap around a semicircle of seats at the theatre. At the Colosseum the same device surrounds an entire oval."
+      ]
+    },
+    {
+      "id": "vitruvius",
+      "note": [
+        "В пятой книге Витрувий объясняет, как разметить полукруг зрительных мест и распределить лестницы между секторами.",
+        "Book V of Vitruvius explains how to lay out a semicircle of seats and distribute stairways between sections."
+      ]
+    },
+    {
+      "id": "ionic",
+      "note": [
+        "Свободно стоящая ионическая колонна греческого портика в римском театре стала полуколонной на плоскости столба.",
+        "The Ionic column that stands free in a Greek porch appears here as an engaged column on the face of a pier."
+      ]
+    }
+  ],
+  "shortName": [
+    "Театр Марцелла",
+    "Theatre of Marcellus"
+  ],
+  "date": {
+    "ru": "Открыт в 13 или 11 г. до н. э.",
+    "en": "Inaugurated in 13 or 11 BCE",
+    "source": "https://turismoroma.it/en/places/theatre-marcellus"
+  }
+}

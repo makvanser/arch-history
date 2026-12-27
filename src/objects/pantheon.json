@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "id": "pantheon",
+  "year": 118,
+  "source": "https://penelope.uchicago.edu/encyclopaedia_romana/romanurbs/pantheon.html",
+  "secondary": "https://direzionemuseiroma.cultura.gov.it/pantheon/cenni-storici/",
+  "type": "temple",
+  "wiki": "Pantheon, Rome",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "pantheon",
+  "ru": {
+    "name": "Пантеон",
+    "period": "Около 125 г. н. э.",
+    "region": "Римский мир",
+    "example": "Пантеон",
+    "place": "Рим, Италия",
+    "description": "Круглый зал Пантеона II века почти одинаков в высоту и в ширину. В него поместился бы шар диаметром 43 метра. Через отверстие в вершине купола, окулюс, солнечный луч скользит по стенам и полу.",
+    "innovation": "Римский бетон делали из извести, вулканического пепла и каменного заполнителя. От основания купола к вершине толщину оболочки уменьшили примерно с шести метров до полутора, а тяжёлый камень заменили лёгкой пемзой. Так удалось перекрыть зал без единой промежуточной опоры.",
+    "history": "На Марсовом поле Марк Агриппа основал первый Пантеон между 27 и 25 годами до н. э. Здание пострадало в 80 и 110 годах н. э. Надпись над входом сохранила имя Агриппы, хотя нынешний облик храма связан с масштабной перестройкой, завершённой при Адриане.",
+    "structure": "Шестнадцать коринфских колонн из серого и розового гранита образуют глубокий портик. За бронзовыми дверями вдоль стены чередуются семь прямоугольных и полукруглых ниш. Дождь попадает в зал через открытое отверстие диаметром около девяти метров. В центре пола воду отводят 22 сливных отверстия.",
+    "legacy": "В 609 году папа Бонифаций IV освятил здание как церковь Санта-Мария-ад-Мартирес. Постоянное использование помогло сохранить основные конструкции. В XVII веке три колонны портика заменили античными стволами из других построек, а в XVIII веке изменили оформление пояса под куполом."
+  },
+  "en": {
+    "name": "Pantheon",
+    "period": "c. AD 125",
+    "region": "Roman world",
+    "example": "Pantheon",
+    "place": "Rome, Italy",
+    "description": "The circular hall of the 2nd-century Pantheon is almost as tall as it is wide. It could contain a sphere 43 metres in diameter. A shaft of sunlight enters through the oculus at the crown of the dome and travels across the walls and floor.",
+    "innovation": "Roman concrete combined lime, volcanic ash and stone aggregate. From the base of the dome to its crown, builders reduced the thickness of the shell from about six metres to one and a half and replaced heavy stone with lightweight pumice. This allowed them to span the hall without a single intermediate support.",
+    "history": "Marcus Agrippa founded the first Pantheon on the Campus Martius between 27 and 25 BCE. The building suffered damage in 80 and 110 CE. The inscription above the entrance retains Agrippa’s name, although the present temple owes its form to a major rebuilding completed under Hadrian.",
+    "structure": "Sixteen Corinthian columns of grey and pink granite form a deep portico. Beyond the bronze doors, seven recesses alternate between rectangular and semicircular plans. Rain enters through an opening roughly nine metres across. Twenty-two holes in the central area of the pavement drain the water away.",
+    "legacy": "In 609 Pope Boniface IV consecrated the building as the church of Santa Maria ad Martyres. Continued use helped preserve its main structure. Three portico columns were replaced with ancient shafts from other buildings in the seventeenth century, and the decorative band below the dome was remodelled in the eighteenth."
+  },
+  "study": {
+    "original": "Pantheon",
+    "lang": "la",
+    "architect": [
+      "Автор неизвестен. Атрибуция Аполлодору Дамасскому спорна.",
+      "Unknown. Attribution to Apollodorus of Damascus remains disputed."
+    ],
+    "style": [
+      "Римская императорская архитектура, коринфский ордер",
+      "Roman imperial architecture, Corinthian order"
+    ],
+    "type": [
+      "Храм-ротонда с портиком",
+      "Domed rotunda with a temple portico"
+    ],
+    "era": [
+      "Римская империя, эпоха Траяна и Адриана",
+      "Roman Empire, reigns of Trajan and Hadrian"
+    ],
+    "date": [
+      "Начало II века н. э., завершён при Адриане",
+      "Early 2nd century CE, completed under Hadrian"
+    ],
+    "intro": [
+      "На Марсовом поле в Риме за фасадом античного храма скрывается круглый зал без внутренних опор. Проект соединяет два способа организовать пространство. Перед зданием колонны направляют движение вдоль оси входа. За бронзовыми дверями взгляд поднимается к центру купола, и главной становится вертикаль, проходящая через середину зала.",
+      "On the Campus Martius in Rome, a classical temple front conceals a circular hall without internal supports. The design brings together two ways of organising space. Outside, columns direct movement along the entrance axis. Beyond the bronze doors the eye rises to the dome, establishing a vertical axis through the centre of the room."
+    ],
+    "history": [
+      "Надпись на фризе называет Марка Агриппу, основателя первого Пантеона в 27–25 годах до н. э. После разрушений 80 и 110 годов н. э. здание перестраивали. Нынешнюю ротонду завершили при Адриане, хотя работы могли начаться ещё при Траяне. Название связывают с почитанием всех богов, но точный состав культов неизвестен. По античным свидетельствам, Адриан также разбирал здесь судебные дела.",
+      "The inscription on the frieze names Marcus Agrippa, who founded the first Pantheon in 27–25 BCE. Damage in 80 and 110 CE prompted rebuilding. Hadrian completed the present rotunda, although work may have begun under Trajan. The name suggests worship of all the gods, but the precise cults remain uncertain. Ancient accounts also describe Hadrian hearing legal cases here."
+    ],
+    "composition": [
+      "Восемь колонн образуют передний ряд портика, ещё восемь делят его глубину на три прохода. Прямоугольный промежуточный блок связывает портик с цилиндром ротонды. На разрезе отметка начала полусферического купола делит высоту зала пополам. Диаметр интерьера и расстояние от пола до вершины примерно равны 43,3 метра. В этот объём можно мысленно вписать шар, касающийся пола в центре.",
+      "Eight columns form the front rank of the portico. Eight more divide its depth into three aisles. A rectangular intermediate block joins the portico to the cylinder of the rotunda. In section the hemisphere springs from halfway up the interior. The internal diameter and the height to the crown both measure about 43.3 metres. An imaginary sphere would touch the floor at its centre."
+    ],
+    "materials": [
+      "Монолитные стволы портика вытесаны из гранита. За ними работает другая конструкция. В толще облицованной кирпичом бетонной стены разгрузочные арки направляют усилия в обход ниш к восьми массивным устоям. Для купола применили римский бетон из известкового раствора с вулканическим пеплом и каменным заполнителем. К вершине толщину оболочки уменьшили примерно с шести до полутора метров, а в верхних слоях использовали лёгкую пемзу.",
+      "The portico has monolithic granite shafts. Behind them, relieving arches embedded in brick-faced concrete direct loads around recesses to eight massive piers. The dome consists of Roman concrete made with lime mortar, volcanic ash and stone aggregate. Its thickness decreases from roughly six metres at the base to one and a half at the crown. Light pumice in the upper layers further reduces the load."
+    ],
+    "features": [
+      "Кессоны, или углубления на внутренней поверхности купола, образуют пять колец по 28 ячеек. Уменьшаясь кверху, они подчёркивают кривизну свода и сокращают его массу. В центре оставлен открытый окулюс диаметром около девяти метров. В течение дня солнечное пятно пересекает мраморные панели, ниши и пол, позволяя заметить глубину проёмов при разном освещении.",
+      "Five rings of 28 coffers, or recessed panels, articulate the underside of the dome. Diminishing towards the crown, they emphasise its curvature and reduce its weight. The central oculus is an open aperture about nine metres across. As a patch of sunlight moves across marble panels, recesses and pavement, it reveals the depth of the openings under changing light."
+    ],
+    "impact": [
+      "В 609 году Пантеон освятили как церковь Санта-Мария-ад-Мартирес. Непрерывное использование помогло сохранить здание для непосредственного изучения архитекторами. Томас Джефферсон взял за образец сочетание портика и ротонды для библиотеки Виргинского университета. Уменьшив масштаб и разделив интерьер на этажи, он приспособил римскую композицию к учебному зданию.",
+      "Consecration as Santa Maria ad Martyres in 609 kept the building in use and available for architects to study. Thomas Jefferson adopted its combination of portico and rotunda for the library of the University of Virginia. He reduced the scale and divided the interior into floors, adapting the Roman composition to an academic building."
+    ],
+    "key": [
+      [
+        "Первый храм основал Агриппа.",
+        "Существующая ротонда завершена при Адриане.",
+        "План соединяет портик, переходный блок и цилиндр.",
+        "Высота зала равна его диаметру, около 43,3 м.",
+        "Купол опирается на восемь устоев.",
+        "Пять рядов кессонов насчитывают 140 ячеек.",
+        "Окулюс открыт небу."
+      ],
+      [
+        "Agrippa founded the first temple.",
+        "Hadrian completed the present rotunda.",
+        "The plan combines a portico, a transition block and a cylinder.",
+        "The interior height equals its diameter, about 43.3 m.",
+        "Eight piers carry the dome.",
+        "Five rings contain 140 coffers.",
+        "The oculus is open to the sky."
+      ]
+    ],
+    "fact": [
+      "Дождь свободно попадает внутрь через окулюс. В центральной части пола устроены 22 сливных отверстия.",
+      "Rain falls through the oculus. Twenty-two holes in the central part of the floor drain it away."
+    ],
+    "sources": [
+      "https://www.turismoroma.it/en/places/pantheon",
+      "https://engineeringrome.org/the-engineering-and-influence-of-the-pantheon/",
+      "https://smarthistory.org/the-pantheon/",
+      "https://direzionemuseiroma.cultura.gov.it/pantheon/cenni-storici/",
+      "https://rotunda.virginia.edu/"
+    ]
+  },
+  "wikipedia": [
+    "Pantheon, Rome",
+    "Пантеон (Рим)",
+    "Q99309"
+  ],
+  "photo": {
+    "file": "assets/photos/rome.webp",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome),_Dome_interior.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "detail": {
+    "file": "assets/photos/pantheon-detail.webp",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Dome_interior.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": [
+      "Кессоны и окулюс",
+      "Coffers and oculus"
+    ]
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "early-christian",
+      "note": [
+        "Сравните центрическое пространство ротонды с продольной осью позднеантичной базилики.",
+        "Compare the centralised space of the rotunda with the longitudinal axis of a late antique basilica."
+      ]
+    },
+    {
+      "id": "byzantine",
+      "note": [
+        "В Пантеоне купол лежит на круговой стене, в Святой Софии он раскрывается в соседние пространства через четыре арки.",
+        "At the Pantheon the dome rests on a circular wall. At Hagia Sophia the space beneath it opens into adjoining spaces through four arches."
+      ]
+    }
+  ],
+  "legacyYear": 125,
+  "date": {
+    "ru": "Начало II века н. э., завершён при Адриане",
+    "en": "Early 2nd century CE, completed under Hadrian",
+    "source": "https://www.turismoroma.it/en/places/pantheon"
+  }
+}

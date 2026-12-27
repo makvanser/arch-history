@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "macellum",
+  "year": -130,
+  "area": "rome",
+  "source": "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=91",
+  "type": "public",
+  "wiki": "Macellum of Pompeii",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:macellum",
+  "ru": {
+    "name": "Мацеллум Помпей",
+    "example": "Мацеллум Помпей",
+    "place": "Помпеи, Италия",
+    "period": "Около 130–120 годов до н. э. — 79 год н. э.",
+    "history": "Рядом с храмом Юпитера на форуме Помпей торговали рыбой и мясом. Археологи относят строительство рынка к концу II века до н. э. К моменту извержения Везувия в 79 году н. э. в одном дворе соседствовали прилавки и святилище императорского культа.",
+    "structure": "По четырём сторонам двора шли крытые галереи на туфовых опорах. В центре стоял круглый павильон, где, по мнению исследователей, чистили и продавали рыбу. Вдоль южной стороны тянулся ряд лавок. Прямо напротив входа ступени вели в приподнятое святилище.",
+    "legacy": "Рынок открывали частями в ходе раскопок XIX века. В нишах святилища теперь стоят копии двух статуй. Одна изображает женщину, другая — вооружённого мужчину. Росписи портиков сохранили редкие подробности торговли птицей и рыбой наряду с сюжетами из мифологии.",
+    "region": "Древний Рим",
+    "description": "Рядом с храмом Юпитера на форуме Помпей торговали рыбой и мясом. Археологи относят строительство рынка к концу II века до н. э. К моменту извержения Везувия в 79 году н. э. в одном дворе соседствовали прилавки и святилище императорского культа.",
+    "innovation": "По четырём сторонам двора шли крытые галереи на туфовых опорах. В центре стоял круглый павильон, где, по мнению исследователей, чистили и продавали рыбу. Вдоль южной стороны тянулся ряд лавок. Прямо напротив входа ступени вели в приподнятое святилище."
+  },
+  "en": {
+    "name": "Macellum of Pompeii",
+    "example": "Macellum of Pompeii",
+    "place": "Pompeii, Italy",
+    "period": "Around 130–120 BCE to 79 CE",
+    "history": "Fish and meat were sold beside the Temple of Jupiter on the forum of Pompeii. Archaeologists date the market to the late second century BCE. By the eruption of Vesuvius in 79 CE, stalls and a shrine to the imperial cult shared a courtyard.",
+    "structure": "Covered walks on tuff supports surrounded the courtyard. A circular pavilion at its centre probably accommodated fish cleaning and sales. A row of shops lined the southern side. Directly opposite the entrance, steps led up to the elevated shrine.",
+    "legacy": "Nineteenth-century excavations exposed the market in stages. Copies of two statues now occupy niches in the shrine. One depicts a woman, the other an armed man. Paintings from the porticoes preserve rare details of the poultry and fish trades alongside scenes from mythology.",
+    "region": "Ancient Rome",
+    "description": "Fish and meat were sold beside the Temple of Jupiter on the forum of Pompeii. Archaeologists date the market to the late second century BCE. By the eruption of Vesuvius in 79 CE, stalls and a shrine to the imperial cult shared a courtyard.",
+    "innovation": "Covered walks on tuff supports surrounded the courtyard. A circular pavilion at its centre probably accommodated fish cleaning and sales. A row of shops lined the southern side. Directly opposite the entrance, steps led up to the elevated shrine."
+  },
+  "wikipedia": [
+    "Macellum of Pompeii",
+    "Помпеи",
+    "Q1882599",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/macellum.webp",
+    "author": "Marco Ober",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Macellum_of_Pompeii_(5027).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "trajan",
+      "type": "compare",
+      "note": [
+        "Торговую функцию здесь подтверждают росписи и оборудование. Название «рынки Траяна» требует большей осторожности.",
+        "Paintings and fittings here point to food trading. The name “Trajan’s Markets” calls for more caution."
+      ]
+    }
+  ]
+}

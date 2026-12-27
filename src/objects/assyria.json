@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "id": "assyria",
+  "year": -713,
+  "source": "https://www.louvre.fr/en/explore/the-palace/the-palace-of-sargon-ii",
+  "wiki": "Dur-Sharrukin",
+  "era": 10,
+  "culture": "near-east",
+  "geometry": "assyria",
+  "ru": {
+    "name": "Новоассирийские дворцы",
+    "period": "IX–VII вв. до н. э.",
+    "region": "Месопотамия",
+    "example": "Дворец Саргона II, реконструкция XIX века",
+    "place": "Хорсабад, Ирак",
+    "description": "Крылатые быки с человеческими лицами встречали посетителей у ворот дворца. У некоторых фигур пять ног. Спереди страж неподвижен, сбоку он шагает.",
+    "innovation": "Основу стен составлял сырцовый кирпич. Нижнюю часть облицовывали большими вертикальными каменными плитами, на которых резчики разворачивали сцены царских походов и церемоний."
+  },
+  "en": {
+    "name": "Neo-Assyrian palaces",
+    "period": "9th–7th centuries BC",
+    "region": "Mesopotamia",
+    "example": "Palace of Sargon II, 19th-century reconstruction",
+    "place": "Khorsabad, Iraq",
+    "description": "Winged bulls with human faces greeted visitors at the palace gates. Some figures have five legs. Seen from the front, the guardian stands still. From the side, it strides forwards.",
+    "innovation": "The walls had mudbrick cores. Large upright stone slabs lined their lower sections, giving sculptors space to depict royal campaigns and ceremonies."
+  },
+  "wikipedia": [
+    "Dur-Sharrukin",
+    "Дур-Шаррукин",
+    "Q253208"
+  ],
+  "photo": {
+    "file": "assets/photos/assyria.webp",
+    "author": "McLeod, реконструкция XIX века",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Khorsabad_palace_courtyard_reconstruction.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "persia",
+      "note": [
+        "Крылатые стражи встречали посетителей и в воротах Персеполя.",
+        "Winged guardians also greeted visitors at the gates of Persepolis."
+      ]
+    },
+    {
+      "id": "babylon",
+      "note": [
+        "В обоих городах фантастические звери охраняли царский вход. Ассирийцы высекали их в камне, вавилоняне формовали из глины.",
+        "In both cities mythical beasts guarded the royal entrance. Assyrians carved them in stone and Babylonians moulded them in clay."
+      ]
+    }
+  ],
+  "legacyYear": -900,
+  "date": {
+    "ru": "Около 713–705 гг. до н. э.",
+    "en": "c. 713–705 BCE",
+    "source": "https://www.louvre.fr/en/explore/the-palace/the-palace-of-sargon-ii"
+  },
+  "shortName": [
+    "Дур-Шаррукин",
+    "Dur-Sharrukin"
+  ]
+}

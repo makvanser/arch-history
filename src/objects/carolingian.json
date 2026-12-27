@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "carolingian",
+  "year": 800,
+  "source": "https://www.aachenerdom.de/en/a-place-of-history/",
+  "wiki": "Palatine Chapel, Aachen",
+  "era": 3,
+  "culture": "medieval-europe",
+  "geometry": "bob:carolingian",
+  "ru": {
+    "name": "Каролингское возрождение",
+    "period": "VIII–IX вв.",
+    "region": "Западная Европа",
+    "example": "Дворцовая капелла Карла Великого",
+    "place": "Ахен, Германия",
+    "description": "Внутри позднейшего собора сохранилась капелла рубежа VIII и IX веков. С западной галереи, где стоит трон, виден весь высокий зал под куполом.",
+    "innovation": "Вокруг восьмигранного центра идёт двухэтажная галерея с шестнадцатью наружными гранями. Между двумя контурами чередуются ячейки разной формы, а восемь мощных устоев несут купол."
+  },
+  "en": {
+    "name": "Carolingian Renaissance",
+    "period": "8th–9th centuries",
+    "region": "Western Europe",
+    "example": "Charlemagne’s Palatine Chapel",
+    "place": "Aachen, Germany",
+    "description": "The chapel, built around 800, survives within the later cathedral. The west gallery, where the throne stands, overlooks the full height of the domed hall.",
+    "innovation": "A two-storey gallery with sixteen outer faces encircles the octagonal centre. Bays of different shapes alternate between the two outlines, while eight massive piers carry the dome."
+  },
+  "wikipedia": [
+    "Palatine Chapel, Aachen",
+    "Капелла Карла Великого",
+    "Q2458522"
+  ],
+  "photo": {
+    "file": "assets/photos/carolingian.webp",
+    "author": "Lokilech",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aachener_Dom_Oktogon.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "byzantine",
+      "note": [
+        "В Ахене соединились западно- и восточноримские традиции купольного строительства.",
+        "Aachen brought together western and eastern Roman traditions of dome construction."
+      ]
+    },
+    {
+      "id": "romanesque",
+      "note": [
+        "Капелла в Ахене и собор в Шпайере показывают две схемы императорского храма. В одном главенствует центр, в другом продольная ось.",
+        "The chapel at Aachen and the cathedral at Speyer illustrate two plans for imperial churches. The centre dominates one and the longitudinal axis the other."
+      ]
+    }
+  ],
+  "legacyYear": 768,
+  "date": {
+    "ru": "Около 800 г.",
+    "en": "c. 800 CE",
+    "source": "https://www.aachenerdom.de/en/a-place-of-history/"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "trajan",
+  "year": 110,
+  "source": "https://www.mercatiditraiano.it/en/sede/il_monumento/grande_aula",
+  "secondary": "https://www.mercatiditraiano.it/it/sede/area_archeologica/mercati_di_traiano",
+  "type": "public",
+  "wiki": "Trajan's Market",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "trajan",
+  "ru": {
+    "name": "Рынки Траяна",
+    "period": "Начало II в. н. э.",
+    "region": "Принципат Траяна",
+    "example": "Рынки Траяна на склоне Квиринала",
+    "place": "Рим, Италия",
+    "description": "На склоне над форумом Траяна видны этажи кирпичных фасадов. Здания удерживали срез холма, а между ними проходила мощёная улица. Современное название «рынки» не раскрывает всех функций комплекса.",
+    "innovation": "В Большом зале шесть крестовых сводов опираются на выступающие каменные консоли. Над открытыми боковыми галереями переброшены арки. Они передают распор сводов в массив зданий за галереями.",
+    "history": "Комплекс возник одновременно с форумом у подножия Квиринала. Ближе всего к площади расположены два трёхэтажных полукруглых корпуса, из которых больший повторяет линию восточной экседры форума.",
+    "structure": "Поднимаясь по склону, пешеход попадал на улицу Виа-Бибератика. С её верхней стороны в центральном корпусе располагались помещения на уровне мостовой и ещё три этажа над ними. Выше проходила вторая мощёная улица.",
+    "legacy": "В XIII веке над частью римских построек возвели башню Торре-делле-Милицие. Долгая история использования комплекса оставила множество следов, к которым в 1926–1934 годах добавились масштабные работы по раскрытию и восстановлению античных зданий."
+  },
+  "en": {
+    "name": "Trajan’s Markets",
+    "period": "Early 2nd century CE",
+    "region": "Principate of Trajan",
+    "example": "Trajan’s Markets on the Quirinal Hill",
+    "place": "Rome, Italy",
+    "description": "Tiers of brick facades rise above Trajan’s Forum. The buildings held back the cut slope, with a paved street running between them. The modern name “Markets” captures only part of what the complex did.",
+    "innovation": "Six groin vaults rest on projecting stone corbels in the Great Hall. Arches span the open side galleries, transferring the outward thrust of the vaults into the mass of the buildings behind them.",
+    "history": "The complex took shape alongside the forum at the foot of the Quirinal Hill. Closest to the square stand two semicircular buildings of three storeys each, the larger following the curve of the forum’s eastern exedra.",
+    "structure": "A pedestrian climbing the slope reached the Via Biberatica. On its uphill side the central block had rooms opening onto the pavement and three further storeys above. A second paved street ran higher up the slope.",
+    "legacy": "The Torre delle Milizie rose above part of the Roman site in the thirteenth century. Centuries of reuse left many traces, followed by extensive clearance and restoration of the ancient buildings between 1926 and 1934."
+  },
+  "wikipedia": [
+    "Trajan's Market",
+    "Рынок Траяна",
+    "Q478642"
+  ],
+  "photo": {
+    "file": "assets/photos/trajan.webp",
+    "author": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mercati_di_Traiano_-_Roma.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "roman-forum",
+      "note": [
+        "Старый Римский форум занял осушенную низину. Для нового форума Траяна пришлось срезать склон и закреплять его многоярусными постройками.",
+        "The old Roman Forum occupied a drained valley. Making room for Trajan’s new forum involved cutting into a hillside and stabilising it with several tiers of buildings."
+      ]
+    },
+    {
+      "id": "maxentius",
+      "note": [
+        "В обоих залах череда крестовых сводов позволяет перекрыть длинное пространство. На рынках таких сводов шесть, в центральном нефе базилики было три.",
+        "A series of groin vaults spans a long space in each hall. There are six in the Markets and there were three over the central nave of the basilica."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около 110 г. н. э.",
+    "en": "c. 110 CE",
+    "source": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Ma%C3%A7onnerie/B%C3%A9tonRomain/RomanConcrete-Jackson2017.pdf#page=2"
+  }
+}

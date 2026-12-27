@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "deir-el-medina",
+  "year": -1500,
+  "area": "ancient",
+  "source": "https://escholarship.org/uc/item/6kt9m29r",
+  "type": "house",
+  "wiki": "Deir el-Medina",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:deir-el-medina",
+  "ru": {
+    "name": "Посёлок Дейр-эль-Медина",
+    "example": "Посёлок Дейр-эль-Медина",
+    "place": "Западные Фивы, Египет",
+    "period": "Начало XV–XI вв. до н. э.",
+    "history": "Здесь жили семьи мастеров, которые вырубали и украшали царские гробницы в фиванском некрополе. Кирпичи ограды с именем Тутмоса I позволяют датировать раннюю застройку началом Нового царства. При Хоремхебе, когда бригаду реорганизовали, в посёлке насчитывалось уже около сорока домов.",
+    "structure": "В поздней планировке по обе стороны продольной улицы стояло около 68 домов. Вытянутые в глубину участка жилища имели общие боковые стены. Из передней комнаты проходили в главную, а дальше, за небольшими помещениями, находилась кухня.",
+    "legacy": "Археологи различили двенадцать изменений плана посёлка. Основную часть жилого квартала расчистили в 1934–1935 годах. Записи на черепках и обломках известняка сохранили имена работников, сведения об их заработке и причинах пропуска работы.",
+    "region": "Древний мир",
+    "description": "Здесь жили семьи мастеров, которые вырубали и украшали царские гробницы в фиванском некрополе. Кирпичи ограды с именем Тутмоса I позволяют датировать раннюю застройку началом Нового царства. При Хоремхебе, когда бригаду реорганизовали, в посёлке насчитывалось уже около сорока домов.",
+    "innovation": "В поздней планировке по обе стороны продольной улицы стояло около 68 домов. Вытянутые в глубину участка жилища имели общие боковые стены. Из передней комнаты проходили в главную, а дальше, за небольшими помещениями, находилась кухня."
+  },
+  "en": {
+    "name": "Deir el-Medina village",
+    "example": "Deir el-Medina village",
+    "place": "Western Thebes, Egypt",
+    "period": "Early 15th–11th centuries BCE",
+    "history": "The families who lived here cut and decorated royal tombs in the Theban necropolis. Bricks stamped with the name of Thutmose I date an early enclosure to the beginning of the New Kingdom. By the time Horemheb reorganised the workforce, the settlement had grown to about forty houses.",
+    "structure": "In the later settlement about 68 houses lined a central street. The long, narrow houses shared side walls. A front room led into the main living space, with smaller rooms and a kitchen towards the rear.",
+    "legacy": "Archaeologists identified twelve changes to the village plan. Excavators cleared most of the residential area in 1934–35. Notes on potsherds and limestone flakes preserve workers’ names, details of their pay and reasons for missing work.",
+    "region": "Ancient world",
+    "description": "The families who lived here cut and decorated royal tombs in the Theban necropolis. Bricks stamped with the name of Thutmose I date an early enclosure to the beginning of the New Kingdom. By the time Horemheb reorganised the workforce, the settlement had grown to about forty houses.",
+    "innovation": "In the later settlement about 68 houses lined a central street. The long, narrow houses shared side walls. A front room led into the main living space, with smaller rooms and a kitchen towards the rear."
+  },
+  "wikipedia": [
+    "Deir el-Medina",
+    "Дейр-эль-Медина",
+    "Q750212"
+  ],
+  "photo": {
+    "file": "assets/photos/deir-el-medina.webp",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Deir_el-Medina,_Luxor,_Egipto,_2022-04-03,_DD_18.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egyptian-temple",
+      "type": "compare",
+      "note": [
+        "В Карнаке каменные колонны образуют пространство для процессий. Через посёлок мастеров на другом берегу Нила тянется узкая улица с входами в жилые дома.",
+        "In Karnak, stone columns define a route for processions. Across the Nile, the artisans’ village has a narrow street lined with the doorways of family homes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "de-stijl",
+  "year": 1924,
+  "source": "https://whc.unesco.org/en/list/965",
+  "wiki": "Rietveld Schröder House",
+  "era": 7,
+  "culture": "avant-garde",
+  "geometry": "bob:de-stijl",
+  "ru": {
+    "name": "Де Стейл",
+    "period": "1917–1930-е годы",
+    "region": "Нидерланды",
+    "example": "Дом Шрёдер",
+    "place": "Утрехт, Нидерланды",
+    "description": "Геррит Ритвельд и Трюс Шрёдер разложили фасад на цветные линии и прямоугольные плоскости. Они словно продолжаются за пределами замкнутой коробки дома.",
+    "innovation": "Днём подвижные перегородки верхнего этажа убирают, образуя общее пространство. Вечером их возвращают на место, выделяя отдельные спальни."
+  },
+  "en": {
+    "name": "De Stijl",
+    "period": "1917 to the 1930s",
+    "region": "Netherlands",
+    "example": "Rietveld Schröder House",
+    "place": "Utrecht, Netherlands",
+    "description": "Gerrit Rietveld and Truus Schröder broke the façade into coloured lines and rectangular planes. They seem to extend beyond the enclosing box of the house.",
+    "innovation": "During the day, movable partitions slide away to create a shared upper floor. In the evening they return to divide it into individual bedrooms."
+  },
+  "wikipedia": [
+    "Rietveld Schröder House",
+    "Дом Шрёдер",
+    "Q914231"
+  ],
+  "photo": {
+    "file": "assets/photos/de-stijl.webp",
+    "author": "Husky",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "modernism",
+      "note": [
+        "Свободный план становится повседневным инструментом жильцов.",
+        "The open plan becomes a tool residents can use every day."
+      ]
+    }
+  ],
+  "legacyYear": 1917,
+  "date": {
+    "ru": "1924",
+    "en": "1924",
+    "source": "https://whc.unesco.org/en/list/965"
+  }
+}

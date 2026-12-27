@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "ethiopia",
+  "year": 1200,
+  "source": "https://whc.unesco.org/en/list/18/",
+  "wiki": "Church of Saint George, Lalibela",
+  "era": 16,
+  "culture": "africa",
+  "geometry": "bob:ethiopia",
+  "ru": {
+    "name": "Скальные церкви Эфиопии",
+    "period": "Конец XII–XIII вв.",
+    "region": "Восточная Африка",
+    "example": "Церковь Святого Георгия",
+    "place": "Лалибэла, Эфиопия",
+    "description": "С края площадки сначала видна только крестообразная кровля. Чтобы попасть к двери, нужно спуститься по проходу во двор, лежащий далеко ниже окружающей поверхности.",
+    "innovation": "Мастера вырубили в породе котлован и оставили в центре цельный блок в форме креста. Затем выбрали камень внутри и прорезали окна. Канавы и траншеи помогают отводить дождевую воду."
+  },
+  "en": {
+    "name": "Rock-hewn churches of Ethiopia",
+    "period": "Late 12th–13th centuries",
+    "region": "East Africa",
+    "example": "Church of St George",
+    "place": "Lalibela, Ethiopia",
+    "description": "From the edge of the site only the cross-shaped roof is visible at first. To reach the doorway, visitors descend a passage into a courtyard far below the surrounding ground.",
+    "innovation": "Workers cut a pit into the rock, leaving a solid cross-shaped block in the centre. They then hollowed out the interior and cut windows. Channels and trenches help drain rainwater."
+  },
+  "wikipedia": [
+    "Church of Saint George, Lalibela",
+    "Церковь Святого Георгия (Лалибэла)",
+    "Q7971367"
+  ],
+  "photo": {
+    "file": "assets/photos/ethiopia.webp",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "zimbabwe",
+      "note": [
+        "В Лалибэле стена возникает при удалении породы, в Большом Зимбабве её собирают из множества камней.",
+        "At Lalibela a wall emerges as rock is removed. At Great Zimbabwe builders assembled walls from many stones."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Ориентировочно XII–XIII вв.",
+    "en": "c. 12th–13th centuries",
+    "source": "https://smarthistory.org/christian-ethiopian-art/"
+  }
+}

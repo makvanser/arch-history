@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "mortuary-temple-seti-i",
+  "year": -1290,
+  "area": "ancient",
+  "source": "https://www.treccani.it/enciclopedia/qurna_%28Enciclopedia-dell%27-Arte-Antica%29/",
+  "type": "temple",
+  "wiki": "Mortuary Temple of Seti I",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:mortuary-temple-seti-i",
+  "ru": {
+    "name": "Храм Сети I в Курне",
+    "example": "Храм Сети I в Курне",
+    "place": "Курна, Египет",
+    "period": "Начало XIII в. до н. э.",
+    "history": "Заупокойный храм Сети I стоит у северной границы фиванского некрополя. Во время Прекрасного праздника долины жрецы переправляли через Нил священную ладью Амона из Карнака. Возможно, в начале XIX династии шествие завершалось именно здесь.",
+    "structure": "К святилищу вели два двора, перед каждым возвышались кирпичные башни ворот. С юга к первому двору примыкал дворец из сырцового кирпича с известняковым фасадом. Царь мог показаться собравшимся в особом проёме, «окне явлений».",
+    "legacy": "От сфинксов у первых ворот остались основания с названиями покорённых городов и народов. У бокового прохода на север археологи обнаружили следы мастерских, где обрабатывали алебастр и плавили медь.",
+    "region": "Древний мир",
+    "description": "Заупокойный храм Сети I стоит у северной границы фиванского некрополя. Во время Прекрасного праздника долины жрецы переправляли через Нил священную ладью Амона из Карнака. Возможно, в начале XIX династии шествие завершалось именно здесь.",
+    "innovation": "К святилищу вели два двора, перед каждым возвышались кирпичные башни ворот. С юга к первому двору примыкал дворец из сырцового кирпича с известняковым фасадом. Царь мог показаться собравшимся в особом проёме, «окне явлений»."
+  },
+  "en": {
+    "name": "Temple of Seti I at Qurna",
+    "example": "Temple of Seti I at Qurna",
+    "place": "Qurna, Egypt",
+    "period": "Early 13th century BCE",
+    "history": "Seti I’s memorial temple stands near the northern end of the Theban necropolis. During the Beautiful Festival of the Valley, priests ferried Amun’s sacred barque across the Nile from Karnak. Early in the Nineteenth Dynasty the procession may have ended here.",
+    "structure": "Two courts led to the sanctuary, each preceded by a pair of brick gateway towers. A mudbrick palace with a limestone façade bordered the first court on the south. The king could show himself to the assembled crowd through an opening known as the Window of Appearances.",
+    "legacy": "Bases inscribed with the names of conquered towns and peoples survive from the sphinxes at the first gateway. Beside a passage leading north, archaeologists found traces of workshops where artisans carved alabaster and melted copper.",
+    "region": "Ancient world",
+    "description": "Seti I’s memorial temple stands near the northern end of the Theban necropolis. During the Beautiful Festival of the Valley, priests ferried Amun’s sacred barque across the Nile from Karnak. Early in the Nineteenth Dynasty the procession may have ended here.",
+    "innovation": "Two courts led to the sanctuary, each preceded by a pair of brick gateway towers. A mudbrick palace with a limestone façade bordered the first court on the south. The king could show himself to the assembled crowd through an opening known as the Window of Appearances."
+  },
+  "wikipedia": [
+    "Mortuary Temple of Seti I",
+    "Поминальный храм Сети I",
+    "Q375642"
+  ],
+  "photo": {
+    "file": "assets/photos/mortuary-temple-seti-i.webp",
+    "author": "Forever Egypt",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Sethi_I_03,_egypt_forever.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egyptian-temple",
+      "type": "compare",
+      "note": [
+        "Работы в Курне и в Большом гипостильном зале Карнака начинал Сети I, а заканчивал его сын Рамсес II.",
+        "Seti I began work both at Qurna and in the Great Hypostyle Hall at Karnak. His son Ramesses II completed both projects."
+      ]
+    }
+  ]
+}

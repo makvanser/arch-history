@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "eclecticism",
+  "year": 1861,
+  "source": "https://www.operadeparis.fr/en/about/theaters-and-workshops/palais-garnier",
+  "wiki": "Palais Garnier",
+  "era": 6,
+  "culture": "revival",
+  "geometry": "bob:eclecticism",
+  "ru": {
+    "name": "Эклектика",
+    "period": "XIX — начало XX века",
+    "region": "Европа и Америка",
+    "example": "Опера Гарнье",
+    "place": "Париж, Франция",
+    "description": "Шарль Гарнье соединил аркады, парные колонны, цветной камень и золочёную скульптуру. В театре есть и вторая сцена — парадная лестница, где публика встречается до спектакля.",
+    "innovation": "Лестничные марши расходятся к галереям нескольких уровней. Балконы обращены внутрь, поэтому перемещения гостей видны со всех сторон."
+  },
+  "en": {
+    "name": "Eclecticism",
+    "period": "19th to early 20th century",
+    "region": "Europe and the Americas",
+    "example": "Palais Garnier",
+    "place": "Paris, France",
+    "description": "Charles Garnier combined arcades, paired columns, coloured stone and gilded sculpture. The opera house has a second stage in its grand staircase, where the audience gathers before a performance.",
+    "innovation": "Flights of stairs branch towards galleries on several levels. Inward-facing balconies make the movement of guests visible from all sides."
+  },
+  "wikipedia": [
+    "Palais Garnier",
+    "Опера Гарнье",
+    "Q187840"
+  ],
+  "photo": {
+    "file": "assets/photos/eclecticism.webp",
+    "author": "Peter Rivera",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Paris_Opera_full_frontal_architecture,_May_2009.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "baroque",
+      "note": [
+        "Драматургия парадной лестницы восходит к барочным дворцам.",
+        "The theatrical arrangement of the grand staircase owes much to Baroque palaces."
+      ]
+    },
+    {
+      "id": "renaissance",
+      "note": [
+        "Ярусные аркады напоминают фасады ренессансных палаццо.",
+        "Stacked arcades recall the façades of Renaissance palazzi."
+      ]
+    }
+  ],
+  "legacyYear": 1830,
+  "date": {
+    "ru": "1861–1875",
+    "en": "1861–1875",
+    "source": "https://en.wikipedia.org/wiki/Palais_Garnier"
+  }
+}

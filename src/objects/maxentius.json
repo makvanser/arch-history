@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "id": "maxentius",
+  "year": 308,
+  "source": "https://turismoroma.it/en/node/1179",
+  "secondary": "https://colosseo.it/mirabilia/basilica-di-massenzio/",
+  "type": "public",
+  "wiki": "Basilica of Maxentius",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "maxentius",
+  "ru": {
+    "name": "Базилика Максенция",
+    "period": "Начата в 308 г. н. э.",
+    "region": "Поздняя античность",
+    "example": "Базилика Максенция и Константина",
+    "place": "Рим, Италия",
+    "description": "Над Форумом возвышаются три гигантские ниши с узором из углублений. Это сохранившийся северный неф базилики. Максенций начал строительство, а после его поражения в 312 году работы завершил Константин.",
+    "innovation": "Каждый боковой неф делился на три отсека под поперечными цилиндрическими сводами. Стены между отсеками служили упорами для трёх ещё более высоких крестовых сводов центрального зала. Сегодня этот зал открыт небу.",
+    "history": "У Священной дороги, где прежде стояли склады пряностей, под общественное здание устроили бетонную платформу примерно 100 на 65 метров. Для базилики выбрали схему, знакомую римлянам по главным залам императорских терм. Она позволила собрать множество людей в едином помещении без частых рядов колонн.",
+    "structure": "Центральный неф имел длину около 80 метров, ширину 25 и высоту 35 метров. Из восточного вестибюля вели пять проходов, три в главный зал и по одному в боковые нефы. В западном торце открывалась апсида диаметром около 20 метров. Со стороны Священной дороги появился ещё один вход.",
+    "legacy": "Западную апсиду обычно связывают с колоссальной статуей Константина. Её мраморные фрагменты, найденные в XV веке, хранят Капитолийские музеи. Из восьми монолитных колонн главного зала одна сохранилась на площади перед базиликой Санта-Мария-Маджоре, куда её перенесли в XVII веке."
+  },
+  "en": {
+    "name": "Basilica of Maxentius",
+    "period": "Begun in 308 CE",
+    "region": "Late Antiquity",
+    "example": "Basilica of Maxentius and Constantine",
+    "place": "Rome, Italy",
+    "description": "Three immense recesses with a pattern of sunken panels tower over the Forum. They form the surviving north aisle of the basilica. Maxentius began the building, and Constantine completed it after defeating him in 312 CE.",
+    "innovation": "Each side aisle had three bays under transverse barrel vaults. The walls between bays buttressed the three even higher groin vaults above the central nave. That nave is now open to the sky.",
+    "history": "Beside the Sacred Way, on land once occupied by spice warehouses, builders laid a concrete platform roughly 100 by 65 metres for a public building. The basilica adopted a layout familiar from the great halls of imperial baths. It could accommodate a large crowd without closely spaced rows of columns.",
+    "structure": "The central nave measured about 80 metres long, 25 wide and 35 high. Five openings led from the eastern vestibule, three into the principal hall and one into each aisle. An apse about 20 metres across occupied the western end. A further entrance opened from the Sacred Way.",
+    "legacy": "The western apse is generally associated with a colossal statue of Constantine. Its marble fragments, discovered in the fifteenth century, are in the Capitoline Museums. One of the eight monolithic columns of the nave survives outside Santa Maria Maggiore, where it was moved in the seventeenth century."
+  },
+  "wikipedia": [
+    "Basilica of Maxentius",
+    "Базилика Максенция",
+    "Q371921"
+  ],
+  "photo": {
+    "file": "assets/photos/maxentius.webp",
+    "author": "MumblerJamie",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Largest_Arches_02.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "roman-forum",
+      "note": [
+        "Крытый зал расширял пространство Форума. С Виа Сакра в базилику вела лестница, преодолевавшая перепад между улицей и площадкой здания.",
+        "The covered hall extended the public space of the Forum. Steps from the Via Sacra bridged the difference in level between the street and the site of the basilica."
+      ]
+    },
+    {
+      "id": "early-christian",
+      "note": [
+        "В римской Санта-Сабине сохраняется трёхнефная схема базилики. Деревянная кровля позволяет сделать опоры заметно тоньше, чем у бетонных сводов Максенция.",
+        "Santa Sabina in Rome retains the central nave and two aisles. Its timber roof allows much slimmer supports than the concrete vaults of the Basilica of Maxentius."
+      ]
+    },
+    {
+      "id": "constantine",
+      "note": [
+        "Константин завершил базилику своего противника. Рядом с Колизеем сенат увековечил победу над тем же Максенцием в рельефах арки.",
+        "Constantine completed his rival’s basilica. Near the Colosseum, the Senate commemorated his victory over the same Maxentius in the reliefs of the arch."
+      ]
+    }
+  ],
+  "shortName": [
+    "Базилика Максенция",
+    "Basilica of Maxentius"
+  ],
+  "date": {
+    "ru": "Строительство начато в 308 г.",
+    "en": "Construction began in 308 CE",
+    "source": "https://colosseo.it/en/marvels/basilica-of-maxentius/"
+  }
+}

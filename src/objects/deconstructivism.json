@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "deconstructivism",
+  "year": 1993,
+  "source": "https://www.guggenheim-bilbao.eus/en/about-the-museum/the-museum",
+  "wiki": "Guggenheim Museum Bilbao",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:deconstructivism",
+  "ru": {
+    "name": "Деконструктивизм",
+    "period": "С конца 1980-х годов",
+    "region": "Европа и США",
+    "example": "Музей Гуггенхайма",
+    "place": "Бильбао, Испания",
+    "description": "Фрэнк Гери сгруппировал вокруг атриума каменные блоки и криволинейные объёмы из титана. При движении вдоль реки они то перекрывают друг друга, то открывают просветы к городу.",
+    "innovation": "С помощью программы CATIA сложные поверхности макета перевели в цифровую геометрию. По ней рассчитывали пространственный каркас и разбивку на элементы облицовки."
+  },
+  "en": {
+    "name": "Deconstructivism",
+    "period": "From the late 1980s",
+    "region": "Europe and the United States",
+    "example": "Guggenheim Museum Bilbao",
+    "place": "Bilbao, Spain",
+    "description": "Frank Gehry grouped stone blocks and curved titanium volumes around an atrium. As visitors walk along the river, the forms overlap and then open up views of the city.",
+    "innovation": "The design team used CATIA to translate the complex surfaces of a physical model into digital geometry. This guided the design of the three-dimensional frame and the layout of cladding panels."
+  },
+  "wikipedia": [
+    "Guggenheim Museum Bilbao",
+    "Музей Гуггенхайма в Бильбао",
+    "Q179199"
+  ],
+  "photo": {
+    "file": "assets/photos/deconstructivism.webp",
+    "author": "Naotake Murayama",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "postmodernism",
+      "note": [
+        "Оба направления критикуют единообразие модернизма, но Гери работает прежде всего с столкновением объёмов.",
+        "Both movements question the uniformity of Modernism. Gehry focuses on the collision of volumes."
+      ]
+    },
+    {
+      "id": "expressionism",
+      "note": [
+        "Цифровое моделирование дало новые средства для скульптурного формообразования.",
+        "Digital modelling provided new tools for sculptural design."
+      ]
+    }
+  ],
+  "legacyYear": 1988,
+  "date": {
+    "ru": "1993–1997",
+    "en": "1993–1997",
+    "source": "https://www.guggenheim-bilbao.eus/en/the-building/the-construction"
+  }
+}

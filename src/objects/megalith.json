@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "megalith",
+  "year": -3000,
+  "source": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge",
+  "wiki": "Stonehenge",
+  "era": 0,
+  "culture": "prehistoric",
+  "geometry": "bob:megalith",
+  "ru": {
+    "name": "Мегалиты Британии",
+    "period": "Около 3000–1500 гг. до н. э.",
+    "region": "Европа",
+    "example": "Стоунхендж",
+    "place": "Уилтшир, Великобритания",
+    "description": "Земляной круг существовал здесь ещё до установки крупных камней. Внутри кольца из песчаника пять пар опор с перекладинами образовывали подкову, открытую к восходу в день летнего солнцестояния.",
+    "innovation": "Вершины опор обтёсывали, оставляя выступы. На них насаживали перемычки с выемками снизу, а соседние перемычки сцепляли пазом и гребнем, как в деревянных постройках."
+  },
+  "en": {
+    "name": "Megalithic Britain",
+    "period": "c. 3000–1500 BC",
+    "region": "Europe",
+    "example": "Stonehenge",
+    "place": "Wiltshire, UK",
+    "description": "A circular earthwork predated the great stones. Within the sandstone circle, five pairs of uprights carrying lintels formed a horseshoe opening towards the midsummer sunrise.",
+    "innovation": "Masons shaped tenons on the tops of the uprights to fit mortices in the undersides of the lintels. They joined adjacent lintels with tongue-and-groove joints familiar from timber construction."
+  },
+  "wikipedia": [
+    "Stonehenge",
+    "Стоунхендж",
+    "Q39671"
+  ],
+  "photo": {
+    "file": "assets/photos/megalith.webp",
+    "author": "garethwiscombe",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "egypt",
+      "note": [
+        "И в Стоунхендже, и в Саккаре мастера переносили в камень приёмы работы с деревом.",
+        "At both Stonehenge and Saqqara, builders adapted woodworking techniques to stone."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около 3000 г. до н. э. (первая ограда)",
+    "en": "c. 3000 BCE (first enclosure)",
+    "source": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge"
+  }
+}

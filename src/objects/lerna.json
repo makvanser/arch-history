@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "lerna",
+  "year": -2300,
+  "area": "greece",
+  "source": "https://www.argolisculture.gr/en/list-of-monuments/archaeological-site-of-lerna-house-of-tiles-stone-enclosure/",
+  "type": "house",
+  "wiki": "House of the Tiles",
+  "era": 11,
+  "culture": "aegean",
+  "geometry": "bob:lerna",
+  "ru": {
+    "name": "Дом черепиц",
+    "example": "Дом черепиц",
+    "place": "Лерна, Греция",
+    "period": "Около 2300–2200 гг. до н. э.",
+    "history": "На западном берегу Арголидского залива ещё до появления микенских дворцов стояло двухэтажное здание под черепичной крышей. В тот период поселение Лерна уже имело укрепления с воротами и башнями. Среди прямоугольных домов постройка выделялась размерами и сложным устройством входов.",
+    "structure": "На каменных основаниях возвели стены из необожжённого кирпича. В прямоугольнике примерно 12 на 25 метров от главного восточного входа тянулась цепочка комнат, по сторонам шли коридоры. Два небольших помещения можно было открыть только снаружи.",
+    "legacy": "В одном из них археологи нашли более 150 глиняных пломб с оттисками примерно шестидесяти печатей. Здесь, вероятно, учитывали запасы, но кто распоряжался ими и жил ли здесь, неизвестно. После разрушения дома над его остатками насыпали курган диаметром около 19 метров и обвели его каменной оградой.",
+    "region": "Греческий мир",
+    "description": "На западном берегу Арголидского залива ещё до появления микенских дворцов стояло двухэтажное здание под черепичной крышей. В тот период поселение Лерна уже имело укрепления с воротами и башнями. Среди прямоугольных домов постройка выделялась размерами и сложным устройством входов.",
+    "innovation": "На каменных основаниях возвели стены из необожжённого кирпича. В прямоугольнике примерно 12 на 25 метров от главного восточного входа тянулась цепочка комнат, по сторонам шли коридоры. Два небольших помещения можно было открыть только снаружи."
+  },
+  "en": {
+    "name": "House of the Tiles",
+    "example": "House of the Tiles",
+    "place": "Lerna, Greece",
+    "period": "c. 2300–2200 BCE",
+    "history": "A two-storey building with a tiled roof stood on the west shore of the Argolic Gulf long before the Mycenaean palaces. At this stage Lerna already had a defensive wall with a gate and towers. The building stood out among its rectangular neighbours for its size and elaborate entrances.",
+    "structure": "Sun-dried brick walls rose on stone foundations. Within a rectangle about 12 by 25 metres, a sequence of rooms led west from the main eastern entrance, flanked by corridors along the long sides. Two small rooms could be entered only from outside.",
+    "legacy": "One of these rooms yielded more than 150 clay sealings bearing impressions of about sixty seals. The evidence suggests control over stores, though who managed them or lived here is unknown. After the building fell into ruin, a mound some 19 metres across was raised over it and enclosed with stone.",
+    "region": "Greek world",
+    "description": "A two-storey building with a tiled roof stood on the west shore of the Argolic Gulf long before the Mycenaean palaces. At this stage Lerna already had a defensive wall with a gate and towers. The building stood out among its rectangular neighbours for its size and elaborate entrances.",
+    "innovation": "Sun-dried brick walls rose on stone foundations. Within a rectangle about 12 by 25 metres, a sequence of rooms led west from the main eastern entrance, flanked by corridors along the long sides. Two small rooms could be entered only from outside."
+  },
+  "wikipedia": [
+    "House of the Tiles",
+    "Дом с черепицей",
+    "Q1590858"
+  ],
+  "photo": {
+    "file": "assets/photos/lerna.webp",
+    "author": "Heinz Schmitz",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Lerna1.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "minoan",
+      "type": "compare",
+      "note": [
+        "В Лерне комнаты расположены между коридорами, в Кноссе они группируются вокруг двора. Оба плана позволяли контролировать доступ к запасам.",
+        "Rooms at Lerna lie between corridors, while those at Knossos cluster around a court. Both plans allowed access to stores to be controlled."
+      ]
+    }
+  ]
+}

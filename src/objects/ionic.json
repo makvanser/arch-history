@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "ionic",
+  "year": -421,
+  "source": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion",
+  "secondary": "https://www.ysma.gr/en/monuments/erechtheion/",
+  "type": "temple",
+  "wiki": "Erechtheion",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:ionic",
+  "ru": {
+    "name": "Ионический ордер",
+    "period": "С VI в. до н. э.",
+    "region": "Эгейский мир",
+    "example": "Эрехтейон",
+    "place": "Афины, Греция",
+    "description": "Разные части храма выходят на разные отметки скалы. У северного портика колонны венчают парные завитки, волюты, а у южного крышу держат шесть женских фигур.",
+    "innovation": "У кариатид между головой и каменной балкой оставлена круглая капитель. Складки одежды вдоль опорной ноги напоминают вертикальные желобки колонны. Сегодня на месте оригиналов стоят копии.",
+    "history": "В 421–406 годах до н. э. афиняне возвели на Акрополе храм для нескольких древних культов. С востока за портиком из шести колонн хранили деревянное изображение Афины Полиады, покровительницы города. Именно этой статуе предназначалось новое одеяние, которое приносили на празднике Панафиней.",
+    "structure": "В западной части почитали Посейдона, Гефеста и местного героя Бута. С севера сюда вела высокая дверь с резным обрамлением. Над входной площадкой сохранились части кессонного потолка. Его каменные балки образуют решётку, каждую ячейку которой закрывает плита с углублением.",
+    "legacy": "При превращении Эрехтейона в христианскую церковь древние перегородки сильно изменили. Поэтому границы отдельных святилищ внутри здания удаётся восстановить лишь предположительно. Значительную часть кладки, пострадавшей в годы войны за независимость Греции, вновь собрали во время реставрации 1902–1909 годов."
+  },
+  "en": {
+    "name": "Ionic order",
+    "period": "From the 6th century BC",
+    "region": "Aegean",
+    "example": "Erechtheion",
+    "place": "Athens, Greece",
+    "description": "Different parts of the temple open onto different levels of the rocky site. Paired scrolls called volutes crown the columns of the north porch, while six female figures support the roof of the south porch.",
+    "innovation": "A circular capital sits between each caryatid’s head and the stone beam. Folds of drapery along the weight-bearing leg recall the vertical flutes of a column. Replicas now stand in place of the originals.",
+    "history": "Between 421 and 406 BCE the Athenians built a temple on the Acropolis to accommodate several ancient cults. Behind a porch of six columns on the east stood the wooden image of Athena Polias, guardian of the city. It was this image that received a new robe during the Panathenaic festival.",
+    "structure": "The western part housed the cults of Poseidon, Hephaistos and a local hero, Boutes. A tall doorway with a carved surround led in from the north. Parts of a coffered ceiling survive above the porch. Its stone beams form a grid with a recessed slab over each opening.",
+    "legacy": "Conversion into a Christian church drastically altered the ancient partitions. As a result, the precise boundaries of the individual shrines remain uncertain. Much of the masonry damaged in the Greek War of Independence was reassembled during restoration work between 1902 and 1909."
+  },
+  "wikipedia": [
+    "Erechtheion",
+    "Эрехтейон",
+    "Q242741"
+  ],
+  "photo": {
+    "file": "assets/photos/ionic.webp",
+    "author": "Jebulon",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "hellenistic",
+      "note": [
+        "В Пергаме ионические колонны подняты на высокий цоколь с почти круглыми фигурами рельефа.",
+        "At Pergamon Ionic columns stand on a high podium with relief figures carved almost in the round."
+      ]
+    }
+  ],
+  "legacyYear": -560,
+  "date": {
+    "ru": "421–406 гг. до н. э.",
+    "en": "421–406 BCE",
+    "source": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion"
+  }
+}

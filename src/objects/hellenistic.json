@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "hellenistic",
+  "year": -170,
+  "source": "https://www.museumsinsel-berlin.de/en/collections/collection-of-classical-antiquities",
+  "secondary": "https://3d.smb.museum/pergamonaltar/",
+  "type": "monument",
+  "wiki": "Pergamon Altar",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:hellenistic",
+  "ru": {
+    "name": "Эллинизм",
+    "period": "Конец IV–I вв. до н. э.",
+    "region": "Малая Азия",
+    "example": "Пергамский алтарь",
+    "place": "Бергама, Турция",
+    "description": "Широкая лестница врезается в высокий цоколь. Вдоль ступеней продолжается сцена битвы богов и гигантов. Западный фасад алтаря реконструирован в Берлине.",
+    "innovation": "Колоннада огибает двор и выступает по обе стороны лестницы. По мере подъёма зритель оказывается между двумя крыльями здания, а фигуры рельефа постепенно опускаются к уровню его ног.",
+    "history": "При царях династии Атталидов на акрополе Пергама в Малой Азии появился большой мраморный алтарь. Берлинские музеи датируют его приблизительно 170–160 годами до н. э. Для строительства на вершине высотой 335 метров пришлось везти мрамор из отдалённых каменоломен и поднимать его по горным склонам.",
+    "structure": "Сооружение занимало прямоугольник около 34 на 37 метров. За поперечным рядом колонн во дворе находилась вытянутая площадка для жертвоприношений. Стены двора украшал второй, меньший фриз. На нём эпизод за эпизодом разворачивалась история Телефа, мифического героя, с которым связывали происхождение Пергама.",
+    "legacy": "Незаконченные участки внутреннего фриза указывают на то, что мастера не успели завершить всю отделку. После раскопок конца XIX века находки разделили. В Берлин поступили скульптуры и часть архитектурных деталей, а на холме в современной Бергаме осталось основание сооружения."
+  },
+  "en": {
+    "name": "Hellenistic period",
+    "period": "Late 4th–1st centuries BC",
+    "region": "Asia Minor",
+    "example": "Pergamon Altar",
+    "place": "Bergama, Türkiye",
+    "description": "A broad stairway cuts into a high podium. A battle scene between gods and giants continues along the steps. The west front of the altar has been reconstructed in Berlin.",
+    "innovation": "The colonnade wraps around the courtyard and projects on either side of the stairway. Visitors climb between the two wings as the relief figures gradually descend to their feet.",
+    "history": "Under the Attalid dynasty a large marble altar rose on the acropolis of Pergamon in Asia Minor. The Berlin museums date it to around 170–160 BCE. To build on a summit 335 metres high, workers had to haul marble from distant quarries and bring it up the hillside.",
+    "structure": "The structure occupied a rectangle about 34 by 37 metres. Beyond a transverse row of columns, a long platform for sacrifices stood in the courtyard. A second, smaller frieze lined the courtyard walls. It told the story of Telephos, a mythical hero associated with the origins of Pergamon, episode by episode.",
+    "legacy": "Unfinished sections of the inner frieze suggest that the craftsmen never completed the decoration. The finds were divided after the excavations of the late nineteenth century. Sculptures and selected architectural elements went to Berlin, while the foundations remain on the hill at modern Bergama."
+  },
+  "wikipedia": [
+    "Pergamon Altar",
+    "Пергамский алтарь",
+    "Q158058"
+  ],
+  "photo": {
+    "file": "assets/photos/hellenistic.webp",
+    "author": "Lestat (Jan Mehlich)",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Berlin_-_Pergamonmuseum_-_Altar_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pantheon",
+      "note": [
+        "И алтарь, и Пантеон раскрываются постепенно при переходе от лестницы через колоннаду внутрь.",
+        "Both the altar and the Pantheon reveal themselves gradually as visitors move from the steps through a colonnade into the interior."
+      ]
+    }
+  ],
+  "legacyYear": -323,
+  "date": {
+    "ru": "Около 170–160 гг. до н. э.",
+    "en": "c. 170–160 BCE",
+    "source": "https://3d.smb.museum/pergamonaltar/"
+  }
+}

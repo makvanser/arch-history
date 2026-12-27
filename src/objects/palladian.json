@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "palladian",
+  "year": 1567,
+  "source": "https://www.villalarotonda.it/en/villa/",
+  "wiki": "Villa La Rotonda",
+  "era": 4,
+  "culture": "renaissance",
+  "geometry": "bob:palladian",
+  "ru": {
+    "name": "Палладианство",
+    "period": "С середины XVI века",
+    "region": "Италия и Европа",
+    "example": "Вилла Ротонда",
+    "place": "Виченца, Италия",
+    "description": "Андреа Палладио дал жилой вилле четыре парадных фасада. Из каждого портика открывается отдельный вид на окрестности.",
+    "innovation": "В квадрат плана вписан круглый зал под куполом. Пересечение осей связывает четыре лестницы и позволяет выйти в сад с любой стороны."
+  },
+  "en": {
+    "name": "Palladianism",
+    "period": "From the mid-16th century",
+    "region": "Italy and wider Europe",
+    "example": "Villa La Rotonda",
+    "place": "Vicenza, Italy",
+    "description": "Andrea Palladio gave a private villa four formal fronts. Each portico frames a different view of the countryside.",
+    "innovation": "A circular domed hall sits within a square plan. Intersecting axes connect four stairways, opening the house to the garden on every side."
+  },
+  "wikipedia": [
+    "Villa La Rotonda",
+    "Вилла Ротонда",
+    "Q505574"
+  ],
+  "photo": {
+    "file": "assets/photos/palladian.webp",
+    "author": "Marco Bagarella",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Larotonda2009.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "renaissance",
+      "note": [
+        "Палладио систематизирует античные пропорции в проектах вилл.",
+        "Palladio developed a systematic approach to classical proportions in his villa designs."
+      ]
+    },
+    {
+      "id": "greece",
+      "note": [
+        "Храмовый портик с фронтоном приобретает бытовую функцию лоджии.",
+        "The pedimented temple portico takes on the domestic role of a loggia."
+      ]
+    }
+  ],
+  "legacyYear": 1550,
+  "date": {
+    "ru": "С 1567 г., завершена в 1605 г.",
+    "en": "Begun in 1567, completed in 1605",
+    "source": "https://en.wikipedia.org/wiki/Villa_La_Rotonda"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "chogha",
+  "year": -1250,
+  "area": "ancient",
+  "source": "https://whc.unesco.org/en/list/113",
+  "type": "temple",
+  "wiki": "Chogha Zanbil",
+  "era": 10,
+  "culture": "iran",
+  "geometry": "bob:chogha",
+  "ru": {
+    "name": "Зиккурат Чога-Занбиль",
+    "example": "Зиккурат Чога-Занбиль",
+    "place": "Хузестан, Иран",
+    "period": "Около 1250 г. до н. э.",
+    "history": "Эламский царь Унташ-Напириша основал священный город Дур-Унташ примерно в 38 километрах от Суз. В центре стоял зиккурат, посвящённый богам Иншушинаку и Напирише. Тысячи неиспользованных кирпичей на территории города свидетельствуют, что строительство осталось незавершённым.",
+    "structure": "Три пояса стен отделяли друг от друга жилые кварталы и дворцы, храмовый участок и сам зиккурат. Сторона его квадратного основания составляет 105,2 метра. По реконструкции, пять ярусов со святилищем на вершине достигали общей высоты около 53 метров.",
+    "legacy": "В VII веке до н. э. город разрушили войска ассирийского царя Ашшурбанапала. Уцелевшая часть зиккурата достигает почти 25 метров. На наружной кладке читаются имена божеств на эламском и аккадском языках.",
+    "region": "Древний мир",
+    "description": "Эламский царь Унташ-Напириша основал священный город Дур-Унташ примерно в 38 километрах от Суз. В центре стоял зиккурат, посвящённый богам Иншушинаку и Напирише. Тысячи неиспользованных кирпичей на территории города свидетельствуют, что строительство осталось незавершённым.",
+    "innovation": "Три пояса стен отделяли друг от друга жилые кварталы и дворцы, храмовый участок и сам зиккурат. Сторона его квадратного основания составляет 105,2 метра. По реконструкции, пять ярусов со святилищем на вершине достигали общей высоты около 53 метров."
+  },
+  "en": {
+    "name": "Ziggurat of Chogha Zanbil",
+    "example": "Ziggurat of Chogha Zanbil",
+    "place": "Khuzestan, Iran",
+    "period": "Around 1250 BCE",
+    "history": "The Elamite king Untash-Napirisha founded the sacred city of Dur-Untash about 38 kilometres from Susa. Its centrepiece was a ziggurat dedicated to Inshushinak and Napirisha. Thousands of unused bricks around the site suggest that construction of the city was never completed.",
+    "structure": "Three circuits of walls separated the residences and palaces, the temple precinct and the ziggurat itself. Its square base measures 105.2 metres on each side. Reconstructions suggest that five levels crowned by a shrine rose to a total height of about 53 metres.",
+    "legacy": "The armies of the Assyrian king Ashurbanipal destroyed the city in the seventh century BCE. The surviving part of the ziggurat stands almost 25 metres high. Inscriptions on the outer brickwork name deities in Elamite and Akkadian.",
+    "region": "Ancient world",
+    "description": "The Elamite king Untash-Napirisha founded the sacred city of Dur-Untash about 38 kilometres from Susa. Its centrepiece was a ziggurat dedicated to Inshushinak and Napirisha. Thousands of unused bricks around the site suggest that construction of the city was never completed.",
+    "innovation": "Three circuits of walls separated the residences and palaces, the temple precinct and the ziggurat itself. Its square base measures 105.2 metres on each side. Reconstructions suggest that five levels crowned by a shrine rose to a total height of about 53 metres."
+  },
+  "wikipedia": [
+    "Chogha Zanbil",
+    "Дур-Унташ",
+    "Q4523"
+  ],
+  "photo": {
+    "file": "assets/photos/chogha.webp",
+    "author": "Mobina ghanbaryan",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D8%B2%DB%8C%DA%AF%D9%88%D8%B1%D8%A7%D8%AA_%DA%86%D8%BA%D8%A7_%D8%B2%D9%86%D8%A8%DB%8C%D9%84.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "mesopotamia",
+      "type": "compare",
+      "note": [
+        "В Уре и Чога-Занбиле сырцовую сердцевину защищали обожжённым кирпичом. На облицовке эламского зиккурата сохранились клинописные посвящения.",
+        "At Ur and Chogha Zanbil baked bricks protected a mudbrick core. Cuneiform dedications survive on the facing of the Elamite ziggurat."
+      ]
+    }
+  ]
+}

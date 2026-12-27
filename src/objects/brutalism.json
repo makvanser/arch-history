@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "brutalism",
+  "year": 1969,
+  "source": "https://historicengland.org.uk/listing/the-list/list-entry/1272324",
+  "wiki": "Royal National Theatre",
+  "era": 18,
+  "culture": "postwar",
+  "geometry": "bob:brutalism",
+  "ru": {
+    "name": "Брутализм",
+    "period": "1950–1970-е годы",
+    "region": "Великобритания и мир",
+    "example": "Национальный театр",
+    "place": "Лондон, Великобритания",
+    "description": "Денис Ласдан разместил на берегу Темзы несколько зрительных залов с общими фойе. Башни сцен возвышаются над открытыми террасами, на которые можно выйти во время антракта.",
+    "innovation": "Видимую поверхность бетона сформировала деревянная опалубка. Отпечатки досок задают фактуру, а выступающие плиты показывают, где проходят уровни этажей."
+  },
+  "en": {
+    "name": "Brutalism",
+    "period": "1950s–1970s",
+    "region": "Britain and worldwide",
+    "example": "National Theatre",
+    "place": "London, United Kingdom",
+    "description": "Denys Lasdun grouped several auditoriums around shared foyers on the Thames. Stage towers rise above open terraces where audiences can step outside during the interval.",
+    "innovation": "Timber formwork shaped the exposed concrete. Board marks give the surface its texture, and projecting slabs reveal the floor levels."
+  },
+  "wikipedia": [
+    "Royal National Theatre",
+    "Королевский Национальный театр",
+    "Q511108"
+  ],
+  "photo": {
+    "file": "assets/photos/brutalism.webp",
+    "author": "The National Theatre, South Bank, London by Anthony O'Neil",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_National_Theatre,_South_Bank,_London_-_geograph.org.uk_-_1861458.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "modernism",
+      "note": [
+        "Конструкции и материалы становятся главным выразительным средством общественного здания.",
+        "Structure and materials become the main means of architectural expression in a public building."
+      ]
+    }
+  ],
+  "legacyYear": 1950,
+  "date": {
+    "ru": "1969–1976",
+    "en": "1969–1976",
+    "source": "https://historicengland.org.uk/listing/the-list/list-entry/1272324"
+  }
+}

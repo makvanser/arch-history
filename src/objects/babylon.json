@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "babylon",
+  "year": -575,
+  "source": "https://smarthistory.org/neo-babylonian/",
+  "wiki": "Ishtar Gate",
+  "era": 10,
+  "culture": "near-east",
+  "geometry": "bob:babylon",
+  "ru": {
+    "name": "Нововавилонский стиль",
+    "period": "VII–VI вв. до н. э.",
+    "region": "Месопотамия",
+    "example": "Ворота Иштар",
+    "place": "Вавилон, Ирак",
+    "description": "По синей поверхности ворот рядами идут быки и драконы. Через этот вход Дорога процессий вела к священному центру города. Часть ансамбля реконструирована в Берлине.",
+    "innovation": "Мастера разделили фигуры на участки размером с кирпич. Их формовали, обжигали, покрывали глазурью и собирали в кладке так, чтобы контур животного продолжался через швы."
+  },
+  "en": {
+    "name": "Neo-Babylonian style",
+    "period": "7th–6th centuries BC",
+    "region": "Mesopotamia",
+    "example": "Ishtar Gate",
+    "place": "Babylon, Iraq",
+    "description": "Rows of bulls and dragons stride across the blue surface of the gate. The Processional Way passed through it to the sacred centre of the city. Part of the ensemble has been reconstructed in Berlin.",
+    "innovation": "Craftsmen divided the figures into brick-sized sections. They moulded, fired and glazed the bricks, then laid them so that each animal’s outline continued across the joints."
+  },
+  "wikipedia": [
+    "Ishtar Gate",
+    "Ворота Иштар",
+    "Q26082"
+  ],
+  "photo": {
+    "file": "assets/photos/babylon.webp",
+    "author": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Museo_de_P%C3%A9rgamo_05.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "nasrid",
+      "note": [
+        "В Вавилоне глазурованные детали составляют фигуры, в Гранаде из них собирают геометрические узоры.",
+        "In Babylon glazed pieces form figures. In Granada they form geometric patterns."
+      ]
+    }
+  ],
+  "legacyYear": -626,
+  "date": {
+    "ru": "Около 575 г. до н. э.",
+    "en": "c. 575 BCE",
+    "source": "https://smarthistory.org/ishtar-gate/"
+  }
+}

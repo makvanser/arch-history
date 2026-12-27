@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "ottoman",
+  "year": 1568,
+  "source": "https://whc.unesco.org/en/list/1366",
+  "wiki": "Selimiye Mosque, Edirne",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:ottoman",
+  "ru": {
+    "name": "Османская классика",
+    "period": "XV–XVII века",
+    "region": "Анатолия и Балканы",
+    "example": "Мечеть Селимие",
+    "place": "Эдирне, Турция",
+    "description": "Синан собрал молитвенный зал под единым куполом. Четыре тонких минарета отмечают границы центрального объёма.",
+    "innovation": "Восемь опор принимают нагрузку купола через арки. Отодвигая опоры к краям зала, архитектор освобождает центр для молящихся."
+  },
+  "en": {
+    "name": "Classical Ottoman architecture",
+    "period": "15th–17th centuries",
+    "region": "Anatolia and the Balkans",
+    "example": "Selimiye Mosque",
+    "place": "Edirne, Turkey",
+    "description": "Sinan gathered the prayer hall beneath a single dome. Four slender minarets mark the limits of the central volume.",
+    "innovation": "Arches transfer the weight of the dome to eight piers. By moving the piers towards the edges of the hall, Sinan left the centre open for worshippers."
+  },
+  "wikipedia": [
+    "Selimiye Mosque, Edirne",
+    "Селимие (мечеть)",
+    "Q184534"
+  ],
+  "photo": {
+    "file": "assets/photos/ottoman.webp",
+    "author": "rob Stoeltje from loenen, netherlands",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Selimiye_Mosque_(15051985908)_(cropped).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "byzantine",
+      "note": [
+        "Синан изучал опыт Святой Софии, но в Селимие выбрал восьмиопорную схему.",
+        "Sinan studied Hagia Sophia and chose an eight-pier arrangement for the Selimiye."
+      ]
+    },
+    {
+      "id": "islamic",
+      "note": [
+        "Купольное пространство здесь служит общему намазу, тогда как в Иерусалиме оно выделяет почитаемую скалу.",
+        "Here the dome shelters congregational prayer. In Jerusalem it marks the sacred rock."
+      ]
+    }
+  ],
+  "legacyYear": 1453,
+  "date": {
+    "ru": "1568–1574",
+    "en": "1568–1574",
+    "source": "https://en.wikipedia.org/wiki/Selimiye_Mosque%2C_Edirne"
+  }
+}

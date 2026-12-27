@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "id": "sustainable",
+  "year": 2000,
+  "source": "https://www.bioregional.com/uploads/downloads/The-BedZED-Story_Bioregional_2017.pdf#page=8",
+  "wiki": "BedZED",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:sustainable",
+  "ru": {
+    "name": "Устойчивая архитектура",
+    "period": "С 1970-х годов",
+    "region": "Международное направление",
+    "example": "Экоквартал BedZED",
+    "place": "Лондон, Великобритания",
+    "description": "В квартале объединили жильё и рабочие помещения, уделив особое внимание расходу энергии. Выступающие над кровлей цветные колпаки показывают направление ветра.",
+    "innovation": "Поворачивающиеся устройства используют ветер для притока свежего воздуха и вытяжки. Теплообменник передаёт часть тепла выходящего потока входящему."
+  },
+  "en": {
+    "name": "Sustainable architecture",
+    "period": "From the 1970s",
+    "region": "International movement",
+    "example": "BedZED eco-neighbourhood",
+    "place": "London, United Kingdom",
+    "description": "The development combines homes and workspaces with particular attention to energy use. Colourful cowls rising above the roof indicate wind direction.",
+    "innovation": "The rotating cowls harness the wind to draw in fresh air and exhaust stale air. A heat exchanger transfers some of the heat from the outgoing air to the incoming stream."
+  },
+  "wikipedia": [
+    "BedZED",
+    "Зелёное строительство",
+    "Q668908",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/sustainable.webp",
+    "author": "Tom Chance",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:BedZED_2007.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "tropical",
+      "note": [
+        "В обоих случаях архитектура использует движение воздуха. В британском климате особенно важно сохранить тепло.",
+        "Both designs use air movement. Retaining heat is especially important in the British climate."
+      ]
+    }
+  ],
+  "legacyYear": 1970,
+  "date": {
+    "ru": "2000–2002",
+    "en": "2000–2002",
+    "source": "https://en.wikipedia.org/wiki/BedZED"
+  }
+}

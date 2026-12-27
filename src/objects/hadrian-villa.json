@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "hadrian-villa",
+  "year": 118,
+  "source": "https://whc.unesco.org/en/list/907/",
+  "wiki": "Hadrian's Villa",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:hadrian-villa",
+  "ru": {
+    "name": "Вилла Адриана",
+    "period": "118–138 гг. н. э.",
+    "region": "Принципат Адриана",
+    "example": "Загородная резиденция Адриана",
+    "place": "Тиволи, Италия",
+    "description": "Между садами и бассейнами императорской резиденции разбросаны жилые корпуса, термы и павильоны. В так называемом Морском театре за кольцом ионических колонн и каналом скрывается миниатюрная вилла на острове.",
+    "innovation": "У ансамбля была вторая дорожная сеть под землёй. Служебные переходы соединяли разнесённые по склону корпуса. По одним ходили пешком, по другим проезжали повозки, поэтому грузы можно было доставлять в обход парадных дворов."
+  },
+  "en": {
+    "name": "Hadrian’s Villa",
+    "period": "118–138 CE",
+    "region": "Principate of Hadrian",
+    "example": "Hadrian’s country residence",
+    "place": "Tivoli, Italy",
+    "description": "Residential quarters, baths and pavilions are scattered among the gardens and pools of the imperial retreat. At the so-called Maritime Theatre a ring of Ionic columns and a canal enclose a miniature villa on an island.",
+    "innovation": "A second road network ran underground. Service passages connected buildings spread across the hillside. Some were for pedestrians and others took carts, so deliveries could bypass the formal courtyards."
+  },
+  "wikipedia": [
+    "Hadrian's Villa",
+    "Вилла Адриана",
+    "Q272777"
+  ],
+  "photo": {
+    "file": "assets/photos/hadrian-villa.webp",
+    "author": "FrDr",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Villa_Hadriana_(Villa_Adriana_Tivoli)_1000_03.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pantheon",
+      "note": [
+        "В Пантеоне круг очерчивает единый зал. В Морском театре Тиволи концентрические кольца отделяют жилые комнаты от внешнего мира.",
+        "A circle defines a single hall in the Pantheon. In the Maritime Theatre at Tivoli, concentric rings separate the living quarters from the outside world."
+      ]
+    },
+    {
+      "id": "caracalla",
+      "note": [
+        "Сеть служебных дорог под виллой можно сравнить с подземными галереями терм, куда на повозках доставляли топливо.",
+        "The service roads beneath the villa invite comparison with the underground galleries at the baths, where carts delivered fuel."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "118–138 гг. н. э.",
+    "en": "118–138 CE",
+    "source": "https://villae.cultura.gov.it/en/the-locations/villa-adriana/"
+  }
+}

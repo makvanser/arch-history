@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "apadana",
+  "year": -515,
+  "area": "ancient",
+  "source": "https://www.iranicaonline.org/articles/persepolis/",
+  "type": "palace",
+  "wiki": "Apadana",
+  "era": 10,
+  "culture": "iran",
+  "geometry": "bob:apadana",
+  "ru": {
+    "name": "Ападана Персеполя",
+    "example": "Ападана Персеполя",
+    "place": "Персеполь, Иран",
+    "period": "Конец VI – первая половина V в. до н. э.",
+    "history": "Дарий I начал строительство дворца для царских приёмов, а при его сыне Ксерксе работы продолжились. Здание стояло на подиуме примерно на три метра выше прилегающего двора. На рельефах северной и восточной лестниц делегации народов державы несут царю дары.",
+    "structure": "Кровлю квадратного зала со стороной около 60 метров несли шесть рядов по шесть колонн. Ещё по двенадцать колонн стояли в трёх портиках. В западном портике концы деревянных балок опирались на каменные капители с парными фигурами быков.",
+    "legacy": "Деревянная кровля погибла при пожаре Персеполя в 330 году до н. э. Число стоящих колонн продолжало уменьшаться и спустя столетия. Рисунки путешественников 1619 года показывают двадцать колонн, а в 1977 году реставраторы собрали четырнадцатую в восточном портике.",
+    "region": "Древний мир",
+    "description": "Дарий I начал строительство дворца для царских приёмов, а при его сыне Ксерксе работы продолжились. Здание стояло на подиуме примерно на три метра выше прилегающего двора. На рельефах северной и восточной лестниц делегации народов державы несут царю дары.",
+    "innovation": "Кровлю квадратного зала со стороной около 60 метров несли шесть рядов по шесть колонн. Ещё по двенадцать колонн стояли в трёх портиках. В западном портике концы деревянных балок опирались на каменные капители с парными фигурами быков."
+  },
+  "en": {
+    "name": "Apadana of Persepolis",
+    "example": "Apadana of Persepolis",
+    "place": "Persepolis, Iran",
+    "period": "Late 6th–first half of the 5th century BCE",
+    "history": "Darius I began the royal audience palace and work continued under his son Xerxes. A podium raised the building about three metres above the adjoining court. On the north and east staircases reliefs show delegations from across the empire bringing gifts to the king.",
+    "structure": "Six rows of six columns carried the roof of the square hall, about 60 metres across. Three porticoes added twelve columns apiece. In the western portico the ends of the timber beams rested on stone capitals carved with paired bulls.",
+    "legacy": "The timber roof perished in the fire at Persepolis in 330 BCE. The number of standing columns continued to dwindle centuries later. Travellers’ drawings from 1619 show twenty, while in 1977 conservators reassembled a fourteenth column in the eastern portico.",
+    "region": "Ancient world",
+    "description": "Darius I began the royal audience palace and work continued under his son Xerxes. A podium raised the building about three metres above the adjoining court. On the north and east staircases reliefs show delegations from across the empire bringing gifts to the king.",
+    "innovation": "Six rows of six columns carried the roof of the square hall, about 60 metres across. Three porticoes added twelve columns apiece. In the western portico the ends of the timber beams rested on stone capitals carved with paired bulls."
+  },
+  "wikipedia": [
+    "Apadana",
+    "Ападана",
+    "Q617256"
+  ],
+  "photo": {
+    "file": "assets/photos/apadana.webp",
+    "author": "Nima Boroumand",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:APADANA_PLACES.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "persia",
+      "type": "compare",
+      "note": [
+        "От ворот Всех стран посетители выходили на площадь у Ападаны. Две парадные лестницы соединяли эту площадь с приподнятым залом приёмов.",
+        "The Gate of All Lands opened onto a court beside the Apadana. Two monumental stairways linked this court to the raised audience hall."
+      ]
+    }
+  ]
+}

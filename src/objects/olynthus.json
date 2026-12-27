@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "olynthus",
+  "year": -430,
+  "area": "greece",
+  "source": "https://sites.lsa.umich.edu/olynthos-project/olynthian-houses/",
+  "type": "house",
+  "wiki": "Olynthus",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:olynthus",
+  "ru": {
+    "name": "Жилые кварталы Олинфа",
+    "example": "Жилые кварталы Олинфа",
+    "place": "Халкидики, Греция",
+    "period": "Конец V в. — 348 г. до н. э.",
+    "history": "Когда население Олинфа выросло, на Северном холме разбили прямоугольную сетку кварталов. Жилые дома заняли участки между параллельными улицами. В 348 году до н. э. войска Филиппа II Македонского взяли город, и прежняя плотная застройка здесь уже не восстановилась.",
+    "structure": "В центре или у южного края дома оставляли открытый двор. Крытая галерея вдоль него, пастада, служила проходом сразу в несколько комнат. От деревянных лестниц на верхний этаж порой уцелела лишь каменная нижняя ступень. В некоторых комнатах сохранились выложенные галькой мозаики.",
+    "legacy": "В 1920–1930-х годах раскопали почти сто домов, но одни планы редко говорят, чем занимались в комнатах. С 2014 года исследователи заново изучают один дом, собирая даже мельчайшие остатки с полов, со стороны улицы и в переулке за домом.",
+    "region": "Греческий мир",
+    "description": "Когда население Олинфа выросло, на Северном холме разбили прямоугольную сетку кварталов. Жилые дома заняли участки между параллельными улицами. В 348 году до н. э. войска Филиппа II Македонского взяли город, и прежняя плотная застройка здесь уже не восстановилась.",
+    "innovation": "В центре или у южного края дома оставляли открытый двор. Крытая галерея вдоль него, пастада, служила проходом сразу в несколько комнат. От деревянных лестниц на верхний этаж порой уцелела лишь каменная нижняя ступень. В некоторых комнатах сохранились выложенные галькой мозаики."
+  },
+  "en": {
+    "name": "Housing at Olynthus",
+    "example": "Housing at Olynthus",
+    "place": "Chalkidiki, Greece",
+    "period": "Late 5th century – 348 BCE",
+    "history": "As Olynthus grew, its inhabitants laid out a rectangular grid of blocks on the North Hill. Houses filled the plots between parallel streets. Philip II of Macedon captured the city in 348 BCE, and the densely built neighbourhood never recovered.",
+    "structure": "An open court occupied the centre or south side of a house. A covered gallery, the pastas, provided access to several rooms along the court. Sometimes only the stone base of a wooden stair to the upper floor survives. Pebble mosaics remain in some rooms.",
+    "legacy": "Excavations in the 1920s and 1930s exposed nearly a hundred houses, but plans alone rarely reveal how rooms were used. Since 2014 researchers have examined a house in detail, collecting even minute debris from its floors, the street in front and the lane behind it.",
+    "region": "Greek world",
+    "description": "As Olynthus grew, its inhabitants laid out a rectangular grid of blocks on the North Hill. Houses filled the plots between parallel streets. Philip II of Macedon captured the city in 348 BCE, and the densely built neighbourhood never recovered.",
+    "innovation": "An open court occupied the centre or south side of a house. A covered gallery, the pastas, provided access to several rooms along the court. Sometimes only the stone base of a wooden stair to the upper floor survives. Pebble mosaics remain in some rooms."
+  },
+  "wikipedia": [
+    "Olynthus",
+    "Олинф (город)",
+    "Q1141669"
+  ],
+  "photo": {
+    "file": "assets/photos/olynthus.webp",
+    "author": "original file by User:Christaras A",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Olynthos-mosaic-floor.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pompeii",
+      "type": "compare",
+      "note": [
+        "В Олинфе комнаты выходят к двору с крытой галереей. В помпейском доме Фавна похожую задачу решают два атрия и два перистиля.",
+        "At Olynthus rooms open onto a courtyard with a roofed gallery. The House of the Faun in Pompeii distributes rooms around two atria and two peristyles."
+      ]
+    }
+  ]
+}

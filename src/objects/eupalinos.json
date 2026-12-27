@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "eupalinos",
+  "year": -550,
+  "area": "greece",
+  "source": "https://www.itia.ntua.gr/ahw/work/81/",
+  "type": "water",
+  "wiki": "Tunnel of Eupalinos",
+  "era": 1,
+  "culture": "greece",
+  "geometry": "bob:eupalinos",
+  "ru": {
+    "name": "Тоннель Эвпалина",
+    "example": "Тоннель Эвпалина",
+    "place": "Самос, Греция",
+    "period": "Середина VI в. до н. э.",
+    "history": "Чтобы доставить воду к древнему городу Самосу на южном берегу острова, строителям предстояло пересечь гору Кастро. Геродот назвал руководителя работ, Эвпалина из Мегары, и отметил редкую для своего времени особенность проекта. Проходчики двигались навстречу друг другу с двух сторон горы.",
+    "structure": "Основной ход длиной 1036 метров имеет почти квадратное сечение со стороной около 1,8 метра. Вдоль одной стороны в полу вырубили узкую траншею глубиной от двух до девяти метров. Уклон дна траншеи обеспечивал движение воды в глиняных трубах, тогда как основной ход оставался почти горизонтальным.",
+    "legacy": "По разной форме каменной крепи различают архаические участки и позднейший ремонт римского времени. В 1882 году жители острова попытались вновь пустить воду. В 1970-х годах Немецкий археологический институт расчистил и исследовал древнюю выработку.",
+    "region": "Греческий мир",
+    "description": "Чтобы доставить воду к древнему городу Самосу на южном берегу острова, строителям предстояло пересечь гору Кастро. Геродот назвал руководителя работ, Эвпалина из Мегары, и отметил редкую для своего времени особенность проекта. Проходчики двигались навстречу друг другу с двух сторон горы.",
+    "innovation": "Основной ход длиной 1036 метров имеет почти квадратное сечение со стороной около 1,8 метра. Вдоль одной стороны в полу вырубили узкую траншею глубиной от двух до девяти метров. Уклон дна траншеи обеспечивал движение воды в глиняных трубах, тогда как основной ход оставался почти горизонтальным."
+  },
+  "en": {
+    "name": "Tunnel of Eupalinos",
+    "example": "Tunnel of Eupalinos",
+    "place": "Samos, Greece",
+    "period": "Mid-6th century BCE",
+    "history": "To bring water to the ancient town of Samos on the island’s south coast, the builders had to cross Mount Kastro. Herodotus named the engineer, Eupalinos of Megara, and drew attention to an unusual feature of the project. Crews worked towards each other from opposite sides of the mountain.",
+    "structure": "The main passage runs for 1,036 metres and is roughly square in section, about 1.8 metres on each side. A narrow trench cut along one edge of its floor varies from two to nine metres in depth. Its sloping bed carried clay water pipes while the main passage remained nearly level.",
+    "legacy": "Differences in the stone lining distinguish Archaic work from repairs made in Roman times. Islanders tried to bring the aqueduct back into service in 1882. In the 1970s the German Archaeological Institute cleared and studied the ancient passage.",
+    "region": "Greek world",
+    "description": "To bring water to the ancient town of Samos on the island’s south coast, the builders had to cross Mount Kastro. Herodotus named the engineer, Eupalinos of Megara, and drew attention to an unusual feature of the project. Crews worked towards each other from opposite sides of the mountain.",
+    "innovation": "The main passage runs for 1,036 metres and is roughly square in section, about 1.8 metres on each side. A narrow trench cut along one edge of its floor varies from two to nine metres in depth. Its sloping bed carried clay water pipes while the main passage remained nearly level."
+  },
+  "wikipedia": [
+    "Tunnel of Eupalinos",
+    "Эвпалинов тоннель",
+    "Q955894"
+  ],
+  "photo": {
+    "file": "assets/photos/eupalinos.webp",
+    "author": "Moumouza at English Wikipedia",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Eupalinian_aqueduct.JPG",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "aqueduct",
+      "type": "compare",
+      "note": [
+        "На Самосе инженеры прошли сквозь гору, а у Нима подняли канал над долиной. В обоих случаях вода должна была течь самотёком.",
+        "On Samos engineers cut through a mountain. At Nîmes they carried a channel across a valley. Both solutions kept water flowing by gravity."
+      ]
+    }
+  ]
+}

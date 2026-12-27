@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "high-tech",
+  "year": 1981,
+  "source": "https://historicengland.org.uk/listing/the-list/list-entry/1405493",
+  "wiki": "Lloyd's building",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:high-tech",
+  "ru": {
+    "name": "Хай-тек",
+    "period": "С 1970-х годов",
+    "region": "Великобритания",
+    "example": "Здание «Ллойдс»",
+    "place": "Лондон, Великобритания",
+    "description": "Ричард Роджерс и его команда показали с улицы лифты, лестницы и воздуховоды. Внутри торговые этажи окружают высокий остеклённый атриум.",
+    "innovation": "Шесть служебных башен вынесены за пределы основного объёма. Так инженерное оборудование можно обслуживать отдельно, а рабочие площади свободнее перепланировать."
+  },
+  "en": {
+    "name": "High-tech architecture",
+    "period": "From the 1970s",
+    "region": "Great Britain",
+    "example": "Lloyd’s Building",
+    "place": "London, United Kingdom",
+    "description": "Richard Rogers and his team made lifts, stairs and air ducts visible from the street. Inside, trading floors surround a tall glazed atrium.",
+    "innovation": "Six service towers stand outside the main volume. This allows separate maintenance of building services and gives occupants greater freedom to reconfigure workspaces."
+  },
+  "wikipedia": [
+    "Lloyd's building",
+    "Хай-тек (стиль)",
+    "Q1814818",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/high-tech.webp",
+    "author": "Stephen Richards",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lloyds_building_taken_2011.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "industrial",
+      "note": [
+        "Узлы заводского здания становятся частью облика делового центра.",
+        "Elements of factory construction become visible features of a commercial building."
+      ]
+    },
+    {
+      "id": "metabolism",
+      "note": [
+        "Отделение заменяемых частей от постоянной структуры объединяет оба подхода.",
+        "Both approaches separate replaceable components from the permanent structure."
+      ]
+    }
+  ],
+  "legacyYear": 1970,
+  "date": {
+    "ru": "1981–1986",
+    "en": "1981–1986",
+    "source": "https://historicengland.org.uk/listing/the-list/list-entry/1405493"
+  }
+}

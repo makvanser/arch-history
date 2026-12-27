@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "porta-nigra",
+  "year": 170,
+  "area": "rome",
+  "source": "https://www.trier-info.de/en/places-of-interest/porta-nigra",
+  "type": "fort",
+  "wiki": "Porta Nigra",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:porta-nigra",
+  "ru": {
+    "name": "Порта-Нигра",
+    "example": "Порта-Нигра",
+    "place": "Трир, Германия",
+    "period": "Около 170 года н. э.",
+    "history": "На северном подходе к Августе Треверов около 170 года возвели одни из четырёх городских ворот. Античное название неизвестно. Привычное «Чёрные ворота» появилось в Средние века, когда светлый песчаник местных каменоломен уже потемнел на открытом воздухе. С 1986 года ворота входят в число объектов Всемирного наследия ЮНЕСКО в Трире.",
+    "structure": "Массивные блоки укладывали без раствора и соединяли железными скобами, заливая гнёзда свинцом. Две выступающие башни шириной около десяти метров каждая фланкировали парные проезды. Между наружными и внутренними воротами оставался открытый двор, за которым можно было наблюдать из верхних галерей.",
+    "legacy": "В XI веке в восточной башне жил отшельник Симеон. После его смерти ворота превратили в церковь, что уберегло сооружение от разборки на камень. В 1804 году Наполеон распорядился удалить поздние пристройки, но романская апсида уцелела.",
+    "region": "Древний Рим",
+    "description": "На северном подходе к Августе Треверов около 170 года возвели одни из четырёх городских ворот. Античное название неизвестно. Привычное «Чёрные ворота» появилось в Средние века, когда светлый песчаник местных каменоломен уже потемнел на открытом воздухе. С 1986 года ворота входят в число объектов Всемирного наследия ЮНЕСКО в Трире.",
+    "innovation": "Массивные блоки укладывали без раствора и соединяли железными скобами, заливая гнёзда свинцом. Две выступающие башни шириной около десяти метров каждая фланкировали парные проезды. Между наружными и внутренними воротами оставался открытый двор, за которым можно было наблюдать из верхних галерей."
+  },
+  "en": {
+    "name": "Porta Nigra",
+    "example": "Porta Nigra",
+    "place": "Trier, Germany",
+    "period": "Around 170 CE",
+    "history": "Around 170 CE builders erected one of the four gates of Augusta Treverorum on the northern approach to the city. Its Roman name is unknown. The familiar name Black Gate dates from the Middle Ages, by which time the pale local sandstone had darkened outdoors. Since 1986 the gate has formed part of Trier’s UNESCO World Heritage property.",
+    "structure": "Builders laid massive blocks without mortar and joined them with iron clamps set in lead. Two projecting towers, each about ten metres wide, flanked twin passages. An open courtyard between the outer and inner gates could be watched from galleries above.",
+    "legacy": "In the eleventh century a hermit named Simeon lived in the eastern tower. Conversion to a church after his death helped save the gate from quarrying. Napoleon ordered the removal of later additions in 1804, but the Romanesque apse survives.",
+    "region": "Ancient Rome",
+    "description": "Around 170 CE builders erected one of the four gates of Augusta Treverorum on the northern approach to the city. Its Roman name is unknown. The familiar name Black Gate dates from the Middle Ages, by which time the pale local sandstone had darkened outdoors. Since 1986 the gate has formed part of Trier’s UNESCO World Heritage property.",
+    "innovation": "Builders laid massive blocks without mortar and joined them with iron clamps set in lead. Two projecting towers, each about ten metres wide, flanked twin passages. An open courtyard between the outer and inner gates could be watched from galleries above."
+  },
+  "wikipedia": [
+    "Porta Nigra",
+    "Порта-Нигра",
+    "Q152339"
+  ],
+  "photo": {
+    "file": "assets/photos/porta-nigra.webp",
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Porta_Nigra_morgens_(100MP).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "constantine",
+      "type": "compare",
+      "note": [
+        "У арки Константина проёмы служили торжественному проходу. В Трире два ряда ворот ограничивали доступ в город.",
+        "Constantine’s arch framed ceremonial passage. At Trier two lines of gates controlled access to the city."
+      ]
+    }
+  ]
+}

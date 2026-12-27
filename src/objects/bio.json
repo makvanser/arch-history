@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "bio",
+  "year": 2008,
+  "source": "https://www.jeannouvel.com/en/projects/one-central-park/",
+  "wiki": "One Central Park",
+  "era": 8,
+  "culture": "contemporary",
+  "geometry": "bob:bio",
+  "ru": {
+    "name": "Биофильная архитектура",
+    "period": "С конца XX века",
+    "region": "Австралия и мир",
+    "example": "Уан Сентрал Парк",
+    "place": "Сидней, Австралия",
+    "description": "Жан Нувель и ботаник Патрик Блан перенесли растительность соседнего парка на фасады жилых башен. Растения образуют полосы на балконах и плотные вертикальные сады.",
+    "innovation": "Система подвижных зеркал направляет солнечный свет на отражатели под выступающей консолью. Лучи попадают на участки внизу, которые иначе оставались бы в тени."
+  },
+  "en": {
+    "name": "Biophilic architecture",
+    "period": "From the late 20th century",
+    "region": "Australia and worldwide",
+    "example": "One Central Park",
+    "place": "Sydney, Australia",
+    "description": "Jean Nouvel and botanist Patrick Blanc extended the greenery of a neighbouring park onto the façades of residential towers. Plants form bands along balconies and dense vertical gardens.",
+    "innovation": "A system of moving mirrors directs sunlight towards reflectors beneath a projecting cantilever. The light reaches areas below that would otherwise remain in shadow."
+  },
+  "wikipedia": [
+    "One Central Park",
+    "Биофилия",
+    "Q25182912",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/bio.webp",
+    "author": "Sardaka",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:(1)Central_building_Broadway_Sydney-1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "tropical",
+      "note": [
+        "Растения работают как живой слой фасада, смягчающий прямое солнечное освещение.",
+        "Plants form a living layer on the façade, softening direct sunlight."
+      ]
+    },
+    {
+      "id": "high-tech",
+      "note": [
+        "Устройства управления солнечным светом стали видимой частью силуэта.",
+        "Devices that control sunlight become a visible part of the silhouette."
+      ]
+    }
+  ],
+  "legacyYear": 1980,
+  "date": {
+    "ru": "2008–2014, проект и строительство",
+    "en": "2008–2014, design and construction",
+    "source": "https://www.jeannouvel.com/en/projects/one-central-park/"
+  }
+}

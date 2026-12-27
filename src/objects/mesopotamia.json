@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "mesopotamia",
+  "year": -2100,
+  "source": "https://smarthistory.org/ziggurat-of-ur/",
+  "wiki": "Ziggurat of Ur",
+  "era": 10,
+  "culture": "near-east",
+  "geometry": "ziggurat",
+  "ru": {
+    "name": "Шумерские зиккураты",
+    "period": "XXI в. до н. э.",
+    "region": "Месопотамия",
+    "example": "Зиккурат в Уре",
+    "place": "Ур, Ирак",
+    "description": "Три лестницы сходятся у входа на верхнюю террасу. Древние жители города посвятили зиккурат богу Луны Нанне. Часть видимого сегодня фасада восстановлена.",
+    "innovation": "Внутри лежит высушенный на солнце кирпич. От дождя его защищала оболочка из обожжённого кирпича на битумном растворе. Через специальные отверстия из кладки могла уходить влага."
+  },
+  "en": {
+    "name": "Sumerian ziggurats",
+    "period": "21st century BC",
+    "region": "Mesopotamia",
+    "example": "Ziggurat of Ur",
+    "place": "Ur, Iraq",
+    "description": "Three stairways converge at the entrance to the upper terrace. The ancient inhabitants dedicated the ziggurat to Nanna, the moon god. Part of the façade visible today is a reconstruction.",
+    "innovation": "A casing of fired bricks laid in bitumen mortar shielded the sun-dried brick core from rain. Special openings allowed moisture to escape from the masonry."
+  },
+  "wikipedia": [
+    "Ziggurat of Ur",
+    "Зиккурат в Уре",
+    "Q202927"
+  ],
+  "photo": {
+    "file": "assets/photos/mesopotamia.webp",
+    "author": "Tla2006 at English Wikipedia",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "assyria",
+      "type": "compare",
+      "note": [
+        "В Уре на возвышение подняли святилище, в Дур-Шаррукине на террасе разместили царский дворец.",
+        "At Ur a shrine stood on a raised platform. At Dur-Sharrukin a terrace supported the royal palace."
+      ]
+    },
+    {
+      "id": "babylon",
+      "type": "compare",
+      "note": [
+        "В Уре кирпичная оболочка защищала массив, в Вавилоне она стала ещё и цветным рельефом.",
+        "At Ur the brick casing protected the core. At Babylon it also carried colourful reliefs."
+      ]
+    }
+  ],
+  "shortName": [
+    "Зиккурат Ура",
+    "Ziggurat of Ur"
+  ],
+  "date": {
+    "ru": "Около 2100 г. до н. э.",
+    "en": "c. 2100 BCE",
+    "source": "https://smarthistory.org/ziggurat-of-ur/"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "russian-revival",
+  "year": 1875,
+  "source": "https://depts.washington.edu/silkroad/museums/gim/gim.html",
+  "wiki": "State Historical Museum",
+  "era": 6,
+  "culture": "russia",
+  "geometry": "bob:russian-revival",
+  "ru": {
+    "name": "Русский стиль",
+    "period": "XIX — начало XX века",
+    "region": "Россия",
+    "example": "Государственный исторический музей",
+    "place": "Москва, Россия",
+    "description": "Краснокирпичный музей замыкает одну из сторон Красной площади. Владимир Шервуд и Анатолий Семёнов дали современному общественному зданию силуэт древнерусских палат.",
+    "innovation": "Группы высоких башен отмечают углы, а пониженные части между ними сохраняют ритм городской застройки. Мотивы старых построек повторены и в оформлении исторических залов."
+  },
+  "en": {
+    "name": "Russian Revival",
+    "period": "19th to early 20th century",
+    "region": "Russia",
+    "example": "State Historical Museum",
+    "place": "Moscow, Russia",
+    "description": "The red-brick museum closes one end of Red Square. Vladimir Sherwood and Anatoly Semyonov gave a modern public building the silhouette of a medieval Russian palace.",
+    "innovation": "Clusters of tall towers mark the corners. Lower sections between them maintain the rhythm of the streetscape. Motifs from earlier buildings reappear in the historical galleries."
+  },
+  "wikipedia": [
+    "State Historical Museum",
+    "Государственный исторический музей",
+    "Q1140429"
+  ],
+  "photo": {
+    "file": "assets/photos/russian-revival.webp",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museo_Estatal_de_Historia,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_49.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "tent",
+      "note": [
+        "Шатровая форма из церковного зодчества стала частью силуэта музея.",
+        "The tent roof of Russian churches became part of the museum’s silhouette."
+      ]
+    },
+    {
+      "id": "eclecticism",
+      "note": [
+        "Выбор исторических мотивов помогает показать назначение здания.",
+        "The choice of historical motifs signals the building’s purpose."
+      ]
+    }
+  ],
+  "legacyYear": 1830,
+  "date": {
+    "ru": "1875–1881, открыт в 1883 г.",
+    "en": "1875–1881, opened in 1883",
+    "source": "https://en.wikipedia.org/wiki/State_Historical_Museum"
+  }
+}

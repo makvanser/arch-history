@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "red-pyramid",
+  "year": -2590,
+  "area": "ancient",
+  "source": "https://egymonuments.gov.eg/monuments/the-red-pyramid/",
+  "type": "funerary",
+  "wiki": "Red Pyramid",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "bob:red-pyramid",
+  "ru": {
+    "name": "Красная пирамида",
+    "example": "Красная пирамида",
+    "place": "Дахшур, Египет",
+    "period": "XXVI в. до н. э.",
+    "history": "Снофру начал строительство северной пирамиды Дахшура после Ломаной. Её грани от основания до вершины сохраняют уклон около 43°, близкий к уклону верхней части предшественницы. При высоте около 105 метров это самая высокая пирамида Дахшура.",
+    "structure": "Узкий ход от входа в северной грани спускается к первой камере с высоким ступенчатым перекрытием. Вторая лежит под вершиной пирамиды. Из неё проход, начинающийся высоко в южной стене, ведёт в третье помещение, которое считают погребальной камерой.",
+    "legacy": "Современное название связано с красноватым цветом блоков ядра. Первоначально их закрывал белый известняк из каменоломен Туры. В Средние века большую часть этой облицовки разобрали и использовали в других постройках.",
+    "region": "Древний мир",
+    "description": "Снофру начал строительство северной пирамиды Дахшура после Ломаной. Её грани от основания до вершины сохраняют уклон около 43°, близкий к уклону верхней части предшественницы. При высоте около 105 метров это самая высокая пирамида Дахшура.",
+    "innovation": "Узкий ход от входа в северной грани спускается к первой камере с высоким ступенчатым перекрытием. Вторая лежит под вершиной пирамиды. Из неё проход, начинающийся высоко в южной стене, ведёт в третье помещение, которое считают погребальной камерой."
+  },
+  "en": {
+    "name": "Red Pyramid",
+    "example": "Red Pyramid",
+    "place": "Dahshur, Egypt",
+    "period": "26th century BCE",
+    "history": "Sneferu began the northern pyramid at Dahshur after the Bent Pyramid. Its faces rise at a uniform angle of about 43°, close to the upper slope of its predecessor. About 105 metres high, it is the tallest pyramid at Dahshur.",
+    "structure": "A narrow passage descends from the north face to the first chamber beneath a tall corbelled roof. The second chamber lies directly below the apex. A passage high in its south wall leads to a third room, generally identified as the burial chamber.",
+    "legacy": "The modern name comes from the reddish blocks of the core. White limestone from the Tura quarries originally concealed them. In the Middle Ages builders stripped away most of this casing for reuse elsewhere.",
+    "region": "Ancient world",
+    "description": "Sneferu began the northern pyramid at Dahshur after the Bent Pyramid. Its faces rise at a uniform angle of about 43°, close to the upper slope of its predecessor. About 105 metres high, it is the tallest pyramid at Dahshur.",
+    "innovation": "A narrow passage descends from the north face to the first chamber beneath a tall corbelled roof. The second chamber lies directly below the apex. A passage high in its south wall leads to a third room, generally identified as the burial chamber."
+  },
+  "wikipedia": [
+    "Red Pyramid",
+    "Розовая пирамида",
+    "Q135332"
+  ],
+  "photo": {
+    "file": "assets/photos/red-pyramid.webp",
+    "author": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rote_Pyramide_(Dahschur)_04.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "giza",
+      "type": "compare",
+      "note": [
+        "И здесь, и в Гизе поверх местного камня укладывали белую облицовку из Туры. После её разборки стали видны различия в кладке ядра.",
+        "At both Dahshur and Giza, white Tura limestone covered local stone. The loss of the casing exposed differences in the core masonry."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "armenia",
+  "year": 989,
+  "source": "https://www.wmf.org/projects/ani-cathedral",
+  "wiki": "Cathedral of Ani",
+  "era": 3,
+  "culture": "caucasus",
+  "geometry": "bob:armenia",
+  "ru": {
+    "name": "Армения Багратидов",
+    "period": "IX–XI вв.",
+    "region": "Кавказ",
+    "example": "Кафедральный собор Ани",
+    "place": "Ани, Турция",
+    "description": "На каменных стенах бывшей армянской столицы видны узкие арки на парных колонках. Внутри собора зодчего Трдата купол утрачен, зато хорошо читается устройство его опор.",
+    "innovation": "Каждый из четырёх устоев составлен из нескольких выступающих частей. Они подхватывают арки разной высоты. В плане этот пучок опор отмечает углы центрального квадрата."
+  },
+  "en": {
+    "name": "Bagratid Armenia",
+    "period": "9th–11th centuries",
+    "region": "Caucasus",
+    "example": "Cathedral of Ani",
+    "place": "Ani, Türkiye",
+    "description": "Narrow arches on paired colonnettes articulate the stone walls in the former Armenian capital. The dome of the cathedral designed by Trdat has been lost, but the structure of its supports remains clear.",
+    "innovation": "Each of the four piers consists of several projecting members that carry arches at different heights. In plan these clusters mark the corners of the central square."
+  },
+  "wikipedia": [
+    "Cathedral of Ani",
+    "Анийский собор",
+    "Q196161"
+  ],
+  "photo": {
+    "file": "assets/photos/armenia.webp",
+    "author": "User: Hansm at wikivoyage shared",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ani-Cathedral,_Ruine.jpeg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "georgia",
+      "note": [
+        "В Ани и Мцхете ритм узких декоративных арок объединяет большие плоскости каменных стен.",
+        "At Ani and Mtskheta the rhythm of narrow decorative arches unifies broad expanses of stone wall."
+      ]
+    }
+  ],
+  "legacyYear": 885,
+  "date": {
+    "ru": "Начат в 989 г.",
+    "en": "Begun in 989",
+    "source": "https://en.wikipedia.org/wiki/Cathedral_of_Ani"
+  }
+}

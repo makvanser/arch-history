@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "sasanian",
+  "year": 540,
+  "source": "https://www.iranicaonline.org/articles/ayvan-e-kesra-palace-of-kosrow-at-ctesiphon/",
+  "wiki": "Taq Kasra",
+  "era": 10,
+  "culture": "iran",
+  "geometry": "bob:sasanian",
+  "ru": {
+    "name": "Сасанидская архитектура",
+    "period": "III–VII вв.",
+    "region": "Месопотамия",
+    "example": "Так-и-Кисра",
+    "place": "Ктесифон, Ирак",
+    "description": "Почти всю высоту дворцового фасада занимает открытый с одной стороны сводчатый зал, айван. О времени его постройки исследователи спорят. Сохранившийся пролёт достигает примерно 25 метров.",
+    "innovation": "Снизу стены постепенно напускают внутрь. Вверху кирпичи поставлены на ребро наклонными рядами. Каждый ряд опирался на предыдущий, поэтому мастера обходились без сплошного деревянного кружала."
+  },
+  "en": {
+    "name": "Sasanian architecture",
+    "period": "3rd–7th centuries AD",
+    "region": "Mesopotamia",
+    "example": "Taq Kasra",
+    "place": "Ctesiphon, Iraq",
+    "description": "A vaulted hall open on one side, known as an iwan, occupies almost the full height of the palace façade. Scholars disagree over its date. The surviving span measures about 25 metres.",
+    "innovation": "The lower walls gradually corbel inwards. Higher up, bricks stand on edge in inclined courses. Each course rested on the previous one, allowing builders to dispense with continuous timber centring."
+  },
+  "wikipedia": [
+    "Taq Kasra",
+    "Таки-Кисра",
+    "Q1486703"
+  ],
+  "photo": {
+    "file": "assets/photos/sasanian.webp",
+    "author": "Safa.daneshvar",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:001125-TaqKasra-Iraq-IMG_7914-2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "seljuk",
+      "note": [
+        "В Исфахане четыре айвана обращены в один двор мечети, здесь один огромный айван господствует на фасаде.",
+        "At Isfahan four iwans face a single mosque courtyard. Here one enormous iwan dominates the façade."
+      ]
+    }
+  ],
+  "legacyYear": 224,
+  "date": {
+    "ru": "Возможно, VI в., после 540 г. Датировка спорна",
+    "en": "Possibly 6th century, after 540. Dating disputed",
+    "source": "https://www.iranicaonline.org/articles/ctesiphon/"
+  }
+}

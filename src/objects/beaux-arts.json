@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "beaux-arts",
+  "year": 1913,
+  "source": "https://grandcentralterminal.com/about/",
+  "wiki": "Grand Central Terminal",
+  "era": 6,
+  "culture": "revival",
+  "geometry": "bob:beaux-arts",
+  "ru": {
+    "name": "Боз-ар",
+    "period": "Середина XIX — начало XX века",
+    "region": "Франция и США",
+    "example": "Центральный вокзал",
+    "place": "Нью-Йорк, США",
+    "description": "Высокий свод и огромные арочные окна придают пассажирскому залу масштаб римских терм. Под ним лежит многоуровневый узел пригородных путей.",
+    "innovation": "Пандусы связывают залы и платформы на разных отметках. Уклон позволяет потоку пассажиров с багажом двигаться между уровнями без лестниц."
+  },
+  "en": {
+    "name": "Beaux-Arts",
+    "period": "Mid-19th to early 20th century",
+    "region": "France and the United States",
+    "example": "Grand Central Terminal",
+    "place": "New York, United States",
+    "description": "A high vault and enormous arched windows give the main concourse the scale of Roman baths. A multilevel network of suburban tracks lies beneath it.",
+    "innovation": "Ramps link concourses and platforms at different heights. Their gentle slopes allow passengers carrying luggage to move between levels without using stairs."
+  },
+  "wikipedia": [
+    "Grand Central Terminal",
+    "Центральный вокзал Нью-Йорка",
+    "Q11290"
+  ],
+  "photo": {
+    "file": "assets/photos/beaux-arts.webp",
+    "author": "Fcb981 / Eric Baetscher",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Image-Grand_central_Station_Outside_Night_2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "eclecticism",
+      "note": [
+        "Исторический декор сочетается с академическим принципом ясного маршрута через главный зал.",
+        "Historical decoration accompanies the academic principle of a clearly defined route through the main hall."
+      ]
+    }
+  ],
+  "legacyYear": 1850,
+  "date": {
+    "ru": "Открыт в 1913 г.",
+    "en": "Opened in 1913",
+    "source": "https://m.grandcentralterminal.com/about/"
+  }
+}

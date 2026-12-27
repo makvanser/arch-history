@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "fabricius",
+  "year": -62,
+  "source": "https://www.turismoroma.it/en/places/pons-fabricius",
+  "wiki": "Pons Fabricius",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "fabricius",
+  "ru": {
+    "name": "Мост Фабриция",
+    "period": "62 г. до н. э.",
+    "region": "Римская республика",
+    "example": "Мост на остров Тиберина",
+    "place": "Рим, Италия",
+    "description": "С левого берега Тибра на остров ведёт мост с двумя широкими каменными арками. Четыре надписи сохранили имя Луция Фабриция, при котором здесь заменили деревянную переправу.",
+    "innovation": "В центральной опоре моста виден третий, узкий проём. Во время паводка вода проходит и сквозь него. Так поток встречает меньшее сопротивление и слабее давит на опору."
+  },
+  "en": {
+    "name": "Pons Fabricius",
+    "period": "62 BCE",
+    "region": "Roman Republic",
+    "example": "Bridge to Tiber Island",
+    "place": "Rome, Italy",
+    "description": "Two broad stone arches span the river from its left bank to Tiber Island. Four inscriptions preserve the name of Lucius Fabricius, the official who oversaw the replacement of a wooden crossing here.",
+    "innovation": "A third, narrower opening pierces the central pier. At flood stage water can pass through it too, reducing resistance to the flow and relieving pressure on the pier."
+  },
+  "wikipedia": [
+    "Pons Fabricius",
+    "Мост Фабричо",
+    "Q944688"
+  ],
+  "photo": {
+    "file": "assets/photos/fabricius.webp",
+    "author": "Pascal Reusch",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ponte_Quattro_Capi.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "aqueduct",
+      "note": [
+        "В Риме по каменным аркам идут пешеходы, а у Нима аркада несёт канал с водой. Пролёты обеих переправ оставляют русло реки свободным для течения.",
+        "Pedestrians cross the stone arches in Rome, while the arcade near Nîmes carries a water channel. The spans of both structures let the river flow beneath them."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "62 г. до н. э.",
+    "en": "62 BCE",
+    "source": "https://www.turismoroma.it/en/node/80265"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "id": "ming",
+  "year": 1406,
+  "source": "https://whc.unesco.org/en/list/439/",
+  "wiki": "Forbidden City",
+  "era": 15,
+  "culture": "east-asia",
+  "geometry": "bob:ming",
+  "ru": {
+    "name": "Архитектура Мин",
+    "period": "XV–XVII века",
+    "region": "Китай",
+    "example": "Запретный город",
+    "place": "Пекин, Китай",
+    "description": "Путь к императору проходит через ворота, дворы и парадные залы на общей оси. Ансамбль заложили при Мин, многие сохранившиеся здания перестроили при Цин.",
+    "innovation": "В деревянном каркасе колонны и балки несут кровлю. Ярусы кронштейнов доугун передают нагрузку широкого свеса на опоры и защищают стены от осадков."
+  },
+  "en": {
+    "name": "Ming architecture",
+    "period": "15th–17th centuries",
+    "region": "China",
+    "example": "Forbidden City",
+    "place": "Beijing, China",
+    "description": "The route to the emperor led through gates, courtyards and ceremonial halls along a single axis. The Ming founded the complex, and the Qing rebuilt many of the structures that survive today.",
+    "innovation": "Timber columns and beams carry the roof. Tiers of interlocking dougong brackets transfer the weight of the broad eaves to the supports, allowing the roof to shelter the walls from rain."
+  },
+  "wikipedia": [
+    "Forbidden City",
+    "Запретный город",
+    "Q80290"
+  ],
+  "photo": {
+    "file": "assets/photos/ming.webp",
+    "author": "Pixelflake",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "china",
+      "note": [
+        "В дворцовом комплексе применена более ранняя китайская традиция стоечно-балочного каркаса.",
+        "The palace complex draws on an earlier Chinese tradition of post-and-beam construction."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "1406–1420",
+    "en": "1406–1420",
+    "source": "https://en.wikipedia.org/wiki/Forbidden_City"
+  }
+}

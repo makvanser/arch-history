@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "id": "cave-temple",
+  "year": 750,
+  "source": "https://asi.nic.in/pages/WorldHeritageElloraCaves",
+  "wiki": "Kailasa Temple, Ellora",
+  "era": 15,
+  "culture": "south-asia",
+  "geometry": "bob:cave-temple",
+  "ru": {
+    "name": "Скальные храмы Индии",
+    "period": "VIII–IX вв.",
+    "region": "Южная Азия",
+    "example": "Храм Кайласанатха",
+    "place": "Эллора, Индия",
+    "description": "Посреди открытого двора стоит храм Шивы с башней, колонными залами и рядами каменных слонов. Главный объём всё ещё составляет одно целое со скалой под ним.",
+    "innovation": "В базальте прорубили глубокие траншеи, отделив будущий храм от склона. Убирая породу сверху вниз, резчики оставляли на месте нужные опоры, стены и выступы кровли."
+  },
+  "en": {
+    "name": "Rock-cut temples of India",
+    "period": "8th–9th centuries",
+    "region": "South Asia",
+    "example": "Kailasanatha Temple",
+    "place": "Ellora, India",
+    "description": "A temple to Shiva with a tower, pillared halls and rows of stone elephants stands in an open courtyard. The main structure remains part of the rock beneath it.",
+    "innovation": "Deep trenches cut into the basalt separated the site of the temple from the hillside. Working downwards, carvers removed rock while leaving the supports, walls and projecting eaves in place."
+  },
+  "wikipedia": [
+    "Kailasa Temple, Ellora",
+    "Кайласанатха",
+    "Q1268562"
+  ],
+  "photo": {
+    "file": "assets/photos/cave-temple.webp",
+    "author": "Rohit14400",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kailasa_Temple_at_Ellora_Caves.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "dravida",
+      "note": [
+        "Башня Кайласанатхи воспроизводит в монолите ярусную композицию южноиндийских храмов.",
+        "The tower of Kailasanatha reproduces the tiered composition of southern Indian temples in a single mass of rock."
+      ]
+    },
+    {
+      "id": "ethiopia",
+      "note": [
+        "И в Эллоре, и в Лалибэле мастера высекали вместе со зданием открытый двор вокруг него.",
+        "At both Ellora and Lalibela craftsmen carved out the open courtyard around each building as they cut the building itself."
+      ]
+    },
+    {
+      "id": "india",
+      "note": [
+        "В обоих случаях маршрут вокруг святыни определяет форму окружающего пространства.",
+        "In both cases the path around the shrine shapes the surrounding space."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около середины VIII в.",
+    "en": "Around the mid-8th century",
+    "source": "https://smarthistory.org/the-multireligious-caves-at-ellora/"
+  }
+}

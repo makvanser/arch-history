@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "art-nouveau",
+  "year": 1892,
+  "source": "https://whc.unesco.org/en/list/1005",
+  "wiki": "Hôtel Tassel",
+  "era": 6,
+  "culture": "art-nouveau",
+  "geometry": "bob:art-nouveau",
+  "ru": {
+    "name": "Модерн (ар-нуво)",
+    "period": "1890–1910-е годы",
+    "region": "Бельгия и Европа",
+    "example": "Особняк Тасселя",
+    "place": "Брюссель, Бельгия",
+    "description": "Виктор Орта продолжил изгиб линии от металлической стойки к перилам и мозаике пола. Пространство лестницы стало центром узкого городского дома.",
+    "innovation": "Тонкие металлические опоры заменяют часть внутренних стен. Верхний свет через остекление попадает в середину глубокого участка."
+  },
+  "en": {
+    "name": "Art Nouveau",
+    "period": "1890s–1910s",
+    "region": "Belgium and wider Europe",
+    "example": "Hôtel Tassel",
+    "place": "Brussels, Belgium",
+    "description": "Victor Horta carried a continuous curve from a metal post into the balustrade and floor mosaic. The staircase became the heart of this narrow townhouse.",
+    "innovation": "Slender metal supports replace some interior walls. Overhead glazing brings daylight into the middle of the deep plot."
+  },
+  "wikipedia": [
+    "Hôtel Tassel",
+    "Особняк Тассель",
+    "Q1881679"
+  ],
+  "photo": {
+    "file": "assets/photos/art-nouveau.webp",
+    "author": "Karl Stas",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Victor_Horta_Hotel_Tassel.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "arts-crafts",
+      "note": [
+        "Архитектор проектирует весь предметный мир дома, вплоть до дверных ручек.",
+        "The architect designed the home’s entire material setting, down to the door handles."
+      ]
+    },
+    {
+      "id": "industrial",
+      "note": [
+        "Металлические детали приобретают вид стеблей и одновременно работают как опоры.",
+        "Metal elements take the form of plant stems while also acting as supports."
+      ]
+    }
+  ],
+  "legacyYear": 1890,
+  "date": {
+    "ru": "1892–1893",
+    "en": "1892–1893",
+    "source": "https://en.wikipedia.org/wiki/H%C3%B4tel_Tassel"
+  }
+}

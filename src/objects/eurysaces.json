@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "eurysaces",
+  "year": -30,
+  "area": "rome",
+  "source": "https://www.turismoroma.it/en/node/1261",
+  "type": "funerary",
+  "wiki": "Tomb of Eurysaces the Baker",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:eurysaces",
+  "ru": {
+    "name": "Гробница пекаря Еврисака",
+    "example": "Гробница пекаря Еврисака",
+    "place": "Рим, Италия",
+    "period": "Около 30–20 годов до н. э.",
+    "history": "Там, где из Рима расходились Лабиканская и Пренестинская дороги, Марк Вергилий Еврисак поставил семейную гробницу. В надписи он назвал себя пекарем и подрядчиком. Повтор текста на нескольких сторонах позволял прочитать его с разных дорог. Сегодня уцелели три стороны этого придорожного памятника.",
+    "structure": "Между дорогами остался участок неправильной формы, и основание получило четыре неравные стороны. Блоки травертина закрывали массив кладки на цоколе из туфа и травертина. Круглые углубления связывают с оборудованием пекарни, а на верхнем фризе различимы операции от обработки зерна до продажи хлеба.",
+    "legacy": "Позднеантичные укрепления скрыли гробницу у ворот Порта-Маджоре. При разборке башен в 1838 году памятник вновь открыли. На утраченном восточном фасаде, возможно, помещался мраморный портрет супругов, который хранится в Капитолийских музеях.",
+    "region": "Древний Рим",
+    "description": "Там, где из Рима расходились Лабиканская и Пренестинская дороги, Марк Вергилий Еврисак поставил семейную гробницу. В надписи он назвал себя пекарем и подрядчиком. Повтор текста на нескольких сторонах позволял прочитать его с разных дорог. Сегодня уцелели три стороны этого придорожного памятника.",
+    "innovation": "Между дорогами остался участок неправильной формы, и основание получило четыре неравные стороны. Блоки травертина закрывали массив кладки на цоколе из туфа и травертина. Круглые углубления связывают с оборудованием пекарни, а на верхнем фризе различимы операции от обработки зерна до продажи хлеба."
+  },
+  "en": {
+    "name": "Tomb of Eurysaces the Baker",
+    "example": "Tomb of Eurysaces the Baker",
+    "place": "Rome, Italy",
+    "period": "Around 30–20 BCE",
+    "history": "Marcus Vergilius Eurysaces built a family tomb where the Via Labicana and Via Praenestina diverged outside Rome. His inscription identifies him as a baker and contractor. Repeating the text on several faces meant travellers could read it from different roads. Three sides of this roadside monument survive.",
+    "structure": "The plot between the roads dictated an irregular four-sided plan. Travertine blocks enclosed a masonry core above a base of tuff and travertine. Scholars connect the circular recesses with bakery equipment, while the frieze above shows stages of production from processing grain to selling bread.",
+    "legacy": "Late Roman fortifications enclosed the tomb at Porta Maggiore. Dismantling the towers in 1838 exposed it again. The marble portrait of a couple now in the Capitoline Museums may once have occupied the missing eastern face.",
+    "region": "Ancient Rome",
+    "description": "Marcus Vergilius Eurysaces built a family tomb where the Via Labicana and Via Praenestina diverged outside Rome. His inscription identifies him as a baker and contractor. Repeating the text on several faces meant travellers could read it from different roads. Three sides of this roadside monument survive.",
+    "innovation": "The plot between the roads dictated an irregular four-sided plan. Travertine blocks enclosed a masonry core above a base of tuff and travertine. Scholars connect the circular recesses with bakery equipment, while the frieze above shows stages of production from processing grain to selling bread."
+  },
+  "wikipedia": [
+    "Tomb of Eurysaces the Baker",
+    "Гробница пекаря Эврисака",
+    "Q56256396"
+  ],
+  "photo": {
+    "file": "assets/photos/eurysaces.webp",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tomb_of_Eurysaces_the_Baker.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "appian-way",
+      "type": "compare",
+      "note": [
+        "Гробница у развилки показывает, почему заказчики памятников ценили участки у оживлённых дорог, подобных Аппиевой.",
+        "The tomb at a fork shows why patrons valued sites along busy roads such as the Appian Way."
+      ]
+    }
+  ]
+}

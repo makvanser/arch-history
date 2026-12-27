@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "georgian",
+  "year": 1767,
+  "source": "https://whc.unesco.org/en/list/428",
+  "wiki": "Royal Crescent",
+  "era": 5,
+  "culture": "classicism",
+  "geometry": "bob:georgian",
+  "ru": {
+    "name": "Георгианский стиль",
+    "period": "XVIII — начало XIX века",
+    "region": "Великобритания",
+    "example": "Королевский полумесяц",
+    "place": "Бат, Великобритания",
+    "description": "Джон Вуд Младший придал тридцати домам вид единого дворца на дуге. Одинаковая линия карниза связывает их в городской ансамбль.",
+    "innovation": "Общий проект диктовал улицу и парадный фасад. Планировку и заднюю часть отдельных домов можно было менять по запросам владельцев."
+  },
+  "en": {
+    "name": "Georgian architecture",
+    "period": "18th to early 19th century",
+    "region": "Great Britain",
+    "example": "Royal Crescent",
+    "place": "Bath, United Kingdom",
+    "description": "John Wood the Younger gave thirty houses the appearance of a single palace sweeping along a curve. A continuous cornice unites the ensemble.",
+    "innovation": "The overall design fixed the street line and formal frontage. Owners could adapt the plans and rear elevations of individual houses to their needs."
+  },
+  "wikipedia": [
+    "Royal Crescent",
+    "Королевский полумесяц",
+    "Q2289728"
+  ],
+  "photo": {
+    "file": "assets/photos/georgian.webp",
+    "author": "Adrian Pingstone",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Royal.crescent.aerial.bath.arp.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "palladian",
+      "note": [
+        "Строгость палладианского фасада перенесли с отдельно стоящей виллы на целую жилую улицу.",
+        "The discipline of the Palladian villa façade extends to an entire residential street."
+      ]
+    }
+  ],
+  "legacyYear": 1714,
+  "date": {
+    "ru": "1767–1774",
+    "en": "1767–1774",
+    "source": "https://en.wikipedia.org/wiki/Royal_Crescent"
+  }
+}

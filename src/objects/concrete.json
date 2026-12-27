@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "id": "concrete",
+  "year": -150,
+  "source": "https://smarthistory.org/italo-roman-building-techniques/",
+  "secondary": "https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209",
+  "type": "industry",
+  "wiki": "Roman concrete",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:concrete",
+  "ru": {
+    "name": "Римский бетон",
+    "period": "Со II века до н. э.",
+    "region": "Древний Рим",
+    "example": "Бетонное ядро гробницы на Аппиевой дороге",
+    "place": "Рим, Италия",
+    "description": "Каменная облицовка гробницы утрачена. Теперь хорошо видно, как в толще стены куски камня разной величины соединены раствором. Эту технику называют opus caementicium.",
+    "innovation": "В известковый раствор укладывали камень, щебень или обломки керамики. Добавка вулканического пепла, пуццоланы, позволяла составу твердеть даже под водой. Форму стены задавала облицовка, а кривизну свода — временные деревянные конструкции.",
+    "history": "Витрувий в I веке до н. э. описал приготовление раствора с предварительно гашённой известью. Однако в Помпеях нашли и другой способ работы. Извержение Везувия в 79 году н. э. прервало строительство, оставив рядом с возводимыми стенами ещё не использованные сухие смеси.",
+    "structure": "Анализ показал, что на этой стройке дроблёную негашёную известь смешивали с вулканическим пеплом до добавления воды. При контакте с водой известь выделяла тепло прямо в растворе. После такого горячего замеса в затвердевшем материале оставались белые пористые включения, богатые кальцием.",
+    "legacy": "Вода, проникающая в мелкую трещину, может переносить кальций из включений. Минералы, выпадающие из раствора, способны частично заполнить щель. Находка объясняет один из механизмов долговечности конкретных образцов. Состав раствора каждой постройки, в том числе гробниц на Аппиевой дороге, требует отдельного исследования."
+  },
+  "en": {
+    "name": "Roman Concrete",
+    "period": "From the 2nd century BCE",
+    "region": "Ancient Rome",
+    "example": "Concrete core of a tomb on the Appian Way",
+    "place": "Rome, Italy",
+    "description": "The tomb has lost its stone facing. The exposed core shows how mortar binds pieces of stone of different sizes within the wall. This building technique is known as opus caementicium.",
+    "innovation": "Builders embedded stones, rubble or fragments of pottery in lime mortar. Adding a volcanic ash called pozzolana allowed the mix to set even underwater. Facing defined the shape of a wall, while temporary timber frames determined the curve of a vault.",
+    "history": "In the first century BCE Vitruvius described preparing mortar with lime that had already been slaked. Pompeii preserves evidence for a different sequence of operations. The eruption of Vesuvius in 79 CE interrupted construction, leaving unused piles of dry ingredients beside walls in progress.",
+    "structure": "Analysis showed that on this building site workers mixed crushed quicklime with volcanic ash before adding water. Contact with water released heat directly within the mortar. This hot mixing process left white, porous inclusions rich in calcium embedded in the hardened material.",
+    "legacy": "Water entering a fine crack can transport calcium from these inclusions. Minerals precipitating from solution can partially seal the gap. The discovery helps explain the durability of particular samples. The mortar of each structure, including the tombs along the Appian Way, requires separate examination."
+  },
+  "wikipedia": [
+    "Roman concrete",
+    "Римский бетон",
+    "Q610076"
+  ],
+  "photo": {
+    "file": "assets/photos/concrete.webp",
+    "author": "MM",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:OpusCaementiciumViaAppiaAntica.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pantheon",
+      "note": [
+        "В Пантеоне строители меняли состав бетона по высоте. Более лёгкий заполнитель у окулюса снижал нагрузку на основание купола.",
+        "In the Pantheon the builders changed the concrete mix as the dome rose. Lighter aggregate near the oculus reduced the load at the base of the dome."
+      ]
+    },
+    {
+      "id": "brutalism",
+      "note": [
+        "В римской стене бетон часто скрыт облицовкой. В брутализме поверхность железобетона со следами опалубки становится частью образа здания.",
+        "A facing often concealed the concrete core of a Roman wall. In Brutalist buildings the surface of reinforced concrete, including the marks left by formwork, becomes part of the design."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Со II в. до н. э. (технология)",
+    "en": "From the 2nd century BCE (technology)",
+    "source": "https://smarthistory.org/italo-roman-building-techniques/"
+  }
+}

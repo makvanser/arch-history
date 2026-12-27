@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "persia",
+  "year": -518,
+  "source": "https://smarthistory.org/persepolis-the-audience-hall-of-darius-and-xerxes/",
+  "wiki": "Persepolis",
+  "era": 10,
+  "culture": "iran",
+  "geometry": "bob:persia",
+  "ru": {
+    "name": "Персия Ахеменидов",
+    "period": "VI–IV вв. до н. э.",
+    "region": "Иранское нагорье",
+    "example": "Персеполь",
+    "place": "Мервдешт, Иран",
+    "description": "На высокой террасе стоят остатки дворцов персидских царей. К залу приёмов, Ападане, ведут широкие лестницы. На рельефах вдоль ступеней один за другим идут посланники разных народов с дарами.",
+    "innovation": "На вершине каменной колонны парные фигуры животных образовывали седло для деревянной балки. Такая капитель увеличивала площадку опирания кровли и оставляла сам ствол сравнительно тонким."
+  },
+  "en": {
+    "name": "Achaemenid Persia",
+    "period": "6th–4th centuries BC",
+    "region": "Iranian Plateau",
+    "example": "Persepolis",
+    "place": "Marvdasht, Iran",
+    "description": "The remains of the Persian kings’ palaces stand on a high terrace. Broad staircases lead to the audience hall, the Apadana. Reliefs along the steps show envoys from different peoples bearing gifts in procession.",
+    "innovation": "Pairs of animal figures formed a saddle for a timber beam at the top of each stone column. This capital provided a wider bearing surface for the roof while keeping the shaft relatively slender."
+  },
+  "wikipedia": [
+    "Persepolis",
+    "Персеполь",
+    "Q129072"
+  ],
+  "photo": {
+    "file": "assets/photos/persia.webp",
+    "author": "Laurens R. Krol",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "greece",
+      "note": [
+        "Сопоставьте колонны персидского зала с колоннадой, окружающей греческий храм.",
+        "Compare the columns of the Persian hall with the colonnade surrounding a Greek temple."
+      ]
+    },
+    {
+      "id": "sasanian",
+      "note": [
+        "В Персеполе зал перекрывали балками на колоннах, в Ктесифоне середину оставили свободной под сводом.",
+        "At Persepolis columns carried the beams that spanned the hall. At Ctesiphon a vault left the centre clear."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Основан в 518 г. до н. э.",
+    "en": "Founded in 518 BCE",
+    "source": "https://whc.unesco.org/en/list/114"
+  }
+}

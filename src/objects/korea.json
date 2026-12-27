@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "korea",
+  "year": 751,
+  "source": "https://whc.unesco.org/en/list/736",
+  "wiki": "Bulguksa",
+  "era": 15,
+  "culture": "east-asia",
+  "geometry": "bob:korea",
+  "ru": {
+    "name": "Корея эпохи Силла",
+    "period": "668–935 гг.",
+    "region": "Восточная Азия",
+    "example": "Храм Пульгукса",
+    "place": "Кёнджу, Южная Корея",
+    "description": "Во дворе перед главным залом стоят разные по силуэту пагоды. У Соккатхап три сдержанных яруса, у Таботхап видны лестницы, балюстрады и открытые промежутки между опорами.",
+    "innovation": "Каменные подпорные стены превращают склон в систему террас. На верхнюю площадку ведут лестницы-мосты, под частью ступеней которых оставлен арочный проём."
+  },
+  "en": {
+    "name": "Silla Korea",
+    "period": "668–935",
+    "region": "East Asia",
+    "example": "Bulguksa Temple",
+    "place": "Gyeongju, South Korea",
+    "description": "Two pagodas with distinct silhouettes stand in the courtyard before the main hall. Seokgatap has three austere tiers, while Dabotap features stairways, balustrades and open spaces between supports.",
+    "innovation": "Stone retaining walls turn the hillside into a series of terraces. Stair bridges lead to the upper terrace, with an arched opening beneath some of the steps."
+  },
+  "wikipedia": [
+    "Bulguksa",
+    "Пульгукса",
+    "Q408318"
+  ],
+  "photo": {
+    "file": "assets/photos/korea.webp",
+    "author": "Автор неизвестен",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju,_Korea.jpg",
+    "licenseUrl": ""
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "java",
+      "note": [
+        "В Корее террасы ведут к храмовым дворам, на Яве они образуют всё тело монумента.",
+        "In Korea terraces lead to temple courtyards. In Java they form the entire body of the monument."
+      ]
+    }
+  ],
+  "legacyYear": 668,
+  "date": {
+    "ru": "С 751 г. — строительство комплекса эпохи Силла",
+    "en": "Silla-period complex begun in 751",
+    "source": "https://whc.unesco.org/uploads/nominations/1277rev.pdf#page=472"
+  }
+}

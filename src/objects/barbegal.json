@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "barbegal",
+  "year": 100,
+  "area": "rome",
+  "source": "https://www.nature.com/articles/s41598-020-74900-5",
+  "type": "industry",
+  "wiki": "Barbegal aqueduct and mills",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:barbegal",
+  "ru": {
+    "name": "Водяные мельницы Барбегаля",
+    "example": "Водяные мельницы Барбегаля",
+    "place": "Фонвьей, Франция",
+    "period": "II век н. э.",
+    "history": "Во II веке неподалёку от римского Арля на склоне холма работал крупный мукомольный комплекс. Вода из акведука приводила в движение шестнадцать колёс. Расчёты производительности зависят от предполагаемого расхода воды и продолжительности работы в течение года. Сведения о том, кто получал всю эту муку, остаются неполными.",
+    "structure": "Колёса располагались двумя параллельными каскадами по восемь в каждом. Отработав на одной ступени, поток попадал в небольшой бассейн перед следующей. Для нижних мельниц исследователи реконструировали деревянный жёлоб с коленом, который подводил воду к верхней части колеса в тесном промежутке между ступенями.",
+    "legacy": "Верхняя часть комплекса разрушена, а деревянные механизмы исчезли. Их очертания сохранила известковая корка, нараставшая на досках. Сопоставляя изгибы таких отложений с размерами каменных каналов, археологи восстановили отдельные детали водоподачи.",
+    "region": "Древний Рим",
+    "description": "Во II веке неподалёку от римского Арля на склоне холма работал крупный мукомольный комплекс. Вода из акведука приводила в движение шестнадцать колёс. Расчёты производительности зависят от предполагаемого расхода воды и продолжительности работы в течение года. Сведения о том, кто получал всю эту муку, остаются неполными.",
+    "innovation": "Колёса располагались двумя параллельными каскадами по восемь в каждом. Отработав на одной ступени, поток попадал в небольшой бассейн перед следующей. Для нижних мельниц исследователи реконструировали деревянный жёлоб с коленом, который подводил воду к верхней части колеса в тесном промежутке между ступенями."
+  },
+  "en": {
+    "name": "Barbegal watermills",
+    "example": "Barbegal watermills",
+    "place": "Fontvieille, France",
+    "period": "2nd century CE",
+    "history": "In the second century a large flour mill operated on a hillside near Roman Arles. Water supplied by an aqueduct drove sixteen wheels. Estimates of output depend on assumptions about the volume of water available and how long the mills ran each year. It remains unclear who received all the flour produced here.",
+    "structure": "The wheels formed two parallel cascades of eight. After turning one wheel, the water collected in a small basin above the next. For the lower mills researchers reconstructed a bent wooden flume that carried water to the top of each wheel in the narrow space between successive drops.",
+    "legacy": "The upper works have collapsed and the wooden machinery has disappeared. Mineral crusts that accumulated on the boards preserved their shapes. Matching these curves to the surviving masonry channels allowed researchers to reconstruct details of the water supply.",
+    "region": "Ancient Rome",
+    "description": "In the second century a large flour mill operated on a hillside near Roman Arles. Water supplied by an aqueduct drove sixteen wheels. Estimates of output depend on assumptions about the volume of water available and how long the mills ran each year. It remains unclear who received all the flour produced here.",
+    "innovation": "The wheels formed two parallel cascades of eight. After turning one wheel, the water collected in a small basin above the next. For the lower mills researchers reconstructed a bent wooden flume that carried water to the top of each wheel in the narrow space between successive drops."
+  },
+  "wikipedia": [
+    "Barbegal aqueduct and mills",
+    "Арль",
+    "Q89272148",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/barbegal.webp",
+    "author": "maarjaara",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Barbegal_aqueduct_01.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "aqueduct",
+      "type": "compare",
+      "note": [
+        "Водовод Нима сохранял перепад высот для доставки воды. Под Арлем перепад использовали для вращения мельничных колёс.",
+        "The Nîmes aqueduct conserved elevation to deliver water. Near Arles, the drop in level powered mill wheels."
+      ]
+    }
+  ]
+}

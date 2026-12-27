@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "khmer",
+  "year": 1113,
+  "source": "https://www.angkorenterprise.gov.kh/en/explore/685a10149b66c0d6db9be5d3",
+  "wiki": "Angkor Wat",
+  "era": 15,
+  "culture": "southeast-asia",
+  "geometry": "bob:khmer",
+  "ru": {
+    "name": "Кхмерский храм-гора",
+    "period": "IX–XIII вв.",
+    "region": "Юго-Восточная Азия",
+    "example": "Ангкор-Ват",
+    "place": "Сиемреап, Камбоджа",
+    "description": "За рвом и длинной каменной дорогой поднимается храм Вишну XII века. Пять башен изображают вершины священной горы Меру. При взгляде точно по центральной оси две из них скрыты за передними.",
+    "innovation": "Квадрат верхней террасы отмечен четырьмя угловыми башнями и пятой в центре. На нижних уровнях замкнутые галереи образуют длинный путь вдоль рельефов, а крутые лестницы связывают террасы."
+  },
+  "en": {
+    "name": "Khmer temple-mountain",
+    "period": "9th–13th centuries",
+    "region": "South-East Asia",
+    "example": "Angkor Wat",
+    "place": "Siem Reap, Cambodia",
+    "description": "A 12th-century temple to Vishnu rises beyond a moat and a long stone causeway. Five towers represent the peaks of sacred Mount Meru. Viewed directly along the central axis, two disappear behind the front pair.",
+    "innovation": "Four corner towers and a fifth at the centre mark out the square upper terrace. On the lower levels enclosed galleries form a long route past reliefs, while steep stairs connect the terraces."
+  },
+  "wikipedia": [
+    "Angkor Wat",
+    "Ангкор-Ват",
+    "Q43473"
+  ],
+  "photo": {
+    "file": "assets/photos/khmer.webp",
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "java",
+      "note": [
+        "Оба ансамбля соединяют обход террас с подъёмом к священной вершине.",
+        "Both complexes combine a circuit of the terraces with an ascent to a sacred summit."
+      ]
+    }
+  ],
+  "legacyYear": 802,
+  "date": {
+    "ru": "Около 1113–1150 гг.",
+    "en": "c. 1113–1150",
+    "source": "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/"
+  }
+}

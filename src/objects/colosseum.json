@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "id": "colosseum",
+  "year": 70,
+  "source": "https://www.turismoroma.it/en/node/1155",
+  "secondary": "https://colosseo.it/en/opere/elevators-and-platforms-or-the-machinery-behind-the-show/",
+  "type": "spectacle",
+  "wiki": "Colosseum",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "colosseum",
+  "ru": {
+    "name": "Колизей",
+    "period": "Открыт в 80 г. н. э.",
+    "region": "Принципат Флавиев",
+    "example": "Амфитеатр Флавиев",
+    "place": "Рим, Италия",
+    "description": "Веспасиан начал строить амфитеатр на месте искусственного озера Нерона. В 80 году Тит открыл арену. Нижний ярус прорезают 80 арок, из которых 76 имели номера для зрителей.",
+    "innovation": "Номер на билете указывал нужный вход. Дальше кольцевые коридоры распределяли публику по лестницам, а проходы между рядами выводили к местам. Пространство под наклонными трибунами работало как целая сеть улиц.",
+    "history": "В первые годы зрелищ под настилом арены находились деревянные конструкции. При Домициане их сменили каменные и кирпичные стены. Подземная часть амфитеатра занимала около половины гектара, и большая доля этой площади служила для подготовки выходов на арену.",
+    "structure": "По сторонам широкого центрального прохода располагались четырнадцать коридоров. Для эпохи Флавиев археологи установили положение 28 лебёдок вдоль одного из криволинейных проходов. Каждая поднимала клетку с животным примерно на шесть метров. Через люки и подвижные площадки звери неожиданно появлялись перед публикой.",
+    "legacy": "Подъёмники переставляли и переделывали в разные периоды вплоть до последних засвидетельствованных зрелищ в 523 году. Расположение пазов и опор в сохранившейся кладке позволяет восстановить отдельные этапы этой работы. Механизмы разных эпох на современных реконструкциях поэтому могут выглядеть по-разному."
+  },
+  "en": {
+    "name": "Colosseum",
+    "period": "Opened in 80 CE",
+    "region": "Flavian Principate",
+    "example": "Flavian Amphitheatre",
+    "place": "Rome, Italy",
+    "description": "Vespasian began building the amphitheatre on the site of Nero’s artificial lake. Titus opened the arena in 80 CE. Of the 80 arches around the ground level, 76 bore numbers for spectators.",
+    "innovation": "A ticket number identified the entrance to use. Ring corridors distributed spectators between staircases, and passages through the seating tiers led them to their places. The space beneath the sloping stands worked like a network of streets.",
+    "history": "During the earliest spectacles timber structures occupied the space beneath the arena floor. Under Domitian these gave way to masonry. The underground complex covered roughly half a hectare, much of it devoted to preparing entrances into the arena.",
+    "structure": "Fourteen passages flanked a broad central corridor. Archaeologists have identified positions for 28 winches along one curved passage in the Flavian period. Each could raise a cage containing an animal through a height of about six metres. Trapdoors and movable platforms allowed the animals to appear suddenly before the audience.",
+    "legacy": "The lifts were moved and redesigned in successive periods down to the last recorded shows in 523. The positions of slots and supports in surviving masonry reveal individual stages of this work. Modern reconstructions can therefore look quite different depending on the period they represent."
+  },
+  "study": {
+    "original": "Amphitheatrum Flavium",
+    "lang": "la",
+    "architect": [
+      "Архитектор неизвестен. Заказчики — императоры династии Флавиев.",
+      "Architect unknown. Commissioned by the Flavian emperors."
+    ],
+    "style": [
+      "Римская императорская архитектура, ярусное наложение ордеров",
+      "Roman imperial architecture with superimposed orders"
+    ],
+    "type": [
+      "Отдельно стоящий амфитеатр",
+      "Freestanding amphitheatre"
+    ],
+    "era": [
+      "Римская империя, династия Флавиев",
+      "Roman Empire, Flavian dynasty"
+    ],
+    "date": [
+      "Около 70–80 годов н. э., достроен при Домициане",
+      "Around 70–80 CE, with further work under Domitian"
+    ],
+    "intro": [
+      "В римском театре ряды образуют полукруг перед сценой. В Колизее они замыкаются вокруг арены, на которой гладиаторы и звери появляются с разных сторон. Такая форма ставит перед архитектором две связанные задачи. Трибуны должны обеспечить обзор со всех направлений, а под ними нужно развести потоки десятков тысяч людей.",
+      "In a Roman theatre, seats form a semicircle facing a stage. In the Colosseum they encircle an arena where gladiators and animals could appear from different directions. This layout poses two related design problems. The stands must provide views from every side, while the space underneath has to distribute tens of thousands of people."
+    ],
+    "history": [
+      "Веспасиан начал строительство в долине между Палатином, Целием и Эсквилином. Здесь располагалось искусственное озеро дворцового комплекса Нерона. Превращение этой территории в место общегородских зрелищ стало заметным политическим жестом новой династии. В 80 году Тит устроил игры в честь открытия амфитеатра. При Домициане под ареной возвели постоянные каменные и кирпичные стены взамен ранних деревянных конструкций.",
+      "Vespasian began construction in the valley between the Palatine, Caelian and Esquiline hills. An artificial lake belonging to Nero’s palace had occupied this ground. Turning it into a venue for public spectacles made a visible political statement for the new dynasty. Titus held inaugural games in 80 CE. Under Domitian permanent masonry replaced earlier timber structures beneath the arena."
+    ],
+    "composition": [
+      "Овальный план имеет наружные размеры около 189 на 156 метров, а сама арена занимает примерно 76 на 46 метров. По периметру первого яруса расположены 80 арок. Для публики предназначались 76 пронумерованных входов. От них кольцевые галереи вели к радиальным лестницам и выходам в сектора трибун. Место зрителя зависело от его общественного положения. Самые почётные места занимали нижние ряды, ближайшие к арене.",
+      "The oval plan measures roughly 189 by 156 metres overall, enclosing an arena approximately 76 by 46 metres. Eighty arches encircle the ground storey, with 76 numbered entrances for spectators. Ring corridors fed radial stairs and passages opening into the seating sectors. A spectator’s social rank determined the position of the seat. The most prestigious places occupied the lowest tiers close to the arena."
+    ],
+    "materials": [
+      "Наружные столбы и арки сложены из блоков травертина. Внутри радиальные стены делят пространство на клиновидные отсеки, которые расширяются к фасаду. Цилиндрические и крестовые своды из римского бетона перекрывают проходы и несут ступенчатую чашу трибун. Там, где галереи пересекаются, крестовый свод передаёт нагрузку на угловые опоры и оставляет проход открытым в обоих направлениях.",
+      "Travertine blocks form the outer piers and arches. Inside, radial walls divide the structure into wedge-shaped bays that widen towards the façade. Barrel and groin vaults of Roman concrete cover passageways and support the stepped bowl of seating. Where galleries intersect, a groin vault directs loads to corner supports, leaving both routes open."
+    ],
+    "features": [
+      "Полуколонны обрамляют арки трёх нижних ярусов. Снизу вверх следуют тосканский, ионический и коринфский ордера. В аттике над ними ритм продолжают плоские пилястры. Выступающие каменные кронштейны служили опорами для мачт велария, натяжного тента над зрителями. Внизу под дощатым настилом арены лебёдки поднимали клетки с животными к скрытым люкам.",
+      "Engaged columns frame the arches of the three lower storeys. The Tuscan, Ionic and Corinthian orders follow one another from bottom to top. Flat pilasters continue the rhythm across the attic. Projecting stone brackets supported masts for the velarium, an awning over the audience. Under the wooden arena floor, winches raised animal cages to concealed traps."
+    ],
+    "impact": [
+      "Для архитекторов Возрождения Колизей стал образцом того, как объединить несколько этажей фасада единой сеткой ордеров. Во флорентийском палаццо Ручеллаи Леон Баттиста Альберти применил сходную последовательность капителей на фасаде жилого дома. В амфитеатре ордер отмечает шаг несущих арок, во дворце он согласует расположение окон и горизонтальных карнизов.",
+      "Renaissance architects studied how the Colosseum unified several storeys through a grid of classical orders. At Palazzo Rucellai in Florence, Leon Battista Alberti used a similar sequence of capitals on a domestic façade. In the amphitheatre the orders mark the spacing of structural arches. On the palace they coordinate the positions of windows and horizontal cornices."
+    ],
+    "key": [
+      [
+        "Амфитеатр Флавиев открыт Титом в 80 году.",
+        "Наружные оси составляют около 189 и 156 м.",
+        "Вместимость оценивают примерно в 50 000 зрителей.",
+        "Из 80 нижних арок 76 имели номера.",
+        "Кольцевые галереи связаны радиальными лестницами.",
+        "Три яруса аркад завершены аттиком.",
+        "Под ареной находился гипогей с подъёмниками."
+      ],
+      [
+        "Titus inaugurated the Flavian Amphitheatre in 80 CE.",
+        "The outer axes measure about 189 and 156 m.",
+        "Estimated capacity was around 50,000 spectators.",
+        "Of 80 ground-level arches, 76 were numbered.",
+        "Radial stairs connect ring corridors.",
+        "An attic crowns three arcaded storeys.",
+        "A hypogeum with lifts lay beneath the arena."
+      ]
+    ],
+    "fact": [
+      "Для эпохи Флавиев археологи выявили места 28 лебёдок вдоль одного криволинейного коридора. До уровня арены груз поднимали примерно на шесть метров.",
+      "Archaeologists identified positions for 28 Flavian winches along a single curved corridor. Loads rose about six metres to reach the arena."
+    ],
+    "sources": [
+      "https://www.turismoroma.it/en/node/1155",
+      "https://the-colosseum.net/docs/Coccia%20Como%20Conforto%20-%20Statical%20analysis.pdf",
+      "https://smarthistory.org/the-colosseum-rome/",
+      "https://colosseo.it/en/opere/elevators-and-platforms-or-the-machinery-behind-the-show/",
+      "https://smarthistory.org/alberti-palazzo-rucellai/"
+    ]
+  },
+  "wikipedia": [
+    "Colosseum",
+    "Колизей",
+    "Q10285"
+  ],
+  "photo": {
+    "file": "assets/photos/colosseum.webp",
+    "author": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "detail": {
+    "file": "assets/photos/colosseum-detail.webp",
+    "author": "Julian Lupyan",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Colosseum,_Eastern_Interior.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": [
+      "Восточная часть амфитеатра",
+      "Eastern interior of the amphitheatre"
+    ]
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "concrete",
+      "note": [
+        "В Колизее бетонные своды перекрывают коридоры под местами зрителей. Наружную аркаду сложили из блоков травертина.",
+        "Concrete vaults cover the corridors beneath the seats at the Colosseum. The outer arcade is built of travertine blocks."
+      ]
+    },
+    {
+      "id": "pantheon",
+      "note": [
+        "Амфитеатр и ротонда организованы вокруг центра. В Колизее зрители располагаются по краям открытой арены, в Пантеоне весь круг укрывает купол.",
+        "Both the amphitheatre and the rotunda are organised around a centre. Spectators sit around an open arena at the Colosseum, while a dome covers the whole circle at the Pantheon."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "Около 70–80 годов н. э., достроен при Домициане",
+    "en": "Around 70–80 CE, with further work under Domitian",
+    "source": "https://www.turismoroma.it/en/node/1155"
+  }
+}

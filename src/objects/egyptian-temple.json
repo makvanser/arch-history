@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "id": "egyptian-temple",
+  "year": -1290,
+  "source": "https://www.memphis.edu/hypostyle/tour_hall/clerestory_roof.php",
+  "wiki": "Karnak",
+  "era": 9,
+  "culture": "egypt",
+  "geometry": "karnak",
+  "ru": {
+    "name": "Храмы Нового царства",
+    "period": "XVI–XI вв. до н. э.",
+    "region": "Северная Африка",
+    "example": "Большой гипостильный зал Карнака",
+    "place": "Луксор, Египет",
+    "description": "В зале храма Амона 134 колонны напоминают густые заросли папируса. Два ряда более высоких колонн с раскрытыми капителями выделяют центральный проход.",
+    "innovation": "Перепад высот позволил поднять кровлю над главной осью. В промежутки между уровнями вставили каменные оконные решётки, сквозь которые свет проникал в глубину зала."
+  },
+  "en": {
+    "name": "New Kingdom temples",
+    "period": "16th–11th centuries BC",
+    "region": "North Africa",
+    "example": "Great Hypostyle Hall at Karnak",
+    "place": "Luxor, Egypt",
+    "description": "The 134 columns in the hall of the Temple of Amun resemble dense stands of papyrus. Two rows of taller columns with open capitals mark the central aisle.",
+    "innovation": "The difference in height allowed builders to raise the roof over the central axis. Stone window grilles between the two roof levels admitted daylight deep into the hall."
+  },
+  "study": {
+    "original": "قاعة الأعمدة الكبرى بالكرنك",
+    "lang": "ar",
+    "architect": [
+      "Зодчие Сети I и Рамсеса II, имена достоверно не установлены",
+      "Architects of Seti I and Ramesses II, individual names uncertain"
+    ],
+    "style": [
+      "Храмовая архитектура эпохи Рамессидов",
+      "Ramesside temple architecture"
+    ],
+    "type": [
+      "Гипостильный зал храма Амона-Ра",
+      "Hypostyle hall of the Temple of Amun-Ra"
+    ],
+    "era": [
+      "Новое царство, XIX династия",
+      "New Kingdom, Nineteenth Dynasty"
+    ],
+    "date": [
+      "XIII в. до н. э.",
+      "13th century BCE"
+    ],
+    "intro": [
+      "Гипостилем называют зал, в котором кровля опирается на ряды колонн. В Карнаке эта система позволила перекрыть каменными плитами целый двор между двумя монументальными воротами. Сегодня под открытым небом можно рассмотреть каждую опору от основания до капители. В древности огромный зал храма Амона-Ра погружался в полумрак, а самый яркий свет падал сверху на путь храмовой процессии.",
+      "A hypostyle is a hall whose roof rests on rows of columns. At Karnak this system allowed stone slabs to span an entire court between two monumental gateways. Today the open sky reveals each support from base to capital. In antiquity the great hall of the Temple of Amun-Ra lay in shadow, with the strongest light falling from above onto the processional route."
+    ],
+    "history": [
+      "Сначала западным входом в храм служил пилон Аменхотепа III. Хоремхеб вынес фронт комплекса дальше на запад и поставил перед ним ещё одни ворота. По современной нумерации это Третий и Второй пилоны соответственно. В начале XIX династии зодчие Сети I соединили их башни боковыми стенами и заполнили промежуток колоннами. Оформление южной половины продолжил Рамсес II.",
+      "The pylon of Amenhotep III once formed the western entrance. Horemheb extended the temple westwards with another gateway. These are now known as the Third and Second Pylons respectively. Early in the Nineteenth Dynasty, the architects of Seti I connected their towers with side walls and filled the space with columns. Ramesses II continued decorating the southern half."
+    ],
+    "composition": [
+      "Главная ось проходит с запада на восток через проёмы обоих пилонов. Её обрамляют два ряда по шесть колонн высотой около 21 метра с раскрытыми цветками папируса на вершинах. По сторонам стоят ещё 122 колонны с капителями в форме бутонов. Более частая расстановка боковых опор разделяет пространство на узкие проходы и подчёркивает ширину центрального нефа.",
+      "The main axis runs from west to east through both gateways. Two rows of six columns about 21 metres tall flank it, their capitals shaped like open papyrus flowers. Another 122 columns with bud capitals stand on either side. The closer spacing of the lateral supports divides the hall into narrow aisles and emphasises the width of the central nave."
+    ],
+    "materials": [
+      "Путь нагрузки хорошо читается в поперечном разрезе. Плиты покрытия лежали на каменных балках, или архитравах. Каждый конец балки опирался на абаку — квадратную плиту над капителью. Дальше усилие передавалось через ствол колонны из песчаника на широкую базу. Под основаниями строители уложили тысячи небольших каменных блоков, взятых из разобранных сооружений фараона Эхнатона.",
+      "A cross section traces the load path. Roof slabs rested on stone beams called architraves. Each beam end bore on an abacus, a square block above the capital. The sandstone shaft carried the load down to a broad base. Under the bases builders laid thousands of small blocks salvaged from dismantled monuments of Akhenaten."
+    ],
+    "features": [
+      "Разница высот центральной и боковых частей дала место для верхнего ряда окон. Вертикальные прорези в каменных решётках пропускали полосы света. Остальные участки освещались через двери и небольшие отверстия в плитах покрытия. На нижних поверхностях архитравов, защищённых от прямого солнца и осадков, до сих пор видны яркие краски древних росписей.",
+      "The difference in roof levels provided space for high windows known as a clerestory. Vertical slots in stone grilles admitted bands of light. Doorways and small holes in roof slabs lit the remaining areas. Sheltered from direct sunlight and rain, the undersides of the architraves still retain bright traces of ancient paint."
+    ],
+    "impact": [
+      "Карнак даёт редкую возможность проследить, как состояние фундаментов влияет на сохранность целого колонного зала. Вода с растворёнными солями постепенно разрушала песчаник под опорами. В октябре 1899 года одна за другой упали одиннадцать колонн северного крыла. Под руководством Жоржа Легрена реставраторы разобрали значительную часть этой половины зала и заново собрали её на укреплённом основании.",
+      "Karnak documents how foundation decay can threaten an entire colonnade. Saline groundwater gradually weakened the sandstone beneath the supports. In October 1899 eleven columns in the northern wing fell in succession. Under Georges Legrain, conservators dismantled much of this half of the hall and reassembled it on new foundations."
+    ],
+    "key": [
+      [
+        "Зал между Вторым и Третьим пилонами",
+        "134 колонны из песчаника",
+        "12 центральных опор высотой около 21 м",
+        "122 боковые опоры с закрытыми капителями",
+        "Каменные балки опираются на абаки",
+        "Световые решётки в перепаде кровли"
+      ],
+      [
+        "Hall between the Second and Third Pylons",
+        "134 sandstone columns",
+        "12 central supports about 21 m high",
+        "122 side columns with closed bud capitals",
+        "Stone beams supported on abaci",
+        "Clerestory grilles between roof levels"
+      ]
+    ],
+    "fact": [
+      "Сюжеты рельефов зависят от того, с какой стороны стены стоит зритель. Снаружи Сети I и Рамсес II участвуют в сражениях, внутри совершают обряды и подносят дары богам.",
+      "The subject of the reliefs depends on which side of the wall the viewer stands. Outside, Seti I and Ramesses II fight battles. Inside, they perform rituals and present offerings to the gods."
+    ],
+    "sources": [
+      "https://www.memphis.edu/hypostyle/about-architecture/",
+      "https://www.memphis.edu/hypostyle/tour_hall/great_columns.php",
+      "https://www.memphis.edu/hypostyle/tour_hall/clerestory_roof.php",
+      "https://www.memphis.edu/hypostyle/reliefs_inscriptions/",
+      "https://www.memphis.edu/hypostyle/project/r_methods.php",
+      "https://egymonuments.gov.eg/ar/archaeological-sites/karnak/"
+    ]
+  },
+  "wikipedia": [
+    "Great Hypostyle Hall",
+    "Большой гипостильный зал",
+    "Q3775633"
+  ],
+  "photo": {
+    "file": "assets/photos/egyptian-temple.webp",
+    "author": "René Hourdry",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_68.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "persia",
+      "note": [
+        "В Карнаке и Персеполе ряды колонн позволяли расширять крытый зал, не увеличивая длину каждой балки.",
+        "At Karnak and Persepolis, rows of columns allowed builders to enlarge the roofed hall without lengthening individual beams."
+      ]
+    },
+    {
+      "id": "early-christian",
+      "note": [
+        "Разница высот центрального и боковых проходов даёт место для верхних окон в обоих зданиях.",
+        "In both buildings the difference in height between the central and side aisles leaves room for clerestory windows."
+      ]
+    }
+  ],
+  "legacyYear": -1550,
+  "date": {
+    "ru": "XIII в. до н. э.",
+    "en": "13th century BCE",
+    "source": "https://www.memphis.edu/hypostyle/about-architecture/"
+  },
+  "shortName": [
+    "Карнак",
+    "Karnak"
+  ]
+}

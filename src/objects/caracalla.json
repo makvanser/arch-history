@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "id": "caracalla",
+  "year": 212,
+  "source": "https://www.turismoroma.it/en/node/1108",
+  "secondary": "https://www.soprintendenzaspecialeroma.it/echoweb/echofiles/allegati/Giuseppe%20Penone%20a%20Caracalla_Cartella%20stampaD1.pdf#page=10",
+  "type": "water",
+  "wiki": "Baths of Caracalla",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "caracalla",
+  "ru": {
+    "name": "Термы Каракаллы",
+    "period": "212–216 гг. н. э.",
+    "region": "Принципат Северов",
+    "example": "Термы Антонина Каракаллы",
+    "place": "Рим, Италия",
+    "description": "В 216 году в Риме открылись новые общественные бани. На одной оси лежали горячий, тёплый и холодный залы и открытый бассейн. По сторонам от них располагались две площадки для упражнений.",
+    "innovation": "Внизу, в сети служебных галерей, работали печи и котлы. Пол горячего зала подняли на коротких опорах. По оставленному под ним пространству от печей проходили горячие газы, прогревая каменные плиты. Такая система называется гипокаустом.",
+    "history": "В 212 году Каракалла распорядился провести к будущим термам ответвление водопровода Марция. Для увеличения подачи к нему подключили дополнительные источники. Даже после открытия бань стройка продолжалась. При Гелиогабале и Александре Севере завершили портики и часть отделки, а при Константине к горячему залу добавили апсиду.",
+    "structure": "Комплекс занимал участок примерно 337 на 328 метров. Восемнадцать цистерн снабжали водой купальни и фонтаны. Внешний пояс зданий включал библиотеку. Окружённый садами центральный корпус местами до сих пор достигает высоты около 37 метров.",
+    "legacy": "В 537 году во время осады Рима готы перерезали акведуки, и термы лишились необходимого притока воды. Среди сохранившихся деталей особенно показательны мозаичные полы и ниши библиотеки. Они позволяют представить повседневные занятия посетителей за пределами купальных залов."
+  },
+  "en": {
+    "name": "Baths of Caracalla",
+    "period": "212–216 CE",
+    "region": "Severan Principate",
+    "example": "Baths of the emperor Caracalla",
+    "place": "Rome, Italy",
+    "description": "A new public bathing complex opened in Rome in 216 CE. The hot, warm and cold halls shared a central axis with an open swimming pool. An exercise court lay on either side.",
+    "innovation": "Furnaces and boilers operated in a network of service galleries below. Short supports raised the floor of the hot room. Hot gases from the furnaces passed through the gap, warming the stone floor above. This heating system is called a hypocaust.",
+    "history": "In 212 Caracalla commissioned a branch of the Aqua Marcia to supply his planned baths. Additional springs increased its flow. Building continued even after the baths opened. Elagabalus and Severus Alexander completed porticoes and decorative work, while Constantine added an apse to the hot room.",
+    "structure": "The complex occupied a site measuring roughly 337 by 328 metres. Eighteen cisterns supplied the pools and fountains. The outer range of buildings included a library. Surrounded by gardens, parts of the central block still rise to a height of about 37 metres.",
+    "legacy": "During the siege of Rome in 537 the Goths cut the aqueducts, depriving the baths of their essential water supply. The mosaic pavements and library niches are particularly revealing survivals. They help reconstruct what visitors did beyond the bathing rooms."
+  },
+  "wikipedia": [
+    "Baths of Caracalla",
+    "Термы Каракаллы",
+    "Q502098"
+  ],
+  "photo": {
+    "file": "assets/photos/caracalla.webp",
+    "author": "User:Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Baths_of_Caracalla,_facing_Caldarium.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "aqueduct",
+      "note": [
+        "Термам требовался непрерывный приток воды. В Риме к ним подвели отдельную ветвь акведука, а на юге Галлии римские инженеры вели воду через долину по мосту Пон-дю-Гар.",
+        "The baths needed a steady supply of water. A dedicated aqueduct branch served them in Rome, while in southern Gaul Roman engineers carried water across a valley on the Pont du Gard."
+      ]
+    },
+    {
+      "id": "maxentius",
+      "note": [
+        "В термах большой холодный зал перекрыли тремя крестовыми сводами. Та же схема в базилике Максенция служила уже для общественных собраний.",
+        "Three groin vaults covered the large cold hall of the baths. The same arrangement sheltered public gatherings in the Basilica of Maxentius."
+      ]
+    }
+  ],
+  "shortName": [
+    "Термы Каракаллы",
+    "Baths of Caracalla"
+  ],
+  "date": {
+    "ru": "212–216 гг. н. э.",
+    "en": "212–216 CE",
+    "source": "https://www.turismoroma.it/en/places/baths-caracalla"
+  }
+}

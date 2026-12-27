@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "art-deco",
+  "year": 1928,
+  "source": "https://old.skyscraper.org/EXHIBITIONS/TEN_TOPS/chrysler.php",
+  "wiki": "Chrysler Building",
+  "era": 7,
+  "culture": "modernism",
+  "geometry": "bob:art-deco",
+  "ru": {
+    "name": "Ар-деко",
+    "period": "1920–1940-е годы",
+    "region": "Европа и США",
+    "example": "Крайслер-билдинг",
+    "place": "Нью-Йорк, США",
+    "description": "Уильям ван Ален превратил завершение небоскрёба в каскад сияющих дуг. Стальные орлы и детали с автомобильными мотивами напоминают о заказчике здания.",
+    "innovation": "Рёбра и листы нержавеющей стали образуют лёгкую облицовку короны. Треугольные окна прорезают её повторяющимися рядами, подчёркивая сужение к шпилю."
+  },
+  "en": {
+    "name": "Art Deco",
+    "period": "1920s–1940s",
+    "region": "Europe and the United States",
+    "example": "Chrysler Building",
+    "place": "New York, United States",
+    "description": "William Van Alen turned the skyscraper’s crown into a cascade of gleaming arcs. Steel eagles and automotive motifs recall the client who commissioned the building.",
+    "innovation": "Stainless steel ribs and sheets form a lightweight skin around the crown. Repeated rows of triangular windows emphasise its taper towards the spire."
+  },
+  "wikipedia": [
+    "Chrysler Building",
+    "Крайслер-билдинг",
+    "Q11274"
+  ],
+  "photo": {
+    "file": "assets/photos/art-deco.webp",
+    "author": "David Shankbone, обработка Overand",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_by_David_Shankbone_Retouched.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "chicago",
+      "note": [
+        "Вместо ровного ряда конторских этажей внимание зрителя перехватывает силуэт вершины.",
+        "The silhouette of the crown draws the eye away from the regular stack of office floors."
+      ]
+    },
+    {
+      "id": "secession",
+      "note": [
+        "Орнамент из геометрических фигур становится главным акцентом здания.",
+        "Geometric ornament becomes the building’s focal point."
+      ]
+    }
+  ],
+  "legacyYear": 1920,
+  "date": {
+    "ru": "1928–1930",
+    "en": "1928–1930",
+    "source": "https://www.nyc.gov/assets/planning/download/pdf/applicants/env-review/east_midtown/06_feis.pdf#page=12"
+  }
+}

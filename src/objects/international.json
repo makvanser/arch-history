@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "international",
+  "year": 1956,
+  "source": "https://www.archdaily.com/59412/ad-classics-seagram-building-mies-van-der-rohe",
+  "wiki": "Seagram Building",
+  "era": 7,
+  "culture": "modernism",
+  "geometry": "bob:international",
+  "ru": {
+    "name": "Интернациональный стиль",
+    "period": "1920–1970-е годы",
+    "region": "Европа и США",
+    "example": "Сигрем-билдинг",
+    "place": "Нью-Йорк, США",
+    "description": "Людвиг Мис ван дер Роэ и Филип Джонсон отодвинули башню от красной линии Парк-авеню. Площадь перед входом открыла вид на всю высоту фасада.",
+    "innovation": "Несущий стальной каркас закрыт огнезащитой. Бронзовые двутавры на внешней стороне навесного фасада показывают ритм конструкции, хотя сами здание не несут."
+  },
+  "en": {
+    "name": "International Style",
+    "period": "1920s–1970s",
+    "region": "Europe and the United States",
+    "example": "Seagram Building",
+    "place": "New York, United States",
+    "description": "Ludwig Mies van der Rohe and Philip Johnson set the tower back from the Park Avenue street line. The entrance plaza opens a view of the full height of the façade.",
+    "innovation": "Fireproofing conceals the structural steel frame. Bronze I-sections on the outside of the curtain wall express the rhythm of the structure without carrying the building’s weight."
+  },
+  "wikipedia": [
+    "Seagram Building",
+    "Сигрэм-билдинг",
+    "Q737484"
+  ],
+  "photo": {
+    "file": "assets/photos/international.webp",
+    "author": "Ken OHYAMA from FUNABASHI, Japan",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Seagram_Building_(35098307116).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "bauhaus",
+      "note": [
+        "Стеклянная оболочка мастерской стала основой образа деловой башни.",
+        "The glazed envelope of a workshop became a model for the office tower."
+      ]
+    },
+    {
+      "id": "modernism",
+      "note": [
+        "Мис ван дер Роэ развил в небоскрёбе принцип независимой от опор наружной стены.",
+        "Mies van der Rohe developed the principle of an exterior wall independent of the supporting structure at the scale of a skyscraper."
+      ]
+    }
+  ],
+  "legacyYear": 1920,
+  "date": {
+    "ru": "1956–1958",
+    "en": "1956–1958",
+    "source": "https://s-media.nyc.gov/agencies/lpc/lp/1666.pdf#page=2"
+  }
+}

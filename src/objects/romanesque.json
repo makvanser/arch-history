@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "id": "romanesque",
+  "year": 1030,
+  "source": "https://whc.unesco.org/en/list/168/",
+  "wiki": "Speyer Cathedral",
+  "era": 3,
+  "culture": "medieval-europe",
+  "geometry": "bob:romanesque",
+  "ru": {
+    "name": "Романский стиль",
+    "period": "XI–XII вв.",
+    "region": "Западная Европа",
+    "example": "Шпайерский собор",
+    "place": "Шпайер, Германия",
+    "description": "Собор заложили в 1030 году как базилику с плоским потолком. К концу столетия над центральным нефом возвели каменные своды. Мощные пристенные полуколонны отмечают шаг каждого пролёта.",
+    "innovation": "Пересечение двух цилиндрических сводов образует крестовый свод. Значительная часть нагрузки передаётся к четырём углам каждой ячейки. В Шпайере под ними усилили каждую вторую опору аркады."
+  },
+  "en": {
+    "name": "Romanesque",
+    "period": "11th–12th centuries",
+    "region": "Western Europe",
+    "example": "Speyer Cathedral",
+    "place": "Speyer, Germany",
+    "description": "Work began in 1030 on a basilica with a flat ceiling. By the end of the century stone vaults spanned the nave. Massive engaged half-columns mark the rhythm of the bays.",
+    "innovation": "Two intersecting barrel vaults form a groin vault. Much of the load passes to the four corners of each bay. At Speyer builders strengthened every other pier of the arcade beneath them."
+  },
+  "wikipedia": [
+    "Speyer Cathedral",
+    "Шпайерский собор",
+    "Q22720"
+  ],
+  "photo": {
+    "file": "assets/photos/romanesque.webp",
+    "author": "Sail over",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Speyer_dom_11.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "gothic",
+      "note": [
+        "В Шартре пересечения сводов подчёркнуты каменными рёбрами, а часть бокового распора вынесена за стены нефа.",
+        "At Chartres stone ribs emphasise the intersections of the vaults, and part of the lateral thrust passes beyond the nave walls."
+      ]
+    }
+  ],
+  "legacyYear": 1000,
+  "date": {
+    "ru": "Начат около 1030 г.",
+    "en": "Begun c. 1030",
+    "source": "https://whc.unesco.org/en/list/168/"
+  }
+}

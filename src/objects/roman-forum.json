@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "roman-forum",
+  "year": -610,
+  "source": "https://colosseo.it/en/area/the-roman-forum/",
+  "secondary": "https://colosseo.it/en/invisible-deposits-conference/the-curia-iulia/",
+  "type": "public",
+  "wiki": "Roman Forum",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:roman-forum",
+  "ru": {
+    "name": "Римский форум",
+    "period": "С конца VII века до н. э.",
+    "region": "Античная Италия",
+    "example": "Римский форум со стороны Капитолия",
+    "place": "Рим, Италия",
+    "description": "На месте заболоченной долины возник центр общественной жизни. Площадь окружили храмы, места собраний и базилики, где шли судебные разбирательства.",
+    "innovation": "Первым условием строительства стало осушение низины. Позднее крытые залы базилик расширили возможности площади. Под кровлей вдоль её края можно было вести дела независимо от погоды.",
+    "history": "На северо-западной стороне Форума хорошо видно, как менялась политическая география Рима. Рядом находились место народных собраний, ораторская трибуна и курия, где заседал сенат. Юлий Цезарь изменил ориентацию нового здания курии, связав его со своим форумом. Август завершил работы в 29 году до н. э.",
+    "structure": "В Курии Юлия по обе стороны центрального прохода тянутся три широкие невысокие ступени. На них размещали около трёхсот сенаторских кресел. Высота зала, примерно 21 метр, близка к половине суммы его длины и ширины. Именно такое соотношение рекомендовал Витрувий для помещений совета.",
+    "legacy": "Разноцветный каменный пол относится к перестройке при Диоклетиане. Остатки настенной живописи напоминают о превращении курии в церковь. На входе теперь установлена копия бронзовой двери, которую в XVII веке перенесли в Латеранскую базилику."
+  },
+  "en": {
+    "name": "Roman Forum",
+    "period": "From the late 7th century BCE",
+    "region": "Ancient Italy",
+    "example": "The Roman Forum from the Capitoline Hill",
+    "place": "Rome, Italy",
+    "description": "A marshy valley became the centre of public life in Rome. Temples, meeting places and basilicas where courts heard cases surrounded the square.",
+    "innovation": "Draining the valley made construction possible. Later, the covered halls of the basilicas extended the activities of the square. People could conduct business along its edges whatever the weather.",
+    "history": "The northwest side of the Forum records changes in Rome’s political geography. The meeting place of the people, the speakers’ platform and the senate house stood close together. Julius Caesar changed the orientation of the new senate house to connect it with his own forum. Augustus completed the work in 29 BCE.",
+    "structure": "In the Curia Julia three broad shallow steps run along either side of a central aisle. They accommodated about three hundred senators’ seats. At roughly 21 metres, the height of the hall approaches half the sum of its length and width. Vitruvius recommended this proportion for council chambers.",
+    "legacy": "The coloured stone pavement dates from Diocletian’s rebuilding. Traces of wall paintings recall the conversion of the senate house into a church. The entrance now has a copy of the bronze door transferred to the Lateran basilica in the seventeenth century."
+  },
+  "wikipedia": [
+    "Roman Forum",
+    "Римский форум",
+    "Q180212"
+  ],
+  "photo": {
+    "file": "assets/photos/roman-forum.webp",
+    "author": "Wolfgang Moroder",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "pantheon",
+      "note": [
+        "Комплекс открытых площадей и продольных залов форума удобно сравнить с замкнутым пространством ротонды Пантеона.",
+        "Compare the open squares and long halls of the Forum with the enclosed rotunda of the Pantheon."
+      ]
+    },
+    {
+      "id": "early-christian",
+      "note": [
+        "От гражданской базилики к церковной перешла схема большого продольного зала с рядами опор. Назначение здания изменилось.",
+        "The church basilica adapted the long hall and rows of supports of the civic basilica to a new purpose."
+      ]
+    }
+  ],
+  "legacyYear": -600,
+  "date": {
+    "ru": "С конца VII в. до н. э.",
+    "en": "From the late 7th century BCE",
+    "source": "https://colosseo.it/en/area/the-roman-forum/"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "id": "appian-way",
+  "year": -312,
+  "source": "https://www.turismoroma.it/it/luoghi/appia-antica",
+  "secondary": "https://whc.unesco.org/en/list/1708",
+  "type": "transport",
+  "wiki": "Appian Way",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "appian-way",
+  "ru": {
+    "name": "Аппиева дорога",
+    "period": "С 312 г. до н. э.",
+    "region": "Римская республика",
+    "example": "Мощение древней Аппиевой дороги",
+    "place": "Рим, Италия",
+    "description": "Цензор Аппий Клавдий Цек начал прокладывать прямой путь из Рима в Капую, чтобы быстрее перебрасывать войска на юг. Позже трассу продлили до Брундизия, порта на Адриатике.",
+    "innovation": "Знакомая нам каменная мостовая появилась позднее самой дороги. Крупные плиты вулканической породы подгоняли друг к другу, распределяя вес колёс по основанию. На участках шириной около четырёх метров повозки могли разъехаться.",
+    "history": "Работы начались в 312 году до н. э., во время войн Рима с самнитами. Южнее Беневента ранний маршрут шёл через Тарент. В 109 году н. э. император Траян открыл альтернативную трассу между Беневентом и Брундизием, проходившую ближе к побережью Адриатики.",
+    "structure": "На равнине землемеры намечали длинные прямые отрезки. В Понтийских болотах проезжую часть требовалось защитить от подтопления, поэтому вдоль насыпи шёл канал. У городов к дороге обращались фасады гробниц. У третьей мили от Рима до сих пор виден цилиндрический мавзолей Цецилии Метеллы.",
+    "legacy": "Бесплатный для путешественников маршрут связал рынки, сельские хозяйства и морские порты. Вдоль дороги росли поселения. В 2024 году ЮНЕСКО включила в Список всемирного наследия 19 составных частей памятника, в том числе участки Траяновой дороги."
+  },
+  "en": {
+    "name": "Appian Way",
+    "period": "From 312 BCE",
+    "region": "Roman Republic",
+    "example": "Ancient paving on the Via Appia",
+    "place": "Rome, Italy",
+    "description": "The censor Appius Claudius Caecus began work on a direct route from Rome to Capua to move troops south more quickly. Later extensions took the road to Brundisium, a port on the Adriatic.",
+    "innovation": "The familiar stone paving came later than the road itself. Builders fitted large slabs of volcanic rock together to spread wheel loads over the roadbed. Where the roadway was about four metres wide, carts could pass each other.",
+    "history": "Work began in 312 BCE during Rome’s wars with the Samnites. Beyond Beneventum the earlier route ran through Tarentum. In 109 CE Emperor Trajan opened an alternative route between Beneventum and Brundisium that ran closer to the Adriatic coast.",
+    "structure": "On level ground surveyors laid out long straight stretches. Across the Pontine Marshes the carriageway needed protection from flooding, so a canal followed the embankment. Near towns the fronts of tombs faced passing travellers. The cylindrical mausoleum of Caecilia Metella still stands at the third milestone outside Rome.",
+    "legacy": "The toll-free route linked markets, farms and seaports. Settlements grew along it. In 2024 UNESCO inscribed a series of nineteen components on the World Heritage List, including sections of Trajan’s alternative route."
+  },
+  "wikipedia": [
+    "Appian Way",
+    "Аппиева дорога",
+    "Q189417"
+  ],
+  "photo": {
+    "file": "assets/photos/appian-way.webp",
+    "author": "Manciniart",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Roman_Appian_Way.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "fabricius",
+      "note": [
+        "И мощение, и мосты делали дороги проезжими круглый год. За мостом Фабриция тоже стоял чиновник, отвечавший за дороги.",
+        "Paving and bridges kept roads open throughout the year. An official responsible for roads also oversaw the construction of the Pons Fabricius."
+      ]
+    },
+    {
+      "id": "concrete",
+      "note": [
+        "По сторонам Аппиевой дороги строили гробницы. Там, где исчезла облицовка, виден состав их бетонного ядра.",
+        "Tombs lined the Appian Way. Where the facing has fallen away, the concrete core is visible."
+      ]
+    },
+    {
+      "id": "caracalla",
+      "note": [
+        "Воду в термы вела ветка акведука Аква Марция. На пересечении с Аппиевой дорогой водовод проходил над проезжей частью по арке.",
+        "A branch of the Aqua Marcia supplied the baths. At the Appian Way, an arch carried the water channel over the road."
+      ]
+    }
+  ],
+  "date": {
+    "ru": "С 312 г. до н. э.",
+    "en": "From 312 BCE",
+    "source": "https://whc.unesco.org/en/list/1708/"
+  }
+}

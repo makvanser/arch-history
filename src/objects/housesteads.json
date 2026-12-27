@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "id": "housesteads",
+  "year": 124,
+  "area": "rome",
+  "source": "https://www.english-heritage.org.uk/visit/places/housesteads-roman-fort-hadrians-wall/history/",
+  "type": "fort",
+  "wiki": "Housesteads Roman Fort",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:housesteads",
+  "ru": {
+    "name": "Форт Хаусстедс",
+    "example": "Форт Хаусстедс",
+    "place": "Нортамберленд, Великобритания",
+    "period": "Со 120-х годов н. э.",
+    "history": "На каменистом гребне Адрианова вала римляне разбили форт Верковиций, ныне Хаусстедс. В пределах его стен оказалась башня более раннего этапа строительства вала. Сооружение площадью 2,2 гектара рассчитывали на пехотную когорту численностью около 800 человек.",
+    "structure": "За четырьмя воротами дороги вели к штабу и дому командира. Рядом стояли зернохранилища с приподнятыми полами. Воздух под настилом помогал защищать запасы от сырости. В нижней части склона размещалась общая уборная со сточным каналом.",
+    "legacy": "С конца II по IV век здесь засвидетельствована первая когорта тунгров, первоначально набиравшаяся в районе нынешнего Тонгерена в Бельгии. К югу от ворот видны основания домов гражданского поселения. Его жители застраивали обе стороны дороги, ведущей от форта. Следы полей на склонах дополняют картину жизни за пределами гарнизона.",
+    "region": "Древний Рим",
+    "description": "На каменистом гребне Адрианова вала римляне разбили форт Верковиций, ныне Хаусстедс. В пределах его стен оказалась башня более раннего этапа строительства вала. Сооружение площадью 2,2 гектара рассчитывали на пехотную когорту численностью около 800 человек.",
+    "innovation": "За четырьмя воротами дороги вели к штабу и дому командира. Рядом стояли зернохранилища с приподнятыми полами. Воздух под настилом помогал защищать запасы от сырости. В нижней части склона размещалась общая уборная со сточным каналом."
+  },
+  "en": {
+    "name": "Housesteads Roman Fort",
+    "example": "Housesteads Roman Fort",
+    "place": "Northumberland, United Kingdom",
+    "period": "From the 120s CE",
+    "history": "On a rocky ridge along Hadrian’s Wall the Romans established Vercovicium, now called Housesteads. A turret from an earlier phase of the Wall ended up inside the fort. Its 2.2 hectares were designed to accommodate an infantry cohort of about 800 men.",
+    "structure": "Roads from four gates led towards the headquarters and the commander’s house. Granaries nearby had raised floors. Air circulating underneath helped protect the grain from damp. A communal latrine with a drainage channel occupied a lower part of the slope.",
+    "legacy": "The first cohort of Tungrians, originally recruited around modern Tongeren in Belgium, is recorded here from the late second to the fourth century. Foundations of civilian houses survive beyond the south gate. Its inhabitants built on both sides of the road from the fort. Field boundaries on the slopes preserve further evidence of life outside the garrison.",
+    "region": "Ancient Rome",
+    "description": "On a rocky ridge along Hadrian’s Wall the Romans established Vercovicium, now called Housesteads. A turret from an earlier phase of the Wall ended up inside the fort. Its 2.2 hectares were designed to accommodate an infantry cohort of about 800 men.",
+    "innovation": "Roads from four gates led towards the headquarters and the commander’s house. Granaries nearby had raised floors. Air circulating underneath helped protect the grain from damp. A communal latrine with a drainage channel occupied a lower part of the slope."
+  },
+  "wikipedia": [
+    "Housesteads Roman Fort",
+    "Вал Адриана",
+    "Q1812832",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/housesteads.webp",
+    "author": "Lieven Smits",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Housesteads_Roman_Fort_aerial.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "appian-way",
+      "type": "compare",
+      "note": [
+        "По дорогам империи снабжали войска. Хранилища в форте показывают, куда попадала часть грузов на границе.",
+        "Roads supplied the Roman army. The fort’s granaries show where some of the shipments ended up on the frontier."
+      ]
+    }
+  ]
+}

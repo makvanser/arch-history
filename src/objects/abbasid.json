@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "abbasid",
+  "year": 850,
+  "source": "https://whc.unesco.org/en/list/276",
+  "wiki": "Great Mosque of Samarra",
+  "era": 14,
+  "culture": "islamic",
+  "geometry": "bob:abbasid",
+  "ru": {
+    "name": "Архитектура Аббасидов",
+    "period": "VIII–X вв.",
+    "region": "Месопотамия",
+    "example": "Большая мечеть Самарры",
+    "place": "Самарра, Ирак",
+    "description": "За внешней стеной мечети IX века стоит минарет Мальвия. Его силуэт узнаваем издалека благодаря широкой спирали, которая постепенно сужается к вершине.",
+    "innovation": "Вокруг кирпичного ядра строители провели непрерывный наружный пандус. Путь наверх одновременно образует ступенчатый контур башни и позволяет обойти её по всей окружности."
+  },
+  "en": {
+    "name": "Abbasid architecture",
+    "period": "8th–10th centuries",
+    "region": "Mesopotamia",
+    "example": "Great Mosque of Samarra",
+    "place": "Samarra, Iraq",
+    "description": "The Malwiya minaret stands beyond the outer wall of the 9th-century mosque. Its broad spiral gradually narrows towards the summit, giving it a silhouette recognisable from afar.",
+    "innovation": "Builders wound a continuous external ramp around the brick core. The route to the top gives the tower its stepped outline and takes visitors around its entire circumference."
+  },
+  "wikipedia": [
+    "Great Mosque of Samarra",
+    "Большая мечеть в Самарре",
+    "Q593115"
+  ],
+  "photo": {
+    "file": "assets/photos/abbasid.webp",
+    "author": "Fakhri Mahmood",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Samrraa_05.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "delhi",
+      "note": [
+        "Спираль Мальвии снаружи показывает путь подъёма, в Кутб-Минаре лестница скрыта внутри.",
+        "The Malwiya’s external spiral reveals the route upwards. The Qutb Minar conceals its staircase inside."
+      ]
+    },
+    {
+      "id": "seljuk",
+      "note": [
+        "В Самарре и Исфахане кирпич позволяет получить разные кривые поверхности, от пандуса до купола.",
+        "At Samarra and Isfahan brickwork forms a variety of curved surfaces, from a ramp to a dome."
+      ]
+    }
+  ],
+  "legacyYear": 750,
+  "date": {
+    "ru": "Середина IX в.",
+    "en": "Mid-9th century",
+    "source": "https://smarthistory.org/arts-abbasid-caliphate/"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "id": "mughal",
+  "year": 1632,
+  "source": "https://whc.unesco.org/en/list/252/",
+  "wiki": "Taj Mahal",
+  "era": 15,
+  "culture": "south-asia",
+  "geometry": "bob:mughal",
+  "ru": {
+    "name": "Архитектура Великих Моголов",
+    "period": "XVI–XVIII века",
+    "region": "Южная Азия",
+    "example": "Тадж-Махал",
+    "place": "Агра, Индия",
+    "description": "Беломраморный мавзолей стоит на террасе над Джамной. К нему ведёт продольный водоём, в котором отражаются купол и минареты.",
+    "innovation": "В двойном куполе внутренний свод задаёт высоту зала, а внешняя оболочка поднимает силуэт над садом. В мрамор лицевых плит врезаны узоры из цветного камня."
+  },
+  "en": {
+    "name": "Mughal architecture",
+    "period": "16th–18th centuries",
+    "region": "South Asia",
+    "example": "Taj Mahal",
+    "place": "Agra, India",
+    "description": "The white marble mausoleum stands on a terrace above the Yamuna. A long pool leads towards it, reflecting the dome and minarets.",
+    "innovation": "The inner shell of the double dome sets the height of the hall. The outer shell raises the silhouette above the garden. Coloured stone inlays form patterns in the marble facing."
+  },
+  "wikipedia": [
+    "Taj Mahal",
+    "Тадж-Махал",
+    "Q9141"
+  ],
+  "photo": {
+    "file": "assets/photos/mughal.webp",
+    "author": "© Yann Forget / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "delhi",
+      "note": [
+        "Опыт султанатской Индии подготовил местных мастеров к строительству монументальных арок и куполов.",
+        "Building during the Delhi Sultanate gave local craftsmen experience with monumental arches and domes."
+      ]
+    },
+    {
+      "id": "safavid",
+      "note": [
+        "В обоих ансамблях айван образует глубокий портал перед купольным залом.",
+        "In both complexes, an iwan forms a deep portal in front of the domed hall."
+      ]
+    }
+  ],
+  "legacyYear": 1526,
+  "date": {
+    "ru": "1632–1648, мавзолей. Ансамбль завершён к 1653 г.",
+    "en": "1632–1648, mausoleum. Complex completed by 1653",
+    "source": "https://whc.unesco.org/en/list/252/"
+  }
+}

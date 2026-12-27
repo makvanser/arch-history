@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "tropical",
+  "year": 1992,
+  "source": "https://geoffreybawa.com/events/a-very-particular-response-a-conversation-on-the-making-of-the-kandalama-hotel",
+  "wiki": "Heritance Kandalama",
+  "era": 7,
+  "culture": "modernism",
+  "geometry": "bob:tropical",
+  "ru": {
+    "name": "Тропический модернизм",
+    "period": "С середины XX века",
+    "region": "Южная Азия",
+    "example": "Отель «Кандалама»",
+    "place": "Дамбулла, Шри-Ланка",
+    "description": "Джеффри Бава вытянул гостиничные корпуса вдоль скального уступа у водохранилища. Камень выходит прямо в проходы, а растительность закрывает часть фасадов.",
+    "innovation": "Наружная решётка даёт опору лианам и затеняет балконы. Открытые переходы пропускают воздух и связывают номера с ландшафтом."
+  },
+  "en": {
+    "name": "Tropical Modernism",
+    "period": "From the mid-20th century",
+    "region": "South Asia",
+    "example": "Kandalama Hotel",
+    "place": "Dambulla, Sri Lanka",
+    "description": "Geoffrey Bawa stretched the hotel wings along a rocky ledge beside a reservoir. Exposed rock projects into the corridors, and vegetation covers parts of the façades.",
+    "innovation": "An external lattice supports climbing plants and shades the balconies. Open walkways admit breezes and connect the rooms to the landscape."
+  },
+  "wikipedia": [
+    "Heritance Kandalama",
+    "Дамбулла (храм)",
+    "Q19740477",
+    "context"
+  ],
+  "photo": {
+    "file": "assets/photos/tropical.webp",
+    "author": "Adheesha88",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Heritance_Kandalama_Exterior_View.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "modernism",
+      "note": [
+        "Свободный каркас приспособлен к условиям жары и сезонных дождей.",
+        "The open structural frame adapts to heat and seasonal rains."
+      ]
+    },
+    {
+      "id": "organic",
+      "note": [
+        "Оба проекта включают природную скалу в интерьер.",
+        "Both projects bring natural rock into the interior."
+      ]
+    }
+  ],
+  "legacyYear": 1940,
+  "date": {
+    "ru": "1992–1995",
+    "en": "1992–1995",
+    "source": "https://www.archnet.org/sites/3041?media_content_id=29412"
+  }
+}

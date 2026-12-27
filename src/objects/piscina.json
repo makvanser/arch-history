@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "id": "piscina",
+  "year": -20,
+  "area": "rome",
+  "source": "https://pafleg.cultura.gov.it/it/4388/localit/65/piscina-mirabile",
+  "type": "water",
+  "wiki": "Piscina Mirabilis",
+  "era": 2,
+  "culture": "rome",
+  "geometry": "bob:piscina",
+  "ru": {
+    "name": "Цистерна Писцина-Мирабилис",
+    "example": "Цистерна Писцина-Мирабилис",
+    "place": "Баколи, Италия",
+    "period": "Эпоха Августа, конец I века до н. э.",
+    "history": "Высоко над гаванью Мизена заканчивалась ветвь водопровода, сооружённого при Августе. Она доставляла сюда воду из источников у Серино в Кампании. Огромный запас обычно связывают с нуждами римского флота, базировавшегося в этой гавани.",
+    "structure": "Зал длиной 70 метров, шириной 25,5 метра и высотой около 15 метров частично вырублен в туфе. Сорок восемь столбов делят его на пять сводчатых нефов. Вместимость оценивают в 12 600 кубометров. Две лестницы в противоположных углах позволяли рабочим спуститься внутрь после опорожнения резервуара.",
+    "legacy": "В полу среднего нефа сохранился отстойник глубиной 1,1 метра со сливом на конце. В нём собирался осадок, который приходилось периодически убирать. Двенадцать сводчатых помещений вдоль северо-восточной стороны относят к расширению системы на рубеже I и II веков н. э.",
+    "region": "Древний Рим",
+    "description": "Высоко над гаванью Мизена заканчивалась ветвь водопровода, сооружённого при Августе. Она доставляла сюда воду из источников у Серино в Кампании. Огромный запас обычно связывают с нуждами римского флота, базировавшегося в этой гавани.",
+    "innovation": "Зал длиной 70 метров, шириной 25,5 метра и высотой около 15 метров частично вырублен в туфе. Сорок восемь столбов делят его на пять сводчатых нефов. Вместимость оценивают в 12 600 кубометров. Две лестницы в противоположных углах позволяли рабочим спуститься внутрь после опорожнения резервуара."
+  },
+  "en": {
+    "name": "Piscina Mirabilis",
+    "example": "Piscina Mirabilis",
+    "place": "Bacoli, Italy",
+    "period": "Augustan period, late 1st century BCE",
+    "history": "A branch of the aqueduct built under Augustus ended high above the harbour of Misenum. It brought water from springs at Serino in Campania. The enormous reserve is generally associated with the needs of the Roman fleet stationed in the harbour.",
+    "structure": "Partly cut into tuff, the chamber measures 70 metres long, 25.5 metres wide and about 15 metres high. Forty-eight piers divide it into five vaulted aisles. The estimated capacity is 12,600 cubic metres. Stairs at opposite corners gave workers access after the tank was drained.",
+    "legacy": "A settling basin 1.1 metres deep survives in the floor of the central aisle, with an outlet at one end. It collected sediment for periodic removal. Twelve vaulted rooms along the northeast side belong to an expansion around the turn of the second century CE.",
+    "region": "Ancient Rome",
+    "description": "A branch of the aqueduct built under Augustus ended high above the harbour of Misenum. It brought water from springs at Serino in Campania. The enormous reserve is generally associated with the needs of the Roman fleet stationed in the harbour.",
+    "innovation": "Partly cut into tuff, the chamber measures 70 metres long, 25.5 metres wide and about 15 metres high. Forty-eight piers divide it into five vaulted aisles. The estimated capacity is 12,600 cubic metres. Stairs at opposite corners gave workers access after the tank was drained."
+  },
+  "wikipedia": [
+    "Piscina Mirabilis",
+    "Бассейн Мирабилис",
+    "Q222410"
+  ],
+  "photo": {
+    "file": "assets/photos/piscina.webp",
+    "author": "Ra Boe / Wikipedia",
+    "license": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Piscina_Mirabilis_2010-by-RaBoe-17.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  "plates": [],
+  "links": [
+    {
+      "id": "aqueduct",
+      "type": "compare",
+      "note": [
+        "После долгого пути по акведуку воду требовалось где-то хранить. В Мизене эту задачу решили подземным резервуаром.",
+        "Water needed storage after its long journey through an aqueduct. At Misenum an underground reservoir provided it."
+      ]
+    }
+  ]
+}
