@@ -52,5 +52,9 @@
     "ru": "Начат в 989 г.",
     "en": "Begun in 989",
     "source": "https://en.wikipedia.org/wiki/Cathedral_of_Ani"
-  }
+  },
+  "modelScope": [
+    "Собор без утраченного купола. Повреждения кладки переданы выборочно.",
+    "Cathedral without its lost dome. Only some masonry losses are shown."
+  ]
 }

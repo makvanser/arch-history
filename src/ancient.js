@@ -108,3 +108,4 @@ function makeAncient(g,kind) {
   }
   for(let i=-4;i<=4;i++) box(i*.104,1.03,0,.064,.065,.49,.9)
 }
+

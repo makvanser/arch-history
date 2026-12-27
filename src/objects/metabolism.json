@@ -59,5 +59,13 @@
     "ru": "1970–1972, снесена в 2022 г.",
     "en": "1970–1972, demolished in 2022",
     "source": "https://en.wikipedia.org/wiki/Nakagin_Capsule_Tower"
-  }
+  },
+  "architect": [
+    "Кисё Курокава",
+    "Kisho Kurokawa"
+  ],
+  "modelScope": [
+    "Схема до демонтажа 2022 года. 140 капсул, их размещение по этажам приблизительно.",
+    "Before demolition in 2022. The distribution of the 140 capsules across floors is approximate."
+  ]
 }

@@ -52,5 +52,9 @@
     "ru": "1921, строительство обсерватории",
     "en": "1921, construction of the observatory",
     "source": "https://www.aip.de/en/institute/history/timeline/"
-  }
+  },
+  "architect": [
+    "Эрих Мендельсон",
+    "Erich Mendelsohn"
+  ]
 }

@@ -52,5 +52,13 @@
     "ru": "1969–1976",
     "en": "1969–1976",
     "source": "https://historicengland.org.uk/listing/the-list/list-entry/1272324"
-  }
+  },
+  "modelScope": [
+    "Объёмы залов и террасы со стороны Темзы. Служебные пристройки показаны частично.",
+    "Auditoria and terraces on the Thames side. Service additions are only partly shown."
+  ],
+  "architect": [
+    "Денис Ласдан",
+    "Denys Lasdun"
+  ]
 }

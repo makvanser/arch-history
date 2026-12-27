@@ -53,5 +53,13 @@
     "ru": "Открыт в 1972 г.",
     "en": "Opened in 1972",
     "source": "https://www.cultureelerfgoed.nl/onderwerpen/p/post-65-erfgoed/verhalen-en-tijdlijnen/beschrijvingen-post-65-objecten/centraal-beheer-in-apeldoorn"
-  }
+  },
+  "architect": [
+    "Херман Херцбергер",
+    "Herman Hertzberger"
+  ],
+  "modelScope": [
+    "Первоначальный офис без поздней пристройки. Размещение 56 ячеек и переходов условное.",
+    "Original office without later extension. Layout of the 56 modules and links is schematic."
+  ]
 }

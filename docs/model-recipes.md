@@ -2,16 +2,16 @@
 
 [← Contribution guide](../CONTRIBUTING.md)
 
-Arch History uses **Bob 1.3.2** for 156 individually authored schematic models and JavaScript procedural geometry for 28 existing topics. Each model is educational and must correspond to the named monument or clearly identified part of it. Bob is a tool, not an image generator: a recipe builds deterministic 3D geometry from primitives and parameters.
+Arch History uses **Bob 1.3.2** for 161 individually authored schematic models and JavaScript procedural geometry for 23 existing topics. Each model is educational and must correspond to the named monument or clearly identified part of it. Bob is a tool, not an image generator: a recipe builds deterministic 3D geometry from primitives and parameters.
 
 ## Recipe anatomy
 
 | File | Purpose |
 | --- | --- |
 | [src/bob/ids.json](../src/bob/ids.json) | Ordered stable IDs; the array index selects the recipe case |
-| [ancient.cjs](../src/bob/ancient.cjs) | IDs at indices 0–54 |
+| [ancient.cjs](../src/bob/ancient.cjs) | IDs at indices 0–54 and 160 |
 | [middle.cjs](../src/bob/middle.cjs) | IDs at indices 55–106 |
-| [modern.cjs](../src/bob/modern.cjs) | IDs at indices 107 onward, including future appended IDs |
+| [modern.cjs](../src/bob/modern.cjs) | IDs at indices 107–159; see the generator for new IDs |
 | [generate.cjs](../src/bob/generate.cjs) | Compiles recipe primitives to Bob Pipe, exports STL and packs the mesh |
 | [src/objects/](../src/objects/) | One object/card per JSON; `geometry: "bob:<id>"` selects its mesh |
 | [assets/models/](../assets/models/) | Packed mesh data consumed by the normal site build |

@@ -55,5 +55,10 @@
         "In Rome the arch marks a single route. At Leptis Magna the monument faces four approaches."
       ]
     }
-  ]
+  ],
+  "date": {
+    "ru": "Рубеж II–III веков н. э.",
+    "en": "Around 200 CE",
+    "source": "https://www.livius.org/articles/place/lepcis-magna/photos/lepcis-magna-arch-of-septimius-severus/"
+  }
 }

@@ -60,5 +60,13 @@
     "ru": "1949–1952, от конкурса до завершения",
     "en": "1949–1952, competition to completion",
     "source": "https://www.alvaraalto.fi/en/architecture/saynatsalo-town-hall/"
-  }
+  },
+  "modelScope": [
+    "Внешний объём ратуши. Очертания лестниц и уклоны кровель приблизительны.",
+    "Town hall exterior. Stair outlines and roof pitches are approximate."
+  ],
+  "architect": [
+    "Алвар Аалто",
+    "Alvar Aalto"
+  ]
 }

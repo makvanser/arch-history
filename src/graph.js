@@ -22,9 +22,9 @@ export function mountGraph(canvas,nodes,choose){
     'appian-way':-.5,fabricius:-.27,aqueduct:.46,caracalla:-.38,book:-.49,marcellus:.47,colosseum:.48,pantheon:.56,trajan:-.18,maxentius:.37,constantine:.19,
     byzantine:-.3,dome:-.59,arch:.54,gothic:-.38,pagoda:.3,tower:-.65,villa:.42}
   // В углублённых памятниках и ансамблях композицию лучше видно сверху.
-  const planViews=new Set('malta caral indus deir-el-medina hatshepsut luxor-temple mortuary-temple-seti-i ramesseum roman-forum persia apadana susa pnyx olympia-stadium olynthus euryalus epidaurus merida philae pompeii macellum piscina vettii hadrian-villa housesteads diocletian umayyad cave-temple andalusian maghreb chimu nasrid zimbabwe ming inca mannerism sukiya'.split(' '))
-  const pitch=n=>n.id==='classicism'?.51:n.id==='mannerism'?.22:n.id==='ethiopia'?1.09:planViews.has(n.id)?.68:pi
-  const views={classicism:.04,mannerism:.23,sphinx:1.06,merida:2.79,'olympia-stadium':.2,piscina:.94,'deir-el-medina':.66}
+  const planViews=new Set('minoan ramesseum malta caral indus deir-el-medina hatshepsut luxor-temple mortuary-temple-seti-i ramesseum roman-forum persia apadana susa pnyx olympia-stadium olynthus euryalus epidaurus merida philae pompeii macellum piscina vettii hadrian-villa housesteads diocletian umayyad cave-temple andalusian maghreb chimu nasrid zimbabwe ming inca mannerism sukiya'.split(' '))
+  const pitch=n=>n.id==='stalinist'?.16:n.id==='modular'?.23:n.id==='soviet-modernism'?.18:n.id==='brutalism'?.24:n.id==='empire'?.17:n.id==='contemporary'?.12:n.id==='modernism'?.21:n.id==='classicism'?.51:n.id==='mannerism'?.22:n.id==='ethiopia'?1.09:planViews.has(n.id)?.68:pi
+  const views={stalinist:.13,regionalism:.71,'soviet-modernism':.51,modular:-.77,metabolism:.58,brutalism:-.57,structuralism:.53,armenia:.64,georgia:2.48,empire:-.29,minoan:2.89,gothic:.37,bauhaus:-.68,organic:-.67,modernism:.32,contemporary:.14,classicism:.04,mannerism:.23,sphinx:1.06,merida:2.79,'olympia-stadium':.2,piscina:.94,'deir-el-medina':.66}
   for(const n of nodes){
     n.kind=n.geometry
     n.landmark=!!n.kind&&n.kind!=='bob:'+n.id
@@ -221,7 +221,7 @@ export function mountGraph(canvas,nodes,choose){
     const extent=n.kind==='pantheon'?330:280
     disk(n,extent,'#ffac63',t)
     const models=[]
-    if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:1.03,angle:n.angle})
+    if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:n.id==='structuralism'?.56:n.id==='modular'?.49:1.03,angle:n.angle})
     else plate(n,extent)
     if(gpu)gpu.render(cam,models,t)
     callout()

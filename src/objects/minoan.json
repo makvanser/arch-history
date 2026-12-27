@@ -8,7 +8,7 @@
   "wiki": "Knossos",
   "era": 11,
   "culture": "aegean",
-  "geometry": "knossos",
+  "geometry": "bob:minoan",
   "ru": {
     "name": "Минойские дворцы",
     "period": "Около 1900–1450 гг. до н. э.",
@@ -74,5 +74,9 @@
     "ru": "Около 1950–1800 гг. до н. э. (первый дворец)",
     "en": "c. 1950–1800 BCE (first palace)",
     "source": "https://smarthistory.org/knossos/"
-  }
+  },
+  "modelScope": [
+    "Схема дворца с центральным двором. Северный портик показан с реставрационными дополнениями.",
+    "Palace layout with the central court. The north portico includes modern restoration."
+  ]
 }

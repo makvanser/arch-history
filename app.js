@@ -1533,9 +1533,9 @@ function mountGraph(canvas,nodes,choose){
     'appian-way':-.5,fabricius:-.27,aqueduct:.46,caracalla:-.38,book:-.49,marcellus:.47,colosseum:.48,pantheon:.56,trajan:-.18,maxentius:.37,constantine:.19,
     byzantine:-.3,dome:-.59,arch:.54,gothic:-.38,pagoda:.3,tower:-.65,villa:.42}
   // В углублённых памятниках и ансамблях композицию лучше видно сверху.
-  const planViews=new Set('malta caral indus deir-el-medina hatshepsut luxor-temple mortuary-temple-seti-i ramesseum roman-forum persia apadana susa pnyx olympia-stadium olynthus euryalus epidaurus merida philae pompeii macellum piscina vettii hadrian-villa housesteads diocletian umayyad cave-temple andalusian maghreb chimu nasrid zimbabwe ming inca mannerism sukiya'.split(' '))
-  const pitch=n=>n.id==='ethiopia'?1.09:planViews.has(n.id)?.68:pi
-  const views={sphinx:1.06,merida:2.79,'olympia-stadium':.2,piscina:.94,'deir-el-medina':.66}
+  const planViews=new Set('minoan ramesseum malta caral indus deir-el-medina hatshepsut luxor-temple mortuary-temple-seti-i ramesseum roman-forum persia apadana susa pnyx olympia-stadium olynthus euryalus epidaurus merida philae pompeii macellum piscina vettii hadrian-villa housesteads diocletian umayyad cave-temple andalusian maghreb chimu nasrid zimbabwe ming inca mannerism sukiya'.split(' '))
+  const pitch=n=>n.id==='stalinist'?.16:n.id==='modular'?.23:n.id==='soviet-modernism'?.18:n.id==='brutalism'?.24:n.id==='empire'?.17:n.id==='contemporary'?.12:n.id==='modernism'?.21:n.id==='classicism'?.51:n.id==='mannerism'?.22:n.id==='ethiopia'?1.09:planViews.has(n.id)?.68:pi
+  const views={stalinist:.13,regionalism:.71,'soviet-modernism':.51,modular:-.77,metabolism:.58,brutalism:-.57,structuralism:.53,armenia:.64,georgia:2.48,empire:-.29,minoan:2.89,gothic:.37,bauhaus:-.68,organic:-.67,modernism:.32,contemporary:.14,classicism:.04,mannerism:.23,sphinx:1.06,merida:2.79,'olympia-stadium':.2,piscina:.94,'deir-el-medina':.66}
   for(const n of nodes){
     n.kind=n.geometry
     n.landmark=!!n.kind&&n.kind!=='bob:'+n.id
@@ -1732,7 +1732,7 @@ function mountGraph(canvas,nodes,choose){
     const extent=n.kind==='pantheon'?330:280
     disk(n,extent,'#ffac63',t)
     const models=[]
-    if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:1.03,angle:n.angle})
+    if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:n.id==='structuralism'?.56:n.id==='modular'?.49:1.03,angle:n.angle})
     else plate(n,extent)
     if(gpu)gpu.render(cam,models,t)
     callout()
@@ -2120,11 +2120,14 @@ function inspectObject(x,rows){
  const style=val('style')||(!x.area&&x.name!==name?x.name:'')
  const type=val('type')||typeNames[x.type]?.[lang]
  const facts=[
-  [tr('Архитектор','Architect'),val('architect')||(!concept?tr('Авторство не указано','Attribution unavailable'):'')],
+  [study.garden?tr('Архитекторы дворца','Palace architects'):tr('Архитектор','Architect'),val('architect')||x.architect?.[lang]||(!concept?tr('Авторство не указано','Attribution unavailable'):'')],
+  [tr('Сады и парк','Gardens and park'),val('garden')],
+  [tr('Росписи галереи','Gallery paintings'),val('decor')],
   [tr('Датировка','Date'),val('date')||dateOf(x)],
   [tr('Место','Location'),x.place],
   [tr('Раздел','Chapter'),chapterById.get(x.era).name],
   [tr('Эпоха','Period'),val('era')||x.period],
+  [tr('Что показано','Model scope'),x.modelScope?.[lang]],
   [tr('Модель','Model'),x.geometry==='bob:'+x.id?tr('Схематическая реконструкция · пропорции приблизительны','Schematic reconstruction · approximate proportions'):''],
   [tr('Стиль','Style'),style],[tr('Типология','Building type'),type]
  ]
@@ -2152,7 +2155,7 @@ function inspectObject(x,rows){
  const title='<div class="identity"><h1>'+esc(name)+'</h1>'+(native&&native!==name?'<div class="original" dir="auto" lang="'+(study.lang||'en')+'">'+esc(native)+'</div>':'')+'</div>'
  const summary='<dl>'+facts.filter(([,s])=>s).map(([label,value])=>'<dt>'+label+'</dt><dd>'+esc(value)+'</dd>').join('')+'</dl>'
  const wiki=wikipediaLinks(en,ru,name,context)
- const links='<h3>'+tr('Источники','Sources')+'</h3><div class="references">'+ref.map(url=>link(url,new URL(url).hostname.replace(/^www\./,''))).join('')+'</div>'
+ const links='<h3>'+tr('Источники','Sources')+'</h3><div class="references">'+ref.map(url=>link(url,study.sourceTitles?.[url]?.[lang]||new URL(url).hostname.replace(/^www\./,''))).join('')+'</div>'
  const more=val('fact')?'<aside class="asideFact"><strong>'+tr('Деталь','Detail')+'</strong>'+p(val('fact'))+'</aside>':''
  const detail=detailPhoto(x)
  const extra=detail?'<figure class="detailPhoto">'+hero(detail).replace('data-action="zoom"','data-action="detail"')+credits(detail)+'</figure>':''
@@ -2251,7 +2254,7 @@ for(const [id,names] of Object.entries(archive.groups)){
 }
 const photo=(x,small=false)=>x.photo?'<img '+(small?'loading="lazy" ':'')+'src="./'+esc(x.photo.file)+'" alt="'+esc(x.example)+'">':''
 const link=(url,title)=>/^https?:\/\//.test(url)?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+icon('external')+'</a>':esc(title)
-const credits=x=>x.photo?'<div class="credits">'+tr('Иллюстрация · ','Image · ')+''+link(x.photo.url,x.photo.author)+' · '+link(x.photo.licenseUrl||'',x.photo.license)+' · '+tr('Изображение уменьшено и сохранено в WebP. В превью показан фрагмент. Лицензия сохранена.','Resized and converted to WebP. Cropped in previews. Original licence retained.')+'</div>':''
+const credits=x=>x.photo?'<div class="credits">'+tr('Иллюстрация · ','Image · ')+''+link(x.photo.url,x.photo.author)+' · '+link(x.photo.licenseUrl||'',x.photo.license)+' · '+(x.photo.file.endsWith('.webp')?tr('Уменьшено и сохранено в WebP. Лицензия сохранена.','Resized and converted to WebP. Original licence retained.'):tr('Уменьшенная копия JPEG. Лицензия сохранена.','Resized JPEG. Original licence retained.'))+'</div>':''
 const closeBtn='<button class="close" data-close aria-label="'+tr('Закрыть','Close')+'">'+icon('close')+'</button>'
 const hero=x=>x.photo?'<button class="hero" data-action="zoom" aria-label="'+tr('Открыть фотографию','Open image')+'">'+photo(x)+'<span>'+icon('expand')+'</span><small>'+esc(x.example)+' · '+esc(x.place)+'</small></button>':'<p>'+esc(x.example)+' · '+esc(x.place)+'</p>'
 const eraTag=x=>x.overview?'':'<div class="eraTag">'+chapterById.get(x.era).name+'</div>'

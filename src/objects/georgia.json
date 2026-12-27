@@ -52,5 +52,9 @@
     "ru": "1010–1029 гг.",
     "en": "1010–1029",
     "source": "https://en.wikipedia.org/wiki/Svetitskhoveli_Cathedral"
-  }
+  },
+  "modelScope": [
+    "Основной объём собора без окружающей крепостной стены.",
+    "Cathedral without the surrounding enclosure."
+  ]
 }

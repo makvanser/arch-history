@@ -31,13 +31,14 @@ function inspectObject(x,rows){
  const style=val('style')||(!x.area&&x.name!==name?x.name:'')
  const type=val('type')||typeNames[x.type]?.[lang]
  const facts=[
-  [study.garden?tr('Архитекторы дворца','Palace architects'):tr('Архитектор','Architect'),val('architect')||(!concept?tr('Авторство не указано','Attribution unavailable'):'')],
+  [study.garden?tr('Архитекторы дворца','Palace architects'):tr('Архитектор','Architect'),val('architect')||x.architect?.[lang]||(!concept?tr('Авторство не указано','Attribution unavailable'):'')],
   [tr('Сады и парк','Gardens and park'),val('garden')],
   [tr('Росписи галереи','Gallery paintings'),val('decor')],
   [tr('Датировка','Date'),val('date')||dateOf(x)],
   [tr('Место','Location'),x.place],
   [tr('Раздел','Chapter'),chapterById.get(x.era).name],
   [tr('Эпоха','Period'),val('era')||x.period],
+  [tr('Что показано','Model scope'),x.modelScope?.[lang]],
   [tr('Модель','Model'),x.geometry==='bob:'+x.id?tr('Схематическая реконструкция · пропорции приблизительны','Schematic reconstruction · approximate proportions'):''],
   [tr('Стиль','Style'),style],[tr('Типология','Building type'),type]
  ]

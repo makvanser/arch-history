@@ -12,11 +12,11 @@
   "ru": {
     "name": "Храмы острова Филы",
     "example": "Храмы острова Филы",
-    "place": "Асуан, Египет",
+    "place": "Остров Агилькия у Асуана, Египет",
     "period": "III в. до н. э. – римская эпоха",
     "history": "При Птолемее II Филадельфе на острове Филы у первого нильского порога начали возводить храм Исиды. При последующих Птолемеях и римских императорах ансамбль продолжали расширять. Культ Исиды сохранялся здесь до VI века н. э.",
     "structure": "Между двумя пилонами во дворе храма стоит маммиси — дом рождения, где отмечали появление на свет бога Хора. На рельефе Исида кормит младенца среди зарослей тростника. Ближе к воде стоит павильон Траяна, от которого сохранилась колоннада без кровли.",
-    "legacy": "В 394 году жрец Эсмет-Ахом оставил здесь последнюю известную датированную надпись египетскими иероглифами. Позднее храм Исиды приспособили под церковь. Во время международной кампании по спасению памятников Нубии постройки перенесли с затопляемого острова на соседний Агилкию.",
+    "legacy": "В 394 году жрец Эсмет-Ахом оставил здесь последнюю известную датированную надпись египетскими иероглифами. Позднее храм Исиды приспособили под церковь. Во время международной кампании по спасению памятников Нубии постройки перенесли с затопляемого острова на соседний остров Агилькия.",
     "region": "Древний мир",
     "description": "При Птолемее II Филадельфе на острове Филы у первого нильского порога начали возводить храм Исиды. При последующих Птолемеях и римских императорах ансамбль продолжали расширять. Культ Исиды сохранялся здесь до VI века н. э.",
     "innovation": "Между двумя пилонами во дворе храма стоит маммиси — дом рождения, где отмечали появление на свет бога Хора. На рельефе Исида кормит младенца среди зарослей тростника. Ближе к воде стоит павильон Траяна, от которого сохранилась колоннада без кровли."
@@ -24,7 +24,7 @@
   "en": {
     "name": "Temples of Philae",
     "example": "Temples of Philae",
-    "place": "Aswan, Egypt",
+    "place": "Agilkia Island near Aswan, Egypt",
     "period": "3rd century BCE to the Roman period",
     "history": "Under Ptolemy II Philadelphus work began on the Temple of Isis on Philae, an island near the First Cataract of the Nile. Later Ptolemies and Roman emperors continued to expand the complex. Worship of Isis lasted here into the sixth century CE.",
     "structure": "In the court between two gateways stands the mammisi, a birth house where priests celebrated the birth of Horus. A relief shows Isis nursing the infant among the reeds. Closer to the water, the columns of Trajan’s Kiosk survive without their roof.",
@@ -56,5 +56,14 @@
         "At Karnak and Philae monumental gateways mark the way to the sanctuary. On the small island the processional route changes direction between gateways."
       ]
     }
+  ],
+  "date": {
+    "ru": "III в. до н. э. – римская эпоха",
+    "en": "3rd century BCE to the Roman period",
+    "source": "https://egymonuments.gov.eg/archaeological-sites/philae/"
+  },
+  "modelScope": [
+    "Храм Исиды, колоннады и киоск Траяна на Агилькии. Берег условный.",
+    "Isis temple, colonnades and Trajan’s Kiosk on Agilkia. Shoreline approximate."
   ]
 }

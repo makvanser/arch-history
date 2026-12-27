@@ -59,5 +59,9 @@
     "ru": "1949–1953",
     "en": "1949–1953",
     "source": "https://en.wikipedia.org/wiki/Main_building_of_Moscow_State_University"
-  }
+  },
+  "modelScope": [
+    "Главное здание без ансамбля кампуса. Приборы на башнях и скульптуры упрощены.",
+    "Main building without the surrounding campus. Tower instruments and sculpture are simplified."
+  ]
 }

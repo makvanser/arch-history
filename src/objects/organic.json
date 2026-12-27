@@ -52,5 +52,13 @@
     "ru": "1936–1938, главный дом. Гостевой дом — 1939 г.",
     "en": "1936–1938, main house. Guest house in 1939",
     "source": "https://fallingwater.org/media-resources/fallingwater-facts/"
-  }
+  },
+  "architect": [
+    "Фрэнк Ллойд Райт",
+    "Frank Lloyd Wright"
+  ],
+  "modelScope": [
+    "Главный дом и фрагмент ручья Бэр-Ран. Гостевой дом за границей модели.",
+    "Main house and part of Bear Run. The guest house is outside the model."
+  ]
 }

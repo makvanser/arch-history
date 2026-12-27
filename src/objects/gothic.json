@@ -6,7 +6,7 @@
   "wiki": "Chartres Cathedral",
   "era": 3,
   "culture": "medieval-europe",
-  "geometry": "gothic",
+  "geometry": "bob:gothic",
   "ru": {
     "name": "Готика",
     "period": "XII–XVI вв.",
@@ -52,5 +52,9 @@
     "ru": "Основной готический объём — после пожара 1194 г.",
     "en": "Main Gothic fabric rebuilt after the fire of 1194",
     "source": "https://smarthistory.org/cathedral-of-notre-dame-de-chartres-part-1-of-3/"
-  }
+  },
+  "modelScope": [
+    "Собор с северным шпилем XVI века. Контрфорсы и капеллы упрощены.",
+    "Cathedral with its 16th-century north spire. Buttresses and chapels are simplified."
+  ]
 }

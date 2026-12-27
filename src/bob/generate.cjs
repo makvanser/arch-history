@@ -47,7 +47,14 @@ function compile(i,recipe){
   for(let j=0;j<12;j++)poly([arc(j,0),arc(j+1,0),arc(j+1,t),arc(j,t)],y-d/2,d,true)
   for(const sign of [-1,1])box(x+sign*(r-t/2),y,z,t,d,spring-z)
  }
- recipe(i,{box,cyl,cone,beam,ball,roof,crossRoof,arch,ring,poly})
+ // Наклонное остекление. Координаты контура в локальной плоскости.
+ function pane(pts,x,y,tilt,azimuth){
+  add('extrude2d(['+pts.map(p=>point(...p)).join(',')+'],0.028) | rot('+num(tilt)+',0,0,origin=(0,0,0)) | rot(0,0,'+num(azimuth)+',origin=(0,0,0)) | move'+point(x,y,0))
+ }
+ function crossPoly(pts,x,w){
+  add('extrude2d(['+pts.map(p=>point(...p)).join(',')+'],'+num(w)+') | rot(90,0,0,origin=(0,0,0)) | rot(0,0,90,origin=(0,0,0)) | move'+point(x,0,0))
+ }
+ recipe(i,{crossPoly,pane,box,cyl,cone,beam,ball,roof,crossRoof,arch,ring,poly})
  assert(lines.length,'empty '+ids[i])
  return lines.join('\n')+'\n'
 }
@@ -106,7 +113,7 @@ function build(i,recipe){
 if(require.main===module){
  for(let i=0;i<ids.length;i++){
   if(process.argv.length>2&&!process.argv.slice(2).includes(ids[i]))continue
-  try{build(i,require(i<55?'./ancient.cjs':i<107?'./middle.cjs':'./modern.cjs'))}
+  try{build(i,require(i<55||i===160?'./ancient.cjs':i<107?'./middle.cjs':'./modern.cjs'))}
   catch(e){console.error(ids[i],e.stack);process.exitCode=1}
  }
 }

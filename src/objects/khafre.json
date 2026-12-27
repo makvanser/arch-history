@@ -55,5 +55,10 @@
         "Compare the two pyramids from base to apex. The difference in ground level affects how tall they appear side by side."
       ]
     }
-  ]
+  ],
+  "date": {
+    "ru": "XXVI в. до н. э.",
+    "en": "26th century BCE",
+    "source": "https://egymonuments.gov.eg/monuments/pyramid-complex-of-khafre-khefren/"
+  }
 }

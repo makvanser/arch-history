@@ -283,6 +283,15 @@ footer>button:disabled{color:var(--muted)}
 
 #about a{color:var(--ice);text-underline-offset:3px}
 
+/* Contributor guide: keep the header compact, including narrow touch screens. */
+nav #contribute{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;text-decoration:none;color:#d5e9f3;white-space:nowrap}
+nav #contribute:hover,nav #contribute:focus-visible{color:var(--ice)}
+@media(max-width:749px),(max-width:960px) and (orientation:portrait){
+ nav{flex-shrink:0}nav #contribute{width:34px;gap:0}
+ #home{min-width:0;flex:1}#home span{overflow-wrap:anywhere}
+}
+@media(max-width:389px){nav #contribute{width:29px}}
+
 /* Осмотр занимает ту же сцену, что и граф. Центр проекции задаёт graph.js. */
 .inspecting{--dock:55%;--rail:clamp(78px,10vh,105px)}
 .inspecting #panel,.inspecting #guide,.inspecting #legend,.inspecting.wide #article{display:none}
@@ -315,11 +324,13 @@ footer>button:disabled{color:var(--muted)}
 .inspection .asideFact{border-left:2px solid var(--ice);padding-left:18px;margin:24px 0}
 .inspection .asideFact strong{display:block;color:var(--ice);margin-bottom:4px}
 .inspection figure{margin:28px 0}
-#article.inspection .hero{height:auto;aspect-ratio:1.53}
-.inspection .hero img{display:block}
+#article.inspection .hero{height:auto;background:#0c1414}
+.inspection .hero img{display:block;width:100%;height:auto;max-height:66dvh;object-fit:contain;transform:none}
+.inspection .hero:after{display:none}
+.inspection .hero small{position:static;display:block;padding:10px 14px;text-shadow:none;line-height:1.45}
 .inspection .detailPhoto .hero img{object-fit:contain;background:#0c1414}
 .inspection .original[lang=ar]{text-align:left;font:400 20px/1.5 Arial,sans-serif}
-.inspection .hero small{left:15px;bottom:12px}
+
 .inspection .citation{margin-left:0}
 .references{font-size:14px}
 @keyframes arrive{from{opacity:0;transform:translateX(38px)}to{opacity:1;transform:none}}
@@ -348,12 +359,3 @@ footer>button:disabled{color:var(--muted)}
 }
 @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#article.inspection[open],.inspecting:not(.wide) #space:after{animation:none}}
-
-/* Contributor guide: keep the header compact, including narrow touch screens. */
-nav #contribute{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;text-decoration:none;color:#d5e9f3;white-space:nowrap}
-nav #contribute:hover,nav #contribute:focus-visible{color:var(--ice)}
-@media(max-width:749px),(max-width:960px) and (orientation:portrait){
- nav{flex-shrink:0}nav #contribute{width:34px;gap:0}
- #home{min-width:0;flex:1}#home span{overflow-wrap:anywhere}
-}
-@media(max-width:389px){nav #contribute{width:29px}}

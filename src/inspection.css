@@ -30,11 +30,13 @@
 .inspection .asideFact{border-left:2px solid var(--ice);padding-left:18px;margin:24px 0}
 .inspection .asideFact strong{display:block;color:var(--ice);margin-bottom:4px}
 .inspection figure{margin:28px 0}
-#article.inspection .hero{height:auto;aspect-ratio:1.53}
-.inspection .hero img{display:block}
+#article.inspection .hero{height:auto;background:#0c1414}
+.inspection .hero img{display:block;width:100%;height:auto;max-height:66dvh;object-fit:contain;transform:none}
+.inspection .hero:after{display:none}
+.inspection .hero small{position:static;display:block;padding:10px 14px;text-shadow:none;line-height:1.45}
 .inspection .detailPhoto .hero img{object-fit:contain;background:#0c1414}
 .inspection .original[lang=ar]{text-align:left;font:400 20px/1.5 Arial,sans-serif}
-.inspection .hero small{left:15px;bottom:12px}
+
 .inspection .citation{margin-left:0}
 .references{font-size:14px}
 @keyframes arrive{from{opacity:0;transform:translateX(38px)}to{opacity:1;transform:none}}

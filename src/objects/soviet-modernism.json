@@ -59,5 +59,9 @@
     "ru": "Открыт в 1961 г.",
     "en": "Opened in 1961",
     "source": "https://en.wikipedia.org/wiki/State_Kremlin_Palace"
-  }
+  },
+  "modelScope": [
+    "Надземный объём без соседних зданий Кремля. Показан современный вход.",
+    "Above-ground volume and present entrance, excluding adjacent Kremlin buildings."
+  ]
 }

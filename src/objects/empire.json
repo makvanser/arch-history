@@ -6,7 +6,7 @@
   "wiki": "Arc de Triomphe",
   "era": 6,
   "culture": "classicism",
-  "geometry": "arch",
+  "geometry": "bob:empire",
   "ru": {
     "name": "Ампир",
     "period": "Начало XIX века",
@@ -14,7 +14,7 @@
     "example": "Триумфальная арка",
     "place": "Париж, Франция",
     "description": "Наполеон заказал арку в честь побед своей армии. Увеличенный до городского масштаба римский мотив замыкает перспективу Елисейских Полей.",
-    "innovation": "Большой свод пересечён меньшим поперечным проходом. Благодаря ему арка читается с четырёх направлений, а массивные устои служат фоном скульптурным группам."
+    "innovation": "Большой свод пересечён меньшим поперечным проходом. Благодаря ему арка читается с четырёх направлений, а массивные устои служат фоном скульптурным группам. Со стороны Елисейских Полей слева расположен «Триумф Наполеона» Жана-Пьера Корто, справа — «Выступление добровольцев» Франсуа Рюда. Со стороны авеню Великой Армии видны «Мир» и «Сопротивление» Антуана Этекса."
   },
   "en": {
     "name": "Empire style",
@@ -23,7 +23,7 @@
     "example": "Arc de Triomphe",
     "place": "Paris, France",
     "description": "Napoleon commissioned the arch to celebrate his army’s victories. A Roman motif enlarged to the scale of the city closes the vista along the Champs-Élysées.",
-    "innovation": "A smaller transverse passage cuts across the great vault. This makes the arch legible from four directions, while the massive piers provide a backdrop for sculptural groups."
+    "innovation": "A smaller transverse passage cuts across the great vault. This makes the arch legible from four directions, while the massive piers provide a backdrop for sculptural groups. Seen from the Champs-Élysées, Jean-Pierre Cortot’s Triumph of Napoleon is on the left and François Rude’s Departure of the Volunteers on the right. Peace and Resistance by Antoine Étex face the Avenue de la Grande Armée."
   },
   "wikipedia": [
     "Arc de Triomphe",
@@ -31,7 +31,7 @@
     "Q64436"
   ],
   "photo": {
-    "file": "assets/photos/empire.webp",
+    "file": "assets/photos/empire-front.jpg",
     "author": "ZeusUpsistos",
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
@@ -59,5 +59,25 @@
     "ru": "1806–1836",
     "en": "1806–1836",
     "source": "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe"
-  }
+  },
+  "detail": {
+    "file": "assets/photos/empire-side.jpg",
+    "author": "Roland Turner",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "url": "https://commons.wikimedia.org/wiki/File%3ALeft_side_view_of_the_Arc_de_Triomphe%2C_Paris_9_October_2018_01.jpg",
+    "caption": [
+      "Боковой фасад. Малый свод поперечного прохода",
+      "Side elevation. The smaller transverse arch"
+    ]
+  },
+  "architect": [
+    "Жан-Франсуа Шальгрен и Жан-Арно Реймон · первоначальный проект",
+    "Jean-François Chalgrin and Jean-Arnaud Raymond · initial design"
+  ],
+  "secondary": "https://www.paris-arc-de-triomphe.fr/decouvrir/les-groupes-sculptes",
+  "modelScope": [
+    "Арка с двумя пересекающимися проходами. Четыре горельефа обозначены силуэтами.",
+    "Two intersecting passages. Silhouettes indicate the four sculptural groups."
+  ]
 }

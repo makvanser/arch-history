@@ -2,13 +2,13 @@
 
 Arch History Atlas — project creator: Ivan Makogon.
 
-The project licenses cover original material owned by the project's rights holders only. Third-party works retain their own licenses and author credits. The following image inventory is generated from the published atlas metadata (`data.js`, 27 December 2026); it records supplied source and license information, not an independent legal clearance of every asset. The atlas also displays these credits next to the images.
+The project licenses cover original material owned by the project's rights holders only. Third-party works retain their own licenses and author credits. The following image inventory is generated from the published atlas metadata (`data.js`, 28 December 2026); it records supplied source and license information, not an independent legal clearance of every asset. The atlas also displays these credits next to the images.
 
 Images were prepared for web display (including resizing and WebP conversion where applicable); previews may be cropped. Follow each original source's attribution and licensing requirements. In particular, retain any author, license and source notices and identify your own modifications. Public-domain labels are as recorded by the source; status can vary by jurisdiction.
 
 Некоторые изображения памятников могут подпадать под дополнительные правила охраны культурного наследия или авторских прав на архитектурные произведения. A photographic license does not necessarily clear rights in the depicted building or all local heritage restrictions. The source pages for the Colosseum and Baths of Caracalla, for example, disclose Italian cultural-heritage notices; see [Article 108 of the Italian cultural heritage code](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=108&atto.codiceRedazionale=004G0066&atto.dataPubblicazioneGazzetta=2004-02-24). No new grant of those permissions is asserted here.
 
-## Image credits (189 files)
+## Image credits (190 files)
 
 | File | Creator / credit | Original source | License or status |
 | --- | --- | --- | --- |
@@ -76,7 +76,8 @@ Images were prepared for web display (including resizing and WebP conversion whe
 | `assets/photos/egypt-detail.webp` | Daniel Mayer | [Source](https://commons.wikimedia.org/wiki/File:Saqqara_-_Step_Pyramid_and_Great_South_Court_panorama.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
 | `assets/photos/egypt.webp` | Olaf Tausch | [Source](https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | `assets/photos/egyptian-temple.webp` | René Hourdry | [Source](https://commons.wikimedia.org/wiki/File:Temple_de_Louxor_68.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| `assets/photos/empire.webp` | ZeusUpsistos | [Source](https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `assets/photos/empire-front.jpg` | ZeusUpsistos | [Source](https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `assets/photos/empire-side.jpg` | Roland Turner | [Source](https://commons.wikimedia.org/wiki/File%3ALeft_side_view_of_the_Arc_de_Triomphe%2C_Paris_9_October_2018_01.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | `assets/photos/epidaurus.webp` | Carole Raddato from FRANKFURT, Germany | [Source](https://commons.wikimedia.org/wiki/File:The_great_theater_of_Epidaurus,_designed_by_Polykleitos_the_Younger_in_the_4th_century_BC,_Sanctuary_of_Asklepeios_at_Epidaurus,_Greece_(14015010416).jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | `assets/photos/ethiopia.webp` | Sailko | [Source](https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
 | `assets/photos/etruscan.webp` | Sailko | [Source](https://commons.wikimedia.org/wiki/File:Cerveteri,_necropoli_della_banditaccia,_via_sepolcrale_principale,_01.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
@@ -209,7 +210,7 @@ Images were prepared for web display (including resizing and WebP conversion whe
 
 ## Model generation
 
-156 schematic models were produced for the atlas with [Bob v1.3.2](https://github.com/Bndrwe/bob/releases/tag/v1.3.2), an independent tool distributed under the [MIT license](https://github.com/Bndrwe/bob/blob/main/LICENSE). Bob itself is not bundled with the browser site. The tool's license is not replaced by the atlas license; original model content is addressed in [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+161 schematic models were produced for the atlas with [Bob v1.3.2](https://github.com/Bndrwe/bob/releases/tag/v1.3.2), an independent tool distributed under the [MIT license](https://github.com/Bndrwe/bob/blob/main/LICENSE). Bob itself is not bundled with the browser site. The tool's license is not replaced by the atlas license; original model content is addressed in [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
 
 ## Historical and literary sources
 

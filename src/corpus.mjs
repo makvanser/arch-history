@@ -73,8 +73,12 @@ function checkDocument(d,groups){
   assert(pair(link.note)&&(!link.source||http(link.source))&&[undefined,'continuity','compare','contact'].includes(link.type),id+' — проверьте связь '+link.id)
   seen.add(link.id)
  }
+ if(d.modelScope)assert(pair(d.modelScope),id+' — нужны границы модели RU и EN')
+ if(d.architect)assert(pair(d.architect),id+' — нужны подписи автора RU и EN')
  if(d.study){
   const s=d.study
+  for(const key of ['garden','decor'])if(s[key])assert(pair(s[key]),id+' — study.'+key)
+  for(const [url,label] of Object.entries(s.sourceTitles||{}))assert(http(url)&&pair(label),id+' — подпись источника')
   for(const key of ['architect','date','era','style','type','intro','history','composition','materials','features','impact','fact'])
    assert(pair(s[key]),id+' — study.'+key)
   assert(isText(s.original)&&Array.isArray(s.sources)&&s.sources.length&&s.sources.every(http),id+' — неполный паспорт или источники')

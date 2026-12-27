@@ -127,3 +127,6 @@ function makeColosseum(g) {
     for(let k=-2;k<=2;k++) line([[k*x/3,4,z-.64],[k*x/3,2,z-2.4]],.54)
   }
 }
+
+
+

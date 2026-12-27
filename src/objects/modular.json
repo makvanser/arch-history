@@ -59,5 +59,14 @@
     "ru": "1964–1967",
     "en": "1964–1967",
     "source": "https://en.wikipedia.org/wiki/Habitat_67"
-  }
+  },
+  "modelScope": [
+    "Схема комплекса из 365 модулей. Показаны уступы, террасы и пешеходные улицы. Раскладка квартир приблизительная.",
+    "Schematic arrangement of 365 modules with stepped terraces and pedestrian streets. Individual dwelling positions are approximate."
+  ],
+  "architect": [
+    "Моше Сафди",
+    "Moshe Safdie"
+  ],
+  "secondary": "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1"
 }

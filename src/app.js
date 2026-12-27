@@ -86,7 +86,7 @@ for(const [id,names] of Object.entries(archive.groups)){
 }
 const photo=(x,small=false)=>x.photo?'<img '+(small?'loading="lazy" ':'')+'src="./'+esc(x.photo.file)+'" alt="'+esc(x.example)+'">':''
 const link=(url,title)=>/^https?:\/\//.test(url)?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+icon('external')+'</a>':esc(title)
-const credits=x=>x.photo?'<div class="credits">'+tr('Иллюстрация · ','Image · ')+''+link(x.photo.url,x.photo.author)+' · '+link(x.photo.licenseUrl||'',x.photo.license)+' · '+tr('Изображение уменьшено и сохранено в WebP. В превью показан фрагмент. Лицензия сохранена.','Resized and converted to WebP. Cropped in previews. Original licence retained.')+'</div>':''
+const credits=x=>x.photo?'<div class="credits">'+tr('Иллюстрация · ','Image · ')+''+link(x.photo.url,x.photo.author)+' · '+link(x.photo.licenseUrl||'',x.photo.license)+' · '+(x.photo.file.endsWith('.webp')?tr('Уменьшено и сохранено в WebP. Лицензия сохранена.','Resized and converted to WebP. Original licence retained.'):tr('Уменьшенная копия JPEG. Лицензия сохранена.','Resized JPEG. Original licence retained.'))+'</div>':''
 const closeBtn='<button class="close" data-close aria-label="'+tr('Закрыть','Close')+'">'+icon('close')+'</button>'
 const hero=x=>x.photo?'<button class="hero" data-action="zoom" aria-label="'+tr('Открыть фотографию','Open image')+'">'+photo(x)+'<span>'+icon('expand')+'</span><small>'+esc(x.example)+' · '+esc(x.place)+'</small></button>':'<p>'+esc(x.example)+' · '+esc(x.place)+'</p>'
 const eraTag=x=>x.overview?'':'<div class="eraTag">'+chapterById.get(x.era).name+'</div>'

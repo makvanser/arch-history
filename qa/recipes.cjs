@@ -7,7 +7,7 @@ const {compile} = require('../src/bob/generate.cjs')
 assert.equal(new Set(ids).size, ids.length)
 const root = path.resolve(__dirname, '..')
 for (const [i,id] of ids.entries()) {
-  const recipe = require(i < 55 ? '../src/bob/ancient.cjs' : i < 107 ? '../src/bob/middle.cjs' : '../src/bob/modern.cjs')
+  const recipe = require(i < 55 || i === 160 ? '../src/bob/ancient.cjs' : i < 107 ? '../src/bob/middle.cjs' : '../src/bob/modern.cjs')
   const script = compile(i,recipe)
   assert(script.trim().startsWith('p0 = '),id)
   const card = JSON.parse(fs.readFileSync(path.join(root,'src/objects',id+'.json'),'utf8'))
