@@ -27,6 +27,39 @@
 | Найти объект | `/` |
 | Закрыть карточку | `Esc` |
 
+## Локальный запуск
+
+В репозитории лежит готовый статический сайт. Для обычного запуска нужны только файлы атласа и современный браузер с JavaScript. Сборка, Node.js, Bob и установка библиотек не требуются.
+
+**Самый простой способ для Windows, macOS и Linux**
+
+1. [Скачайте ZIP](https://github.com/makvanser/arch-history/archive/refs/heads/main.zip) или выберите **Code → Download ZIP**.
+2. Распакуйте архив целиком. В каталоге `arch-history-main` рядом с `index.html` должны остаться `assets/`, `app.js`, `data.js`, `models.js`, `style.css` и `column.svg`.
+3. Откройте `index.html` двойным щелчком. В Windows используйте Проводник, в macOS — Finder, в Linux — файловый менеджер. Если открывается редактор, выберите «Открыть с помощью» и свой браузер.
+
+Фотографии, модели и тексты работают офлайн. Интернет нужен для перехода к внешним источникам. Для полного отображения голограмм включите WebGL и аппаратное ускорение браузера.
+
+**Через Git и локальный сервер**
+
+Если Git уже установлен, вместо скачивания ZIP выполните в PowerShell или терминале команды ниже.
+
+```sh
+git clone https://github.com/makvanser/arch-history.git
+cd arch-history
+```
+
+Если браузер ограничивает доступ к локальным файлам, откройте терминал в папке с `index.html` и запустите одну команду с Python 3.
+
+| Система | Команда |
+| --- | --- |
+| Windows · PowerShell | `py -3 -m http.server 8000 --bind 127.0.0.1` |
+| macOS · Terminal | `python3 -m http.server 8000 --bind 127.0.0.1` |
+| Linux и другие системы с Python 3 | `python3 -m http.server 8000 --bind 127.0.0.1` |
+
+Откройте [атлас на этом компьютере](http://127.0.0.1:8000/?lang=ru#atlas). Оставьте терминал открытым на время просмотра. Чтобы остановить сервер, нажмите **Ctrl + C**. Если порт занят, замените 8000 на 8080 в команде и адресе.
+
+**Другие платформы и мобильные устройства.** Можно использовать любой локальный сервер статических файлов. Укажите распакованную папку как корень сайта и откройте адрес, который покажет приложение. Если устройство не позволяет открыть папку как сайт, доступна [версия в браузере](https://makvanser.github.io/arch-history/?lang=ru#atlas).
+
 ## Как помочь проекту
 
 Заметили спорную датировку, ошибку в модели или хотите предложить памятник? [Откройте задачу](https://github.com/makvanser/arch-history/issues/new) и приложите ссылку на объект и, по возможности, источник или чертёж.
@@ -38,6 +71,18 @@
 Start with [Ancient Egypt](https://makvanser.github.io/arch-history/?lang=en#chapter:egypt), [Ancient Greece](https://makvanser.github.io/arch-history/?lang=en#chapter:greece), or [Rome](https://makvanser.github.io/arch-history/?lang=en#rome). Select a model to see photographs, dates and sources. Models are schematic and proportions are approximate.
 
 Drag to orbit, Shift-drag to pan, and scroll or pinch to zoom. Press `/` to search and `Esc` to return. [Report a correction or suggest a building](https://github.com/makvanser/arch-history/issues/new).
+
+### Run locally
+
+[Download the ZIP](https://github.com/makvanser/arch-history/archive/refs/heads/main.zip), extract the entire folder and open **index.html** in a modern browser. No build or package installation is required. Keep the assets and scripts together. WebGL enables full 3D rendering.
+
+If local files are restricted, open a terminal in the extracted folder and run the command for your system. This optional method requires Python 3.
+
+- **Windows** — `py -3 -m http.server 8000 --bind 127.0.0.1`
+- **macOS and Linux** — `python3 -m http.server 8000 --bind 127.0.0.1`
+- **Other platforms** — serve the extracted directory with a local static file server.
+
+[Open the local English atlas](http://127.0.0.1:8000/?lang=en#atlas). Press **Ctrl + C** in the terminal to stop the Python server.
 
 ---
 
