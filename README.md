@@ -1,103 +1,86 @@
-# История архитектуры · Arch History
+# Arch History Atlas
 
-**[Открыть атлас на русском](https://makvanser.github.io/arch-history/?lang=ru#atlas) · [Explore in English](https://makvanser.github.io/arch-history/?lang=en#atlas)**
+**[Explore the atlas in English](https://makvanser.github.io/arch-history/?lang=en#atlas) · [Russian version](https://makvanser.github.io/arch-history/?lang=ru#atlas) · [README in Russian](README.ru.md)**
 
-Как римляне перекрыли куполом зал Пантеона? Что связывает микенские дворцы с греческими храмами? В этом интерактивном 3D-атласе можно проследить историю архитектуры от неолита до наших дней, сравнить памятники разных культур и разобраться, как менялись строительные технологии.
+An open, bilingual interactive 3D encyclopedia for architecture students. Explore the history of architecture from the Neolithic to the present, compare buildings across cultures, and understand how architectural composition, structures and construction techniques evolved.
 
-[![Древний Рим в атласе. Аппиева дорога, мост Фабриция, Колизей и другие памятники на общей временной оси](.github/rome.png)](https://makvanser.github.io/arch-history/?lang=ru#rome)
+**184 architectural topics and schematic 3D models · 19 chapters · 282 documented or comparative connections.**
 
-## Три маршрута для знакомства
+[![English interface of Arch History Atlas, showing the Ancient Rome chapter and linked architectural models](.github/rome-en.png)](https://makvanser.github.io/arch-history/?lang=en#rome)
 
-- **[Египет](https://makvanser.github.io/arch-history/?lang=ru#chapter:egypt)** — сравните [Ломаную](https://makvanser.github.io/arch-history/?lang=ru#bent-pyramid) и [Красную](https://makvanser.github.io/arch-history/?lang=ru#red-pyramid) пирамиды. Посмотрите сбоку, как меняется наклон граней.
-- **[Древняя Греция](https://makvanser.github.io/arch-history/?lang=ru#chapter:greece)** — рассмотрите [Парфенон](https://makvanser.github.io/arch-history/?lang=ru#greece) и [Эрехтейон](https://makvanser.github.io/arch-history/?lang=ru#ionic). Сравните расположение портиков.
-- **[Рим](https://makvanser.github.io/arch-history/?lang=ru#rome)** — начните с [римского бетона](https://makvanser.github.io/arch-history/?lang=ru#concrete), перейдите к [Пантеону](https://makvanser.github.io/arch-history/?lang=ru#pantheon) и загляните в [десять книг Витрувия](https://makvanser.github.io/arch-history/?lang=ru#vitruvius).
+## Explore three starting points
 
-## Как читать граф
+- **[Ancient Egypt](https://makvanser.github.io/arch-history/?lang=en#chapter:egypt):** compare the [Bent Pyramid](https://makvanser.github.io/arch-history/?lang=en#bent-pyramid) and [Red Pyramid](https://makvanser.github.io/arch-history/?lang=en#red-pyramid) to see how their slopes differ.
+- **[Ancient Greece](https://makvanser.github.io/arch-history/?lang=en#chapter:greece):** examine the [Parthenon](https://makvanser.github.io/arch-history/?lang=en#greece) and [Erechtheion](https://makvanser.github.io/arch-history/?lang=en#ionic), including their different configurations.
+- **[Ancient Rome](https://makvanser.github.io/arch-history/?lang=en#rome):** start with [Roman concrete](https://makvanser.github.io/arch-history/?lang=en#concrete), continue to the [Pantheon](https://makvanser.github.io/arch-history/?lang=en#pantheon) and discover [Vitruvius's ten books](https://makvanser.github.io/arch-history/?lang=en#vitruvius).
 
-В атласе **184 модели, 19 учебных разделов и 282 связи**. В исходном ракурсе время идёт слева направо. Одновременно существовавшие традиции можно рассматривать рядом. Масштаб шкалы меняется между историческими интервалами.
+## How to use the atlas
 
-Нажмите на название культуры, затем на модель или светящуюся точку. В карточке доступны фотографии, датировки, сведения о конструкции и ссылки на источники. Модели схематичны, пропорции приблизительны. Для утраченных сооружений возможны разные варианты реконструкции.
+Time runs from left to right in the initial view. Chapters can overlap chronologically, and the visual scale changes between historical intervals. Select a culture, model or glowing point to inspect its card, with dates, photographs, structural notes and sources. Connections distinguish comparison from historical continuity where indicated.
 
-| Действие | Управление |
+| Action | Control |
 | --- | --- |
-| Вращать | Левая кнопка мыши |
-| Сдвигать | Shift + левая кнопка мыши |
-| Приблизить или отдалить | Колесо мыши или щипок на экране |
-| Перейти к другой дате | Нижний ползунок |
-| Найти объект | `/` |
-| Закрыть карточку | `Esc` |
+| Orbit | Left mouse drag |
+| Pan | Shift + left mouse drag |
+| Zoom | Mouse wheel or pinch |
+| Navigate time | Bottom timeline |
+| Search | `/` |
+| Close a card | `Esc` |
 
-## Локальный запуск
+The 3D models are educational schematics, not survey-grade reconstructions. Proportions are approximate; uncertain or lost portions may admit different interpretations.
 
-В репозитории лежит готовый статический сайт. Для обычного запуска нужны только файлы атласа и современный браузер с JavaScript. Сборка, Node.js, Bob и установка библиотек не требуются.
+## Run locally
 
-**Самый простой способ для Windows, macOS и Linux**
+The repository includes a ready-to-run static website. To explore it offline, [download the ZIP](https://github.com/makvanser/arch-history/archive/refs/heads/main.zip), extract the entire folder and open `index.html` in a modern browser. Keep the assets and scripts together. No Node.js, Bob or package installation is required for this published build. WebGL enables full 3D rendering; an internet connection is needed for external links.
 
-1. [Скачайте ZIP](https://github.com/makvanser/arch-history/archive/refs/heads/main.zip) или выберите **Code → Download ZIP**.
-2. Распакуйте архив целиком. В каталоге `arch-history-main` рядом с `index.html` должны остаться `assets/`, `app.js`, `data.js`, `models.js`, `style.css` и `column.svg`.
-3. Откройте `index.html` двойным щелчком. В Windows используйте Проводник, в macOS — Finder, в Linux — файловый менеджер. Если открывается редактор, выберите «Открыть с помощью» и свой браузер.
-
-Фотографии, модели и тексты работают офлайн. Интернет нужен для перехода к внешним источникам. Для полного отображения голограмм включите WebGL и аппаратное ускорение браузера.
-
-**Через Git и локальный сервер**
-
-Если Git уже установлен, вместо скачивания ZIP выполните в PowerShell или терминале команды ниже.
+Alternatively, clone the public repository:
 
 ```sh
 git clone https://github.com/makvanser/arch-history.git
 cd arch-history
 ```
 
-Если браузер ограничивает доступ к локальным файлам, откройте терминал в папке с `index.html` и запустите одну команду с Python 3.
+If your browser restricts local files, start a local server from the directory containing `index.html` (Python 3 is required for this option):
 
-| Система | Команда |
+| Platform | Command |
 | --- | --- |
-| Windows · PowerShell | `py -3 -m http.server 8000 --bind 127.0.0.1` |
-| macOS · Terminal | `python3 -m http.server 8000 --bind 127.0.0.1` |
-| Linux и другие системы с Python 3 | `python3 -m http.server 8000 --bind 127.0.0.1` |
+| Windows / PowerShell | `py -3 -m http.server 8000 --bind 127.0.0.1` |
+| macOS / Linux | `python3 -m http.server 8000 --bind 127.0.0.1` |
 
-Откройте [атлас на этом компьютере](http://127.0.0.1:8000/?lang=ru#atlas). Оставьте терминал открытым на время просмотра. Чтобы остановить сервер, нажмите **Ctrl + C**. Если порт занят, замените 8000 на 8080 в команде и адресе.
+[Open the local English atlas](http://127.0.0.1:8000/?lang=en#atlas). Keep the terminal open and press `Ctrl+C` to stop the server. If port 8000 is in use, choose another port and update the URL.
 
-**Другие платформы и мобильные устройства.** Можно использовать любой локальный сервер статических файлов. Укажите распакованную папку как корень сайта и откройте адрес, который покажет приложение. Если устройство не позволяет открыть папку как сайт, доступна [версия в браузере](https://makvanser.github.io/arch-history/?lang=ru#atlas).
+## Source code and authoring
 
-## Как помочь проекту
+- [Editable source and object cards](src/) — one JSON document per object, modular JavaScript and the build pipeline.
+- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 156 individually authored schematic models, plus 28 existing procedural topics.
+- [Model recipe specification](docs/model-recipes.md) and [object authoring guide](docs/authoring.md).
 
-**[Участвовать в проекте / Contributing](CONTRIBUTING.md)** · [Рецепты 3D-моделей / Model recipes](docs/model-recipes.md).
+With Node.js 22 or newer, run:
 
-Заметили спорную датировку, ошибку в модели или хотите предложить памятник? [Отправьте заявку](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml) с готовыми материалами и ссылками на источники. Все материалы проверяются владельцем; прямого доступа к записи в репозиторий нет.
+```sh
+npm test
+```
 
-## English
+This validates the corpus, compiles 156 recipes, checks mesh structure and builds a local preview in `exports/site/`. The editable source snapshot may contain revisions awaiting review and deployment; the root static site is the published version. The normal build uses checked-in meshes and does not need Bob. To generate new meshes, follow the model recipe specification and use [Bob 1.3.2](https://github.com/Bndrwe/bob/releases/tag/v1.3.2).
 
-[Arch History](https://makvanser.github.io/arch-history/?lang=en#atlas) is a bilingual, interactive 3D atlas of architecture from the Neolithic to the present. Explore **184 models across 19 chapters**, follow connections between buildings and construction techniques, and compare traditions that developed at the same time.
+## Contribute
 
-Start with [Ancient Egypt](https://makvanser.github.io/arch-history/?lang=en#chapter:egypt), [Ancient Greece](https://makvanser.github.io/arch-history/?lang=en#chapter:greece), or [Rome](https://makvanser.github.io/arch-history/?lang=en#rome). Select a model to see photographs, dates and sources. Models are schematic and proportions are approximate.
+**[Read the contribution guidelines](CONTRIBUTING.md) · [Submit finished materials for review](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml)**
 
-Drag to orbit, Shift-drag to pan, and scroll or pinch to zoom. Press `/` to search and `Esc` to return. [Submit a correction, building or model for owner review](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml). Only the owner can approve and publish contributions.
+The atlas is open source and owner-maintained. Propose an object, correction, translation or model through the public submission form; attach the completed JSON card, plain TXT recipe, PNG/JPEG previews and source/license information as appropriate. Please do not open a pull request or request repository write access. Submissions are never automatically imported or executed; the owner reviews and approves the final changes before publication.
 
-### Run locally
+[Read the model recipe guide](docs/model-recipes.md) · [Maintainer's review checklist](docs/submission-review.md)
 
-[Download the ZIP](https://github.com/makvanser/arch-history/archive/refs/heads/main.zip), extract the entire folder and open **index.html** in a modern browser. No build or package installation is required. Keep the assets and scripts together. WebGL enables full 3D rendering.
-
-If local files are restricted, open a terminal in the extracted folder and run the command for your system. This optional method requires Python 3.
-
-- **Windows** — `py -3 -m http.server 8000 --bind 127.0.0.1`
-- **macOS and Linux** — `python3 -m http.server 8000 --bind 127.0.0.1`
-- **Other platforms** — serve the extracted directory with a local static file server.
-
-[Open the local English atlas](http://127.0.0.1:8000/?lang=en#atlas). Press **Ctrl + C** in the terminal to stop the Python server.
-
----
-
-The site runs in a browser using JavaScript and WebGL. The 156 additional models were created with [Bob](https://github.com/Bndrwe/bob). Photo credits and licensing details appear alongside the images in the atlas.
-
-## License & authorship / Лицензии и авторство
+## License and authorship
 
 **© 2026 Ivan Makogon — Creator of Arch History Atlas.**
 
-- **Software / Код:** [GNU Affero General Public License v3.0 (AGPL-3.0-only)](LICENSE). You may use, modify and redistribute the licensed software, including commercially, under its terms. Distributed modified versions, and modified versions made available for remote network interaction, must provide corresponding source under the applicable license terms.
-- **Original educational content / Оригинальный учебный контент:** [CC BY-SA 4.0](LICENSE-CONTENT.md), including the project's original texts, illustrations and schematic 3D model data, to the extent that the project's rights holders own the relevant rights. Give credit, identify changes and preserve the applicable ShareAlike terms.
-- **Third-party material / Сторонние материалы:** photographs, fonts, source materials and rights in depicted architecture are not relicensed; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+| Material | License |
+| --- | --- |
+| Original software code | [GNU AGPL-3.0-only](LICENSE) |
+| Original educational texts, illustrations and schematic model data | [CC BY-SA 4.0](LICENSE-CONTENT.md) |
+| Third-party photographs, fonts and other materials | [Their respective licenses and credits](THIRD_PARTY_NOTICES.md) |
 
-The official project is [Arch History Atlas](https://makvanser.github.io/arch-history/). The repository contains the browser-ready site and the editable authoring snapshot in [src/](src/), model meshes in [assets/models/](assets/models/), and the build/generation workflow. The authoring preview may contain newer revisions awaiting review and deployment.
+The licenses apply only to rights the project's rights holders own; they do not relicense external materials or rights in depicted architecture. Commercial use is permitted under the applicable license terms. Preserve credits, license information and applicable source/share-alike requirements.
 
-Атлас открыт для свободного использования, в том числе коммерческого, на условиях указанных лицензий. Лицензии не отменяют авторские права. Редактируемые карточки, исходники сборки и рецепты моделей доступны в [src/](src/); правила участия и проверки описаны в [CONTRIBUTING.md](CONTRIBUTING.md).
+[Support the project](https://makvanser.github.io/arch-history/support.html?lang=en)
