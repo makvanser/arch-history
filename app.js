@@ -1,293 +1,2179 @@
-// Перспективная камера. Координаты узлов и вращение вычисляются в 3D,
-// а портреты сооружений всегда повёрнуты лицом к читателю.
-function mountGraph(canvas,nodes,choose){
-  const ctx=canvas.getContext('2d')
-  const tau=2*Math.PI, clamp=(x,l,h)=>Math.min(h,Math.max(l,x))
-  const still=matchMedia('(prefers-reduced-motion: reduce)')
-  let w,h,dpr,small,selected,yaw=0,pitch=0,scale=1,frame,hover,transition=0
-  let visible=[],positions=[],start=[],target=[],began=0
-  const pointers=new Map()
-  let drag=0
-  const edges=nodes.flatMap(x=>Array.from(x.near.keys()).filter(y=>x.i<y.i).map(y=>[x,y]))
-  let seed=42
-  const rand=()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)
-  const dust=Array.from({length:1850},()=>[rand()*3.6-1.8,rand()*3-1.5,rand()*1.6-.8,rand()])
-  const sprites=new Map()
-  function request(){if(!frame)frame=requestAnimationFrame(draw)}
-  function sprite(n){
-    if(!sprites.has(n)){
-      const img=new Image()
-      img.onload=request
-      img.src='./'+n.photo.file
-      sprites.set(n,img)
+// URL имеет приоритет над последним выбором. Сайт работает и без localStorage.
+const langCode=new URLSearchParams(location.search).get('lang')
+let remembered
+try{remembered=localStorage.getItem('arch-history-language')}catch{}
+const english=(langCode||remembered)==='en'
+const tr=(ru,en)=>english?en:ru
+const atlasName=tr('История архитектуры','History of Architecture')
+const uiEN={
+ 'История архитектуры':atlasName,'К началу':'Back to the start','Поиск':'Search','Поиск по атласу':'Search the atlas','Каталог':'Catalogue','Об атласе':'About',
+ 'Весь граф':'Full graph','Трёхмерный граф':'3D graph','Вращайте стрелками. Клавиши плюс и минус меняют масштаб. Для выбора темы откройте каталог.':'Use arrow keys to orbit and plus or minus to zoom. Select a topic in the catalogue.',
+ 'Вращать автоматически':'Auto rotate','Приблизить':'Zoom in','Отдалить':'Zoom out','Вернуть ракурс':'Reset view','Развернуть граф':'Expand graph',
+ 'Потяните для вращения':'Drag to orbit','Прокрутить к ранним эпохам':'Earlier eras','Прокрутить к поздним эпохам':'Later eras','Эпохи':'Eras',
+ 'Закрыть':'Close','Стиль, здание, страна или технология':'Style, building, country or technique','Статья':'Article','Фотография':'Photograph',
+ 'Трёхмерный атлас мировой архитектуры. Стили, памятники и строительные технологии от неолита до наших дней.':'A 3D atlas of world architecture from the Neolithic to the present.',
+ 'Для интерактивного атласа включите JavaScript в браузере.':'Enable JavaScript to explore the atlas.'
+}
+function localiseShell(){
+  document.documentElement.lang=tr('ru','en')
+  if(english){
+    const info=document.querySelectorAll('#about p:not(#count)')
+    const paragraphs=[
+      'Select a model, point or label to focus on a topic. The article opens alongside the model. Close it with the cross or Escape to return. Models are schematic. Lines indicate relationships explained in the articles. In the initial view, time runs from left to right. The scale varies across historical intervals.',
+      'Zoom out to see all cultures. Select a group name to zoom in. Left-drag to orbit, Shift + left-drag to pan. Drag the ticks below to move through time. Zoom with the mouse wheel, pinch gesture or buttons. Choose a chapter below the timeline. Chapters can overlap in time.',
+      'Press / to search and Esc to close a panel. Arrow keys rotate the focused graph or step through topics when focus is outside the graph. Press 0 to reset the view.',
+      'Periods overlap. The date of an architectural tradition may differ from that of its example. Each article includes sources and image credits.'
+    ]
+    info.forEach((p,i)=>p.textContent=paragraphs[i])
+    for(const el of document.querySelectorAll('*')){
+      for(const attr of ['title','aria-label','placeholder','content']){
+        const value=el.getAttribute(attr)
+        if(Object.hasOwn(uiEN,value))el.setAttribute(attr,uiEN[value])
+      }
+      for(const node of el.childNodes)if(node.nodeType===3&&Object.hasOwn(uiEN,node.nodeValue))node.nodeValue=uiEN[node.nodeValue]
     }
-    return sprites.get(n)
   }
+  const language=document.querySelector('#language')
+  language.title=tr('Switch to English','На русский')
+  language.setAttribute('aria-label',language.title)
+  language.innerHTML='<span lang="ru">RU</span><i></i><span lang="en">EN</span>'
+  language.onclick=()=>{
+    const next=tr('en','ru')
+    try{localStorage.setItem('arch-history-language',next)}catch{}
+    const url=new URL(location.href)
+    url.searchParams.set('lang',next)
+    if(typeof rememberInspection==='function')rememberInspection(url.href)
+    location.replace(url)
+  }
+}
+localiseShell()
+
+// Схема экстерьера. Размеры в метрах приближённые, ось ротонды проходит через z = 0.
+// Разрез и пропорции https://www.edatlas.it/Scarica/arte/clil/pantheon/assets/pantheon.pdf
+// Фасад и разгрузочные арки https://smarthistory.org/the-pantheon/
+function makePantheon(g) {
+  const scale = 0.85 / 28.5
+  const project = ([x,y,z]) => [x*scale,y*scale,(z-10.75)*scale]
+  const line = (p,b=1) => g.line(p.map(project),b)
+  const face = (p,b=.55) => g.face(p.map(project),b)
+  const loop = (p,b) => line([...p,p[0]],b)
+  const samples = (n,fn) => Array.from({length:n},(_,i)=>fn(i))
+  const tau = 2*Math.PI
+  const polar = (a,r,y,x=0,z=0) => [x+r*Math.sin(a),y,z+r*Math.cos(a)]
+  function join(lower,upper,light,edge) {
+    lower.forEach((p,i)=>{
+      const next = (i+1)%lower.length
+      face([p,lower[next],upper[next],upper[i]],light)
+      if (edge) line([p,upper[i]],edge)
+    })
+  }
+  function turn(profile,n,x=0,z=0) {
+    let last
+    for(const [r,h,b,light,edge] of profile) {
+      const row = samples(n,i=>polar(tau*i/n,r,h,x,z))
+      if(last) join(last,row,light,edge)
+      if(b) loop(row,b)
+      last = row
+    }
+  }
+  function slab(w,back,front,bottom,top,b,x=0) {
+    const rect = y => [[x-w,y,back],[x-w,y,front],[x+w,y,front],[x+w,y,back]]
+    const base = rect(bottom), crown = rect(top)
+    join(base,crown,.47,b*.6)
+    face(crown,.76)
+    loop(crown,b)
+    loop(base,b*.55)
+  }
+
+  // Три яруса барабана, наружные кольца контрфорса, свинцовая кровля и открытый окулюс.
+  const section = [
+    [28.5,0,1.1],[28.5,1.25,.9,.45],[27.9,1.6,.6,.82],
+    [27.9,11.9,.42,.38,.23],[28.25,12.15,.85,.4],[28.25,12.55,.8,.55],
+    [27.65,12.8,.4,.9],[27.65,22.9,.55,.42,.21],[28.12,23.1,.9,.32],
+    [28.12,23.6,.9,.56],[27.4,23.85,.43,.9],[27.4,30.5,.6,.38,.26],
+    [28,30.9,.84,.34],[28,31.55,1.25,.65]
+  ]
+  for(let i=0;i<7;i++){
+    const r = 25.8-i*1.1, h = 31.55+i*1.02
+    section.push([r,h,.36,.84],[r,h+1.02,.94,.42,.14])
+  }
+  const radius = Math.hypot(19.2,38.69-22.7)
+  for(let i=1;i<=8;i++){
+    const r = 19.2-i*1.8
+    section.push([r,22.7+Math.sqrt(radius*radius-r*r),.5,.75,.61])
+  }
+  section.push([4.8,47.7,1.35,.51],[4.35,47.7,1.6,1],[4.35,45.1,.75,.22,.24])
+  turn(section,40)
+
+  // Арки на криволинейной стене. Два радиуса задают толщину кладки.
+  function arch(point,r,y,b){
+    line(samples(13,i=>point(r*Math.cos(i*Math.PI/12),y+r*Math.sin(i*Math.PI/12))),b)
+  }
+  for(let j=2;j<=14;j++) {
+    const wall = (u,y) => polar(j*tau/16+u/27.7,y<12?27.97:y<23?27.72:27.48,y)
+    arch(wall,4.45,16.9,.74)
+    arch(wall,3.95,16.9,.48)
+    arch(wall,3.45,25.45,.6)
+    for(const sign of [-1,1]){
+      line([wall(sign*3.95,16.9),wall(sign*3.95,13)],.55)
+      arch((u,y)=>wall(u+sign*2.28,y),1.78,8.15,.55)
+    }
+    line([wall(-1.18,25.45),wall(-1.18,27.42),wall(1.18,27.42),wall(1.18,25.45)],.72)
+  }
+
+  // Подиум и семь ступеней, переход между круглым залом и портиком.
+  slab(17,21.8,47.3,0,1.4,.85)
+  for(let i=0;i<7;i++) slab(17.9-i*.15,47.3-i*.45,50-i*.45,i*.2,(i+1)*.2,.94)
+  slab(16.8,21.5,32.5,1.4,26.7,.86)
+  slab(17.1,21.5,32.8,26.7,27.2,.9)
+  for(const s of [-1,1]){
+    for(const z of [24,28,31.7]) slab(.27,z-.67,z+.67,1.4,18.15,.72,s*16.86)
+    const niche = (u,y)=>[s*10.2+u,y,32.55]
+    arch(niche,4.4,10.2,.84)
+    arch(niche,3.8,10.2,.63)
+    line([niche(-3.8,10.2),niche(-3.8,1.5),niche(3.8,1.5),niche(3.8,10.2)],.82)
+    slab(.47,32.5,33,1.4,14,.95,s*4.15)
+  }
+  slab(5,32.5,33.4,13.8,14.55,1)
+  line([[0,1.4,32.6],[0,13.8,32.6]],.84)
+  for(let i=0;i<4;i++) for(const s of [-1,1]) {
+    const h=2+i*2.9
+    loop([[.32*s,h,32.6],[3.3*s,h,32.6],[3.3*s,h+2.4,32.6],[.32*s,h+2.4,32.6]],.56)
+  }
+
+  // Гладкие сужающиеся стволы, венцы листьев и квадратные абаки.
+  function column(x,z) {
+    turn([[1.03,1.4,.82],[1.03,1.86,.93,.58],[.76,2.18,.92,.86],
+      [.65,14.04,.82,.54,.86],[.8,14.24,.72,.4],[1.02,15.52,.92,.6]],8,x,z)
+    for(let i=0;i<8;i++){
+      const a=i*tau/8
+      line([polar(a-.31,.8,14.24,x,z),polar(a,1.06,15.12,x,z),
+        polar(a+.31,.8,14.24,x,z)],.82)
+    }
+    slab(1.09,z-1.09,z+1.09,15.52,15.88,.95,x)
+  }
+  for(const s of [-1,1]) {
+    for(const x of [2.48,6.68,10.88,15.08]) column(x*s,45.6)
+    for(const z of [41.3,37]) for(const x of [6.68,15.08]) column(x*s,z)
+  }
+
+  // Антаблемент, два фронтона и фальцы скатов.
+  slab(16.32,32.5,46.85,15.88,16.83,1)
+  slab(16.19,32.5,46.73,16.83,18.34,.93)
+  slab(16.98,32.5,47.38,18.34,18.91,1.24)
+  const gable = (w,y,h,z)=>[[-w,y,z],[0,y+h,z],[w,y,z]]
+  face(gable(16.92,18.91,5.82,46.85),.46)
+  for(const [w,y,h,z,b] of [[16.95,18.98,5.82,47.44,1.4],[16.15,18.96,5.46,47.45,1],
+    [14.1,19.36,4.55,46.9,.96],[16.65,20.05,6.12,32.88,1],[16.65,19.32,6.12,32.88,.73]]) {
+    loop(gable(w,y,h,z),b)
+  }
+  for(const s of [-1,1]){
+    const roof = (t,z)=>[s*16.95*t,24.8-5.82*t,z]
+    face([roof(0,32.5),roof(0,47.44),roof(1,47.44),roof(1,32.5)],.76)
+    for(let i=(s<0?1:0);i<=16;i++) line([roof(i/16,32.5),roof(i/16,47.44)],i%16?.42:1.15)
+    for(let i=1;i<15;i++) line([roof(0,32.5+i),roof(1,32.5+i)],.48)
+  }
+}
+
+
+function makeMonument(g, kind) {
+  const line = (points, light = 1) => g.line(points, light);
+  const face = (points, light = 0.5) => g.face(points, light);
+  const loop = (points, light = 1) => line([...points, points[0]], light);
+  const rect = (x, y, z, w, d) => [
+    [x-w/2,y,z-d/2], [x+w/2,y,z-d/2], [x+w/2,y,z+d/2], [x-w/2,y,z+d/2]
+  ];
+  function shell(rows, ribs = 1, light = 0.5, triangulate = false) {
+    rows.forEach((row, j) => {
+      loop(row, j === 0 || j === rows.length-1 ? 1.15 : 0.7);
+      if (!j) return;
+      const previous = rows[j-1];
+      row.forEach((point, i) => {
+        const next = (i+1)%row.length;
+        if (triangulate) {
+          face([previous[i], previous[next], row[next]], light);
+          face([previous[i], row[next], point], light);
+        } else {
+          face([previous[i], previous[next], row[next], point], light);
+        }
+        if (i%ribs === 0) line([previous[i],point], 0.85);
+      });
+    });
+  }
+  function box(x,y,z,w,h,d) {
+    shell([rect(x,y,z,w,d),rect(x,y+h,z,w,d)]);
+  }
+  function round(x,z,profile,n=12,ribs=2) {
+    shell(profile.map(([y,r]) => Array.from({length:n}, (_,i) => {
+      const a = (i+0.5)*Math.PI*2/n;
+      return [x+r*Math.cos(a), y, z+r*Math.sin(a)];
+    })), ribs);
+  }
+  function dome(x,y,z,r,h,n=16) {
+    round(x,z,Array.from({length:6},(_,i) => {
+      const a = i*Math.PI/10;
+      return [y+h*Math.sin(a), Math.max(0.002,r*Math.cos(a))];
+    }), n, 2);
+  }
+  function roof(x,y,z,w,d,h,hip=0) {
+    const base = rect(x,y,z,w,d);
+    const left = [x-w/2+hip,y+h,z], right = [x+w/2-hip,y+h,z];
+    const panels = [[base[0],base[1],right,left],[base[2],base[3],left,right],
+      [base[0],left,base[3]],[base[1],base[2],right]];
+    panels.forEach(panel => { face(panel,0.8); loop(panel,1.25); });
+    for(let i=1;i<9;i++) {
+      const t=i/9;
+      const xx=x+w*(t-0.5);
+      const crest=[xx+hip*(1-2*t),y+h,z];
+      line([[xx,y,z-d/2],crest,[xx,y,z+d/2]],0.32);
+    }
+  }
+  function arch(x,y,z,r,h,d,wall,steps=10,bridge=false) {
+    const profile = radius => Array.from({length:steps+1},(_,i) => {
+      const a=i*Math.PI/steps;
+      return [x+radius*Math.cos(a), y+h+radius*Math.sin(a)];
+    });
+    const inner=profile(r), outer=profile(r+wall);
+    for(const offset of [-d/2,d/2]) {
+      const at = ([u,v]) => [u,v,z+offset];
+      line([[x+r,y,z+offset],...inner.map(at),[x-r,y,z+offset]],1.35);
+      if (!bridge) line(outer.map(at),0.75);
+      for(let i=0;i<steps;i++) {
+        face([at(inner[i]),at(inner[i+1]),at(outer[i+1]),at(outer[i])]);
+        if(i%2===0 && (!bridge || offset>0)) line([at(inner[i]),at(outer[i])],0.38);
+      }
+    }
+    for(let i=0;i<steps;i++) {
+      const edge = ([u,v]) => [[u,v,z-d/2],[u,v,z+d/2]];
+      const [a,b]=edge(inner[i]), [c,e]=edge(inner[i+1]);
+      face([a,b,e,c],0.68);
+      if(i%2===0 && !bridge) line([a,b],0.43);
+    }
+  }
+  function window(x,y,z,w,h,pointed=false) {
+    loop([[x-w/2,y,z],[x+w/2,y,z],[x+w/2,y+h*0.7,z],
+      [x+(pointed?0:w/2),y+h,z],[x-(pointed?0:w/2),y+h,z],
+      [x-w/2,y+h*0.7,z]],0.9);
+    line([[x,y,z],[x,y+h,z]],0.43);
+  }
+  function rose(x,y,z,r) {
+    const circle = k => Array.from({length:16},(_,i) =>
+      [x+r*k*Math.cos(i*Math.PI/8),y+r*k*Math.sin(i*Math.PI/8),z]);
+    const outer=circle(1), inner=circle(0.42);
+    loop(outer,1.45);
+    loop(inner,0.75);
+    outer.forEach((p,i) => line([p,inner[i]],0.53));
+  }
+  function pyramid(x,y,z,w,h,d=w) {
+    const corners=rect(x,y,z,w,d), peak=[x,y+h,z];
+    loop(corners,1.25);
+    corners.forEach((p,i) => {
+      const next=corners[(i+1)%4];
+      face([p,next,peak],0.66);
+      line([p,peak],1.35);
+      for(let j=1;j<(w<0.3?4:10);j++) {
+        const t=j/(w<0.3?4:10);
+        const at = ([a,b,c]) => [a+(x-a)*t,b+h*t,c+(z-c)*t];
+        line([at(p),at(next)],j%3===0?0.52:0.28);
+      }
+    });
+  }
+  function minaret(x,z,h) {
+    round(x,z,[[0,0.069],[0.10,0.065],[0.20,0.041],[h*0.68,0.033],[h*0.75,0.054],
+      [h*0.79,0.053],[h*0.80,0.029],[h*0.92,0.028],[h,0.002]],6,3);
+    line([[x,h,z],[x,h+0.058,z]],0.9);
+  }
+  if (kind === 'temple') {
+    for(let i=0;i<3;i++) box(0,i*0.05,0,1.38-i*0.07,0.05,2.02-i*0.08);
+    box(0,0.15,0,0.87,0.48,1.43);
+    function column(x,z) {
+      round(x,z,[[0.15,0.041],[0.55,0.031],[0.60,0.047]],6,2);
+    }
+    for(const z of [-0.858,0.858]) for(let i=0;i<8;i++) column((i-3.5)*0.158,z);
+    for(const x of [-0.553,0.553]) for(let i=-3;i<=3;i++) column(x,i*0.206);
+    box(0,0.60,0,1.22,0.09,1.85);
+    box(0,0.69,0,1.29,0.026,1.91);
+    const ridge = [[0,0.908,-0.955],[0,0.908,0.955]];
+    for(const x of [-0.645,0.645]) {
+      const panel=[[x,0.716,-0.955],[x,0.716,0.955],ridge[1],ridge[0]];
+      face(panel,0.8);
+      loop(panel,1.31);
+      for(let i=1;i<12;i++) {
+        const z=(i-6)*0.157;
+        line([[x,0.716,z],[0,0.908,z]],0.37);
+        line([[x*0.95,0.623,z],[x*0.95,0.677,z]],0.45);
+      }
+    }
+    for(const z of [-0.955,0.955]) {
+      const panel=[[-0.645,0.716,z],[0,0.908,z],[0.645,0.716,z]];
+      loop(panel,1.45);
+      face(panel,0.8);
+      loop([[-0.502,0.744,z],[0,0.877,z],[0.502,0.744,z]],0.78);
+    }
+  } else if (kind==='aqueduct') {
+    const tiers = [[0,5,0.37,0.34,0.165,0.052],[0.582,7,0.266,0.177,0.109,0.047],
+      [0.932,14,0.134,0.081,0.051,0.032]];
+    for(const [y,n,pitch,spring,r,cap] of tiers) {
+      const depth=0.38-y*0.22, border=pitch/2-r, top=y+spring+r;
+      for(let i=0;i<n;i++) {
+        const x=(i-(n-1)/2)*pitch;
+        const steps = n > 10 ? 4 : 6;
+        arch(x,y,0,r,spring,depth,border,steps,true);
+        // Bridge the curved voussoirs to the straight deck without closing the openings.
+        for(const z of [-depth/2,depth/2]) {
+          for(let j=0;j<steps;j++) {
+            const edge=k=> {
+              const a=k*Math.PI/steps;
+              return [x+(r+border)*Math.cos(a),y+spring+(r+border)*Math.sin(a),z];
+            };
+            const a=edge(j),b=edge(j+1);
+            face([a,b,[b[0],top+border,z],[a[0],top+border,z]],0.55);
+          }
+        }
+      }
+      for(let i=0;i<=n;i++) box((i-n/2)*pitch,y,0,border*2,spring,depth);
+      box(0,top+border,0,n*pitch+border*2+0.024,cap,depth+0.045);
+    }
+  } else if (kind==='byzantine') {
+    box(0,0,0,1.42,0.042,1.16);
+    box(0,0.042,0,0.86,0.5,0.77);
+    box(0,0.21,0,1.39,0.22,0.65);
+    box(0,0.042,0.42,0.97,0.25,0.31);
+    round(0,0,[[0.52,0.41],[0.62,0.41],[0.64,0.424]],16,2);
+    dome(0,0.64,0,0.425,0.30);
+    dome(-0.45,0.43,0,0.31,0.21,10);
+    dome(0.45,0.43,0,0.31,0.21,10);
+    dome(0,0.29,0.43,0.24,0.16,10);
+    for(const x of [-0.84,0.84]) for(const z of [-0.48,0.48]) minaret(x,z,z<0?1.29:1.19);
+    for(let i=-2;i<=2;i++) {
+      window(i*0.13,0.34,0.387,0.068,0.135,true);
+      window(i*0.14,0.084,0.577,0.065,0.094,true);
+    }
+  } else if (kind==='gothic') {
+    box(0,0,0,1.10,0.053,1.28);
+    box(0,0.05,-0.14,0.67,0.67,1.05);
+    const base = rect(0,0.72,-0.14,0.70,1.06);
+    const a=[0,0.99,-0.67], b=[0,0.99,0.39];
+    for(const p of [[base[0],base[3],b,a],[base[1],base[2],b,a],[base[2],base[3],b]]) {
+      face(p,0.65); loop(p,1.18);
+    }
+    box(0,0.053,0.46,1.01,0.62,0.30);
+    for(const x of [-0.36,0.36]) {
+      box(x,0.65,0.455,0.28,0.54,0.30);
+      box(x,1.17,0.455,0.31,0.045,0.327);
+      pyramid(x,1.215,0.455,0.28,0.483,0.286);
+      line([[x,1.69,0.455],[x,1.785,0.455]],1.28);
+      for(const dx of [-0.077,0.077]) window(x+dx,0.84,0.607,0.075,0.27,true);
+      for(const dx of [-0.125,0.125]) pyramid(x+dx,1.2,0.584,0.056,0.17);
+    }
+    rose(0,0.53,0.612,0.116);
+    for(const x of [-0.345,0,0.345]) {
+      window(x,0.073,0.613,x===0?0.20:0.16,0.245,true);
+      window(x,0.073,0.615,x===0?0.25:0.21,0.307,true);
+    }
+    for(const x of [-0.38,0.38]) for(let j=0;j<4;j++) {
+      const z=-0.58+j*0.215, sign=Math.sign(x);
+      box(x+sign*0.107,0.05,z,0.096,0.42,0.076);
+      pyramid(x+sign*0.107,0.47,z,0.095,0.16,0.077);
+      line([[x+sign*0.11,0.45,z],[x+sign*0.053,0.56,z],[x-sign*0.045,0.635,z]],0.95);
+      for(const dz of [-0.04,0.04]) loop([[x-sign*0.043,0.33,z+dz-0.025],
+        [x-sign*0.043,0.62,z+dz-0.025],[x-sign*0.043,0.68,z+dz],
+        [x-sign*0.043,0.62,z+dz+0.025],[x-sign*0.043,0.33,z+dz+0.025]],0.76);
+    }
+  } else if (kind==='pyramid') {
+    pyramid(-0.38,0,-0.18,1.16,0.74);
+    pyramid(0.57,0,0.245,0.73,0.51);
+    pyramid(0.64,0,-0.49,0.45,0.31);
+    for(let i=0;i<3;i++) pyramid(0.31+i*0.17,0,0.76,0.139,0.09);
+  } else if (kind==='dome') {
+    box(0,0,0,1.55,0.044,0.95);
+    box(-0.33,0.044,0,0.9,0.49,0.64);
+    roof(-0.33,0.535,0,0.92,0.69,0.16);
+    box(-0.58,0.04,0.38,0.26,1.06,0.255);
+    for(const y of [0.29,0.55,0.79,0.98,1.1]) box(-0.58,y,0.38,0.284,0.032,0.279);
+    for(const y of [0.32,0.58,0.82]) window(-0.58,y,0.51,0.083,0.14,true);
+    for(const x of [-0.39,-0.23,-0.07]) window(x,0.22,0.322,0.076,0.208,true);
+    round(0.37,0,[[0.044,0.39],[0.51,0.39],[0.55,0.40],[0.72,0.37]],8,1);
+    round(0.37,0,[[0.72,0.39],[0.83,0.365],[0.97,0.306],[1.08,0.226],
+      [1.18,0.128],[1.235,0.071]],8,1);
+    round(0.37,0,[[1.235,0.077],[1.27,0.073],[1.36,0.052],[1.389,0.071],
+      [1.47,0.006]],8,1);
+    line([[0.37,1.47,0],[0.37,1.56,0]],1.28);
+    for(let i=0;i<8;i++) {
+      const a=i*Math.PI/4, points=[];
+      for(let j=0;j<17;j++) {
+        const t=j*Math.PI/8;
+        const offset=Math.cos(t)*0.052, y=0.635+Math.sin(t)*0.047, r=0.356;
+        points.push([0.37+r*Math.cos(a)-offset*Math.sin(a),y,r*Math.sin(a)+offset*Math.cos(a)]);
+      }
+      line(points,1.05);
+    }
+  } else if (kind==='pagoda') {
+    for(let i=0;i<3;i++) box(0,i*0.045,0,1.13-i*0.11,0.045,0.95-i*0.09);
+    for(let i=0;i<5;i++) {
+      const y=0.135+i*0.265, w=0.82-i*0.108, d=w*0.88;
+      box(0,y,0,w,0.188,d);
+      for(let j=-2;j<=2;j++) line([[j*w/6,y+0.013,d/2],[j*w/6,y+0.165,d/2]],0.63);
+      function eaves(level, width, depth, lift) {
+        return rect(0,level,0,width,depth).flatMap((p,j,ends) => {
+          const q=ends[(j+1)%4];
+          return [[p[0],p[1]+lift,p[2]],[(p[0]+q[0])/2,level,(p[2]+q[2])/2]];
+        });
+      }
+      shell([eaves(y+0.166,w+0.34,d+0.34,0.05),eaves(y+0.207,w+0.21,d+0.21,0.024),
+        eaves(y+0.27,w*0.84,d*0.84,0)],1,0.75,true);
+    }
+    for(let i=0;i<6;i++) round(0,0,[[1.49+i*0.035,0.044-i*0.004],[1.50+i*0.035,0.031-i*0.004]],8,4);
+    line([[0,1.46,0],[0,1.75,0]],1.24);
+  } else if (kind==='ziggurat') {
+    for(let i=0;i<5;i++) box(0,i*0.16,-0.12,1.90-i*0.31,0.16,1.30-i*0.23);
+    box(0,0.8,-0.12,0.57,0.183,0.31);
+    box(0,0.98,-0.12,0.64,0.052,0.37);
+    for(let i=0;i<16;i++) {
+      const z=0.77-i*0.048, y=i*0.032;
+      box(0,y,z,0.29,0.032,0.055);
+    }
+    for(const sign of [-1,1]) {
+      const x=sign*0.162;
+      const panel=[[x,0,0.82],[x,0.07,0.82],[x,0.55,0.055],[x,0,0.055]];
+      loop(panel,1.15); face(panel,0.75);
+    }
+    for(let i=0;i<4;i++) {
+      const w=1.90-i*0.31, d=1.30-i*0.23, y=i*0.16;
+      for(let j=-5;j<=5;j++) {
+        if(j===0) continue;
+        const x=j*w/12;
+        line([[x,y+0.015,d/2-0.12],[x,y+0.141,d/2-0.12]],0.44);
+      }
+    }
+  } else if (kind==='tower') {
+    box(0,0,0,1.16,0.05,0.88);
+    box(0,0.05,0,0.84,0.15,0.61);
+    box(0,0.2,0,0.73,1.58,0.52);
+    box(0,1.78,0,0.75,0.046,0.535);
+    box(0,1.826,-0.08,0.37,0.095,0.29);
+    for(let i=0;i<=15;i++) {
+      const y=0.25+i*0.10;
+      loop(rect(0,y,0,0.733,0.523), i%3===0?1.03:0.48);
+    }
+    for(let i=-5;i<=5;i++) for(const z of [-0.262,0.262]) {
+      line([[i*0.06,0.2,z],[i*0.06,1.78,z]],i%3===0?0.95:0.49);
+    }
+    for(let i=-3;i<=3;i++) for(const x of [-0.367,0.367]) {
+      line([[x,0.2,i*0.067],[x,1.78,i*0.067]],0.61);
+    }
+    for(let i=-3;i<=3;i++) window(i*0.108,0.065,0.307,0.087,0.126);
+  } else if (kind==='villa') {
+    box(0,0,0,1.87,0.043,1.13);
+    box(-0.22,0.043,-0.14,0.99,0.30,0.51);
+    for(const x of [-0.73,-0.3,0.2,0.72]) for(const z of [-0.39,0.39]) {
+      round(x,z,[[0.043,0.039],[0.35,0.039]],8,2);
+    }
+    box(0,0.35,0,1.74,0.45,0.95);
+    box(0,0.8,0,1.78,0.044,0.99);
+    for(const z of [-0.477,0.477]) {
+      loop([[-0.804,0.52,z],[0.803,0.52,z],[0.803,0.703,z],[-0.804,0.703,z]],1.29);
+      for(let i=-7;i<=7;i++) line([[i*0.10,0.52,z],[i*0.10,0.703,z]],0.54);
+    }
+    for(const x of [-0.873,0.873]) {
+      loop([[x,0.53,-0.39],[x,0.53,0.39],[x,0.698,0.39],[x,0.698,-0.39]],1.11);
+      for(let i=-3;i<=3;i++) line([[x,0.53,i*0.10],[x,0.698,i*0.10]],0.56);
+    }
+    round(0.34,-0.105,[[0.844,0.29],[1.03,0.29],[1.063,0.299]],14,3);
+    box(-0.42,0.844,0.125,0.39,0.219,0.17);
+    line([[-0.77,0.95,0.427],[0.77,0.95,0.427],[0.77,0.95,-0.427]],1.04);
+    for(let i=-5;i<=5;i++) line([[i*0.144,0.845,0.427],[i*0.144,0.95,0.427]],0.52);
+  } else if (kind==='book') {
+    const page=(x,z,h=0) => [x,0.14+0.28*(1-Math.exp(-3*Math.abs(x)))+z*0.12+h,z];
+    const edges=[-0.87,0.87];
+    for(const x of edges) {
+      const sign=Math.sign(x);
+      for(let i=0;i<10;i++) {
+        const a=x*i/10,b=x*(i+1)/10;
+        face([page(a,-0.57),page(a,0.57),page(b,0.57),page(b,-0.57)],0.85);
+        line([page(a,-0.57),page(b,-0.57)],0.85);
+        line([page(a,0.57),page(b,0.57)],0.9);
+      }
+      for(let j=0;j<6;j++) {
+        const h=-j*0.016;
+        for(const z of [-0.57,0.57]) line(Array.from({length:11},(_,i)=>page(x*i/10,z,h)),j===5?1.2:0.44);
+        line([page(x,-0.57,h),page(x,0.57,h)],j===5?1.2:0.48);
+      }
+      for(let j=0;j<10;j++) {
+        const z=j*0.08-0.34, a=0.14+0.045*(j%3), b=0.78-0.078*(j%4);
+        line(Array.from({length:7},(_,i)=>page(sign*(a+(b-a)*i/6),z,0.009)),0.55);
+      }
+    }
+    line([page(0,-0.58),page(0,0.58)],1.45);
+  } else if (kind==='gobekli') {
+    const polar = (r,y,a) => [r*Math.cos(a),y,r*Math.sin(a)];
+    const sections=28;
+    const ground=Array.from({length:sections},(_,i)=>polar(1.008,0,i*Math.PI*2/sections));
+    face(ground,0.23);
+    loop(ground,0.64);
+    for(let row=0;row<3;row++) {
+      for(let i=0;i<sections;i++) {
+        const a=(i+row*0.48)*Math.PI*2/sections;
+        const b=a+Math.PI*2/sections*0.94;
+        const forward=Math.sin((a+b)/2);
+        if(row===2 && forward>0.5) continue;
+        const y=row*0.067, h=0.058+(i%3)*0.003, outer=0.995-row*0.019, inner=outer-0.182;
+        const bottom=[polar(outer,y,a),polar(outer,y,b),polar(inner,y,b),polar(inner,y,a)];
+        const top=[polar(outer,y+h,a),polar(outer,y+h,b),polar(inner,y+h,b),polar(inner,y+h,a)];
+        face(top,0.59);
+        face([bottom[0],bottom[1],top[1],top[0]],0.46);
+        face([bottom[2],bottom[3],top[3],top[2]],0.35);
+        loop(top,row===2?0.76:0.41);
+        line([bottom[0],top[0]],0.48);
+      }
+    }
+    function stele(x,z,h,w,a) {
+      const dx=Math.cos(a), dz=Math.sin(a);
+      const frame = (y,span,depth) => [[-1,-1],[1,-1],[1,1],[-1,1]].map(([u,v])=>[
+        x+u*span/2*dx-v*depth/2*dz,y,z+u*span/2*dz+v*depth/2*dx
+      ]);
+      shell([frame(0.013,w*0.47,w*0.52),frame(h*0.82,w*0.46,w*0.46)]);
+      const cap=frame(h,w,w*0.54);
+      shell([frame(h*0.82,w,w*0.54),cap],1,0.69);
+      face(cap,0.74);
+      if(h>0.55) {
+        const mark = (u,v) => [x+u*dx-0.25*w*dz, v*h,z+u*dz+0.25*w*dx];
+        line([mark(-0.064,0.65),mark(-0.073,0.38),mark(-0.019,0.31)],0.7);
+        line([mark(0.064,0.65),mark(0.073,0.38),mark(0.019,0.31)],0.7);
+      }
+    }
+    for(let i=0;i<10;i++) {
+      const a=(i+0.22)*Math.PI/5;
+      stele(0.715*Math.cos(a),0.715*Math.sin(a),0.365+(i%3)*0.058,0.225,a+Math.PI/2);
+    }
+    stele(-0.228,-0.135,0.735,0.355,0.18);
+    stele(0.221,-0.11,0.782,0.367,0.18);
+  } else if (kind==='djoser') {
+    for(let i=0;i<6;i++) {
+      const y=i*0.15, w=1.99-i*0.277, d=1.56-i*0.216;
+      const bottom=rect(0,y,0,w,d), top=rect(0,y+0.15,0,w-0.115,d-0.098);
+      shell([bottom,top],1,0.64);
+      face(top,0.72);
+      for(let j=0;j<4;j++) {
+        const k=(j+1)%4;
+        const at=(u,v) => bottom[j].map((c,m)=>{
+          const low=c+u*(bottom[k][m]-c), high=top[j][m]+u*(top[k][m]-top[j][m]);
+          return low+(high-low)*v;
+        });
+        for(const v of [0.33,0.66]) line([at(0,v),at(1,v)],0.41);
+        const blocks=Math.ceil((j%2===0?w:d)*7);
+        for(let course=0;course<3;course++) for(let block=1;block<blocks;block++) {
+          const u=(block+(course%2)*0.5)/blocks;
+          line([at(u,course/3),at(u,(course+1)/3)],0.29);
+        }
+      }
+    }
+  } else if (kind==='karnak') {
+    box(0,0,0,1.9,0.046,1.48);
+    face(rect(0,0.046,0,1.9,1.48),0.28);
+    for(let row=0;row<3;row++) {
+      const z=(row-1)*0.486, central=row===1;
+      const h=central?1.36:0.94, r=central?0.106:0.081;
+      for(let i=0;i<5;i++) {
+        const x=(i-2)*0.346;
+        round(x,z,[[0.046,r*1.28],[0.105,r*1.28],[0.13,r],[h*0.80,r*0.81],
+          [h*0.90,r*(central?1.13:0.94)],[h*0.96,r*(central?1.48:0.62)]],6,3);
+        const cap=rect(x,h,z,r*(central?2.08:1.51),r*(central?2.08:1.51));
+        face(cap,0.72);
+        loop(cap,1.05);
+        if(central || row===2) for(const y of [0.29,h*0.54]) {
+          line([[x-r*0.45,y,z+r*0.73],[x,y+0.026,z+r*0.82],[x+r*0.45,y,z+r*0.73]],0.36);
+        }
+      }
+      if(central || row===0) {
+        const w=central?1.01:0.65, x=central?-0.346:0.346;
+        box(x,h,z,w,0.133,0.205);
+        face(rect(x,h+0.133,z,w,0.205),0.73);
+        for(let i=1;i<3;i++) line([[x+w*(i/3-0.5),h,z+0.103],[x+w*(i/3-0.5),h+0.133,z+0.103]],0.54);
+      }
+    }
+  } else if (kind==='knossos') {
+    const terrace = (x,y,z,w,h,d) => {
+      box(x,y,z,w,h,d);
+      face(rect(x,y+h,z,w,d),0.68);
+      for(let i=1;i<Math.floor(w*7);i++) {
+        const u=x-w/2+i*w/Math.floor(w*7);
+        line([[u,y,z+d/2],[u,y+h,z+d/2]],0.41);
+      }
+    };
+    terrace(0,0,-0.05,1.95,0.084,1.39);
+    terrace(-0.26,0.084,-0.14,1.39,0.107,1.16);
+    terrace(-0.27,0.191,-0.16,1.25,0.087,1.03);
+    terrace(0.59,0.084,-0.32,0.65,0.25,0.71);
+    terrace(0.66,0.334,-0.39,0.52,0.14,0.55);
+    for(let i=0;i<6;i++) terrace(0.53,0.084+i*0.033,0.46-i*0.105,0.48,0.033,0.115);
+    box(-0.295,0.278,-0.464,1.19,0.67,0.243);
+    box(-0.827,0.278,-0.11,0.153,0.64,0.68);
+    for(const x of [-0.665,-0.282,0.1]) {
+      const z=0.262;
+      box(x,0.278,z,0.17,0.047,0.16);
+      round(x,z,[[0.325,0.047],[0.711,0.071],[0.75,0.091],[0.778,0.095],[0.802,0.073]],10,2);
+      box(x,0.802,z,0.222,0.058,0.204);
+    }
+    box(-0.278,0.86,-0.1,1.254,0.11,0.946);
+    box(-0.278,0.97,-0.1,1.318,0.063,1.008);
+    face(rect(-0.278,1.033,-0.1,1.318,1.008),0.82);
+    for(const x of [-0.68,-0.48,-0.28,-0.08,0.12]) {
+      line([[x,0.885,0.375],[x,0.948,0.375]],0.48);
+      window(x,0.423,-0.341,0.095,0.179);
+    }
+  } else if (kind==='gate') {
+    const stone = (x,y,z,w,h,d,shift=0) => {
+      const taper=0.045;
+      const low=rect(x,y,z,w,d), high=rect(x+shift,y+h,z,w-taper,d-0.027);
+      shell([low,high],1,0.52);
+      face(high,0.65);
+    };
+    for(const side of [-1,1]) {
+      stone(side*0.468,0,0,0.357,0.688,0.488,-side*0.051);
+      for(let row=0;row<4;row++) {
+        const y=row*0.211;
+        stone(side*(0.804-(row%2)*0.045),y,-0.04,0.345,0.203,0.539,(row%2?-1:1)*0.021);
+      }
+      stone(side*0.648,0.844,-0.066,0.305,0.139,0.46);
+      stone(side*0.487,0.983,-0.079,0.29,0.161,0.412);
+      stone(side*0.304,1.134,-0.093,0.29,0.15,0.368);
+    }
+    stone(0,0.688,0,1.173,0.171,0.51);
+    const tri=[[-0.496,0.859,0.215],[0.496,0.859,0.215],[0,1.365,0.192]];
+    const backTri=tri.map(([x,y,z])=>[x,y,z-0.2]);
+    face(tri,0.64);
+    for(let i=0;i<3;i++) face([tri[i],backTri[i],backTri[(i+1)%3],tri[(i+1)%3]],0.39);
+    loop(tri,1.45);
+    const relief = (x,y,bias=0) => [x,y,0.22-(y-0.859)*0.045+bias];
+    loop([relief(-0.059,0.897),relief(0.059,0.897),relief(0.035,1.181),relief(-0.035,1.181)],1.01);
+    line([relief(-0.091,1.187),relief(0.091,1.187),relief(0.074,1.215),relief(-0.074,1.215),relief(-0.091,1.187)],0.84);
+    for(const s of [-1,1]) {
+      const pts=[[0.059,0.927],[0.158,0.927],[0.23,0.955],[0.299,0.935],[0.321,0.962],
+        [0.23,0.995],[0.173,0.989],[0.134,1.039],[0.169,1.105],[0.135,1.138],
+        [0.103,1.106],[0.071,1.026],[0.059,1.002]].map(([x,y])=>relief(s*x,y));
+      loop(pts,0.88);
+    }
+  } else if (kind==='arch') {
+    box(0,0,0,1.47,0.08,0.67);
+    for(const x of [-0.525,0.525]) {
+      box(x,0.08,0,0.39,0.68,0.56);
+      for(const z of [-0.278,0.278]) {
+        box(x,0.115,z,0.23,0.064,0.10);
+        round(x,z,[[0.179,0.071],[0.219,0.067],[0.68,0.055],[0.718,0.081]],10,2);
+        box(x,0.718,z,0.189,0.062,0.13);
+      }
+    }
+    arch(0,0.08,0,0.327,0.49,0.555,0.225);
+    for(const z of [-0.278,0.278]) for(let i=0;i<12;i++) {
+      const a=i*Math.PI/12,b=(i+1)*Math.PI/12;
+      const at = t => [0.552*Math.cos(t),0.57+0.552*Math.sin(t),z];
+      const p=at(a),q=at(b);
+      face([p,q,[q[0],1.128,z],[p[0],1.128,z]],0.62);
+    }
+    box(0,1.125,0,1.47,0.06,0.65);
+    box(0,1.185,0,1.29,0.22,0.51);
+    box(0,1.405,0,1.45,0.052,0.64);
+    for(const z of [-0.257,0.257]) {
+      loop([[-0.46,1.227,z],[0.46,1.227,z],[0.46,1.354,z],[-0.46,1.354,z]],0.84);
+      for(let i=-5;i<=5;i++) line([[i*0.077,1.256,z],[i*0.077,1.321,z]],0.43);
+    }
+  }
+}
+
+// Схематические виды по archaic.webp и assyria.webp. Размеры относительные.
+function makeAncient(g,kind) {
+  const centered=p=>kind==='assyria'?p.map(([x,y,z])=>[x,y,z-.0155]):p
+  const line=(p,b=1)=>g.line(centered(p),b)
+  const face=(p,b=.56)=>g.face(centered(p),b)
+  const loop=(p,b)=>line([...p,p[0]],b)
+  const range=(n,fn)=>Array.from({length:n},(_,i)=>fn(i))
+  function bridge(a,c,b,light=.55) {
+    a.forEach((v,i)=>{
+      const j=(i+1)%a.length
+      face([v,a[j],c[j],c[i]],light)
+      if(b) line([v,c[i]],b)
+    })
+  }
+  function box(x,y,z,w,h,d,b=1){
+    const rect=t=>[[-1,1],[1,1],[1,-1],[-1,-1]].map(([i,j])=>[x+i*w/2,t,z+j*d/2])
+    const a=rect(y),c=rect(y+h)
+    bridge(a,c,b)
+    face(c,.85)
+    loop(a,b*.68)
+    loop(c,b)
+  }
+  if(kind==='corinth'){
+    // Фрагмент крепиды и два перпендикулярных ряда перистиля.
+    for(let i=0;i<3;i++){
+      box(0,i*.044,0,2-i*.09,.044,1.19-i*.08,.85)
+      for(let j=-4;j<=4;j++){
+        const x=j*.203+(i%2)*.082,z=.595-i*.04
+        line([[x,i*.044,z],[x,i*.044+.044,z],[x,i*.044+.044,z-.04]],.48)
+      }
+    }
+    for(let i=0;i<7;i++){
+      const x=(Math.min(i,4)-2)*.366,z=.34-Math.max(0,i-4)*.34
+      const ring=(r,h,n=16,cut=0)=>range(n,j=>{
+        const a=j*Math.PI*2/n, radius=r-(j%2)*cut
+        return [x+Math.sin(a)*radius,h,z+Math.cos(a)*radius]
+      })
+      const base=ring(.093,.132,32,.006),neck=ring(.070,.934,32,.0045)
+      bridge(base,neck,0)
+      base.forEach((p,j)=>{if(j%2===0)line([p,neck[j]],.86)})
+      loop(base,.7)
+      loop(neck,.85)
+      if(i===1){
+        for(let j=0;j<32;j++) face([neck[j],neck[(j+1)%32],[x,.934,z]],.76)
+        continue
+      }
+      const collar=ring(.074,.948),belly=ring(.108,.985),rim=ring(.113,1.012)
+      bridge(ring(.07,.934),collar,0)
+      bridge(collar,belly,.52)
+      bridge(belly,rim,0)
+      loop(collar,.85)
+      loop(rim,.8)
+      box(x,1.012,z,.232,.043,.232,1.1)
+    }
+    box(.366,1.055,.34,.916,.127,.184,1.24)
+    box(.732,1.055,-.046,.184,.127,.588,1.16)
+    for(const x of [.182,.55]) line([[x,1.055,.432],[x,1.182,.432],[x,1.182,.248]],.65)
+    line([[.824,1.055,.17],[.824,1.182,.17],[.64,1.182,.17]],.68)
+    return
+  }
+  if(kind!=='assyria') return
+
+  // Условная композиция ворот Хорсабада. Арка сквозная, с радиальной разбивкой кладки.
+  const arc=(r,z)=>range(25,i=>[r*Math.cos(i*Math.PI/24),.59+r*Math.sin(i*Math.PI/24),z])
+  const front=arc(.235,.25),back=arc(.235,-.25)
+  for(let i=0;i<24;i++){
+    face([front[i],front[i+1],back[i+1],back[i]],.28)
+    for(const row of [front,back]){
+      const a=row[i],b=row[i+1]
+      face([a,b,[b[0],.97,b[2]],[a[0],.97,a[2]]],.58)
+    }
+  }
+  line(front,1.5)
+  line(back,.92)
+  const outer=arc(.315,.251)
+  line(outer,1.18)
+  line(arc(.282,.251),.74)
+  front.forEach((p,i)=>line([p,outer[i]],.78))
+  box(0,.97,0,.98,.06,.54,1.2)
+  for(const s of [-1,1]){
+    box(s*.36,0,0,.25,.97,.5)
+    box(s*.735,0,0,.53,1.18,.72,1.17)
+    box(s*.735,1.18,0,.53,.065,.76,1.3)
+    for(const h of [.075,.48,.535,1.054,1.13]){
+      line([[s*.47,h,.361],[s, h,.361],[s,h,-.36]],.92)
+    }
+    // Пальмовидные полуколонны и фриз розеток.
+    for(let j=0;j<4;j++){
+      const x=s*(.543+j*.128)
+      box(x,.55,.381,.055,.435,.045,.71)
+      for(let k=0;k<3;k++){
+        const h=.91+k*.039
+        line([[x-.051,h+.039,.411],[x,h,.411],[x+.051,h+.039,.411]],.94)
+      }
+      loop(range(8,k=>[x+.03*Math.sin(k*Math.PI/4),1.092+.03*Math.cos(k*Math.PI/4),.362]),.84)
+      box(x,1.245,0,.088,.082,.71,.87)
+    }
+    // Контур крылатого стража на цоколе.
+    const relief=p=>line(p.map(([x,y])=>[s*x,y,.364]),1.16)
+    relief([[.506,.092],[.54,.265],[.512,.341],[.566,.42],[.62,.382],[.61,.306],
+      [.815,.295],[.945,.25],[.926,.091],[.87,.091],[.864,.203],[.628,.198],[.59,.092],[.506,.092]])
+    relief([[.602,.289],[.736,.428],[.948,.434],[.855,.343],[.646,.244],[.602,.289]])
+    for(let i=0;i<5;i++) relief([[.65+i*.039,.31+i*.016],[.73+i*.04,.413]])
+    relief([[.52,.369],[.52,.445],[.604,.445],[.604,.383]])
+    for(const r of [.268,.315,.422]) line([[s*r,0,.252],[s*r,.59,.252]],.94)
+    box(s*.36,.56,.26,.24,.032,.052,.9)
+    box(s*.36,0,.26,.24,.052,.052,.9)
+  }
+  for(let i=-4;i<=4;i++) box(i*.104,1.03,0,.064,.065,.49,.9)
+}
+
+
+// Колизей. Размеры заданы в метрах. Утраченные участки и края кладки показаны условно.
+// https://the-colosseum.net/wp/en/description/
+function makeColosseum(g) {
+  const step = Math.PI/40
+  const normalize = ([x,y,z])=>[x/94,y/94,z/94]
+  const line = (p,b=1)=>g.line(p.map(normalize),b)
+  const face = (p,b=.55)=>g.face(p.map(normalize),b)
+  const loop = (p,b)=>line([...p,p[0]],b)
+  const samples = (n,f)=>Array.from({length:n},(_,i)=>f(i))
+  const point = (i,r,h)=>[(94-r)*Math.sin(step*i),h,(78-r)*Math.cos(step*i)]
+  // Профиль кольцевого участка. Радиус отсчитывается от внешней стены внутрь.
+  function belt(start,n,profile,stride=1) {
+    let prev
+    for(const [r,h,b,light,edge] of profile){
+      const row=samples(n+1,i=>point(start+i*stride,r,h))
+      if(prev) for(let j=0;j<n;j++){
+        if(prev[j][1]!==h && (prev[j][0]!==row[j][0] || prev[j][2]!==row[j][2])){
+          face([prev[j],prev[j+1],row[j+1]],light)
+          face([prev[j],row[j+1],row[j]],light)
+        } else face([prev[j],prev[j+1],row[j+1],row[j]],light)
+        if(edge) line([prev[j],row[j]],edge)
+      }
+      if(b) line(row,b)
+      prev=row
+    }
+  }
+  belt(0,80,[[0,0,.75],[0,1.2,1.07,.5],[14,1.2,.5,.73,.25]])
+  // Плоская грань пролёта между соседними опорами. Координата u меняется от 0 до 1.
+  function bay(i,r){
+    return (u,y,d=0)=>{
+      const a=point(i,r,y),b=point(i+1,r,y)
+      return [a[0]+(b[0]-a[0])*u-d*Math.sin(step*(i+.5)),y,a[2]+(b[2]-a[2])*u-d*Math.cos(step*(i+.5))]
+    }
+  }
+  function arcade(i,r,y,h){
+    const p=bay(i,r), spring=y+h*.53, top=y+h
+    const opening=d=>[p(.184,y,d),...samples(6,j=>{
+      const a=Math.PI*j/5
+      return p(.5-.316*Math.cos(a),spring+2.46*Math.sin(a),d)
+    }),p(.816,y,d)]
+    const rim=opening(0),soffit=opening(3.1)
+    line(rim,1.12)
+    line(soffit,.47)
+    for(let j=0;j<7;j++){
+      face([rim[j],rim[j+1],soffit[j+1],soffit[j]],.26)
+      if(j>0 && j<6){
+        const u=k=>.5-.316*Math.cos(Math.PI*k/5)
+        face([rim[j],rim[j+1],p(u(j),top),p(u(j-1),top)],.65)
+      }
+    }
+    for(const [a,b] of [[0,.184],[.816,1]]) face([p(a,y),p(b,y),p(b,top),p(a,top)],.5)
+    face([p(0,top),p(1,top),p(1,top,3.1),p(0,top,3.1)],.78)
+    line([p(0,y),p(0,top)],.72)
+    if(r===.65){
+      line([p(.068,y),p(.068,top-1.36),p(.115,top-.95),p(.115,top-.57),p(0,top-.57)],.76)
+      line([p(0,top-1.36),p(.08,top-1.36)],.61)
+    }
+  }
+
+  // 31 сохранившийся пролёт наружного фасада, три ордера и аттик.
+  const first=-28, last=3
+  for(const [y,h] of [[1.2,11.8],[13,10.6],[23.6,10.5]]){
+    for(let i=first;i<last;i++) arcade(i,.65,y,h)
+    belt(first,31,[[0,y+h-.83,.58],[0,y+h-.5,.84,.35],[0,y+h,1.18,.71]])
+  }
+  belt(first,31,[[.65,34.1,.65],[.65,46.1,.87,.53,.82],[0,46.6,1.08,.35],
+    [0,47.9,1.3,.65],[4,47.9,1.08,.84],[4,34.1,.69,.36,.45]])
+  for(let i=first;i<last;i++){
+    const p=bay(i,.62)
+    if(i%2===0){
+      const window=[p(.29,37),p(.71,37),p(.71,41),p(.29,41)]
+      face(window,.2)
+      loop(window,1)
+    }
+    for(const u of [.17,.5,.83]) line([p(u,43.7),p(u,44.55,-.56),p(u,45.3)],.78)
+    line([p(0,34.1),p(.09,35),p(.09,45.85)],.66)
+  }
+  // Контрфорсы у обрывов наружной стены.
+  for(const [i,s] of [[first,-1],[last,1]]){
+    const side=r=>[point(i,r,1.2),point(i+2.5*s,r,1.2),point(i+2.5*s,r,12),
+      point(i+1.65*s,r,23.6),point(i+.88*s,r,34.1),point(i,r,47.9)]
+    const a=side(.65),b=side(4)
+    loop(a,1.08)
+    loop(b,.83)
+    for(let j=1;j<5;j++){
+      face([a[0],a[j],a[j+1]],.57)
+      face([b[0],b[j],b[j+1]],.38)
+      face([a[j],a[j+1],b[j+1]],.74)
+      face([a[j],b[j+1],b[j]],.74)
+      line([a[0].map((v,k)=>k===1?a[j][1]:v),a[j]],.52)
+    }
+    face([a[0],a[5],b[5],b[0]],.44)
+  }
+
+  // Обнажённый внутренний обход и разновысокие фрагменты верхнего ряда.
+  const end=first+80
+  for(let i=last;i<end;i++){
+    arcade(i,12,1.2,11.8)
+    arcade(i,12,13,10.6)
+    const ridge=24.3+Math.max(0,6-Math.min(i-last,end-1-i))*.87+((i*7)%5)*.49
+    const p=bay(i,12)
+    const corner=[p(0,ridge),p(1,ridge),p(1,ridge,3.1),p(0,ridge,3.1)]
+    face([p(0,23.6),p(1,23.6),corner[1],corner[0]],.43)
+    face(corner,.74)
+    loop(corner,.91)
+    line([p(0,23.6),corner[0],corner[3],p(0,23.6,3.1)],.66)
+  }
+  for(const y of [13,23.6]) belt(last,49,[[12,y-.64,.6],[12,y,1.04,.58]])
+  belt(first,31,[[4,34.1,.72],[12,34.1,.88,.72,.6],[12,23.6,.69,.43,.57]])
+  // Чаша, радиальные проходы и подиум арены.
+  const tiers=[[15.1,23.6,.86]]
+  for(let j=1;j<=7;j++){
+    const r=15.1+j*(32.8/7), h=23.6-(16.2/7)*j
+    tiers.push([r,h+(16.2/7),.66,.74],[r,h,.38,.37])
+  }
+  tiers.push([51,7.4,.94,.75],[51,2,.91,.41])
+  belt(0,40,tiers,2)
+  for(let i=0;i<80;i+=4) line(tiers.slice(0,-1).map(([r,h])=>point(i,r,h)),.82)
+  const floor=samples(40,i=>point(i*2,51,2))
+  face(floor,.28)
+  for(let j=-4;j<=4;j++){
+    const z=j*5.4,x=42*Math.sqrt(1-z*z/(27*27))
+    const top=[[-x,4,z-.64],[x,4,z-.64],[x,4,z+.64],[-x,4,z+.64]]
+    face(top,.74)
+    face([top[2],top[3],[-x,2,z+.64],[x,2,z+.64]],.48)
+    loop(top,.77)
+    for(let k=-2;k<=2;k++) line([[k*x/3,4,z-.64],[k*x/3,2,z-2.4]],.54)
+  }
+}
+
+
+
+
+// Схематические виды. Локальные оси фасадов позволяют собирать прямые и дуговые галереи.
+function makeRoman(g,kind) {
+  const {sin,cos,PI}=Math
+  const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i))
+  const line=(p,b=1)=>g.line(p,b)
+  const face=(p,b=.55)=>g.face(p,b)
+  const loop=(p,b)=>line([...p,p[0]],b)
+  const frame=(x,z,a=0)=>(u,h,v=0)=>[x+u*cos(a)+v*sin(a),h,z-u*sin(a)+v*cos(a)]
+  function strip(a,b,light=.53,edge=0){
+    for(let j=1;j<a.length;j++){
+      face([a[j-1],a[j],b[j],b[j-1]],light)
+      if(edge) line([a[j],b[j]],edge)
+    }
+  }
+  function block(p,w,y,h,d,b=.86){
+    const rim=t=>[p(-w/2,t,d/2),p(w/2,t,d/2),p(w/2,t,-d/2),p(-w/2,t,-d/2)]
+    const a=rim(y),c=rim(y+h)
+    strip([...a,a[0]],[...c,c[0]],.54,b)
+    face(c,.81)
+    loop(c,b)
+    loop(a,b*.64)
+  }
+  const box=(x,z,w,d,y,h,b)=>block(frame(x,z),w,y,h,d,b)
+  function lathe(x,z,profile,n=12){
+    let prev
+    for(const [r,h,b,edge] of profile){
+      const row=seq(n+1,j=>[x+r*sin(j*2*PI/n),h,z+r*cos(j*2*PI/n)])
+      if(prev) strip(prev,row,.59,edge)
+      if(b) line(row,b)
+      prev=row
+    }
+    face(prev.slice(0,-1),.8)
+  }
+  function panel(p,x,y,w,h,z,b=.84,light=.3){
+    const pts=[[0,0],[1,0],[1,1],[0,1]].map(([i,j])=>p(x+w*(i-.5),y+h*j,z))
+    face(pts,light)
+    loop(pts,b)
+  }
+  function arc(p,r,h,z,n=12){
+    return seq(n+1,i=>p(-r*cos(PI*i/n),h+r*sin(PI*i/n),z))
+  }
+  // Сквозной свод и две стены с общим проёмом.
+  function vault(p,w,y,top,d,r,spring,n=10,both=true){
+    const rim=z=>[p(-r,y,z),...arc(p,r,spring,z,n),p(r,y,z)]
+    const a=rim(0),c=rim(-d)
+    strip(a,c,.3,.38)
+    line(a,1.28)
+    line(c,.76)
+    for(const z of both?[0,-d]:[0]){
+      const cap=arc(p,r,spring,z,n)
+      strip(cap,seq(n+1,i=>p(-r*cos(PI*i/n),top,z)),.64)
+      for(const s of [-1,1]){
+        face([p(s*r,y,z),p(s*w/2,y,z),p(s*w/2,top,z),p(s*r,top,z)])
+        line([p(s*w/2,y,z),p(s*w/2,top,z)],.68)
+      }
+      line([p(-w/2,top,z),p(w/2,top,z)],1)
+    }
+    if(both) for(const s of [-1,1]){
+      const x=s*w/2
+      face([p(x,y,0),p(x,y,-d),p(x,top,-d),p(x,top,0)],.43)
+    }
+    face([p(-w/2,top,0),p(w/2,top,0),p(w/2,top,-d),p(-w/2,top,-d)],.78)
+  }
+  function archivolt(p,r,h,t,n=16){
+    const a=arc(p,r,h,.001,n),b=arc(p,r+t,h,.001,n)
+    line(b,1.04)
+    for(let i=0;i<=n;i++) line([a[i],b[i]],.62)
+  }
+
+  if(kind==='appian-way'){
+    // Поперечные швы смещены, у камней скошены углы.
+    box(0,0,2,2,0,.038,.56)
+    for(let j=0;j<14;j++){
+      const z=-1+j/7
+      const seams=[-.455,...seq(4,i=>-.272+i*.182+.064*sin(j*14+i*2)),.455]
+      for(let i=0;i<5;i++){
+        const x=seams[i],w=seams[i+1]-x
+        const p=[[.1,0],[.82,0],[1,.19],[1,.81],[.85,1],[.13,1],[0,.77],[0,.15]]
+          .map(([u,v])=>[x+u*w,.044,z+v/7])
+        face(p,.46+.19*sin(i+j*7))
+        loop(p,.61)
+      }
+    }
+    for(const s of [-1,1]){
+      box(s*.489,0,.068,2,.038,.06,1)
+      for(let i=1;i<9;i++) line([[s*.455,.098,i/4.5-1],[s*.523,.098,i/4.5-1]],.7)
+    }
+    box(.675,.57,.17,.17,.038,.084)
+    lathe(.675,.57,[[.071,.122,1],[.067,.49,.85,.6],[.073,.51,1],[.071,.535,1]])
+    for(let j=0;j<4;j++) line(seq(6,i=>[.675+.07*sin((i-2.5)*.26),.412-.031*j,.57+.07*cos((i-2.5)*.26)]),.85)
+    box(-.76,-.37,.48,.49,.038,.25)
+    lathe(-.76,-.37,[[.239,.288,.96],[.22,.324,.9,.55],[.22,.78,.86,.36],
+      [.24,.813,1.1],[.235,.875,.91,.53],[.202,.894,1]],24)
+    for(let i=0;i<12;i++){
+      const a=i*PI/6
+      block(frame(-.76+.18*sin(a),-.37+.18*cos(a),a),.058,.894,.072,.068)
+    }
+    for(const [x,z,h] of [[.83,-.81,1.44],[.72,-.48,1.19],[.88,-.16,1.34],[-.82,.37,1.23],[-.64,.67,1.03]]){
+      lathe(x,z,[[.025,.04,.55],[.018,.3*h,0,.54]],6)
+      lathe(x,z,[[.055,.22*h,.45],[.11,.38*h,.38,.76],[.097,.68*h,.4,.72],
+        [.053,.88*h,.36,.7],[.009,h,0,.89]],8)
+    }
+    return
+  }
+
+  if(kind==='fabricius'){
+    // Два больших речных пролёта, разгрузочная арка и клиновидные ледорезы.
+    for(const s of [-1,1]){
+      const p=frame(.54*s,.126)
+      vault(p,.92,0,.514,.252,.395,.042,22)
+      archivolt(p,.395,.042,.055,22)
+      for(const t of [-1,1]){
+        const q=frame(.54*s,.127*t)
+        line([q(-.447,.042),q(-.447,0)],.85)
+        for(let j=0;j<4;j++){
+          const x=.17+j*.066
+          line([q(-x,.507-j*.013),q(x,.507-j*.013)],.51)
+        }
+      }
+      const cut=h=>[[-.078,h,s*.126],[0,h,s*.236],[.078,h,s*.126]]
+      strip(cut(0),cut(.186),.57,1)
+      line(cut(.186),1)
+      for(let i=0;i<2;i++) face([cut(.186)[i],cut(.186)[i+1],[0,.245,s*.126]],.76)
+      for(const x of [-.962,.962]) box(x,s*.11,.046,.052,.58,.091)
+    }
+    vault(frame(0,.126),.16,.216,.514,.252,.051,.379,9)
+    archivolt(frame(0,.126),.051,.379,.019,9)
+    box(0,0,.16,.252,0,.216)
+    box(0,0,2,.282,.514,.022,1.06)
+    for(const s of [-1,1]){
+      box(0,s*.125,2,.03,.536,.06,.9)
+      for(let j=1;j<23;j++) line([[j/11.5-1,.536,s*.14],[j/11.5-1,.596,s*.14]],.43)
+    }
+    return
+  }
+
+  if(kind==='constantine'){
+    for(const [x,w,r,h] of [[-.649,.642,.145,.39],[0,.656,.254,.56],[.649,.642,.145,.39]]){
+      const p=frame(x,.246)
+      vault(p,w,0,.908,.492,r,h,16)
+      archivolt(p,r,h,.031)
+      if(x) for(const s of [-1,1]){
+        const a=x+s*.089
+        for(const radius of [.077,.061]) loop(seq(18,i=>[a+radius*cos(i*PI/9),.76+radius*sin(i*PI/9),.248]),.96)
+        panel(p,s*.089,.594,.175,.062,.002,.8,.46)
+      }
+    }
+    box(0,0,1.98,.54,.908,.082,1.17)
+    box(0,0,1.932,.49,.99,.339)
+    box(0,0,2,.537,1.329,.035,1.16)
+    for(const s of [-1,1]){
+      const p=frame(0,.247*s)
+      panel(p,0,1.023,.721,.268,0,.96,.56)
+      for(let j=0;j<6;j++) line([p(-.315,1.067+j*.034,.002*s),p(.315,1.067+j*.034,.002*s)],.48)
+      for(const t of [-1,1]){
+        for(const a of [.568,.735]) panel(p,a*t,1.035,.147,.225,0,.93,.42)
+        for(const x of [.415*t,.878*t]){
+          const z=.32*s
+          box(x,z,.142,.153,0,.216)
+          box(x,z,.158,.165,.216,.038,1)
+          lathe(x,z,[[.061,.254,.81],[.045,.291,.86,.56],[.038,.831,.88,.58],[.067,.891,.91,.74]],10)
+          box(x,z,.15,.165,.891,.102)
+          box(x,z,.158,.172,.993,.036)
+          lathe(x,z,[[.055,1.029,.86],[.038,1.143,0,.65],[.059,1.21,.65,.62],
+            [.025,1.227,0],[.036,1.264,.51,.65],[.022,1.303,.72,.63]],7)
+        }
+      }
+    }
+    return
+  }
+  if(kind==='trajan'){
+    // Вогнутый фасад Большого полукружия. Внизу 11 лавок, над ними галерея.
+    box(0,-.081,2,1.384,0,.024,.52)
+    const delta=PI/11
+    for(let j=-5;j<=5;j++){
+      const a=-j*delta
+      const radial=r=>frame(-r*sin(a),.427-r*cos(a),a)
+      const p=radial(.765),w=1.54*Math.tan(delta/2)
+      block(radial(.86),w+.029,.024,.25,.18)
+      panel(p,0,.025,.137,.19,.001,1,.21)
+      panel(p,0,.163,.137,.052,.003,.73,.39)
+      block(radial(.865),w+.037,.274,.027,.207)
+      for(const t of [-1,1]){
+        const x=t*w/4
+        panel(p,x,.324,.064,.128,0,.92,.26)
+        line([p(x-.049,.46),p(x,.494),p(x+.049,.46)],1.03)
+        line([p(x-.049,.46),p(x+.049,.46)],.73)
+      }
+      block(radial(.856),w+.028,.301,.211,.18)
+      block(radial(.859),w+.038,.512,.026,.205)
+      if(j<4) block(radial(.906),w+.044,.538,.126,.127)
+      if(j<4) panel(radial(.84),0,.538,.11,.102,0,.92,.23)
+    }
+    for(const s of [-1,1]){
+      box(.865*s,.484,.25,.243,.024,.338)
+      vault(frame(.865*s,.607),.244,.362,.59,.196,.078,.477,8)
+    }
+    for(let i=-2;i<=2;i++){
+      const h=.81+.057*(i+2),z=-.66+.049*i*i
+      box(i*.245,z,.246,.229,.39,h-.39)
+      for(const s of [-1,1]) panel(frame(i*.245,z+.116),s*.055,h-.153,.058,.103,0,.86,.26)
+    }
+    return
+  }
+
+  if(kind==='marcellus'){
+    // Полукружие наружной галереи с двумя ярусами и поздней жилой надстройкой.
+    const n=27
+    for(let j=0;j<n;j++){
+      const a=((j+.5)/n-.5)*PI
+      const radial=r=>frame(r*sin(a),r*cos(a)-.5,a)
+      const p=radial(.996),w=1.992*Math.tan(PI/n/2)
+      for(const y of [0,.187]){
+        vault(p,w,y,y+.175,.122,.039,y+.108,6,false)
+        const cornice=[p(-w/2,y+.187,.004),p(w/2,y+.187,.004)]
+        line(cornice,1.12)
+        face([...cornice,p(w/2,y+.175),p(-w/2,y+.175)],.76)
+        line([p(-.05,y,.002),p(-.05,y+.157,.002),p(-.056,y+.17,.002)],.94)
+      }
+      if(j>2 && j<24){
+        const h=.17+(j<11?.089:j<17?.036:0)
+        block(radial(.825),w*.94,.374,h,.253,.61)
+        const q=radial(.953)
+        panel(q,0,.407,.042,.088,0,.92,.25)
+        if(j<11) panel(q,0,.532,.036,.046,0,.8,.31)
+      }
+    }
+    for(let j=0;j<7;j++){
+      const r=.847-.086*j,h=.365-.046*j
+      const row=t=>seq(28,i=>[-r*cos(i*PI/n),t,r*sin(i*PI/n)-.5])
+      const top=row(h)
+      strip(top,row(h-.046),.46)
+      strip(top,seq(28,i=>[-(r+.086)*cos(i*PI/n),h,(r+.086)*sin(i*PI/n)-.5]),.74)
+      line(top,.78)
+    }
+    return
+  }
+
+  if(kind==='maxentius'){
+    // Уцелевший боковой неф. Кессоны повторяют кривизну цилиндрических сводов.
+    box(0,0,2,1.21,0,.034)
+    for(let i=-1;i<=1;i++){
+      const x=i*.65,p=frame(x,.09)
+      vault(p,.65,.034,.91,.635,.268,.574,24)
+      archivolt(p,.268,.574,.044,24)
+      for(let j=0;j<8;j++) for(let k=0;k<5;k++){
+        const coffer=seq(8,m=>{
+          const a=(j+.5+.411*cos((m+.5)*PI/4))*PI/8
+          return p(.266*cos(a),.574+.266*sin(a),-(k+.5+.407*sin((m+.5)*PI/4))*.126)
+        })
+        loop(coffer,.81)
+      }
+      for(const t of [-1,0,1]){
+        const q=frame(x+t*.178,-.519)
+        vault(q,.178,.034,.351,.055,.058,.228,7)
+        vault(q,.178,.351,.59,.055,.058,.488,7)
+      }
+      for(const s of [-1,1]) line([p(s*.268,.566),p(s*.325,.566)],1.07)
+    }
+    for(const x of [-.942,-.325,.325,.942]){
+      box(x,.146,.112,.119,.034,.56)
+      box(x,.146,.116,.145,.594,.037)
+      box(x,.508,.127,.126,.034,.055)
+    }
+    return
+  }
+
+  if(kind==='caracalla'){
+    // Схема руин терм. Высокий центральный зал, боковые палестры, остатки кальдария.
+    box(0,0,2,1.36,0,.028)
+    for(const s of [-1,1]){
+      box(s*.91,0,.06,1.26,.028,.17)
+      for(const z of [-.56,.44]){
+        for(let i=0;i<4;i++){
+          const x=s*(.365+i*.142)
+          vault(frame(x,z),.142,.028,.26,.082,.049,.17,7,false)
+        }
+      }
+      for(let i=0;i<3;i++){
+        const z=.32-i*.301
+        vault(frame(.361*s,z,s*PI/2),.301,.028,.454,.113,.103,.285,10)
+      }
+      for(const z of [.28,-.215]){
+        box(.259*s,z,.132,.155,.028,.663)
+        box(.259*s,z,.144,.169,.691,.029)
+        box(.259*s,z,.116,.112,.72,.071)
+      }
+      for(let j=0;j<3;j++){
+        const a=s*(.58+j*.706)
+        const p=frame(.254*sin(a),.4+.254*cos(a),a)
+        block(p,.093,.028,.296+.074*j,.085)
+        block(p,.112,.324+.074*j,.099,.111)
+      }
+    }
+    vault(frame(0,-.171),.421,.028,.686,.105,.161,.432,14)
+    archivolt(frame(0,-.171),.161,.432,.036,14)
+    for(let i=-2;i<=2;i++) vault(frame(i*.117,-.471),.117,.028,.383,.106,.041,.281,7)
+    for(const r of [.208,.299]) loop(seq(32,j=>[r*sin(j*PI/16),.035,.37+r*cos(j*PI/16)]),.94)
+  }
+}
+
+
+
+// Координаты хранятся в долях общей габаритной длины. Загрузка только видимых макетов.
+function unpackBob(kind){
+  const raw=atob(bobMeshes[kind])
+  const read=i=>raw.charCodeAt(i*2)|(raw.charCodeAt(i*2+1)<<8)
+  const count=read(0),points=[],edges=[],faces=[]
+  let i=2
+  for(let j=0;j<count;j++){
+    const x=read(i++),y=read(i++),z=read(i++)
+    points.push([(x/65535-.5)*1.75,y/65535*1.75,(z/65535-.5)*1.75])
+  }
+  for(let j=0;j<read(1);j++){
+    const indices=[read(i++),read(i++),read(i++)]
+    const face=indices.map(k=>points[k&32767])
+    faces.push(face)
+    for(let k=0;k<3;k++)if(indices[k]&32768)edges.push([face[k],face[(k+1)%3]])
+  }
+  return {points,faces,edges}
+}
+// Рендерер использует один буфер на тип здания. Геометрия остаётся на GPU
+// при поворотах камеры, смене фокуса и изменении масштаба.
+function makeProjector(surface,glow){
+  const gl=surface.getContext('webgl',{alpha:true,antialias:true,depth:true})
+  if(!gl)return null
+  const bloom=glow.getContext('2d')
+  function shader(type,code){
+    const s=gl.createShader(type)
+    gl.shaderSource(s,code);gl.compileShader(s)
+    if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s))
+    return s
+  }
+  const program=gl.createProgram()
+  gl.attachShader(program,shader(gl.VERTEX_SHADER,`
+    attribute vec4 point;
+    attribute vec3 normal;
+    uniform vec4 lens,rotation,obj;
+    uniform vec3 origin;
+    uniform float bearing,mode,pixel,shift;
+    varying float intensity,elevation,depth,rim;
+    void main(){
+      float c=cos(bearing),s=sin(bearing);
+      mat3 turn=mat3(c,0.,s, 0.,1.,0., -s,0.,c);
+      vec3 p=turn*point.xyz*obj.w+obj.xyz-origin;
+      vec3 across=vec3(rotation.x,0.,-rotation.y);
+      vec3 front=vec3(rotation.y*rotation.z,rotation.w,rotation.x*rotation.z);
+      vec3 up=cross(front,across);
+      float d=1250.-dot(p,front);
+      float offset=mode==1.?0.:min(1.25,obj.w*.007);
+      gl_Position=vec4(lens.x*dot(p,across)+shift*d,lens.y*dot(p,up)+lens.z*d,
+        (1.007*d-32.112)-offset*.022,d);
+      gl_PointSize=clamp(lens.w*pixel/d,1.,3.);
+      vec3 n=turn*normal;
+      rim=1.-abs(dot(n,front));
+      intensity=point.w;
+      elevation=point.y;
+      depth=d;
+    }`))
+  gl.attachShader(program,shader(gl.FRAGMENT_SHADER,`
+    precision highp float;
+    uniform float mode,light,time;
+    uniform vec3 tint;
+    varying float intensity,elevation,depth,rim;
+    float hash(vec2 q){return fract(sin(dot(q,vec2(12.9898,78.233)))*43758.5453);}
+    void main(){
+      float band=fract(elevation*.42-time*.083);
+      float scan=exp(-100.*abs(band-.54));
+      float lum=intensity*light;
+      vec3 col=tint;
+      if(mode==1.){
+        float l=sin(elevation*478.)*.5+.5;
+        float v=lum*(.20+.34*pow(rim,2.)+.24*l*l+.20*hash(gl_FragCoord.xy)+scan*.5);
+        col=vec3(.018,.038,.043)+tint*v;
+      }else if(mode==2.){
+        col=(tint*.85+vec3(.26,.19,.12))*lum*(.61+scan);
+      }else if(mode==3.){
+        col=(tint+vec3(.21,.08,.05))*lum*(.24+scan*.6);
+      }else{
+        col=tint*lum*.078;
+      }
+      gl_FragColor=vec4(col,1.);
+    }`))
+  gl.linkProgram(program)
+  if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program))
+  gl.useProgram(program)
+  const u=Object.fromEntries('shift lens rotation obj origin bearing mode pixel light time tint'.split(' ').map(n=>[n,gl.getUniformLocation(program,n)]))
+  const coord=gl.getAttribLocation(program,'point'),normal=gl.getAttribLocation(program,'normal')
+  gl.enableVertexAttribArray(coord);gl.enableVertexAttribArray(normal)
+  const cache=new Map()
+  function shape(kind){
+    if(cache.has(kind))return cache.get(kind)
+    const triangles=[],wire=[],grain=[]
+    let seed=531
+    function rnd(){seed=(1664525*seed+1013904223)>>>0;return seed/4294967296}
+    const g={
+      face(points,b=1){
+        for(let i=2;i<points.length;i++){
+          const a=points[0],v=points[i-1],w=points[i]
+          const l=v.map((x,j)=>x-a[j]),r=w.map((x,j)=>x-a[j])
+          const m=[l[1]*r[2]-l[2]*r[1],l[2]*r[0]-l[0]*r[2],l[0]*r[1]-l[1]*r[0]]
+          const size=Math.hypot(...m)
+          if(size<1e-9)continue
+          const n=m.map(d=>d/size)
+          for(const p of [a,v,w])triangles.push(...p,b,...n)
+          const count=Math.floor(size*(kind==='pantheon'?1550:380)+rnd())
+          for(let j=0;j<count;j++){
+            const s=Math.sqrt(rnd()),t=rnd()
+            for(let k=0;k<3;k++)grain.push(a[k]+s*(t*l[k]+(1-t)*r[k]))
+            grain.push(b*(.3+1.8*rnd()),...n)
+          }
+        }
+      },
+      line(points,b=1){
+        for(let i=1;i<points.length;i++)for(const p of [points[i-1],points[i]])wire.push(...p,b,0,0,0)
+      }
+    }
+    if(typeof kind==='string'&&kind.startsWith('bob:')){
+      const {faces,edges}=unpackBob(kind)
+      for(const face of faces)g.face(face,.75)
+      for(const edge of edges)g.line(edge,.78)
+    }else if(kind && typeof kind==='object'){
+      const {vertices,faces=[],edges=[]}=kind
+      const lo=[Infinity,Infinity,Infinity],hi=lo.map(v=>-v)
+      for(const p of vertices)p.forEach((v,i)=>{lo[i]=Math.min(lo[i],v);hi[i]=Math.max(hi[i],v)})
+      const scale=1.75/(Math.max(...hi.map((v,i)=>v-lo[i]))||1)
+      const origin=lo.map((v,i)=>i===1?v:(v+hi[i])/2)
+      const points=vertices.map(p=>p.map((v,i)=>(v-origin[i])*scale))
+      for(const face of faces){
+        const polygon=face.map(i=>points[i])
+        g.face(polygon,.6)
+        if(!edges.length)g.line([...polygon,polygon[0]],.8)
+      }
+      for(const edge of edges)g.line(edge.map(i=>points[i]))
+    }else if(kind==='pantheon')makePantheon(g)
+    else if(kind==='colosseum')makeColosseum(g)
+    else if(kind==='assyria'||kind==='corinth')makeAncient(g,kind)
+    else if(['appian-way','fabricius','trajan','caracalla','maxentius','marcellus','constantine'].includes(kind))makeRoman(g,kind)
+    else makeMonument(g,kind)
+    const buffer=gl.createBuffer()
+    gl.bindBuffer(gl.ARRAY_BUFFER,buffer)
+    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(triangles.concat(wire,grain)),gl.STATIC_DRAW)
+    // Выборка вершин для кадрирования и привязки выносной линии к силуэту.
+    const samples=[]
+    for(const array of [triangles,wire]){
+      const step=7*Math.max(1,Math.floor(array.length/7/950))
+      for(let i=0;i<array.length;i+=step)samples.push(array[i],array[i+1],array[i+2])
+    }
+    const data={samples,buffer,faces:triangles.length/7,lines:wire.length/7,dots:grain.length/7}
+    if(cache.size>=36){
+      const oldest=cache.keys().next().value
+      gl.deleteBuffer(cache.get(oldest).buffer)
+      cache.delete(oldest)
+    }
+    cache.set(kind,data)
+    return data
+  }
+  function render(cam,models,t){
+    const {w,h,cy,f,ca,sa,cp,sp,center,dpr}=cam
+    gl.viewport(0,0,surface.width,surface.height)
+    gl.clearColor(0,0,0,0)
+    gl.depthMask(true);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+    gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL)
+    gl.uniform1f(u.shift,2*cam.cx/w-1)
+    gl.uniform4f(u.lens,2*f/w,2*f/h,1-2*cy/h,f)
+    gl.uniform4f(u.rotation,ca,sa,cp,sp)
+    gl.uniform3fv(u.origin,center)
+    gl.uniform1f(u.time,t)
+    gl.uniform1f(u.pixel,dpr*1.28)
+    gl.blendFunc(gl.ONE,gl.ONE)
+    function bind(m){
+      const mesh=shape(m.kind)
+      gl.bindBuffer(gl.ARRAY_BUFFER,mesh.buffer)
+      gl.vertexAttribPointer(coord,4,gl.FLOAT,false,28,0)
+      gl.vertexAttribPointer(normal,3,gl.FLOAT,false,28,16)
+      gl.uniform4f(u.obj,...m.at,m.size)
+      gl.uniform1f(u.bearing,m.angle)
+      gl.uniform3fv(u.tint,m.tint)
+      gl.uniform1f(u.light,m.light)
+      return mesh
+    }
+    gl.disable(gl.BLEND)
+    gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1,1)
+    gl.uniform1f(u.mode,1)
+    for(const m of models)gl.drawArrays(gl.TRIANGLES,0,bind(m).faces)
+    gl.disable(gl.POLYGON_OFFSET_FILL)
+    gl.depthMask(false);gl.enable(gl.BLEND)
+    for(const m of models){
+      const b=bind(m)
+      gl.uniform1f(u.mode,2);gl.drawArrays(gl.LINES,b.faces,b.lines)
+      gl.uniform1f(u.mode,3);gl.drawArrays(gl.POINTS,b.faces+b.lines,b.dots)
+      gl.depthFunc(gl.GREATER);gl.uniform1f(u.mode,0)
+      gl.drawArrays(gl.LINES,b.faces,b.lines);gl.depthFunc(gl.LEQUAL)
+    }
+    bloom.clearRect(0,0,glow.width,glow.height)
+    bloom.drawImage(surface,0,0,glow.width,glow.height)
+  }
+  function outline(kind,bearing,size,cam){
+    const v=shape(kind).samples,c=Math.cos(bearing)*size,s=Math.sin(bearing)*size
+    let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity,score=-Infinity,tip
+    for(let i=0;i<v.length;i+=3){
+      const x=c*v[i]-s*v[i+2],y=v[i+1]*size,z=s*v[i]+c*v[i+2]
+      const depth=cam.sa*x+cam.ca*z
+      const k=cam.f/(1250-depth*cam.cp-y*cam.sp)
+      const u=(x*cam.ca-z*cam.sa)*k,b=(depth*cam.sp-y*cam.cp)*k
+      left=Math.min(left,u);right=Math.max(right,u);top=Math.min(top,b);bottom=Math.max(bottom,b)
+      if(u-b>score){score=u-b;tip=[u,b]}
+    }
+    return {left,right,top,bottom,tip}
+  }
+  return {render,outline}
+}
+// Общая ось измеряет порядок во времени. Масштаб внутри каждого интервала постоянен.
+// Узлы не меняют мировую координату при изменении размера окна, состава или масштаба.
+const timeKnots=[[-10000,0],[-4000,240],[-2700,490],[-2500,620],[-1500,930],[-700,1260],[-300,1600],[1,1990],[350,2520],[1000,2950],[1400,3260],[1800,3670],[1900,3960],[1950,4290],[2000,4680],[2030,4900]]
+function timeX(year){
+ const i=Math.max(1,Math.min(timeKnots.length-1,timeKnots.findLastIndex(v=>year>=v[0])+1))
+ const [a,x]=timeKnots[i-1],[b,y]=timeKnots[i]
+ return x+(year-a)*(y-x)/(b-a)
+}
+function yearAtX(value){
+ const i=Math.max(1,Math.min(timeKnots.length-1,timeKnots.findLastIndex(v=>value>=v[1])+1))
+ const [a,x]=timeKnots[i-1],[b,y]=timeKnots[i]
+ return Math.round(a+(value-x)*(b-a)/(y-x))||1
+}
+function shortDate(year){
+ return year<0?(-year)+tr(' до н. э.',' BCE'):year<500?year+tr(' н. э.',' CE'):String(year)
+}
+function chronologyLayout(nodes,mode,groups){
+ const all=mode==='atlas',entries=nodes.filter(n=>all||n.group===mode||mode==='culture:'+n.culture)
+ const first=Math.min(...entries.map(n=>n.anchor[0])),last=Math.max(...entries.map(n=>n.anchor[0]))
+ const span=Math.max(100,last-first),min=(first+last-span)/2
+ const at=x=>(x-min)/span
+ const clusters=new Map()
+ for(const n of entries){
+  const id=n.culture
+  if(!clusters.has(id))clusters.set(id,{id,cluster:true,label:groups[id][+english],members:[],lo:1,hi:0})
+  const g=clusters.get(id),u=at(n.anchor[0])
+  g.lo=Math.min(u,g.lo);g.hi=Math.max(u,g.hi)
+  g.members.push(n)
+ }
+ // Дорожки заняты лишь на интервале представленных памятников. Одинаковые даты
+ // разделяются строго по поперечным координатам, без разброса по оси времени.
+ const lanes=[],list=[...clusters.values()].sort((a,b)=>a.lo-b.lo||a.id.localeCompare(b.id))
+ for(const g of list){
+  const mid=(g.hi+g.lo)/2
+  g.u=mid
+  const clearance=all?.137:.145
+  let k=lanes.findIndex(end=>end<g.lo&&end<mid-clearance)
+  if(k<0)k=lanes.length
+  lanes[k]=Math.max(mid+clearance*.32,g.hi+.012)
+  g.lane=k
+ }
+ const members=new Map()
+ const stable=s=>[...s].reduce((h,c)=>Math.imul(h^c.charCodeAt(0),16777619)>>>0,2166136261)/4294967296
+ for(const g of list){
+  const count=lanes.length
+  g.v=(g.lane+.5)/count
+  const rigid=all&&count>1
+  const width=rigid?.82/count:count===1?.82:.56
+  const pos=rigid?g.v:count===1?.5:.27+g.v*.46
+  const grid=[]
+  for(const n of [...g.members].sort((a,b)=>Number(Boolean(b.landmark))-Number(Boolean(a.landmark))||a.year-b.year||a.id.localeCompare(b.id))){
+   const u=at(n.anchor[0])
+   let best=-Infinity,p
+   for(let j=0;j<39;j++){
+    const v=pos+(j/38-.5)*width
+    let score=grid.length?Math.min(...grid.map(t=>Math.hypot((u-t.u)*1.8,v-t.v))):.24
+    if(!rigid&&members.size){
+      for(const t of members.values())if(t.n.landmark&&Math.abs(u-t.u)<.22)score=Math.min(score,Math.hypot((u-t.u)*1.6,v-t.v))
+    }
+    score=Math.min(.29,score)-.025*Math.abs(v-pos)-.012*Math.abs(j/38-stable(n.id))
+    if(score>best){best=score;p={n,u,v,z:stable(n.id+'z')-.5,g}}
+   }
+   members.set(n,p);grid.push(p)
+  }
+ }
+ const paths=[]
+ for(const n of entries)for(const [m,l] of n.near)if(m.i>n.i&&members.has(m))paths.push({a:n,b:m,type:l.type})
+ return {groups:list,members,entries,paths,min,span,at}
+}
+
+// Все темы принадлежат одной сцене. Координаты назначаются один раз,
+// затем при выборе перемещается точка наблюдения, а не соседи узла.
+function mountGraph(canvas,nodes,choose){
+  const $=q=>document.querySelector(q)
+  const field=$('#field'),surface=$('#objects'),glow=$('#glow')
+  const ctx=canvas.getContext('2d'),bg=field.getContext('2d')
+  const still=matchMedia('(prefers-reduced-motion:reduce)')
+  let gpu
+  function init(){
+    try{gpu=makeProjector(surface,glow)}catch(e){console.warn(e);gpu=null}
+    canvas.dataset.engine=gpu?'webgl':'canvas'
+  }
+  init()
+  surface.onwebglcontextlost=e=>{e.preventDefault();gpu=null;request()}
+  surface.onwebglcontextrestored=()=>{init();request()}
+  const clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),tau=2*Math.PI
+  let seed=583
+  function rand(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}
+  const pi=.31
+  // Дата и принадлежность приходят из документа. Ракурс и графика — общие для клиента.
+  const bearings={gobekli:.35,djoser:-.37,pyramid:.32,karnak:-.45,ziggurat:-.39,knossos:.27,assyria:-.32,gate:.4,corinth:-.32,temple:-.12,
+    'appian-way':-.5,fabricius:-.27,aqueduct:.46,caracalla:-.38,book:-.49,marcellus:.47,colosseum:.48,pantheon:.56,trajan:-.18,maxentius:.37,constantine:.19,
+    byzantine:-.3,dome:-.59,arch:.54,gothic:-.38,pagoda:.3,tower:-.65,villa:.42}
+  // В углублённых памятниках и ансамблях композицию лучше видно сверху.
+  const planViews=new Set('malta caral indus deir-el-medina hatshepsut luxor-temple mortuary-temple-seti-i ramesseum roman-forum persia apadana susa pnyx olympia-stadium olynthus euryalus epidaurus merida philae pompeii macellum piscina vettii hadrian-villa housesteads diocletian umayyad cave-temple andalusian maghreb chimu nasrid zimbabwe ming inca mannerism sukiya'.split(' '))
+  const pitch=n=>n.id==='ethiopia'?1.09:planViews.has(n.id)?.68:pi
+  const views={sphinx:1.06,merida:2.79,'olympia-stadium':.2,piscina:.94,'deir-el-medina':.66}
+  for(const n of nodes){
+    n.kind=n.geometry
+    n.landmark=!!n.kind&&n.kind!=='bob:'+n.id
+    n.angle=views[n.id]??bearings[n.kind]??.42
+    n.anchor=[timeX(n.year),0,0]
+  }
+  const haze=Array.from({length:590},()=>[(rand()-.5)*3300,(rand()-.5)*1530,(rand()-.64)*2160,rand()])
+  let w,h,dpr,small,selected,hover,frame,last=0,fly,drag=0,zoom=1,goal=1,auto=false,angle=0,tilt=pi,velocity=0,center=[0,0,0]
+  const cam={},pointers=new Map()
+  const fades=new Map()
+  let hitAreas=[],blockers=[],photos=new Map(),entrance=0
+  const sheet=matchMedia('(max-width:960px) and (orientation:portrait)')
+  function camera(){
+    const f=1250*(small?Math.min(w/825,(h-310)/1010):Math.min(w/1440,h/855))*zoom
+    let cx=w/2,cy=small?(h-154)*.5:h*.516,lens=f
+    if(selected?.overview){lens=1250;cy=h*.5}
+    if(selected&&!selected.overview){
+      const wide=document.body.classList.contains('wide')
+      const stack=sheet.matches&&!wide
+      const aw=wide||stack?w:w*(h<=620?.51:.55)
+      const top=h<620?48:sheet.matches?61:86
+      const bottom=stack?h*.415:h-(h<620?60:85)
+      const room=Math.max(100,bottom-top)
+      const tall=.96
+      const span=Math.min(aw*(stack?.67:.68),room*.73/tall)
+      cx=aw*(stack?.47:.51)
+      cy=top+room*.5+span*.34
+      lens=1250*span/(selected.kind==='pantheon'?330:280)*zoom
+      if(gpu&&selected.kind){
+        const size=selected.kind==='pantheon'?165:140
+        const box=selected.bounds??=gpu.outline(selected.kind,selected.angle,size,{ca:1,sa:0,cp:Math.cos(pitch(selected)),sp:Math.sin(pitch(selected)),f:1250})
+        const scale=Math.min(aw*.70/(box.right-box.left),room*.70/(box.bottom-box.top),aw*.78/(size*2))
+        cx=aw*(stack?.46:.52)-(box.right+box.left)*scale*.5
+        cy=top+room*.49-(box.top+box.bottom)*scale*.5
+        lens=1250*scale*zoom
+      }
+      cx+=(.5-pan.x)*aw;cy+=(.5-pan.y)*room
+      if(fly){
+        const a=fly.progress
+        cx=fly.x+(cx-fly.x)*a;cy=fly.y+(cy-fly.y)*a
+        lens=fly.scale+(lens-fly.scale)*a
+      }
+    }
+    Object.assign(cam,{w,h,f:lens,cx,center,dpr,cy,ca:Math.cos(angle),sa:Math.sin(angle),cp:Math.cos(tilt),sp:Math.sin(tilt)})
+  }
+  function view(p){
+    const x=p[0]-center[0],y=p[1]-center[1],z=p[2]-center[2]
+    const r=cam.sa*x+cam.ca*z,d=1250-r*cam.cp-y*cam.sp,k=cam.f/Math.max(30,d)
+    return {x:cam.cx+(x*cam.ca-z*cam.sa)*k,y:cam.cy-(y*cam.cp-r*cam.sp)*k,k,d}
+  }
+  function request(){if(!frame)frame=requestAnimationFrame(draw)}
   function resize(){
-    const r=canvas.getBoundingClientRect()
-    w=r.width;h=r.height;small=w<600
-    dpr=Math.min(devicePixelRatio||1,2)
-    canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)
-    ctx.setTransform(dpr,0,0,dpr,0,0)
+    w=canvas.clientWidth;h=canvas.clientHeight;small=(w<750||w<=960&&w<h)&&h>620
+    if(selected){center=selected.anchor.slice();fly=null}
+    dpr=Math.min(window.devicePixelRatio||1,2)
+    for(const c of [canvas,field,surface,glow]){
+      const s=c===glow?.35:c===surface?Math.max(1.25,dpr):dpr
+      c.width=Math.round(w*s);c.height=Math.round(h*s)
+    }
+    for(const c of [ctx,bg])c.setTransform(dpr,0,0,dpr,0,0)
     request()
   }
   new ResizeObserver(resize).observe(canvas)
-  document.fonts.ready.then(request)
+  // При первом кадре и отключённой анимации замеряем текст после загрузки обеих гарнитур.
+  Promise.all([document.fonts.load('530 14px Geist','Микены Mycenae'),document.fonts.load('500 11px GeistMono','X век')]).then(request,request)
   resize()
-  function layout(center){
-    // Ближайшие темы занимают первый ярус. Дальние ответвления сохраняют
-    // сектор ближайшего предка, в том числе при нескольких путях к вершине.
-    const order=[center], seen=new Set(order)
-    center.depth=0
-    for(const n of order){
-      const next=Array.from(n.near.keys()).filter(o=>!seen.has(o)).sort((a,b)=>a.year-b.year)
-      for(const x of next){
-        seen.add(x);order.push(x);x.depth=n.depth+1;x.parent=n
+  function light(c,x,y,size,color,gain,stretch=1){
+    if(!Number.isFinite(size)||size<.2)return
+    if(!fades.has(color)){
+      const f=document.createElement('canvas');f.width=f.height=160
+      const d=f.getContext('2d'),a=d.createRadialGradient(80,80,0,80,80,80)
+      for(const [k,l] of [[0,'ff'],[.075,'a8'],[.2,'58'],[.48,'19'],[1,'00']])a.addColorStop(k,color+l)
+      d.fillStyle=a;d.fillRect(0,0,160,160);fades.set(color,f)
+    }
+    c.globalAlpha=clamp(gain,0,1)
+    c.drawImage(fades.get(color),x-size,y-size*stretch,size*2,size*2*stretch)
+    c.globalAlpha=1
+  }
+  function background(){
+    bg.clearRect(0,0,w,h)
+    bg.globalCompositeOperation='lighter'
+    const s=Math.max(w*.2,cam.f*.42)
+    light(bg,w*.51,cam.cy-50,s*2,'#345755',.34,.73)
+    bg.fillStyle='#b9cfc4'
+    for(let x=w/2%96;x<w;x+=96)for(let y=h/2%96;y<h;y+=96){
+      bg.globalAlpha=.16
+      bg.fillRect(x-3,y,7,.8);bg.fillRect(x,y-3,.8,7)
+    }
+    bg.globalAlpha=1
+    bg.fillStyle='#82dbfc'
+    for(const star of haze){
+      const {x,y,d,k}=view([star[0]+center[0],star[1],star[2]])
+      if(d<90||x<0||x>w||y<0||y>h)continue
+      const r=clamp(k*star[3]*1.8,.48,2)
+      bg.globalAlpha=.065+star[3]*.22
+      bg.fillRect(x,y,r,r)
+    }
+    bg.globalAlpha=1
+    // Рассеянные отсчёты в плоскости под макетами.
+    const base=center[1]-158
+    bg.fillStyle='#67ddff'
+    for(let i=-24;i<=24;i++)for(let j=-22;j<=22;j++){
+      const {x,y,d,k}=view([Math.round(center[0]/46)*46+46*i,base,Math.round(center[2]/46)*46+46*j])
+      if(d<220||x<0||x>w||y<0||y>h)continue
+      bg.globalAlpha=.14*Math.max(0,1-Math.hypot(i,j)/24)
+      bg.fillRect(x,y,1.55*k,1.55*k)
+    }
+    bg.globalAlpha=1
+  }
+  function disk(n,extent,c,t){
+    const {x,y,k}=n.v,main=n===selected
+    const r=extent*k*.59
+    light(bg,x,y,r*1.58,'#498e84',main?.7:.39,.28)
+    // Эллипсы являются проекциями горизонтальных окружностей в мире.
+    for(const [j,m] of [1,1.04,1.125].entries()){
+      const radius=extent*.565*m
+      bg.beginPath()
+      for(let i=0;i<=92;i++){
+        const a=i/92*tau
+        const p=view([n.anchor[0]+Math.cos(a)*radius,n.anchor[1]-j*1.5,n.anchor[2]+Math.sin(a)*radius])
+        if(i===0)bg.moveTo(p.x,p.y);else bg.lineTo(p.x,p.y)
+      }
+      bg.globalAlpha=[.55,.16,.45][j]*(main?1:.75)
+      bg.lineWidth=main&&j===0?1.3:.8;bg.strokeStyle=c
+      if(j===2){bg.setLineDash([1.3,main?5:3]);bg.lineDashOffset=-t*3}
+      bg.stroke()
+    }
+    bg.setLineDash([]);bg.globalAlpha=1
+    if(main&&gpu){
+      light(bg,x,y,r*2,'#167299',.33,1.2)
+      for(let i=0;i<136;i++){
+        const a=i*2.399,rr=extent*.56*Math.sqrt((i*37%136)/136)
+        const p=view([n.anchor[0]+Math.cos(a)*rr,n.anchor[1]-4,n.anchor[2]+Math.sin(a)*rr])
+        const len=r*(.07+Math.sin(a*13)**4*.38)
+        const g=bg.createLinearGradient(0,p.y,0,p.y+len)
+        g.addColorStop(0,'#41defc27');g.addColorStop(1,'#3489ef00')
+        bg.fillStyle=g;bg.fillRect(p.x,p.y,.75,len)
       }
     }
-    const count=clamp([...center.near].length,5,8)
-    if(center.id==='rome'){
-      const priorities=['rome','greece','vitruvius','concrete','aqueduct','byzantine','renaissance','roman-forum','etruscan']
-      const priority=n=>priorities.includes(n.id)?priorities.indexOf(n.id):99
-      order.sort((a,b)=>priority(a)-priority(b))
-    }
-    const cluster=order.slice(1,count+1)
-    const ranks=new Map()
-    const points=[]
-    points[center.i]=[0,0,0]
-    cluster.forEach((n,i)=>{
-      const a=-Math.PI*.86+i*tau/count
-      n.angle=a
-      const z=Math.sin(i*4.6+.25)*.22
-      points[n.i]=[Math.cos(a)*.59*(1-z*.36),Math.sin(a)*.59*(1-z*.36),z]
-    })
-    const outer=order.slice(count+1)
-    const used=[]
-    for(const [i,n] of outer.entries()){
-      let sector=n.parent
-      while(sector!==center&&!cluster.includes(sector))sector=sector.parent
-      const k=ranks.get(sector)||0
-      ranks.set(sector,k+1)
-      let a=sector===center?i*2.4:sector.angle+(k%2?1:-1)*(.22+.17*Math.floor(k/2))
-      const r=.88+Math.sqrt(i/outer.length)*.86
-      for(let j=0;j<32;j++){
-        if(!used.some(([b,t])=>Math.cos(a-b)>.985&&Math.abs(t-r)<.22))break
-        a+=.16
-      }
-      used.push([a,r])
-      const z=.51*Math.sin(n.i*2.75)-.12
-      n.angle=a
-      points[n.i]=[r*Math.cos(a)*(1-z*.34),r*Math.sin(a)*(1-z*.34),z]
-    }
-    order.forEach((n,i)=>n.rank=i===0?0:i<=count?1:i<=count+19?2:3)
-    return points
   }
-  function reset(){yaw=pitch=0;scale=1;request()}
-  function focus(n){
-    hover=null;canvas.style.cursor='grab'
-    start=positions
-    target=layout(n)
-    began=performance.now()
-    transition=selected&&selected!==n&&!still.matches?640:0
-    selected=n
-    if(!transition)positions=target
-    reset()
-  }
-  function project([x,y,z]){
-    const a=x*Math.cos(yaw)+z*Math.sin(yaw), b=z*Math.cos(yaw)-x*Math.sin(yaw)
-    const v=y*Math.cos(pitch)-b*Math.sin(pitch), depth=b*Math.cos(pitch)+y*Math.sin(pitch)
-    const p=2.9/(2.9-depth)
-    return {x:w*.5+a*p*w*.48*scale,y:h*.47+v*p*h*.47*scale,z:depth,p}
-  }
-  function circle(x,y,r,fill,stroke,width=1){
-    ctx.beginPath();ctx.arc(x,y,r,0,tau)
-    if(fill){ctx.fillStyle=fill;ctx.fill()}
-    if(stroke){ctx.lineWidth=width;ctx.strokeStyle=stroke;ctx.stroke()}
-  }
-  function strand(n,o,lit){
-    const a=n.view,b=o.view
-    const dx=b.x-a.x,dy=b.y-a.y
-    const bend=.13*Math.sin((n.i+o.i)*7)+.07
-    const mx=(a.x+b.x)/2-dy*bend,my=(a.y+b.y)/2+dx*bend
-    const color=lit?'#ffd79a':n.color
-    ctx.strokeStyle=color
-    ctx.globalAlpha=lit?.78:n.depth<3&&o.depth<3?.25:.085
-    ctx.lineWidth=lit?1.35:.82
-    ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.quadraticCurveTo(mx,my,b.x,b.y);ctx.stroke()
-    if(lit){
-      const t=.32+.34*((n.i+o.i)%7)/6,s=1-t
-      const x=s*s*a.x+2*s*t*mx+t*t*b.x,y=s*s*a.y+2*s*t*my+t*t*b.y
-      circle(x,y,2.2,color)
-      circle(x,y,5,null,'#edbd7855')
-    }
-  }
-  function drawNode(n){
-    const {x,y,r}=n.view
-    const main=n===selected,hot=n===hover
-    const c=main?'#ffce81':n.color
-    ctx.globalAlpha=1
-    if(!n.view.big){
-      circle(x,y,r*2.5,c+'15')
-      circle(x,y,r,c)
+  function intersects(a,b,p=0){return a[0]<b[2]+p&&b[0]<a[2]+p&&a[1]<b[3]+p&&b[1]<a[3]+p}
+  function plate(n,extent){
+    if(n.kind==='bob:'+n.id){
+      // Без WebGL проецируем тот же каркас, а не плоский снимок.
+      const mesh=n.wireModel??=unpackBob(n.kind)
+      const c=Math.cos(n.angle+angle),s=Math.sin(n.angle+angle)
+      const {x,y,k}=n.v,r=extent*k*.5
+      const project=([a,b,d])=>[x+(a*c-d*s)*r,y+((a*s+d*c)*cam.sp-b*cam.cp)*r]
+      bg.save()
+      bg.strokeStyle='#94f8e8';bg.globalAlpha=.68;bg.lineWidth=.8
+      bg.beginPath()
+      for(const [a,b] of mesh.edges){bg.moveTo(...project(a));bg.lineTo(...project(b))}
+      bg.stroke();bg.restore()
       return
     }
-    if(main||hot){
-      circle(x,y,r+10,null,c+'96')
-      if(main){
-        circle(x,y,r+17,null,c+'35')
-        for(let i=0;i<72;i++){
-          const a=i*tau/72,u=Math.cos(a),v=Math.sin(a),d=r+14
-          ctx.strokeStyle=i%6?c+'65':c;ctx.lineWidth=1
-          ctx.beginPath();ctx.moveTo(x+d*u,y+d*v);ctx.lineTo(x+(d+(i%6?2:5))*u,y+(d+(i%6?2:5))*v);ctx.stroke()
-        }
-      }
+    if(!n.photo){light(bg,n.v.x,n.v.y,25,'#6ae8dc',.85);return}
+    if(!photos.has(n)){
+      const image=new Image();image.onload=request;image.src='./'+n.photo.file;photos.set(n,image)
     }
-    circle(x,y,r+3,'#0d151f',c,main||hot?2:1.15)
-    const img=n.photo&&sprite(n)
-    if(img?.naturalWidth){
-      const side=Math.min(img.naturalHeight,img.naturalWidth)
-      ctx.save()
-      circle(x,y,r)
-      ctx.clip()
-      ctx.drawImage(img,(img.naturalWidth-side)/2,(img.naturalHeight-side)/2,side,side,x-r,y-r,r*2,r*2)
-      ctx.restore()
-    }else circle(x,y,r*.6,c)
+    const image=photos.get(n)
+    if(!image.naturalWidth)return
+    const {x,y,k}=n.v,r=extent*k
+    bg.save()
+    bg.globalCompositeOperation='source-over'
+    const height=r*.73
+    const crop=Math.min(image.naturalWidth,image.naturalHeight/.73),cropH=crop*.73
+    bg.translate(x,y);bg.transform(1,.042*Math.sin(angle),0,1,0,0)
+    bg.drawImage(image,(image.naturalWidth-crop)/2,(image.naturalHeight-cropH)/2,crop,cropH,-r/2,-height,r,height)
+    bg.globalCompositeOperation='color';bg.fillStyle='#2491ab';bg.fillRect(-r/2,-height,r,height)
+    bg.fillStyle='#042337';bg.globalCompositeOperation='source-over';bg.globalAlpha=.38
+    for(let a=0;a<height;a+=3)bg.fillRect(-r/2,-height+a,r,1)
+    bg.globalAlpha=1;bg.strokeStyle='#78dbfa';bg.lineWidth=1;bg.strokeRect(-r/2,-height,r,height)
+    bg.restore()
   }
-  function labels(large){
-    const occupied=large.map(n=>{const {x,y,r}=n.view;return [x-r-6,y-r-6,x+r+6,y+r+6]})
-    if(!small)occupied.push([0,h-62,460,h],[0,h-260,100,h])
-    ctx.textAlign='center';ctx.textBaseline='middle'
-    for(const n of large.sort((a,b)=>(a===hover?-2:a.rank)-(b===hover?-2:b.rank))){
-      const {x,y,r}=n.view, main=n===selected
-      const fs=main?(small?20:clamp(w*.028,24,32)):(small?11:n.rank===1?15:12)
-      const txt=n.name
-      ctx.font=main?fs+'px OldStandard':('600 '+fs+'px Manrope')
-      const limit=Math.min(w*.5,main?350:small?70:176)
-      const lines=['']
-      for(const word of txt.split(' ')){
-        let s=(lines.at(-1)+' '+word).trim()
-        if(lines.at(-1)&&ctx.measureText(s).width>limit)lines.push(word)
-        else lines[lines.length-1]=s
-      }
-      const tw=Math.min(limit,Math.max(...lines.map(t=>ctx.measureText(t).width)))
-      const tx=clamp(x,tw/2+10,w-tw/2-10)
-      const bottom=y+r+(main?28:10)+fs/2
-      const top=y-r-11-fs/2-(lines.length-1)*fs*1.17
-      let ty,box
-      for(const pos of [bottom,top]){
-        const test=[tx-tw/2-2,pos-fs*.6,tx+tw/2+2,pos+fs*(lines.length-.38)*1.17]
-        if(main||n===hover||(test[1]>10&&test[3]<h-8&&!occupied.some(([l,t,r,b])=>l<test[2]&&t<test[3]&&r>test[0]&&b>test[1]))){
-          ty=pos;box=test;break
-        }
-      }
-      if(!box)continue
-      occupied.push(box)
-      n.view.label=box
-      ctx.lineJoin='round';ctx.lineWidth=4;ctx.strokeStyle='#0b121df5'
-      ctx.fillStyle=main?'#ffdb9c':n.rank===1||n===hover?'#f8f5ed':'#c1cbd4'
-      lines.forEach((s,i)=>{
-        ctx.strokeText(s,tx,ty+i*fs*1.17,limit)
-        ctx.fillText(s,tx,ty+i*fs*1.17,limit)
-      })
-    }
+  function callout(){
+    if(sheet.matches||document.body.classList.contains('wide'))return
+    const n=selected,r=(n.kind==='pantheon'?165:140)
+    const tip=n.kind&&gpu?gpu.outline(n.kind,n.angle,r,cam).tip:[.88*r*cam.f/1250,-1.27*r*cam.f/1250]
+    const x=cam.cx+tip[0],y=cam.cy+tip[1],panel=$('#article').getBoundingClientRect()
+    const y2=panel.top+22
+    if(x>=panel.left-18||y<y2||y>panel.bottom)return
+    ctx.save();ctx.globalAlpha=fly?fly.progress:1
+    ctx.beginPath();ctx.moveTo(x,y)
+    ctx.lineTo(Math.min(x+y-y2,panel.left-14),y2);ctx.lineTo(panel.left,y2)
+    ctx.strokeStyle='#ffac69ac';ctx.lineWidth=1;ctx.stroke()
+    ctx.fillStyle='#ffb675';ctx.beginPath();ctx.arc(x,y,2.6,0,tau);ctx.fill();ctx.restore()
   }
-  function draw(time){
+  function scene(t){
+    ctx.clearRect(0,0,w,h);background()
+    if(selected.overview)return renderTimeline(t)
+    const n=selected
+    hitAreas=[]
+    n.v=view(n.anchor)
+    const extent=n.kind==='pantheon'?330:280
+    disk(n,extent,'#ffac63',t)
+    const models=[]
+    if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:1.03,angle:n.angle})
+    else plate(n,extent)
+    if(gpu)gpu.render(cam,models,t)
+    callout()
+    bg.globalCompositeOperation='source-over'
+  }
+  function draw(now){
     frame=0
     if(!selected||!w||!h)return
-    if(transition){
-      const t=clamp((time-began)/transition,0,1),f=1-(1-t)**4
-      positions=target.map((p,i)=>p.map((v,j)=>start[i][j]*(1-f)+v*f))
-      if(t<1)request()
-      else transition=0
+    const dt=clamp((now-last)/1000,0,.06)
+    if(!fly&&!pointers.size&&!still.matches&&dt<.031){request();return}
+    last=now
+    if(fly){
+      const p=clamp((now-fly.time)/610,0,1),q=p*p*(3-2*p)
+      fly.progress=q
+
+      if(p===1)fly=null
     }
-    ctx.clearRect(0,0,w,h)
-    ctx.fillStyle='#d7e0ea'
-    for(const star of dust){
-      const {x,y,p}=project(star)
-      if(x<0||x>w||y<0||y>h)continue
-      const sz=(.6+star[3]*.85)*p
-      ctx.globalAlpha=.09+star[3]*.37;ctx.fillRect(x,y,sz,sz)
+    if(entrance){
+      const p=clamp((now-entrance)/3250,0,1)
+      angle=.09*(1-p)**3
+      tilt=pi+.06*(1-p)**3
+      if(p===1)entrance=0
     }
-    const unit=clamp(Math.min(w/960,h/660),.67,1.32)
-    for(const n of nodes)n.view=project(positions[n.i])
-    for(const lit of [false,true])for(const [n,o] of edges)
-      if((n===selected||o===selected||n===hover||o===hover)===lit)strand(n,o,lit)
-    ctx.globalAlpha=1
-    visible=nodes.filter(n=>n.view.x>-25&&n.view.x<w+25&&n.view.y>-25&&n.view.y<h+25)
-      .sort((a,b)=>(a===hover?-1:a.rank)-(b===hover?-1:b.rank)||b.view.z-a.view.z)
-    const large=[]
-    for(const n of visible){
-      const a=n.view
-      const r=(small?[40,21,14,14]:[65,37,21,18])[n.rank]*(small?1:unit)*clamp(a.p*Math.sqrt(scale),.78,1.42)
-      a.big=n===hover||n===selected||((n.rank<2||(!small&&n.rank<3)||scale>1.32)
-        && !(a.x<103&&a.y>h-274&&!small)&&a.x>r+4&&a.x<w-r-4&&a.y>r+5&&a.y<h-r-(small?25:52)
-        &&!large.some(({view:b})=>Math.hypot(a.x-b.x,a.y-b.y)<r+b.r+(small?16:30)))
-      a.r=a.big?r:clamp((3.3+a.z)*scale,1.6,6)
-      if(a.big)large.push(n)
+    if(!pointers.size){
+      angle+=dt*((auto?.17:0)+velocity)
+      velocity*=Math.exp(-6*dt)
     }
-    for(const n of visible.slice().reverse())drawNode(n)
-    labels(large)
+    const ease=still.matches?1:1-Math.exp(-13*dt)
+    zoom+=(goal-zoom)*ease
+    for(const k of ['x','y'])pan[k]+=(destination[k]-pan[k])*ease
+    camera()
+    scene(still.matches?0:now/1000)
+    if((!still.matches||auto||fly)&&!document.querySelector('dialog:modal'))request()
+  }
+  document.addEventListener('close',request,true)
+  function toggleSpin(value){
+    auto=value
+    entrance=0
+    $('#spin').setAttribute('aria-pressed',String(auto))
+    $('#spin').title=auto?tr('Остановить вращение','Stop rotation'):tr('Вращать автоматически','Auto rotate')
+    $('#spin').setAttribute('aria-label',$('#spin').title)
+    request()
+  }
+  function reset(){
+    pan.x=pan.y=destination.x=destination.y=.5
+    tilt=pitch(selected);angle=0;velocity=0;goal=zoom=1
+    fly=null;center=selected.anchor.slice();toggleSpin(false)
+  }
+  function snapshot(){return {angle,tilt,zoom,goal,auto,pan:{...pan},destination:{...destination}}}
+  function dissolve(){
+    if(!selected||still.matches||!cam.f)return
+    scene(performance.now()/1000)
+    const ghost=document.createElement('canvas')
+    ghost.width=w*dpr;ghost.height=h*dpr
+    ghost.style.pointerEvents='none'
+    const paint=ghost.getContext('2d')
+    for(const layer of [field,surface,canvas])paint.drawImage(layer,0,0,ghost.width,ghost.height)
+    canvas.after(ghost)
+    const a=ghost.animate([{opacity:1},{opacity:0}],{duration:355,easing:'ease-out'})
+    a.onfinish=()=>ghost.remove()
+  }
+  function focus(n,restore){
+    const previous=selected
+    const start=previous?.overview&&n.v&&n.v.d>120&&n.v.x>0&&n.v.x<w&&n.v.y>0&&n.v.y<h?n.v:null
+    if(previous&&previous!==n&&(previous.overview||n.overview))dissolve()
+    hover=null;velocity=0;toggleSpin(false)
+    entrance=!previous&&n.overview&&!still.matches?performance.now():0
+    const startSpan=n.drawSize||12
+    pan.x=pan.y=destination.x=destination.y=.5
+    selected=n;goal=zoom=1;angle=0;tilt=pitch(n)
+    if(restore){
+      ;({angle,tilt,zoom,goal}=restore)
+      Object.assign(pan,restore.pan);Object.assign(destination,restore.destination)
+      toggleSpin(restore.auto)
+    }
+    center=n.anchor.slice()
+    fly=previous&&!n.overview&&previous!==n&&!still.matches?{
+       x:start?.x??w*.45,y:start?.y??h*.51,scale:start?1250*startSpan/280:240,
+       progress:0,time:performance.now()}:null
+    request()
   }
   function hit(e){
     const r=canvas.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top
-    return visible.find(n=>{
-      const b=n.view.label
-      return b&&x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]
-    })||visible.find(n=>Math.hypot(n.view.x-x,n.view.y-y)<Math.max(n.view.r+5,small?14:9))
+    return hitAreas.find(([[l,t,r,b]])=>x>=l&&x<=r&&y>=t&&y<=b)?.[1]
   }
-  function zoom(f){scale=clamp(scale*f,.44,2.8);request()}
+  // Проекция обзора и осмотр используют один и тот же буфер геометрии.
+  const layouts=new Map()
+  const pan={x:.5,y:.5},destination={x:.5,y:.5}
+  let bounds,mode
+  const layout=()=>{
+    const key=selected.id
+    if(!layouts.has(key))layouts.set(key,chronologyLayout(nodes,key,archive.groups))
+    return layouts.get(key)
+  }
+  function renderTimeline(t){
+    const map=layout(),isWorld=selected.id==='atlas'
+    const compact=sheet.matches,mini=compact&&w<550
+    const bar=$('header').getBoundingClientRect(),tools=$('#tools').getBoundingClientRect()
+    const hud=$('#panel').getBoundingClientRect()
+    const top=bar.bottom+(compact?16:20),bottom=compact&&tools.width>tools.height?tools.top-26:Math.min(h-80,hud.height?hud.top+50:h-92)
+    const margin=compact?w*.085:w*.086
+    const W=w-margin*2,H=Math.max(130,bottom-top-36),Y=top+34
+    bounds={x:margin,y:Y,W,H}
+    const orbit=angle,tiltDelta=tilt-pi
+    const project=(u,v,z=0)=>{
+      const a=u-.5,c=Math.cos(orbit),s=Math.sin(orbit)
+      const across=.5+a*c-z*.18*s,depth=z*c+.35*a*s
+      const rise=.5+(v-.5)*Math.cos(tiltDelta)+depth*.3*Math.sin(tiltDelta)
+      return {x:margin+W*(.5+(across-pan.x)*zoom),y:Y+H*(.5+(rise-pan.y)*zoom),k:1+depth*.23,d:1250-depth*120}
+    }
+    const far=isWorld&&zoom<(mini?2.15:1.48)
+    const medium=!far&&zoom<(isWorld?(mini?3.8:2.32):.92)
+    mode=far?'cultures':medium?'objects':'models'
+    canvas.dataset.level=mode
+    const hint=$('#guide').lastChild
+    const text=tr('ЛКМ · орбита   Shift + ЛКМ · сдвиг','Drag · orbit   Shift + drag · pan')
+    syncTimeline(map.min+map.span*pan.x)
+    if(hint?.nodeType===3&&hint.nodeValue!==text)hint.nodeValue=text
+    const activeGroup=hover?.cluster?hover:map.members.get(hover)?.g
+    const frames=[],occupied=[],labels=[],models=[]
+    hitAreas=[]
+    for(const p of map.members.values()){p.n.v=project(p.u,p.v,p.z);p.n.drawSize=12}
+    const available=(x,y,extra=0)=>x>=4-extra&&x<w-4+extra&&y>top+13-extra&&y<bottom+extra
+    const blocked=b=>occupied.some(q=>intersects(b,q,4))
+    if(hud.height)occupied.push([hud.left-12,hud.top-14,hud.right+8,hud.bottom])
+    occupied.push([tools.left-5,tools.top-5,tools.right+5,tools.bottom+5])
+    const badge=(s,x,y,style,colour,max=190)=>{
+      ctx.font=style;ctx.textAlign='center';ctx.textBaseline='middle'
+      ctx.lineWidth=4;ctx.strokeStyle='#071211ed';ctx.lineJoin='round';ctx.strokeText(s,x,y,max)
+      ctx.fillStyle=colour;ctx.fillText(s,x,y,max)
+    }
+    // Масштабная линейка не занимает дополнительную панель.
+    ctx.save()
+    ctx.strokeStyle='#9bccbe44';ctx.lineWidth=.7;ctx.beginPath()
+    ctx.moveTo(margin*.66,top+9);ctx.lineTo(w-margin*.66,top+9);ctx.stroke()
+    let prev=-100
+    const steps=[-9600,-8000,-6000,-4000,-3000,-2600,-2000,-1500,-1000,-700,-500,-300,-200,-100,1,100,200,300,500,800,1000,1200,1400,1500,1600,1700,1800,1850,1900,1925,1950,1975,2000,2025]
+    const visibleYears=map.entries.filter(n=>n.v.x>=margin*.65&&n.v.x<w-margin*.65)
+    if(visibleYears.length<12)steps.push(...visibleYears.map(n=>n.year))
+    for(const year of [...new Set(steps)].sort((a,b)=>a-b)){
+      const x=project(map.at(timeX(year)),.5).x
+      if(x<margin*.65||x>w-margin*.65)continue
+      const label=shortDate(year)
+      ctx.beginPath();ctx.moveTo(x,top+6);ctx.lineTo(x,top+13);ctx.stroke()
+      if(x-prev<(mini?77:108)||x<(mini?39:58)||x>w-45)continue
+      badge(label,x,top-5,'500 '+(mini?9:11)+'px GeistMono','#9bbcb6')
+      prev=x
+    }
+    ctx.restore()
+    bg.save()
+    bg.beginPath();bg.rect(0,top+13,w,Math.max(10,bottom-top+23));bg.clip()
+    for(const {a,b,type} of map.paths){
+      const A=a.v,B=b.v,hot=a===hover||b===hover||!!activeGroup&&a.culture===activeGroup.id&&b.culture===activeGroup.id
+      const same=a.culture===b.culture
+      if((A.x<0&&B.x<0)||(A.x>w&&B.x>w)||(A.y>bottom&&B.y>bottom)||(A.y<top&&B.y<top))continue
+      bg.strokeStyle=hot?'#ffab65':type==='contact'?'#efa95d':same?'#91e6d7':'#8bbdb9'
+      bg.globalAlpha=hot?.98:far?(same?.57:.055):hover?.115:same?.47:.25
+      bg.lineWidth=hot?1.6:far?.72:.93
+      if(type==='compare')bg.setLineDash([3,4])
+      const dx=(B.x-A.x)*.49,dy=(A.y-B.y)*.16
+      bg.beginPath();bg.moveTo(A.x,A.y);bg.bezierCurveTo(A.x+dx,A.y-dy,B.x-dx,B.y+dy,B.x,B.y);bg.stroke()
+      bg.setLineDash([])
+    }
+    bg.globalAlpha=1
+    for(const g of map.groups){
+      g.vp=project(g.u,g.v)
+      if(!far)continue
+      const a=project(g.lo,g.v),b=project(g.hi,g.v),hot=g===activeGroup
+      const x=g.vp.x,y=g.vp.y
+      bg.strokeStyle=hot?'#ffb475':'#72e3d878'
+      bg.lineWidth=hot?1.6:.87;bg.beginPath();bg.moveTo(a.x,y);bg.lineTo(b.x,y);bg.stroke()
+      for(const n of g.members){
+        const p=n.v
+        bg.globalAlpha=hot?.28:.075;bg.beginPath();bg.moveTo(p.x,p.y);bg.lineTo(x,y);bg.stroke()
+        bg.globalAlpha=1
+      }
+      if(!available(x,y))continue
+      light(bg,x,y,hot?35:25,hot?'#ffac64':'#6ae8dc',hot?.86:.58)
+      bg.beginPath();bg.arc(x,y,hot?8:5,0,tau);bg.stroke()
+      bg.fillStyle=hot?'#ffae6b':'#cef8eb';bg.fillRect(x-2,y-2,4,4)
+    }
+    bg.restore()
+    const list=map.entries.filter(n=>available(n.v.x,n.v.y))
+    const rank=n=>(n===hover?500:0)+(n.landmark?100:0)+n.near.size+Math.min(20,Math.abs(n.v.x-w/2)/w)
+    list.sort((a,b)=>rank(b)-rank(a))
+    const modelScale=clamp((isWorld?zoom*.46:zoom)**.52,.76,1.5)
+    if(!far&&!medium)for(const n of list){
+      if(!n.kind)continue
+      const {x,y,k}=n.v
+      const base=mini?Math.min(76,w*.175):Math.min(142,H*.26,W*.112)
+      const span=base*modelScale*k*(n.landmark||n===hover?1:.78)
+      const r=span*.54
+      const box=[x-r,y-span*.80,x+r,y+r*.37]
+      // Не перекрываем точки прежних ориентиров, если их модели не поместились.
+      if(!n.landmark&&list.some(other=>other.landmark&&intersects(box,[other.v.x-9,other.v.y-9,other.v.x+9,other.v.y+9])))continue
+      if(box[1]<top+10||box[3]>bottom+10||blocked(box))continue
+      occupied.push(box)
+      n.drawSize=span;frames.push({n,box,span})
+      const hot=n===hover
+      const size=span*.5
+      // Обратная проекция в плоскость голограмм. Собственная перспектива моделей остаётся объёмной.
+      const u=x-cam.cx,v=cam.cy-y
+      const at=[center[0]+u*cam.ca-v*cam.sp*cam.sa,center[1]+v*cam.cp,center[2]-u*cam.sa-v*cam.sp*cam.ca]
+      if(gpu)models.push({kind:n.kind,at,size,tint:hot?[1,.62,.28]:[.48,.9,.86],light:hot?1:.85,angle:n.angle})
+      else plate(n,span/k)
+      bg.beginPath();bg.ellipse(x,y,r,r*.26,0,0,tau)
+      bg.strokeStyle=hot?'#ffb16a':'#7decd8ad';bg.lineWidth=.72;bg.stroke()
+      light(bg,x,y,r*1.45,'#407e79',.47,.37)
+      hitAreas.push([box,n])
+    }
+    if(gpu)gpu.render(cam,models,t)
+    canvas.dataset.models=String(models.length)
+    const modelSet=new Set(frames.map(f=>f.n))
+    for(const n of list){
+      if(modelSet.has(n))continue
+      const {x,y,k}=n.v,r=[x-7,y-7,x+7,y+7]
+      if(blocked(r))continue
+      const hot=hover===n,lit=activeGroup===map.members.get(n).g
+      const col=hot?'#ffae6c':lit?'#b0fff5':n.kind?'#a7f9ea':'#65bbbd'
+      const size=(hot?4.6:n.landmark?3.1:1.9)*k
+      light(bg,x,y,size*6,col,hot?.98:.52)
+      bg.fillStyle=col;bg.beginPath();bg.arc(x,y,size,0,tau);bg.fill()
+      if(hot||n.landmark&&!far){bg.strokeStyle=col;bg.lineWidth=.8;bg.beginPath();bg.arc(x,y,size+3,0,tau);bg.stroke()}
+      if(!far){hitAreas.push([r,n]);if(n.landmark)occupied.push(r)}
+      if(!far||hot)labels.push({n,box:r})
+    }
+    const groupList=map.groups.slice().sort((a,b)=>Number(b===activeGroup)-Number(a===activeGroup)||b.members.length-a.members.length)
+    const caption=(item,x,y,topY,bottomY,force)=>{
+      const group=item.cluster,hot=item===hover
+      const size=mini?(group?11:10):group?clamp(w/95,13,17):item.kind?clamp(w/105,12,15):12
+      const font=(group?'600 ':'530 ')+size+'px Geist'
+      const name=group?item.label:item.shortName?.[+english]||(item.area||item.group==='rome'?item.name:item.example)
+      const showDate=!group&&(hot||(!mini&&(item.landmark||zoom>2.4)))
+      const sub=showDate?(dateOf(item).length<23?dateOf(item):tr('ок. ','c. ')+shortDate(item.year)):''
+      const max=group?Math.min(w*.4,230):Math.min(w*(mini?.41:.215),265)
+      ctx.font=font
+      const tw=Math.max(Math.min(ctx.measureText(name).width,max),sub?Math.min(sub.length*6.2,190):0)
+      const tx=clamp(x,tw/2+8,w-tw/2-8)
+      for(const yy of [bottomY+size*.8+4,topY-size*.8-6-(sub?15:0)]){
+        const r=[tx-tw/2-3,yy-size*.67,tx+tw/2+3,yy+size*.67+(sub?15:0)]
+        if(r[1]<top+13||r[3]>bottom+24||(!hot&&blocked(r)))continue
+        badge(name,tx,yy,font,hot?'#ffae6c':group?'#ccf6ec':item.kind?'#f2f6ee':'#aed2cc',max)
+        if(sub)badge(sub,tx,yy+size*.64+9,'500 10px GeistMono',hot?'#ffba81':'#a3bbb6')
+        occupied.push(r);hitAreas.unshift([r,item]);return true
+      }
+      if(hot&&force)badge(name,tx,clamp(y-18,top+24,bottom-7),font,'#ffba81',max)
+      return false
+    }
+    if(far){
+      for(const g of groupList){
+        const {x,y}=g.vp
+        if(!available(x,y))continue
+        caption(g,x,y,y-4,y+5,true)
+        hitAreas.unshift([[x-10,y-10,x+10,y+10],g])
+      }
+    }
+    for(const {n,box} of frames.concat(labels).sort((a,b)=>Number(b.n===hover)-Number(a.n===hover))){
+      caption(n,n.v.x,n.v.y,box[1],box[3],true)
+    }
+    canvas.dataset.labels=String(hitAreas.filter(([r])=>r[2]-r[0]>20).length)
+    bg.globalCompositeOperation='source-over'
+  }
+  function zoomCluster(g){
+    if(!g.members.length)return
+    choose(index.get(g.id==='rome'?'rome':'culture:'+g.id))
+  }
+  function confine(){
+    const margin=Math.min(.5,.24+.35*Math.max(0,goal-1))
+    destination.x=clamp(destination.x,.5-margin,.5+margin)
+    destination.y=clamp(destination.y,.5-margin,.5+margin)
+  }
+  function seek(x){
+    if(!selected.overview)return
+    if(selected.id!=='atlas'&&(layout().at(x)<0||layout().at(x)>1))choose(index.get('atlas'))
+    angle=0;tilt=pi;velocity=0;toggleSpin(false)
+    pan.x=destination.x=clamp(layout().at(x),0,1)
+    pan.y=destination.y=.5
+    request()
+  }
+  function magnify(f,x,y){
+    if(!selected.overview){goal=clamp(goal*f,.33,2.7);request();return}
+    if(selected.id!=='atlas'&&goal*f<.71){
+      choose(index.get('atlas'))
+      return
+    }
+    const next=clamp(goal*f,selected.id==='atlas'?.84:.71,24)
+    if(next===goal)return
+    if(selected.id==='atlas'&&next<=1&&f<1){destination.x=destination.y=.5;goal=next;request();return}
+    if(bounds&&x!==undefined){
+      destination.x+=((x-bounds.x)/bounds.W-.5)*(1/goal-1/next)
+      destination.y+=((y-bounds.y)/bounds.H-.5)*(1/goal-1/next)
+    }
+    goal=next;confine();request()
+  }
   function distance(){const [a,b]=pointers.values();return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+  function rotate(dx,dy){
+    entrance=0;angle-=dx;tilt=clamp(tilt+dy,-.74,1.3);request()
+  }
+  let beforeTap=false,panning=false
   canvas.onpointerdown=e=>{
+    if(e.button!==0)return
+    panning=e.pointerType==='touch'?selected.overview&&zoom>1.05:e.shiftKey
+    beforeTap=auto
     canvas.setPointerCapture(e.pointerId)
-    drag=pointers.size?10:0
-    pointers.set(e.pointerId,e)
-    hover=null;canvas.style.cursor='grabbing'
+    drag=pointers.size?10:0;pointers.set(e.pointerId,e)
+    toggleSpin(false);hover=null;velocity=0;canvas.style.cursor='grabbing'
   }
   canvas.onpointermove=e=>{
-    const old=pointers.get(e.pointerId)
-    if(old){
-      const dx=e.clientX-old.clientX,dy=e.clientY-old.clientY
+    const prev=pointers.get(e.pointerId)
+    if(prev){
+      const dx=e.clientX-prev.clientX,dy=e.clientY-prev.clientY
       drag+=Math.abs(dx)+Math.abs(dy)
-      if(pointers.size===2){
-        const prev=distance();pointers.set(e.pointerId,e);zoom(distance()/Math.max(prev,1))
-      }else{
-        yaw+=dx*.006;pitch-=dy*.006
-        pointers.set(e.pointerId,e)
+      const dist=pointers.size===2&&distance()
+      pointers.set(e.pointerId,e)
+      if(dist){
+        const [a,b]=pointers.values()
+        magnify(distance()/dist,(a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2)
+      }else if(drag>3&&panning&&selected.overview&&bounds){
+        destination.x-=dx/(bounds.W*zoom);destination.y-=dy/(bounds.H*zoom)
+        confine();Object.assign(pan,destination);request()
+      }else if(drag>3&&panning){
+        pan.x=destination.x=clamp(pan.x-dx/(w*(small?1:.55)),.15,.85)
+        pan.y=destination.y=clamp(pan.y-dy/(h*(small?.46:.8)),.15,.85)
+        request()
+      }else if(drag>3){
+        rotate(dx*.005,dy*.004)
+        velocity=still.matches?0:clamp(-dx*.065,-1.5,1.5)
       }
-      request()
     }else if(e.pointerType==='mouse'){
       const n=hit(e)
-      if(n!==hover){hover=n;canvas.style.cursor=n?'pointer':'grab';canvas.title=n?.name||'';request()}
+      if(n!==hover){hover=n;canvas.style.cursor=n?'pointer':'grab';request()}
     }
   }
   canvas.onpointerup=e=>{
+    if(!pointers.has(e.pointerId))return
     pointers.delete(e.pointerId);canvas.style.cursor='grab'
     const n=hit(e)
-    if(drag<7&&n)choose(n)
+    if(drag<=3&&n&&selected.overview){if(beforeTap)auto=true;n.cluster?zoomCluster(n):choose(n)}
+    beforeTap=false
   }
   canvas.onpointercancel=e=>pointers.delete(e.pointerId)
   canvas.onpointerleave=()=>{hover=null;request()}
-  canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.0012))},{passive:false})
+  canvas.addEventListener('wheel',e=>{e.preventDefault();magnify(Math.exp(-e.deltaY*.0012),e.clientX,e.clientY)},{passive:false})
   canvas.onkeydown=e=>{
     const delta={ArrowLeft:[-.14,0],ArrowRight:[.14,0],ArrowUp:[0,.14],ArrowDown:[0,-.14]}[e.key]
-    if(delta){e.preventDefault();yaw+=delta[0];pitch+=delta[1];request()}
-    if(['+','='].includes(e.key))zoom(1.2)
-    if(e.key==='-')zoom(1/1.2)
+    if(delta){e.preventDefault();rotate(...delta)}
+    if(['+','='].includes(e.key))magnify(1.2)
+    if(e.key==='-')magnify(1/1.2)
     if(e.key==='0')reset()
+    if(e.key==='Enter'&&selected.overview)choose(selected)
   }
-  return {zoom,focus,reset}
+  $('#spin').onclick=()=>toggleSpin(!auto)
+  return {focus,reset,seek,zoom:magnify,snapshot,request}
 }
+// Единая панель. Состав статьи определяется проверенными полями записи.
+const typeNames={
+ temple:['Культовое сооружение','Religious building'],house:['Жильё','Housing'],public:['Общественное здание','Civic building'],
+ water:['Гидротехника','Water infrastructure'],funerary:['Погребальное сооружение','Funerary architecture'],
+ fort:['Укрепление','Fortification'],transport:['Транспортное сооружение','Transport infrastructure'],
+ spectacle:['Зрелищное сооружение','Performance venue'],monument:['Монумент','Monument'],palace:['Дворец','Palace'],
+ industry:['Производство','Production'],complex:['Комплекс','Complex']
+}
+function wikipediaLinks(en,ru,name,context=false){
+ const button=(lang,title,label)=>{
+  const [page,section]=(title||'').split('#')
+  const encode=t=>encodeURIComponent(t.replaceAll(' ','_'))
+  const url='https://'+lang+'.wikipedia.org/'+(page?'wiki/'+encode(page)+(section?'#'+encode(section):''):'w/index.php?search='+encodeURIComponent(name))
+  const kind=!page?tr('Поиск · ','Search · '):section?tr('Раздел · ','Section · '):(context==='both'||context&&lang==='ru')?tr('См. также · ','Related · '):''
+  return '<span title="'+esc(title||name)+'">'+link(url,kind+label)+'</span>'
+ }
+ return '<div class="wikiLinks">'+button('ru',ru,tr('Википедия RU','Wikipedia RU'))+button('en',en,'Wikipedia EN')+'</div>'
+}
+function detailPhoto(x){
+ const photo=archive.details[x.id+'-detail']
+ return photo&&{photo,example:photo.caption?.[+english]||x.example,place:x.place}
+}
+function inspectObject(x,rows){
+ const lang=+english,other=archive.en.items[x.i]
+ const [en,ru,,context]=archive.pairs[x.id]
+ const study=archive.studies[x.id]||{}
+ const val=k=>study[k]?.[lang]||''
+ const person=x.id==='vitruvius',concept=person||x.id==='concrete'
+ const name=val('title')||(concept||x.area||x.group==='rome'?x.name:x.example)
+ const original=study.original||''
+ const style=val('style')||(!x.area&&x.name!==name?x.name:'')
+ const type=val('type')||typeNames[x.type]?.[lang]
+ const facts=[
+  [tr('Архитектор','Architect'),val('architect')||(!concept?tr('Авторство не указано','Attribution unavailable'):'')],
+  [tr('Датировка','Date'),val('date')||dateOf(x)],
+  [tr('Место','Location'),x.place],
+  [tr('Раздел','Chapter'),chapterById.get(x.era).name],
+  [tr('Эпоха','Period'),val('era')||x.period],
+  [tr('Модель','Model'),x.geometry==='bob:'+x.id?tr('Схематическая реконструкция · пропорции приблизительны','Schematic reconstruction · approximate proportions'):''],
+  [tr('Стиль','Style'),style],[tr('Типология','Building type'),type]
+ ]
+ let serial=0
+ const part=(num,title,body)=>body?'<section class="chapterBlock"><h3><b>0'+(++serial)+'</b>'+title+'</h3>'+body+'</section>':''
+ const p=s=>s?'<p>'+esc(s)+'</p>':''
+ const text=(num,title,body)=>part(num,title,p(body))
+ const full=!!study.key
+ const panelTitle=person?tr('Автор и трактат','Author and treatise'):full?tr('Паспорт объекта','Building record'):tr('Справка','Overview')
+ const native=original||(!english&&other.example!==name?other.example:'')
+ const intro=val('intro')||x.description
+ const history=val('history')||(!x.area?x.history:'')
+ const composition=val('composition')||x.structure
+ const construction=val('materials')||(!x.area?x.innovation:'')
+ const sections=text(1,tr('Общая характеристика','Overview'),intro)
+   +text(2,tr('Исторический контекст','Historical context'),history)
+   +text(3,tr('Архитектурно-композиционное решение','Spatial composition'),composition)
+   +text(4,person?tr('Вклад Витрувия','Vitruvius and his work'):tr('Конструкции и материалы','Construction and materials'),construction)
+   +text(5,tr('Стилистические особенности','Stylistic features'),val('features'))
+   +text(6,val('impact')?tr('Значение в истории архитектуры','Architectural significance'):tr('Сохранность и исследования','Survival and research'),val('impact')||x.legacy)
+   +(full?part(7,tr('Ключевое для запоминания','Key facts to remember'),'<ul>'+val('key').map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>'):'')
+ const ref=[...new Set([x.source,x.secondary,x.date?.source,...(study.sources||[])].filter(Boolean))]
+ const caption=val('caption')||x.example
+ const head='<div class="inspectBar"><span>'+panelTitle+'</span>'+closeBtn+'<i></i></div>'
+ const title='<div class="identity"><h1>'+esc(name)+'</h1>'+(native&&native!==name?'<div class="original" dir="auto" lang="'+(study.lang||'en')+'">'+esc(native)+'</div>':'')+'</div>'
+ const summary='<dl>'+facts.filter(([,s])=>s).map(([label,value])=>'<dt>'+label+'</dt><dd>'+esc(value)+'</dd>').join('')+'</dl>'
+ const wiki=wikipediaLinks(en,ru,name,context)
+ const links='<h3>'+tr('Источники','Sources')+'</h3><div class="references">'+ref.map(url=>link(url,new URL(url).hostname.replace(/^www\./,''))).join('')+'</div>'
+ const more=val('fact')?'<aside class="asideFact"><strong>'+tr('Деталь','Detail')+'</strong>'+p(val('fact'))+'</aside>':''
+ const detail=detailPhoto(x)
+ const extra=detail?'<figure class="detailPhoto">'+hero(detail).replace('data-action="zoom"','data-action="detail"')+credits(detail)+'</figure>':''
+ const visual='<figure>'+hero({...x,example:caption})+credits(x)+'</figure>'
+ article.innerHTML=head+'<div class="story">'+title+summary+wiki+sections+(person?bookList():'')+more+visual+extra+
+   '<h3>'+tr('Связи и сравнения','Connections and comparisons')+'</h3>'+rows+links+'</div>'
+ article.setAttribute('aria-label',name)
+ article.onscroll=()=>{const meter=article.querySelector('.inspectBar i');if(meter)meter.style.transform='scaleX('+article.scrollTop/Math.max(1,article.scrollHeight-article.clientHeight)+')'}
+}
+
 
 
 const $=s=>document.querySelector(s)
 const shapes={
+ network:'M14 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M7 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M22 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M10 7l-4 8M13 7l5 8M7 17h10',
  search:'M16 16l5 5 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0',
  grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
  info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M12 11v6M12 7v.6',
  plus:'M5 12h14M12 5v14',minus:'M5 12h14',close:'M5 5l14 14M19 5 5 19',
  focus:'M12 2v5M12 17v5M2 12h5M17 12h5M20 12a8 8 0 1 1-16 0 8 8 0 1 1 16 0',
  wide:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',narrow:'M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6',
- rotate:'M5 8c-6 2-5 7 6 8 13 1 16-6 7-8M9 12l4 4-4 4M12 3v5',
+ rotate:'M8 8c-9 1-9 8 2 9 13 1 16-7 6-9M7 14l4 3-4 3M12 3v9',
  wheel:'M5 9a7 7 0 0 1 14 0v6a7 7 0 0 1-14 0zM12 6v4',
  arrow:'M3 12h18m-7-7 7 7-7 7',left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',
  external:'M5 19 19 5M6 5h13v13',expand:'M14 4h6v6M4 14v6h6M4 20l6-6m4-4 6-6'
@@ -295,75 +2181,167 @@ const shapes={
 const icon=n=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+shapes[n]+'"/></svg>'
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon))
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
-const eras=[
- ['Древний мир',-1e5,'egypt','#e1a480'],['Античность',-800,'rome','#f2c67f'],
- ['Средневековье',400,'gothic','#78c5bc'],['Возрождение',1400,'renaissance','#a2b4ea'],
- ['Новое время',1580,'baroque','#d6a1cc'],['Долгий XIX век',1770,'industrial','#e8a181'],
- ['XX век',1900,'modernism','#85bbdc'],['Современность',1980,'contemporary','#b4ce89']
-]
-const {items,photos,edges}=archive
+const chapters=archive.chapters.map(([id,key,ru,en])=>({id,key,name:tr(ru,en)}))
+const reading=document.createElement('p')
+reading.append(tr('Учебные разделы составлены по материалам ','The chapter structure draws on '))
+for(const [i,url,title] of [
+ [0,'https://studfile.net/preview/2990644/',tr('курса Е. Н. Полякова','E. N. Polyakov’s course')],
+ [1,'https://totalarch.ru/general_history_architecture/content',tr('«Всеобщей истории архитектуры»','General History of Architecture')]
+]){
+ const a=document.createElement('a')
+ a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=title
+ if(i)reading.append(tr(' и ',' and '))
+ reading.append(a)
+}
+$('#about').append(reading)
+const chapterById=new Map(chapters.map(c=>[c.id,c]))
+const chapterView=id=>id===0?'origins':id===2?'rome':'chapter:'+chapterById.get(id).key
+const otherLanguage=english?archive:archive.en
+const {items,books}=english?archive.en:archive
+const {photos,edges,romanIds}=archive
+const dateOf=x=>x.date?.[english?'en':'ru']||x.period
 const index=new Map(items.map((x,i)=>{
   x.i=i
-  x.era=eras.findLastIndex(e=>x.year>=e[1])
-  if(x.id==='byzantine')x.era=2
-  x.color=eras[x.era][3]
+  x.group=chapterView(x.era)
   x.near=new Map()
   x.photo=photos[x.id]
   return [x.id,x]
 }))
 for(const node of items)for(const l of node.links){
   const dest=index.get(l.id)
-  node.near.set(dest,l.note)
-  dest.near.set(node,l.note)
+  node.near.set(dest,l)
+  dest.near.set(node,l)
+}
+function overview(id,name,era,period,exampleId,description,parts){
+  const x=index.get(exampleId)
+  const page={id,name,period,description,era,parts,overview:true,group:id,near:new Map(),
+     anchor:[0,0,0],photo:x.photo,example:x.example,place:x.place}
+  index.set(id,page)
+}
+overview('rome',tr('Древний Рим','Ancient Rome'),2,tr('VII в. до н. э. — IV в. н. э.','7th century BC – 4th century AD'),'colosseum',
+ tr('За три столетия до Августа в Риме начали строить Аппиеву дорогу и первый акведук. Витрувий писал о материалах и устройстве театра ещё до появления Колизея. Сравните, как менялась работа камня и бетона от пролёта моста до купола Пантеона и сводов базилики Максенция.',
+ 'Three centuries before Augustus, Rome began its Appian Way and first aqueduct. Vitruvius wrote about materials and theatres before the Colosseum was built. Follow the changing role of masonry and concrete from a bridge span to the dome of the Pantheon and the vaults of the Basilica of Maxentius.'),[
+ [tr('Ранний Рим и Республика','Early Rome and the Republic'),items.filter(x=>x.era===2&&x.year< -30).map(x=>x.id)],
+ [tr('Витрувий и ранняя Империя','Vitruvius and the early Empire'),items.filter(x=>x.era===2&&x.year>=-30&&x.year<200).map(x=>x.id)],
+ [tr('III век и поздняя Античность','The third century and Late Antiquity'),items.filter(x=>x.era===2&&x.year>=200).map(x=>x.id)]
+])
+index.set('atlas',{id:'atlas',group:'atlas',overview:true,era:-1,anchor:[0,0,0],near:new Map(),
+ name:tr('Все эпохи','All eras'),period:items.length+tr(' тем · ',' topics · ')+edges+tr(' связи',' links')})
+// Глава и традиция могут совпадать либо объединять разные наборы памятников.
+function collection(id,name,members,era){
+ if(!members.length)return
+ const example=members.find(n=>n.photo)||members[0]
+ const period=members.length===1?dateOf(example):shortDate(members[0].year)+' – '+shortDate(members.at(-1).year)
+ const parts=new Map()
+ for(const n of members){
+   let label=archive.groups[n.culture][+english]
+   if(n.culture==='greece')label=n.year< -480?tr('Архаика','Archaic'):n.year< -323?tr('Классика','Classical'):tr('Эллинизм','Hellenistic')
+   if(n.culture==='egypt')label=n.year< -2180?tr('Древнее царство','Old Kingdom'):n.year>=-1550&&n.year< -1069?tr('Новое царство','New Kingdom'):n.year>=-332&&n.year< -30?tr('Птолемеевский Египет','Ptolemaic Egypt'):n.period
+   if(!parts.has(label))parts.set(label,[])
+   parts.get(label).push(n.id)
+ }
+ overview(id,name,era,period,example.id,example.example+' · '+example.place+'. '+example.description,[...parts])
+}
+for(const c of chapters)if(c.id!==2)collection(chapterView(c.id),c.name,items.filter(n=>n.era===c.id),c.id)
+for(const [id,names] of Object.entries(archive.groups)){
+ if(id==='rome')continue
+ const members=items.filter(n=>n.culture===id)
+ collection('culture:'+id,names[+english],members,members[0]?.era)
 }
 const photo=(x,small=false)=>x.photo?'<img '+(small?'loading="lazy" ':'')+'src="./'+esc(x.photo.file)+'" alt="'+esc(x.example)+'">':''
 const link=(url,title)=>/^https?:\/\//.test(url)?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+icon('external')+'</a>':esc(title)
-const credits=x=>x.photo?'<div class="credits">Иллюстрация · '+link(x.photo.url,x.photo.author)+' · '+link(x.photo.licenseUrl||'',x.photo.license)+' · Изображение уменьшено и сохранено в WebP. В превью показан фрагмент. Лицензия сохранена.</div>':''
-const closeBtn='<button class="close" data-close aria-label="Закрыть">'+icon('close')+'</button>'
-const hero=x=>x.photo?'<button class="hero" data-action="zoom" aria-label="Открыть фотографию">'+photo(x)+'<span>'+icon('expand')+'</span><small>'+esc(x.example)+' · '+esc(x.place)+'</small></button>':'<p>'+esc(x.example)+' · '+esc(x.place)+'</p>'
-const eraTag=x=>'<div class="eraTag" style="--hue:'+x.color+'">'+eras[x.era][0]+'</div>'
-const topic=x=>'<h1>'+esc(x.name)+'</h1><div class="period">'+eraTag(x)+'<span>'+esc(x.period)+'</span></div>'
+const credits=x=>x.photo?'<div class="credits">'+tr('Иллюстрация · ','Image · ')+''+link(x.photo.url,x.photo.author)+' · '+link(x.photo.licenseUrl||'',x.photo.license)+' · '+tr('Изображение уменьшено и сохранено в WebP. В превью показан фрагмент. Лицензия сохранена.','Resized and converted to WebP. Cropped in previews. Original licence retained.')+'</div>':''
+const closeBtn='<button class="close" data-close aria-label="'+tr('Закрыть','Close')+'">'+icon('close')+'</button>'
+const hero=x=>x.photo?'<button class="hero" data-action="zoom" aria-label="'+tr('Открыть фотографию','Open image')+'">'+photo(x)+'<span>'+icon('expand')+'</span><small>'+esc(x.example)+' · '+esc(x.place)+'</small></button>':'<p>'+esc(x.example)+' · '+esc(x.place)+'</p>'
+const eraTag=x=>x.overview?'':'<div class="eraTag">'+chapterById.get(x.era).name+'</div>'
+const topic=x=>'<h1>'+esc(x.name)+'</h1><div class="period">'+eraTag(x)+'<span>'+esc(dateOf(x))+'</span></div>'
 const button=(dir,txt)=>'<button data-action="'+dir+'" aria-label="'+txt+'" title="'+txt+'">'+icon(dir)+'</button>'
-function romanLinks(x){
-  if(x.id!=='rome')return ''
-  return '<div class="romanLinks"><button data-id="vitruvius">Марк Витрувий</button><button data-id="concrete">Римский бетон</button></div>'
-}
 let active,filter=-1
 const canvas=$('#map')
-const graph=mountGraph(canvas,items,n=>n===active&&!document.body.classList.contains('wide')?read():select(n))
+const graph=mountGraph(canvas,items,n=>n===active&&n.overview?read():select(n))
 const panel=$('#panel')
 const library=$('#library'),article=$('#article'),light=$('#light')
 const eraBar=$('#eras')
-eraBar.innerHTML=eras.map(([name,,id,col])=>'<button style="--hue:'+col+'" data-era="'+id+'"><b></b>'+name+'</button>').join('')
-function select(x,write=true){
-  document.querySelectorAll('dialog[open]').forEach(d=>d.close())
-  if(write && location.hash!=='#'+x.id)history.pushState(null,'','#'+x.id)
+const shortChapters={13:tr('Византия','Byzantium'),15:tr('Азия','Asia'),16:tr('Африка','Africa'),17:tr('Америка','Americas'),7:tr('Модернизм','Modernism')}
+eraBar.innerHTML=chapters.map(({id,key,name})=>'<button data-era="'+key+'" data-section="'+id+'" title="'+name+'">'+(shortChapters[id]||name)+'</button>').join('')
+const cursor=$('#timeCursor')
+cursor.setAttribute('aria-label',tr('Положение на оси времени','Timeline position'))
+let lastTime
+function syncTimeline(x){
+ if(lastTime===x)return
+ lastTime=x
+ cursor.value=x
+ const year=yearAtX(Number(cursor.value))
+ cursor.setAttribute('aria-valuetext',shortDate(year))
+ cursor.title=shortDate(year)
+}
+cursor.oninput=()=>graph.seek(Number(cursor.value))
+function timeline(){
+  $('#earlier').disabled=eraBar.scrollLeft<2
+  $('#later').disabled=eraBar.scrollLeft+eraBar.clientWidth>=eraBar.scrollWidth-2
+}
+$('#earlier').onclick=()=>eraBar.scrollBy({left:-eraBar.children[0].offsetWidth*2})
+$('#later').onclick=()=>eraBar.scrollBy({left:eraBar.children[0].offsetWidth*2})
+eraBar.addEventListener('scroll',timeline)
+new ResizeObserver(timeline).observe(eraBar)
+let returnView
+function leaveObject(){
+ if(!returnView)return
+ const saved=returnView
+ select(index.get(saved.id),false,saved)
+ history.replaceState(null,'','#'+saved.id)
+ canvas.focus({preventScroll:true})
+}
+function select(x,write=true,restore=null){
+  if(!x.overview&&!returnView){
+    const id=active?.overview?active.id:x.group
+    returnView={id,camera:active?graph.snapshot():null,scroll:active?eraBar.scrollLeft:null,wide:document.body.classList.contains('wide')}
+  }
+  if(x.overview)returnView=null
+  for(const d of document.querySelectorAll('dialog[open]'))if(d!==article||x.overview||d.matches(':modal'))d.close()
+  if(write&&location.hash!=='#'+x.id)history.pushState({returnView},'','#'+x.id)
+  cursor.disabled=!x.overview
   active=x
-  document.title=x.name+' · История архитектуры'
+  document.body.classList.toggle('inspecting',!x.overview)
+  article.classList.toggle('inspection',!x.overview)
+  document.title=x.name+' · '+atlasName
   document.body.classList.remove('wide')
   $('#wide').innerHTML=icon('wide')
-  $('#wide').title='Развернуть граф'
+  $('#wide').title=tr('Скрыть описание','Hide description')
   $('#wide').setAttribute('aria-label',$('#wide').title)
-  graph.focus(x)
-  panel.innerHTML=hero(x)+'<div class="summary">'+topic(x)+'<p>'+esc(x.description)+'</p>'+romanLinks(x)+'<div class="actions"><button class="read" data-action="read">'+(x.id==='vitruvius'?'Книги I–X':'Подробнее')+' '+icon('arrow')+'</button>'+button('left','Предыдущая тема')+button('right','Следующая тема')+'</div></div>'
+  graph.focus(x,restore?.camera)
+  lastTime=undefined
+  if(!x.overview)syncTimeline(timeX(x.year))
+  $('#all').setAttribute('aria-pressed',x.id==='atlas')
+  if(x.overview){
+    const text=x.id==='atlas'?tr('Открыть каталог','Open catalogue'):x.id==='rome'?tr('Все темы Рима','Explore Rome')+' · '+romanIds.length:tr('Все объекты','All objects')+' · '+x.parts.reduce((count,p)=>count+p[1].length,0)
+    panel.innerHTML='<div class="summary"><div class="period">'+esc(dateOf(x))+'</div><h1>'+esc(x.name)+'</h1><div class="actions"><button class="read" data-action="read">'+text+' '+icon('arrow')+'</button>'+button('left',tr('Предыдущая тема','Previous topic'))+button('right',tr('Следующая тема','Next topic'))+'</div></div>'
+    if(restore?.wide)$('#wide').click()
+  }else{
+    panel.replaceChildren()
+    read()
+  }
+  $('#legend').innerHTML=x.id==='atlas'?'<span>'+tr('Развитие','Development')+'</span><span>'+tr('Контакт','Contact')+'</span><span>'+tr('Сравнение','Comparison')+'</span>':''
   panel.scrollTop=0
-  Array.from(eraBar.children).forEach((b,i)=>b.setAttribute('aria-pressed',i===x.era))
-  const b=eraBar.children[x.era]
-  eraBar.scrollLeft=b.offsetLeft+(b.offsetWidth-eraBar.clientWidth)/2
+  Array.from(eraBar.children).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.section===x.era))
+  const b=eraBar.querySelector('[aria-pressed=true]')
+  if(restore?.scroll!=null){eraBar.scrollTo({left:restore.scroll,behavior:'instant'});return}
+  eraBar.scrollLeft=b?b.offsetLeft+(b.offsetWidth-eraBar.clientWidth)/2:0
 }
-const books=archive.books
+
 const roman=['I','II','III','IV','V','VI','VII','VIII','IX','X']
 const bookMatches=(b,q)=>norm([b.title,b.summary,...b.chapters.flatMap(c=>[c.title,c.text])].join(' ')).includes(q)
 function bookList(){
-  return '<h3>Изобретения и авторство</h3><p>В предисловии к книге I Витрувий вспоминает, что изготовлял и чинил метательные машины. В главе IX.8 он прямо отказывается приписывать себе изобретения других мастеров. Как читать его описания, показывают четыре примера.</p>'+
-  [[5,5,'Греческая практика'],[8,5,'Выбор Витрувия'],[10,7,'Автор механизма — Ктесибий'],[10,9,'Изобретение предшественников']].map(([k,j,what])=>{
+  return '<h3>'+tr('Изобретения и авторство','Inventions and attribution')+'</h3><p>'+tr('В предисловии к книге I Витрувий вспоминает, что изготовлял и чинил метательные машины. В главе IX.8 он прямо отказывается приписывать себе изобретения других мастеров. Как читать его описания, показывают четыре примера.','In his preface to Book I, Vitruvius recalls making and repairing artillery. In IX.8 he explicitly declines to claim the inventions of others. These four examples illustrate the distinction.')+'</p>'+
+  [[5,5,tr('Греческая практика','Greek practice')],[8,5,tr('Выбор Витрувия','Vitruvius’s preference')],[10,7,tr('Автор механизма — Ктесибий','Mechanism by Ctesibius')],[10,9,tr('Изобретение предшественников','An earlier invention')]].map(([k,j,what])=>{
     const ch=books[k-1].chapters[j]
     return '<div class="example"><h4>'+esc(ch.title)+' · '+roman[k-1]+'.'+j+'</h4><p>'+esc(ch.text)+'</p><em>'+what+'</em></div>'
-  }).join('')+'<section id="books"><h3>Десять книг об архитектуре</h3><p>Краткий разбор каждой главы по изданию 1914 года в переводе Морриса Моргана. Ссылки ведут к полному английскому тексту.</p><label>'+icon('search')+'<input id="bookSearch" type="search" placeholder="Найти в трактате" aria-label="Поиск в десяти книгах"></label><p id="noBook" hidden>Совпадений нет. Попробуйте «вода» или «колонн».</p>'+
-  books.map(b=>'<details id="book-'+b.num+'"><summary><b>'+roman[b.num-1]+'</b><span>'+esc(b.title)+'</span>'+icon('right')+'</summary><p>'+esc(b.summary)+'</p>'+b.chapters.map(c=>'<section class="chapter"><h4>'+(c.num?roman[b.num-1]+'.'+c.num+' · ':'')+esc(c.title)+'</h4><p>'+esc(c.text)+'</p></section>').join('')+link(b.source,'Книга '+roman[b.num-1]+' целиком')+'</details>').join('')+'</section>'
+  }).join('')+'<section id="books"><h3>'+tr('Десять книг об архитектуре','Ten Books on Architecture')+'</h3><p>'+tr('Краткий разбор каждой главы по изданию 1914 года в переводе Морриса Моргана. Ссылки ведут к полному английскому тексту.','Chapter guides based on Morris Morgan’s 1914 translation. Links lead to the full English text.')+'</p><label>'+icon('search')+'<input id="bookSearch" type="search" placeholder="'+tr('Найти в трактате','Find in the treatise')+'" aria-label="'+tr('Поиск в десяти книгах','Search all ten books')+'"></label><p id="noBook" hidden>'+tr('Совпадений нет. Попробуйте «вода» или «колонн».','No matches. Try “water” or “columns”.')+'</p>'+
+  books.map(b=>'<details id="book-'+b.num+'"><summary><b>'+roman[b.num-1]+'</b><span>'+esc(b.title)+'</span>'+icon('right')+'</summary><p>'+esc(b.summary)+'</p>'+b.chapters.map(c=>'<section class="chapter"><h4>'+(c.num?roman[b.num-1]+'.'+c.num+' · ':'')+esc(c.title)+'</h4><p>'+esc(c.text)+'</p></section>').join('')+link(b.source,''+tr('Книга ','Book ')+''+roman[b.num-1]+''+tr(' целиком',' in full')+'')+'</details>').join('')+'</section>'
 }
 function setupBooks(){
   const input=$('#bookSearch')
+  input.onkeydown=e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();leaveObject()}}
   input.oninput=()=>{
     const q=norm(input.value.trim())
     let found=false
@@ -378,87 +2356,124 @@ function setupBooks(){
 }
 function read(){
   const x=active
-  const rows=Array.from(x.near,([y,note])=>'<button class="related" data-id="'+y.id+'">'+photo(y,true)+'<span><strong>'+esc(y.name)+'</strong>'+esc(note)+'</span>'+icon('right')+'</button>').join('')
-  article.innerHTML='<div class="pin">'+closeBtn+'</div>'+hero(x)+'<div class="story">'+topic(x)+'<p>'+esc(x.description)+'</p><h3>'+(x.id==='vitruvius'?'Вклад Витрувия':'Как это устроено')+'</h3><p>'+esc(x.innovation)+'</p>'+(x.id==='vitruvius'?bookList():'')+'<h3>Связи и сравнения</h3>'+rows+'<h3>Источники</h3>'+link(x.source,'Материал об архитектуре')+'<br>'+link('https://en.wikipedia.org/wiki/'+encodeURIComponent(x.wiki.replaceAll(' ','_')),'Подробнее в Википедии')+credits(x)+'</div>'
+  if(x.id==='atlas')return browse(false)
+  const row=(y,note)=>'<button class="related" data-id="'+y.id+'">'+photo(y,true)+'<span><strong>'+esc(y.name)+'</strong>'+esc(note)+'</span>'+icon('right')+'</button>'
+  const labels={contact:tr('Контакт','Contact'),continuity:tr('Развитие','Development'),compare:tr('Сравнение','Comparison')}
+  const rows=Array.from(x.near,([y,l])=>row(y,(labels[l.type]?labels[l.type]+' · ':'')+l.note)+(l.source?'<div class="citation">'+link(l.source,tr('Источник связи','Evidence for this link'))+'</div>':'')).join('')
+  if(!x.overview){
+    inspectObject(x,rows)
+  }else{
+    const contents=x.parts.map(([label,ids])=>'<h3>'+esc(label)+'</h3>'+ids.map(k=>row(index.get(k),dateOf(index.get(k)))).join('')).join('')
+    article.innerHTML='<div class="pin">'+closeBtn+'</div>'+hero(x)+'<div class="story">'+topic(x)+'<p>'+esc(x.description)+'</p>'+contents+credits(x)+'</div>'
+  }
   if(x.id==='vitruvius'){
     setupBooks()
     document.querySelectorAll('#books details').forEach((d,i)=>{
-      d.ontoggle=()=>{if(d.open&&article.open&&!$('#bookSearch').value)history.replaceState(null,'','#vitruvius/'+(i+1))}
+      d.ontoggle=()=>{if(d.open&&article.open&&!$('#bookSearch').value)history.replaceState({returnView},'','#vitruvius/'+(i+1))}
     })
   }
-  article.showModal()
+  if(x.overview){
+    article.showModal()
+    if(!location.hash.includes('/'))history.replaceState(null,'','#'+x.id+'/read')
+  }else{
+    if(!article.open)article.show()
+    article.focus({preventScroll:true})
+  }
   article.scrollTop=0
-  if(x.id==='vitruvius'&&!location.hash.includes('/'))history.replaceState(null,'','#vitruvius/read')
 }
 function step(n){
+  if(active.id==='atlas')return select(index.get(n<0?'contemporary':'origins'))
+  if(active.overview)return select(index.get(active.parts[n<0?active.parts.length-1:0][1].at(n<0?-1:0)))
   select(items[(active.i+n+items.length)%items.length])
 }
-function zoomPhoto(){
-  light.innerHTML=closeBtn+photo(active)+'<p>'+esc(active.example)+' · '+esc(active.place)+'</p>'+credits(active)
+function zoomPhoto(detail=false){
+  const x=detail?detailPhoto(active):active
+  light.innerHTML=closeBtn+photo(x)+'<p>'+esc(x.example)+' · '+esc(x.place)+'</p>'+credits(x)
   light.showModal()
 }
-const norm=s=>s.toLowerCase().replaceAll('ё','е').replaceAll(/[-–—]/g,' ')
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll(/[-–—]/g,' ')
 function results(){
-  const q=norm($('input').value).trim().split(/\s+/)
-  const list=items.filter(x=>(filter<0||filter===x.era) && q.every(w=>norm([x.name,x.example,x.region,x.place,x.wiki,x.description,x.innovation,x.period].join(' ')).includes(w)||(x.id==='vitruvius'&&books.some(b=>bookMatches(b,w)))))
-  $('#results').innerHTML=list.map(x=>'<button class="entry" data-id="'+x.id+'">'+photo(x,true)+'<span><strong>'+esc(x.name)+'</strong>'+esc(x.example)+' · '+esc(x.place)+'</span><time>'+esc(x.period)+'</time>'+icon('right')+'</button>').join('')||'<p>Тем не найдено. Попробуйте другое слово или выберите все эпохи.</p>'
+  const q=norm($('#library input').value).trim().split(/\s+/)
+  const list=items.filter(x=>(filter<0||filter===x.era) && q.every(w=>[x,otherLanguage.items[x.i]].some(v=>norm([v.name,v.example,v.region,v.place,v.wiki,v.year,v.date?.ru,v.date?.en,...archive.groups[v.culture],v.description,v.innovation,v.period,v.history,v.structure,v.legacy,JSON.stringify(archive.studies[x.id]||{}),archive.pairs[v.id].slice(0,2).join(" ")].join(' ')).includes(w))||(x.id==='vitruvius'&&[...books,...otherLanguage.books].some(b=>bookMatches(b,w)))))
+  $('#results').innerHTML=list.map(x=>'<button class="entry" data-id="'+x.id+'">'+photo(x,true)+'<span><strong>'+esc(x.name)+'</strong>'+esc(x.example)+' · '+esc(x.place)+'</span><time>'+esc(dateOf(x))+'</time>'+icon('right')+'</button>').join('')||'<p>'+tr('Тем не найдено. Попробуйте другое слово или выберите все эпохи.','No results. Try another word or select all periods.')+'</p>'
   $('#results').scrollTop=0
-  $('#filters').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i-1===filter))
+  $('#filters').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',+b.dataset.filter===filter))
 }
-$('#filters').innerHTML=['Все эпохи',...eras.map(e=>e[0])].map((s,i)=>'<button data-filter="'+(i-1)+'">'+s+'</button>').join('')
+$('#filters').innerHTML=[{id:-1,name:tr('Все разделы','All chapters')},...chapters].map(c=>'<button data-filter="'+c.id+'">'+c.name+'</button>').join('')
 function browse(search){
   filter=-1
-  $('input').value=''
+  $('#library input').value=''
   results()
   library.showModal()
   $('#filters').scrollLeft=0
-  if(search)$('input').focus()
+  if(search)$('#library input').focus()
 }
-$('input').oninput=results
-$('input').onkeydown=e=>{if(e.key==='Escape'){e.preventDefault();library.close()}if(e.key==='Enter'){e.preventDefault();$('.entry')?.click()}}
-$('#count').textContent=items.length+' тем, '+edges+' связей. В атласе собраны стили, региональные традиции, инженерные приёмы и архитектурные движения. Подборка открыта для дополнений.'
+$('#library input').oninput=results
+$('#library input').onkeydown=e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();library.close()}if(e.key==='Enter'){e.preventDefault();$('.entry')?.click()}}
+$('#count').textContent=items.length+tr(' тем, ',' topics, ')+edges+tr(' связи. Стили, региональные традиции, инженерные приёмы и архитектурные движения.',' links. Styles, regional traditions, construction techniques and movements.')
 $('#search').onclick=()=>browse(true)
 $('#list').onclick=()=>browse(false)
 $('#help').onclick=()=>$('#about').showModal()
-$('#home').onclick=()=>select(index.get('rome'))
+$('#home').onclick=()=>{select(index.get('origins'));graph.reset()}
 $('#plus').onclick=()=>graph.zoom(1.23)
 $('#minus').onclick=()=>graph.zoom(1/1.23)
 $('#reset').onclick=graph.reset
 $('#wide').onclick=e=>{
   const flag=document.body.classList.toggle('wide')
+  graph.request()
   const b=e.currentTarget
   b.innerHTML=icon(flag?'narrow':'wide')
-  b.title=flag?'Вернуть карточку':'Развернуть граф'
+  b.title=flag?tr('Показать описание','Show description'):tr('Скрыть описание','Hide description')
   b.setAttribute('aria-label',b.title)
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button')
   if(!b){
-    if(e.target.tagName==='DIALOG'){
+    if(e.target.tagName==='DIALOG'&&e.target.matches(':modal')){
       const r=e.target.getBoundingClientRect()
       if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()
     }
     return
   }
   const d=b.dataset
-  if('close' in d)b.closest('dialog').close()
-  if(d.id||d.era)select(index.get(d.id||d.era))
+  if('close' in d){const dialog=b.closest('dialog');if(dialog===article&&!active.overview)leaveObject();else dialog.close()}
+  if(d.id||d.era)select(index.get(d.id||chapterView(+d.section)))
   if(d.filter){filter=Number(d.filter);results()}
-  if(d.action)({read,zoom:zoomPhoto,left:()=>step(-1),right:()=>step(1)})[d.action]()
+  if(d.action)({read,zoom:zoomPhoto,detail:()=>zoomPhoto(true),left:()=>step(-1),right:()=>step(1)})[d.action]()
 })
 window.addEventListener('keydown',e=>{
-  if($('dialog[open]')||e.ctrlKey||e.metaKey||e.altKey)return
+  if($('dialog:modal')||e.ctrlKey||e.metaKey||e.altKey)return
+  if(e.key==='Escape'&&returnView){if(document.body.classList.contains('wide'))$('#wide').click();else leaveObject();return}
+  if(e.target.matches('input,select,textarea'))return
   if(e.key==='/'){e.preventDefault();browse(true)}
   if(e.key==='Escape'&&document.body.classList.contains('wide'))$('#wide').click()
   if(e.target===canvas)return
   if(e.key==='ArrowLeft')step(-1)
   if(e.key==='ArrowRight')step(1)
 })
+function rememberInspection(destination){
+  if(!returnView)return
+  const relative=article.scrollTop/Math.max(1,article.scrollHeight-article.clientHeight)
+  try{sessionStorage.setItem('atlas-inspection',JSON.stringify({destination,returnView,relative,camera:graph.snapshot(),wide:document.body.classList.contains('wide')}))}catch{}
+}
 function load(){
   const [id,section]=location.hash.slice(1).split('/')
-  select(index.get(id)||index.get('rome'),false)
-  if(id==='vitruvius'&&section){
-    read()
+  const next=index.get(id)||index.get('origins')
+  const saved=returnView
+  let resume
+  try{
+    const state=JSON.parse(sessionStorage.getItem('atlas-inspection'))
+    sessionStorage.removeItem('atlas-inspection')
+    if(state?.destination===location.href&&!next.overview){resume=state;returnView=state.returnView}
+  }catch{}
+  if(!next.overview&&!returnView&&history.state?.returnView)returnView=history.state.returnView
+  select(next,false,resume|| (next.id===saved?.id?saved:null))
+  if(resume){
+    if(resume.wide)$('#wide').click()
+    document.fonts.ready.then(()=>{if(active===next)article.scrollTop=resume.relative*(article.scrollHeight-article.clientHeight)})
+  }
+  if(section==='read'||id==='vitruvius'&&section){
+    if(active.overview)read()
     if(section==='read')return
     const book=Number(section)
     const el=Number.isInteger(book)&&book>0&&book<=10?$('#book-'+book):$('#books')
@@ -467,7 +2482,8 @@ function load(){
   }
 }
 article.addEventListener('close',()=>{
-  if(location.hash.startsWith('#vitruvius/'))history.replaceState(null,'','#vitruvius')
+  if(!article.open&&returnView){leaveObject();return}
+  if(!article.open&&location.hash.startsWith('#'+active.id+'/'))history.replaceState(null,'','#'+active.id)
 })
 window.addEventListener('hashchange',load)
 load()
