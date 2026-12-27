@@ -87,3 +87,15 @@ If local files are restricted, open a terminal in the extracted folder and run t
 ---
 
 The site runs in a browser using JavaScript and WebGL. The 156 additional models were created with [Bob](https://github.com/Bndrwe/bob). Photo credits and licensing details appear alongside the images in the atlas.
+
+## License & authorship / Лицензии и авторство
+
+**© 2026 Ivan Makogon — Creator of Arch History Atlas.**
+
+- **Software / Код:** [GNU Affero General Public License v3.0 (AGPL-3.0-only)](LICENSE). You may use, modify and redistribute the licensed software, including commercially, under its terms. Distributed modified versions, and modified versions made available for remote network interaction, must provide corresponding source under the applicable license terms.
+- **Original educational content / Оригинальный учебный контент:** [CC BY-SA 4.0](LICENSE-CONTENT.md), including the project's original texts, illustrations and schematic 3D model data, to the extent that the project's rights holders own the relevant rights. Give credit, identify changes and preserve the applicable ShareAlike terms.
+- **Third-party material / Сторонние материалы:** photographs, fonts, source materials and rights in depicted architecture are not relicensed; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+The official project is [Arch History Atlas](https://makvanser.github.io/arch-history/). This repository contains the browser-ready site; the separate modular authoring sources and complete build/model-generation workflow are not yet included in this public repository.
+
+Атлас открыт для свободного использования, в том числе коммерческого, на условиях указанных лицензий. Лицензии не отменяют авторские права. Подробные исходники сборки и генерации моделей пока не опубликованы в этом репозитории.
