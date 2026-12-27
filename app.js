@@ -2,7 +2,7 @@
 const langCode=new URLSearchParams(location.search).get('lang')
 let remembered
 try{remembered=localStorage.getItem('arch-history-language')}catch{}
-const english=(langCode||remembered)==='en'
+const english=(['en','ru'].includes(langCode)?langCode:['en','ru'].includes(remembered)?remembered:'en')==='en'
 const tr=(ru,en)=>english?en:ru
 const atlasName=tr('История архитектуры','History of Architecture')
 const uiEN={
