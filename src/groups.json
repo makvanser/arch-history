@@ -110,5 +110,25 @@
   "contemporary": [
     "Современные направления",
     "Contemporary movements"
+  ],
+  "early-settlements": [
+    "Ранние поселения",
+    "Early settlements"
+  ],
+  "central-asia-bronze": [
+    "Средняя Азия бронзового века",
+    "Central Asian Bronze Age"
+  ],
+  "urartu": [
+    "Урарту",
+    "Urartu"
+  ],
+  "south-arabia": [
+    "Южная Аравия",
+    "South Arabia"
+  ],
+  "parthia": [
+    "Парфия",
+    "Parthia"
   ]
 }

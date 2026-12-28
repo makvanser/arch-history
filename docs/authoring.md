@@ -1,33 +1,41 @@
-# Object authoring guide
+# Как добавить объект в атлас
 
-Use the [filled object template](object-template.json) and the [Constantine example](../src/objects/constantine.json). Submit the finished JSON through the [contribution form](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml). The official repository is owner-maintained; do not request write access or submit pull requests.
+[Заполненный шаблон](object-template.json) показывает короткую статью об арке Константина. Полную статью можно посмотреть в [документе памятника](../src/objects/constantine.json).
 
-## Identity and chronology
+1. Найдите памятник в каталоге по обоим названиям и проверьте, нет ли записи с тем же идентификатором Wikidata. Для дополнения существующей статьи редактируйте её файл.
+2. Для нового объекта скопируйте шаблон в `src/objects/<id>.json`. Замените все данные примера, включая фотографию, права, ссылки, даты и геометрию. Сохраните UTF-8 и корректный JSON.
+3. Соберите сайт из корня проекта командами ниже. Проверьте обе версии карточки, положение на шкале и переходы по связям. Для совместной работы передайте на проверку файл статьи и нужные медиа. Согласуйте изменение словаря групп с другими авторами.
 
-| Field | Rule |
+```powershell
+node qa/authoring.mjs
+node src/build.mjs
+```
+
+Первая команда проверяет шаблон и обработку ошибок. Вторая проверяет весь набор и обновляет локальную сборку. Откройте `exports/site/index.html?lang=ru#<id>` и повторите с `lang=en`. Сборщик находит документы непосредственно в `src/objects/`. После правок повторите сборку и перезагрузите страницу. Содержимое `exports/site/` генерируется автоматически.
+
+## Идентичность и хронология
+
+| Поле | Правило |
 | --- | --- |
-| version | Number 1. |
-| id | Permanent unique lowercase Latin letters/digits, separated by single hyphens. Filename equals ID. Reserved: atlas, origins, rome, constructor, prototype. |
-| year | Integer anchor year for the modeled construction phase; BCE is negative, no year zero. Explain approximate or disputed dates. |
-| date | Optional precise/approximate display date with ru, en and source URL. If absent, the translation period is used. |
-| era | Numeric chapter identifier from [chapters.json](../src/chapters.json); each row: ID, slug, RU title, EN title, cultures. ID is not a timeline sort order. |
-| culture | Key from [groups.json](../src/groups.json). New groups need RU and EN labels and owner review. |
-| shortName | Optional short graph labels in RU, EN order. |
+| `version` | Число 1. |
+| `id` | Постоянный уникальный ключ из строчных латинских букв и цифр. Слова разделяются одиночным дефисом. Имя файла совпадает с ключом. Зарезервированы atlas, origins, rome, constructor и prototype. |
+| `year` | Целый опорный год на оси X. Для 27 года до н. э. укажите -27. Нулевого года нет. Для периода указывайте начало датируемой фазы. При приблизительной оценке поясните её в тексте. |
+| `date` | Необязательная точная или приблизительная подпись с полями `ru`, `en` и URL `source`. Если отсутствует, используется `period` из перевода. Согласуйте с датой в развёрнутой статье. |
+| `era` | Числовой ключ учебного раздела из [chapters.json](../src/chapters.json). Формат строки [ключ, адрес, название RU, название EN, закреплённые культуры]. Номер не задаёт порядок времени. Для многопериодной культуры без закрепления выберите главу по контексту. |
+| `culture` | Один ключ из [словаря](../src/groups.json). Новую группу добавляйте туда один раз вместе с парой подписей RU и EN. |
+| `shortName` | Необязательные короткие названия для графа в порядке RU, EN. |
 
-## Text and evidence
+## Текст и доказательства
 
-Supply separate ru and en objects with name, example, place, period, region, description and innovation. Keep facts and interpretation distinct. Provide the principal source URL in source and additional source(s) in secondary, if appropriate. Optional history, structure and legacy explain composition and preservation. Distinguish construction and reconstruction dates.
+Для каждого языка заполните отдельный блок `ru` и `en`. Укажите название `name`, изображённый объект `example`, место `place`, датировку или период `period`, регион `region`, описание `description` и конструктивную особенность `innovation`. Для отдельного здания можно повторить его название в `example`. По возможности добавьте историю `history`, описание композиции `structure` и сведения о сохранности `legacy`.
 
-- wikipedia is ordered EN, RU, optionally followed by a Wikidata ID. Use article titles without domains and verify links.
-- links entries contain a valid existing id and a note pair in RU, EN order. Optional source URL and type: compare, contact or continuity. Similar form alone does not demonstrate influence. Avoid duplicate links or links to the object itself. An empty array is acceptable.
-- Expanded study: original name, sources (URL list), RU/EN pairs for architect, date, era, style, type, intro, history, composition, materials, features, impact and fact; key contains two arrays of five to seven takeaways. The builder checks the combined six sections from intro to impact for 290–510 words in each language.
+- `source` — прямая ссылка на источник, `secondary` — дополнительная. Различайте подтверждённое авторство и гипотезы. Датировки разных строительных фаз поясняйте отдельно.
+- `wikipedia` имеет особый порядок **EN, RU**. Укажите заголовки статей без домена, при необходимости с `#разделом`. Третьей строкой можно добавить идентификатор Wikidata. Проверьте обе ссылки вручную.
+- В `links` для каждой связи укажите существующий `id` и пару пояснений `note` в порядке RU, EN. Необязательные поля — URL `source` и `type` со значением `compare`, `contact` или `continuity`. Сходство форм само по себе не доказывает заимствование. Избегайте повторов и ссылок на себя. Если обоснованных связей нет, допустим пустой массив.
+- Для развёрнутой статьи добавьте `study` по полному образцу. Укажите оригинальное имя `original`, список URL `sources`, пары RU и EN для полей `architect`, `date`, `era`, `style`, `type`, `intro`, `history`, `composition`, `materials`, `features`, `impact`, `fact`. В `key` поместите два списка по 5–7 тезисов. Сборщик проверяет объём от 290 до 510 слов на каждом языке суммарно в шести разделах от `intro` до `impact`.
 
-## Illustrations and geometry
+## Иллюстрации и геометрия
 
-A photo may be null or omitted. Otherwise provide file in assets/photos/ (webp, jpg or jpeg), author, license, original URL, and licenseUrl where available. A detail photo additionally requires caption in RU/EN order. Optional plates use paths in assets/plates/ (PNG, WebP or JPEG) with proper credits. Do not attach protected drawings, executable files, active SVG or archives.
+Если подходящего изображения нет, пропустите `photo` или задайте `null`. Для `photo` укажите `file` в `assets/photos/` с расширением webp, jpg или jpeg, автора `author`, лицензию `license`, исходную страницу `url` и по возможности `licenseUrl`. Проверьте условия распространения. Дополнительная фотография `detail` требует тех же данных и пары подписей `caption` RU, EN. В `plates` можно передать массив записей с путями `file` в `assets/plates/` для PNG, WebP и JPEG. Сборка копирует их в экспорт. Вывод чертежей в карточке требует отдельной реализации.
 
-Use geometry = null if no model exists. For Bob, use geometry = "bob:<id>" and a matching [recipe](model-recipes.md). Builtins are listed in [corpus.mjs](../src/corpus.mjs); other supported data-only geometries use vertices [x,y,z] and face/edge indices (zero-based, no duplicate indices within a triangle or edge). Submit JSON and the proposed recipe as TXT, not compiled binaries. The owner builds the packed mesh locally from reviewed source.
-
-## Validation
-
-Work in your own clone: npm test validates the corpus, recipe compilation, meshes and builds a preview in exports/site. Open the object at index.html?lang=en#<id> and in RU; inspect dates, sources, links, graph position and rendering. Include the exact change, verified source URLs and visual evidence with the submission. The owner independently reviews and validates materials before publication.
+Для [сетки Bob](models.md) используйте строку `bob:<id>` и одноимённый файл assets/models/<id>.mesh. Если модели нет, установите `geometry` в `null`. Для готовой модели допустим ключ из `builtins` в [компиляторе](../src/corpus.mjs) или объект с массивом координат `vertices` в формате [x, y, z] и индексами треугольников `faces` или рёбер `edges`. Нумерация вершин начинается с нуля. В треугольнике три разных индекса, в ребре два. Для создания новых моделей действует правило Bob из AGENTS.md. Оформление, материалы голограммы и камера задаются приложением.

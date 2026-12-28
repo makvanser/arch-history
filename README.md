@@ -4,7 +4,7 @@
 
 An open, bilingual interactive 3D encyclopedia for architecture students. Explore the history of architecture from the Neolithic to the present, compare buildings across cultures, and understand how architectural composition, structures and construction techniques evolved.
 
-**184 architectural topics and schematic 3D models · 19 chapters · 282 documented or comparative connections.**
+**216 architectural topics and schematic 3D models · 19 chapters · 334 documented or comparative connections.**
 
 [![English interface of Arch History Atlas, showing the Ancient Rome chapter and linked architectural models](.github/rome-en.png)](https://makvanser.github.io/arch-history/?lang=en#rome)
 
@@ -52,7 +52,7 @@ If your browser restricts local files, start a local server from the directory c
 ## Source code and authoring
 
 - [Editable source and object cards](src/) — one JSON document per object, modular JavaScript and the build pipeline.
-- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 161 individually authored schematic models, plus 23 existing procedural topics.
+- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 169 packed schematic meshes, 32 inline analytical meshes, and 15 procedural topics.
 - [Model recipe specification](docs/model-recipes.md) and [object authoring guide](docs/authoring.md).
 
 With Node.js 22 or newer, run:
@@ -61,7 +61,7 @@ With Node.js 22 or newer, run:
 npm test
 ```
 
-This validates the corpus, compiles 161 recipes, checks mesh structure and builds a local preview in `exports/site/`. The editable sources and the root static website correspond to the released build. Revisions remain subject to visual and historical review. The normal build uses checked-in meshes and does not need Bob. To generate new meshes, follow the model recipe specification and use [Bob 1.3.2](https://github.com/Bndrwe/bob/releases/tag/v1.3.2).
+This validates the corpus, validates the checked-in mesh archive, checks mesh structure and builds a local preview in `exports/site/`. The editable sources and the root static website correspond to the released build. Revisions remain subject to visual and historical review. The normal build uses checked-in meshes and does not need Bob. To generate new meshes, follow the model recipe specification and use [Bob 1.3.2](https://github.com/Bndrwe/bob/releases/tag/v1.3.2).
 
 ## Contribute
 

@@ -283,15 +283,6 @@ footer>button:disabled{color:var(--muted)}
 
 #about a{color:var(--ice);text-underline-offset:3px}
 
-/* Contributor guide: keep the header compact, including narrow touch screens. */
-nav #contribute{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;text-decoration:none;color:#d5e9f3;white-space:nowrap}
-nav #contribute:hover,nav #contribute:focus-visible{color:var(--ice)}
-@media(max-width:749px),(max-width:960px) and (orientation:portrait){
- nav{flex-shrink:0}nav #contribute{width:34px;gap:0}
- #home{min-width:0;flex:1}#home span{overflow-wrap:anywhere}
-}
-@media(max-width:389px){nav #contribute{width:29px}}
-
 /* Осмотр занимает ту же сцену, что и граф. Центр проекции задаёт graph.js. */
 .inspecting{--dock:55%;--rail:clamp(78px,10vh,105px)}
 .inspecting #panel,.inspecting #guide,.inspecting #legend,.inspecting.wide #article{display:none}

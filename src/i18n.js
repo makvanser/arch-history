@@ -6,7 +6,6 @@ const english=(['en','ru'].includes(langCode)?langCode:['en','ru'].includes(reme
 const tr=(ru,en)=>english?en:ru
 const atlasName=tr('История архитектуры','History of Architecture')
 const uiEN={
- 'Участвовать':'Contribute','Участвовать в проекте':'Contribute to the atlas',
  'История архитектуры':atlasName,'К началу':'Back to the start','Поиск':'Search','Поиск по атласу':'Search the atlas','Каталог':'Catalogue','Об атласе':'About',
  'Весь граф':'Full graph','Трёхмерный граф':'3D graph','Вращайте стрелками. Клавиши плюс и минус меняют масштаб. Для выбора темы откройте каталог.':'Use arrow keys to orbit and plus or minus to zoom. Select a topic in the catalogue.',
  'Вращать автоматически':'Auto rotate','Приблизить':'Zoom in','Отдалить':'Zoom out','Вернуть ракурс':'Reset view','Развернуть граф':'Expand graph',

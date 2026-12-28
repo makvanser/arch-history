@@ -282,12 +282,3 @@ footer>button:disabled{color:var(--muted)}
 @media(max-width:1000px){#timeCursor{left:42px;width:calc(100% - 84px)}#eras button{padding-inline:10px}}
 
 #about a{color:var(--ice);text-underline-offset:3px}
-
-/* Contributor guide: keep the header compact, including narrow touch screens. */
-nav #contribute{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;text-decoration:none;color:#d5e9f3;white-space:nowrap}
-nav #contribute:hover,nav #contribute:focus-visible{color:var(--ice)}
-@media(max-width:749px),(max-width:960px) and (orientation:portrait){
- nav{flex-shrink:0}nav #contribute{width:34px;gap:0}
- #home{min-width:0;flex:1}#home span{overflow-wrap:anywhere}
-}
-@media(max-width:389px){nav #contribute{width:29px}}

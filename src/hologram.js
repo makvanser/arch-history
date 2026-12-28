@@ -1,6 +1,6 @@
 // Координаты хранятся в долях общей габаритной длины. Загрузка только видимых макетов.
-function unpackBob(kind){
-  const raw=atob(bobMeshes[kind])
+function unpackBob(kind,registry=bobMeshes){
+  const raw=atob(registry[kind])
   const read=i=>raw.charCodeAt(i*2)|(raw.charCodeAt(i*2+1)<<8)
   const count=read(0),points=[],edges=[],faces=[]
   let i=2
@@ -116,6 +116,10 @@ function makeProjector(surface,glow){
       const {faces,edges}=unpackBob(kind)
       for(const face of faces)g.face(face,.75)
       for(const edge of edges)g.line(edge,.78)
+    }else if(Object.hasOwn(namedMeshes,kind)&&kind!=='pyramid'){
+      const {faces,edges}=unpackBob(kind,namedMeshes)
+      for(const f of faces)g.face(f,.75)
+      for(const e of edges)g.line(e,.78)
     }else if(kind && typeof kind==='object'){
       const {vertices,faces=[],edges=[]}=kind
       const lo=[Infinity,Infinity,Infinity],hi=lo.map(v=>-v)

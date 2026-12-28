@@ -87,17 +87,18 @@ for(const [id,s] of Object.entries(studies)){
  }
 }
 // Общая для обоих языков упакованная геометрия работает и с file://.
-const meshes={}
+const meshes={},namedMeshes={},landmarks=JSON.parse(fs.readFileSync('src/bob/landmarks.json','utf8'))
 for(const {id,geometry} of items){
- if(geometry!=='bob:'+id)continue
+ if(geometry!=='bob:'+id && landmarks[id]!==geometry)continue
  const bytes=fs.readFileSync('assets/models/'+id+'.mesh')
  const vertices=bytes.readUInt16LE(0),faces=bytes.readUInt16LE(2)
  assert(vertices>=4&&vertices<32768&&faces>=4&&bytes.length===4+6*(vertices+faces),id+' — неверный размер модели')
  for(let i=4+6*vertices;i<bytes.length;i+=2)assert((bytes.readUInt16LE(i)&32767)<vertices,id+' — индекс вершины')
- meshes[geometry]=bytes.toString('base64')
+ const registry=landmarks[id]?namedMeshes:meshes
+ registry[geometry]=bytes.toString('base64')
 }
-save('models.js','const bobMeshes='+JSON.stringify(meshes)+';')
-console.log('Bob',Object.keys(meshes).length)
+save('models.js','const bobMeshes='+JSON.stringify(meshes)+';const namedMeshes='+JSON.stringify(namedMeshes)+';')
+console.log('Bob',Object.keys(meshes).length+Object.keys(namedMeshes).length)
 save('data.js','const archive='+JSON.stringify({chapters,items,photos,edges,books,romanIds,en,pairs,studies,details,groups,plates})+';')
 save('app.js',['i18n.js','pantheon.js','monuments.js','ancient.js','colosseum.js','roman-models.js','hologram.js','chronology.js','graph.js','inspection.js'].map(f=>read(f).replace('export function','function')).join('\n')+'\n'+read('app.js').replace(/^import .*$/m,''))
 save('.nojekyll','')

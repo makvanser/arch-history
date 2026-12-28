@@ -1,7 +1,7 @@
 // Перевод параметрических описаний в Bob Pipe. Только Bob создаёт полигональные поверхности.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
 const {execFileSync}=require('node:child_process')
-const ids=require('./ids.json')
+const ids=require('./ids.json'),landmarks=require('./landmarks.json')
 process.chdir(path.resolve(__dirname,'../..'))
 const bob=process.env.BOB_BIN||path.resolve('qa/bob/bob-windows-x86_64.exe')
 const work='qa/bob/work'
@@ -16,9 +16,9 @@ function compile(i,recipe){
   assert(w>0&&d>0&&h>0,'box '+[x,y,z,w,d,h])
   add('box('+[w,d,h].map(num)+','+pos(x,y,z+h/2)+',rot='+point(0,0,rz)+')')
  }
- function cone(x,y,z,r,t,h,n=12){
+ function cone(x,y,z,r,t,h,n=12,angle=n===4?45:0){
   assert(h>0&&r>=0&&t>=0&&r+t>0,'cone '+[x,y,z,r,t,h])
-  add('cone('+[r,t,h].map(num)+',segs='+n+','+pos(x,y,z+h/2)+(n===4?',rot=(0,0,45)':'')+')')
+  add('cone('+[r,t,h].map(num)+',segs='+n+','+pos(x,y,z+h/2)+(angle?',rot=(0,0,'+num(angle)+')':'')+')')
  }
  const cyl=(x,y,z,r,h,n=12)=>cone(x,y,z,r,r,h,n)
  function beam(x,y,z,u,v,w,r,n=6){
@@ -54,7 +54,13 @@ function compile(i,recipe){
  function crossPoly(pts,x,w){
   add('extrude2d(['+pts.map(p=>point(...p)).join(',')+'],'+num(w)+') | rot(90,0,0,origin=(0,0,0)) | rot(0,0,90,origin=(0,0,0)) | move'+point(x,0,0))
  }
- recipe(i,{crossPoly,pane,box,cyl,cone,beam,ball,roof,crossRoof,arch,ring,poly})
+ function cutWell(x,y,z,r,h){
+  lines[lines.length-1]+=' | cut(cyl('+num(r)+','+num(h)+',segs=14,'+pos(x,y,z+h/2)+'))'
+ }
+ function loft(sections){
+  add('loft(['+sections.map(row=>'['+row.map(p=>point(...p)).join(',')+']').join(',')+'])')
+ }
+ recipe(i,{loft,cutWell,crossPoly,pane,box,cyl,cone,beam,ball,roof,crossRoof,arch,ring,poly})
  assert(lines.length,'empty '+ids[i])
  return lines.join('\n')+'\n'
 }
@@ -98,23 +104,35 @@ function pack(stl){
  return out
 }
 function build(i,recipe){
- const id=ids[i],stem=work+'/'+id
+ const id=ids[i]||i,stem=work+'/'+id
  const script=compile(i,recipe)
  fs.writeFileSync(stem+'.pipe',script)
  execFileSync(bob,['eval',stem+'.pipe','--scene','-q','--out',stem+'.stl'],{timeout:20000,windowsHide:true})
  const data=pack(fs.readFileSync(stem+'.stl'))
  fs.writeFileSync('assets/models/'+id+'.mesh',data)
+ if(landmarks[id])return
  const file='src/objects/'+id+'.json',d=JSON.parse(fs.readFileSync(file))
  assert(d.id===id&&(d.geometry===null||d.geometry==='bob:'+id))
  d.geometry='bob:'+id
  fs.writeFileSync(file,JSON.stringify(d,null,2)+'\n')
  console.log(id,script.trim().split('\n').length,data.readUInt16LE(2),data.length)
 }
+function recipeFor(i){
+ if(i===132)return require('./bear-run.cjs')
+ if(i===153)return require('./vienna.cjs')
+ if(i===88||i===95)return require('./americas.cjs')
+ if(['mesopotamia','assyria',23,24].includes(i))return require('./near-east.cjs')
+ if(i==='aqueduct'||i==='byzantine'||i==='giza'||i==='renaissance')return require('./'+i+'.cjs')
+ if(i==='egyptian-temple'||i<55||i===160||i===63)return require('./ancient.cjs')
+ if(i==='japan'||i<107||i===108)return require('./middle.cjs')
+ if([112,113,114,119,120,123].includes(i))return require('./nineteenth.cjs')
+ return require('./modern.cjs')
+}
 if(require.main===module){
- for(let i=0;i<ids.length;i++){
-  if(process.argv.length>2&&!process.argv.slice(2).includes(ids[i]))continue
-  try{build(i,require(i<55||i===160?'./ancient.cjs':i<107?'./middle.cjs':'./modern.cjs'))}
-  catch(e){console.error(ids[i],e.stack);process.exitCode=1}
+ for(const i of [...Object.keys(landmarks),...ids.keys()]){
+  if(process.argv.length>2&&!process.argv.slice(2).includes(ids[i]||i))continue
+  try{build(i,recipeFor(i))}
+  catch(e){console.error(ids[i]||i,e.stack);process.exitCode=1}
  }
 }
-module.exports={compile,pack}
+module.exports={compile,pack,recipeFor}

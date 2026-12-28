@@ -6,7 +6,6 @@ const english=(['en','ru'].includes(langCode)?langCode:['en','ru'].includes(reme
 const tr=(ru,en)=>english?en:ru
 const atlasName=tr('История архитектуры','History of Architecture')
 const uiEN={
- 'Участвовать':'Contribute','Участвовать в проекте':'Contribute to the atlas',
  'История архитектуры':atlasName,'К началу':'Back to the start','Поиск':'Search','Поиск по атласу':'Search the atlas','Каталог':'Catalogue','Об атласе':'About',
  'Весь граф':'Full graph','Трёхмерный граф':'3D graph','Вращайте стрелками. Клавиши плюс и минус меняют масштаб. Для выбора темы откройте каталог.':'Use arrow keys to orbit and plus or minus to zoom. Select a topic in the catalogue.',
  'Вращать автоматически':'Auto rotate','Приблизить':'Zoom in','Отдалить':'Zoom out','Вернуть ракурс':'Reset view','Развернуть граф':'Expand graph',
@@ -382,33 +381,15 @@ function makeMonument(g, kind) {
         [x-sign*0.043,0.62,z+dz+0.025],[x-sign*0.043,0.33,z+dz+0.025]],0.76);
     }
   } else if (kind==='pyramid') {
-    pyramid(-0.38,0,-0.18,1.16,0.74);
-    pyramid(0.57,0,0.245,0.73,0.51);
-    pyramid(0.64,0,-0.49,0.45,0.31);
-    for(let i=0;i<3;i++) pyramid(0.31+i*0.17,0,0.76,0.139,0.09);
+    const {faces,edges}=unpackBob(kind,namedMeshes)
+    // Вершина Хуфу северо-восточнее центра общей рамки.
+    const main=p=>p[0]>0 && p[2]<-.36 && p[1]>.28
+    for(const f of faces) face(f,f.some(main)?1.3:.65)
+    for(const e of edges) line(e,e.some(main)?1.55:.73)
   } else if (kind==='dome') {
-    box(0,0,0,1.55,0.044,0.95);
-    box(-0.33,0.044,0,0.9,0.49,0.64);
-    roof(-0.33,0.535,0,0.92,0.69,0.16);
-    box(-0.58,0.04,0.38,0.26,1.06,0.255);
-    for(const y of [0.29,0.55,0.79,0.98,1.1]) box(-0.58,y,0.38,0.284,0.032,0.279);
-    for(const y of [0.32,0.58,0.82]) window(-0.58,y,0.51,0.083,0.14,true);
-    for(const x of [-0.39,-0.23,-0.07]) window(x,0.22,0.322,0.076,0.208,true);
-    round(0.37,0,[[0.044,0.39],[0.51,0.39],[0.55,0.40],[0.72,0.37]],8,1);
-    round(0.37,0,[[0.72,0.39],[0.83,0.365],[0.97,0.306],[1.08,0.226],
-      [1.18,0.128],[1.235,0.071]],8,1);
-    round(0.37,0,[[1.235,0.077],[1.27,0.073],[1.36,0.052],[1.389,0.071],
-      [1.47,0.006]],8,1);
-    line([[0.37,1.47,0],[0.37,1.56,0]],1.28);
-    for(let i=0;i<8;i++) {
-      const a=i*Math.PI/4, points=[];
-      for(let j=0;j<17;j++) {
-        const t=j*Math.PI/8;
-        const offset=Math.cos(t)*0.052, y=0.635+Math.sin(t)*0.047, r=0.356;
-        points.push([0.37+r*Math.cos(a)-offset*Math.sin(a),y,r*Math.sin(a)+offset*Math.cos(a)]);
-      }
-      line(points,1.05);
-    }
+    const {faces,edges}=unpackBob(kind,namedMeshes)
+    for(const f of faces) face(f,.75)
+    for(const e of edges) line(e,.78)
   } else if (kind==='pagoda') {
     for(let i=0;i<3;i++) box(0,i*0.045,0,1.13-i*0.11,0.045,0.95-i*0.09);
     for(let i=0;i<5;i++) {
@@ -1231,8 +1212,8 @@ function makeRoman(g,kind) {
 
 
 // Координаты хранятся в долях общей габаритной длины. Загрузка только видимых макетов.
-function unpackBob(kind){
-  const raw=atob(bobMeshes[kind])
+function unpackBob(kind,registry=bobMeshes){
+  const raw=atob(registry[kind])
   const read=i=>raw.charCodeAt(i*2)|(raw.charCodeAt(i*2+1)<<8)
   const count=read(0),points=[],edges=[],faces=[]
   let i=2
@@ -1348,6 +1329,10 @@ function makeProjector(surface,glow){
       const {faces,edges}=unpackBob(kind)
       for(const face of faces)g.face(face,.75)
       for(const edge of edges)g.line(edge,.78)
+    }else if(Object.hasOwn(namedMeshes,kind)&&kind!=='pyramid'){
+      const {faces,edges}=unpackBob(kind,namedMeshes)
+      for(const f of faces)g.face(f,.75)
+      for(const e of edges)g.line(e,.78)
     }else if(kind && typeof kind==='object'){
       const {vertices,faces=[],edges=[]}=kind
       const lo=[Infinity,Infinity,Infinity],hi=lo.map(v=>-v)

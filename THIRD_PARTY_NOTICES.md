@@ -8,7 +8,7 @@ Images were prepared for web display (including resizing and WebP conversion whe
 
 Некоторые изображения памятников могут подпадать под дополнительные правила охраны культурного наследия или авторских прав на архитектурные произведения. A photographic license does not necessarily clear rights in the depicted building or all local heritage restrictions. The source pages for the Colosseum and Baths of Caracalla, for example, disclose Italian cultural-heritage notices; see [Article 108 of the Italian cultural heritage code](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=108&atto.codiceRedazionale=004G0066&atto.dataPubblicazioneGazzetta=2004-02-24). No new grant of those permissions is asserted here.
 
-## Image credits (273 files)
+## Image credits (369 files)
 
 | File | Creator / credit | Original source | License or status |
 | --- | --- | --- | --- |
@@ -300,3 +300,99 @@ For the exact project license scope see [LICENSE-CONTENT.md](LICENSE-CONTENT.md)
 | `assets/photos/inca-study-detail.webp` | bobistraveling | [Source](https://commons.wikimedia.org/wiki/File:218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | `assets/photos/empire-archive-plan.jpg` | Anonymous engraver · Paris Musées / Musée Carnavalet – Histoire de Paris | [Source](https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/plans-et-elevations-de-l-arc-de-triomphe) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `assets/photos/byzantine-plan-section.webp` | Wilhelm Lübke / Max Semrau, 1908; two scans assembled for Atlas | [Plan](https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Grundriss.jpg), [Section](https://commons.wikimedia.org/wiki/File:Hagia-Sophia-Laengsschnitt.jpg) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `assets/photos/jericho-tower.webp` | Reinhard Dietrich | [Source](https://commons.wikimedia.org/wiki/File:Tower_of_Jericho.jpg) | PD |
+| `assets/photos/catalhoyuk.webp` | Drgulcu | [Source](https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk_kaz%C4%B1_alan%C4%B1.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/banpo.webp` | Will Clayton | [Source](https://commons.wikimedia.org/wiki/File:Banpo_Neolithic_Village_(4535396415).jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `assets/photos/carnac.webp` | Andy Hay | [Source](https://commons.wikimedia.org/wiki/File:M%C3%A9nec_alignements,_Carnac_(17339234049).jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `assets/photos/uruk-white-temple.webp` | tobeytravels | [Source](https://commons.wikimedia.org/wiki/File:White_Temple_ziggurat_in_Uruk.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `assets/photos/newgrange.webp` | David Brossard | [Source](https://commons.wikimedia.org/wiki/File:Newgrange_mound_tomb.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `assets/photos/skara-brae.webp` | Wknight94 | [Source](https://commons.wikimedia.org/wiki/File:Skara_Brae_house_1.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/mastaba-ti.webp` | Neithsabes | [Source](https://commons.wikimedia.org/wiki/File:Mastaba_Ti.jpg) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `assets/photos/gonur-depe.webp` | Allan Mustard | [Source](https://commons.wikimedia.org/wiki/File:Margush-panorama.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/photos/mentuhotep-temple.webp` | Markh | [Source](https://commons.wikimedia.org/wiki/File:Mentuhotep_Deir_el-Bahri.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/el-lahun.webp` | Markh | [Source](https://commons.wikimedia.org/wiki/File:Pyramid_at_Lahun.jpg) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `assets/photos/beni-hasan-khnumhotep.webp` | Roland Unger | [Source](https://commons.wikimedia.org/wiki/File:BeniHasanKhnumhotep.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/mari-palace.webp` | Heretiq | [Source](https://commons.wikimedia.org/wiki/File:Mari-Zimri_Lim_Palace.jpg) | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) |
+| `assets/photos/ugarit-palace.webp` | Dosseman | [Source](https://commons.wikimedia.org/wiki/File:Ugarit_Royal_Palace_main_courtyard_3908.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/photos/hattusa-temple-wall.webp` | Rita1234 | [Source](https://commons.wikimedia.org/wiki/File:Hattusa_Lower_city_great_temple.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/amarna-aten-temple.webp` | The Metropolitan Museum of Art | [Source](https://commons.wikimedia.org/wiki/File:Talatat_with_Offerings_in_the_Temple_MET_21.9.8_EGDP012940.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `assets/photos/erebuni-fortress.webp` | Heretiq | [Source](https://commons.wikimedia.org/wiki/File:Erebuni.jpg) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `assets/photos/olympia-heraion.webp` | Imehling | [Source](https://commons.wikimedia.org/wiki/File:Olympia_-_Hera_Temple.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/paestum-hera1.webp` | Berthold Werner | [Source](https://commons.wikimedia.org/wiki/File:Paestum_BW_2013-05-17_15-08-53.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/marib-dam.webp` | Ljuba brank | [Source](https://commons.wikimedia.org/wiki/File:083_stari_jez.jpg) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `assets/photos/hephaisteion.webp` | Yair Haklai | [Source](https://commons.wikimedia.org/wiki/File:Temple_of_Hephaestus-Athens.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/paestum-hera2.webp` | Berthold Werner | [Source](https://commons.wikimedia.org/wiki/File:Paestum_BW_2013-05-17_15-01-57.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/olympia-zeus.webp` | Fred Martin Kaaby | [Source](https://commons.wikimedia.org/wiki/File:Temple_of_Zeus,_Olympia.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/athena-nike.webp` | George E. Koronaios | [Source](https://commons.wikimedia.org/wiki/File:The_Temple_of_Athena_Nike_on_the_Acropolis_of_Athens_on_13_February_2019.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `assets/photos/bassae-apollo.webp` | Mark Landon | [Source](https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_Bassae_1982.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `assets/photos/priene-city.webp` | Christopher de Lisle | [Source](https://commons.wikimedia.org/wiki/File:Priene_ruins.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/photos/ephesus-artemision.webp` | Carole Raddato | [Source](https://commons.wikimedia.org/wiki/File:Temple_of_Artemis,_Ephesus,_Turkey_1239.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `assets/photos/didyma-apollo.webp` | Bernard Gagnon | [Source](https://commons.wikimedia.org/wiki/File:Temple_of_Apollo,_Didyma_-_Adyton.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/nisa-round-hall.webp` | Carole Raddato (Following Hadrian) | [Source](https://commons.wikimedia.org/wiki/File:Overview_of_the_Central_Complex_of_Old_Nisa,_Nisa,_Turkmenistan_-_54449046916.jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| `assets/photos/edfu-horus-temple.webp` | Alchemica | [Source](https://commons.wikimedia.org/wiki/File:Edfu-pylon.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/kom-ombo.webp` | Mmelouk | [Source](https://commons.wikimedia.org/wiki/File:Kom_Ombo_temple_columns.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/photos/dendera.webp` | Hamerani | [Source](https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_at_Dendera_(2).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/photos/jericho-tower-section.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/catalhoyuk-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/banpo-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/carnac-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/uruk-white-temple-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/newgrange-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/skara-brae-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/mastaba-ti-diagram.webp` | ArchHistory; Roman Eisele (Aristeas) | [Source](https://commons.wikimedia.org/wiki/File:Saqqara,_mastaba_of_Ti,_floor_plan.svg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/photos/gonur-depe-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/mentuhotep-diagram.webp` | ArchHistory | [Source](https://commons.wikimedia.org/wiki/File:Mentuhotep-Tempel-Plan.JPG) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/el-lahun-diagram.webp` | ArchHistory | [Source](https://etana.org/sites/default/files/coretexts/15251.pdf#page=64) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/beni-hasan-diagram.webp` | ArchHistory | [Source](https://isac-idb-static.uchicago.edu/multimedia/2356/newberry_beni_hasan_1_1893.pdf#page=112) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/mari-palace-diagram.webp` | ArchHistory / Zunkir | [Source](https://commons.wikimedia.org/wiki/File:Palais_royal_de_Mari_plan_ZL.png) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/photos/ugarit-palace-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/hattusa-temple-wall-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/amarna-diagram.webp` | ArchHistory | [Source](https://www.amarnaproject.com/wp-content/uploads/Great-Aten-Temple-Autumn-2022.pdf#page=4) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/erebuni-fortress-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/olympia-heraion-diagram.webp` | ArchHistory | [Source](https://commons.wikimedia.org/wiki/File:Plan_of_the_Heraeum.png) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/paestum-hera1-diagram.webp` | ArchHistory | [Source](https://upload.wikimedia.org/wikipedia/commons/c/c9/A_handbook_of_Greek_archaeology_%28IA_cu31924032720017%29.pdf#page=141) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/marib-dam-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/hephaisteion-diagram.webp` | ArchHistory | [Source](https://www.ascsa.edu.gr/uploads/media/oa_ebooks/oa_hesperia_supplements/HS5.pdf#page=36) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/paestum-hera2-diagram.webp` | ArchHistory | [Source](https://upload.wikimedia.org/wikipedia/commons/c/c9/A_handbook_of_Greek_archaeology_%28IA_cu31924032720017%29.pdf#page=142) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/olympia-zeus-diagram.webp` | ArchHistory | [Source](https://perseus-aa.github.io/items/aa_294.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/athena-nike-diagram.webp` | ArchHistory | [Source](https://perseus-aa.github.io/items/aa_81.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/bassae-apollo-diagram.webp` | ArchHistory | [Source](https://apollotemple.ilia-olympia.org/wp-content/uploads/2024/03/THETEMPLEOFAPOLLOATTHEARCADIANBASSAI.pdf#page=55) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/priene-city-diagram.webp` | ArchHistory | [Source](https://www.dainst.org/fileadmin/Media/Publikationen__PDFs_/DAI_Zentrale_Clusterbroschuere_Menschen__Kulturen__Traditionen.pdf#page=58) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/ephesus-artemision-diagram.webp` | ArchHistory | [Source](https://austriaca.at/0xc1aa5572%200x001669c5.pdf#page=1) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/didyma-apollo-diagram.webp` | ArchHistory | [Source](https://publications.dainst.org/books/dai/catalog/view/754/3118/5983#page=68) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/nisa-round-hall-diagram.webp` | ArchHistory | [Source](https://github.com/makvanser/arch-history) | © |
+| `assets/photos/edfu-diagram.webp` | ArchHistory; Wellcome Collection | [Source](https://commons.wikimedia.org/wiki/File:Plan_of_the_Temple_of_Horus_at_Edfu,_Egypt_Wellcome_M0002875.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/kom-ombo-diagram.webp` | ArchHistory | [Source](https://www-griffith.ames.ox.ac.uk/topbib/pdf/pm6.pdf#page=198) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/dendera-diagram.webp` | ArchHistory | [Source](https://www.griffith.ox.ac.uk/topbib/pdf/pm6.pdf#page=62) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/jericho-tower-section.png` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/catalhoyuk-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/banpo-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/carnac-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/uruk-white-temple-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/newgrange-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/skara-brae-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/mastaba-ti-diagram.webp` | ArchHistory; Roman Eisele (Aristeas) | [Source](https://commons.wikimedia.org/wiki/File:Saqqara,_mastaba_of_Ti,_floor_plan.svg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/plates/gonur-depe-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/mentuhotep-diagram.webp` | ArchHistory | [Source](https://commons.wikimedia.org/wiki/File:Mentuhotep-Tempel-Plan.JPG) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/el-lahun-diagram.webp` | ArchHistory | [Source](https://etana.org/sites/default/files/coretexts/15251.pdf#page=64) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/beni-hasan-diagram.webp` | ArchHistory | [Source](https://isac-idb-static.uchicago.edu/multimedia/2356/newberry_beni_hasan_1_1893.pdf#page=112) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/mari-palace-diagram.webp` | ArchHistory / Zunkir | Original analytical illustration (see associated object record) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/plates/ugarit-palace-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/hattusa-temple-wall-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/amarna-diagram.webp` | ArchHistory | [Source](https://www.amarnaproject.com/wp-content/uploads/Great-Aten-Temple-Autumn-2022.pdf#page=4) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/erebuni-fortress-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/olympia-heraion-diagram.webp` | ArchHistory | [Source](https://commons.wikimedia.org/wiki/File:Plan_of_the_Heraeum.png) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/paestum-hera1-diagram.webp` | ArchHistory | [Source](https://upload.wikimedia.org/wikipedia/commons/c/c9/A_handbook_of_Greek_archaeology_%28IA_cu31924032720017%29.pdf#page=141) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/marib-dam-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/hephaisteion-diagram.webp` | ArchHistory | [Source](https://www.ascsa.edu.gr/uploads/media/oa_ebooks/oa_hesperia_supplements/HS5.pdf#page=36) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/paestum-hera2-diagram.webp` | ArchHistory | [Source](https://upload.wikimedia.org/wikipedia/commons/c/c9/A_handbook_of_Greek_archaeology_%28IA_cu31924032720017%29.pdf#page=142) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/olympia-zeus-diagram.webp` | ArchHistory | [Source](https://perseus-aa.github.io/items/aa_294.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/athena-nike-diagram.webp` | ArchHistory | [Source](https://perseus-aa.github.io/items/aa_81.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/bassae-apollo-diagram.webp` | ArchHistory | [Source](https://apollotemple.ilia-olympia.org/wp-content/uploads/2024/03/THETEMPLEOFAPOLLOATTHEARCADIANBASSAI.pdf#page=55) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/priene-city-diagram.webp` | ArchHistory | [Source](https://www.dainst.org/fileadmin/Media/Publikationen__PDFs_/DAI_Zentrale_Clusterbroschuere_Menschen__Kulturen__Traditionen.pdf#page=58) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/ephesus-artemision-diagram.webp` | ArchHistory | [Source](https://austriaca.at/0xc1aa5572%200x001669c5.pdf#page=1) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/didyma-apollo-diagram.webp` | ArchHistory | [Source](https://publications.dainst.org/books/dai/catalog/view/754/3118/5983#page=68) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/nisa-round-hall-diagram.webp` | ArchHistory | Original analytical illustration (see associated object record) | © |
+| `assets/plates/edfu-diagram.webp` | ArchHistory; Wellcome Collection | [Source](https://commons.wikimedia.org/wiki/File:Plan_of_the_Temple_of_Horus_at_Edfu,_Egypt_Wellcome_M0002875.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/kom-ombo-diagram.webp` | ArchHistory | [Source](https://www-griffith.ames.ox.ac.uk/topbib/pdf/pm6.pdf#page=198) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/dendera-diagram.webp` | ArchHistory | [Source](https://www.griffith.ox.ac.uk/topbib/pdf/pm6.pdf#page=62) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
