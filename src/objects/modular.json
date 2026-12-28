@@ -14,7 +14,7 @@
     "example": "Хабитат-67",
     "place": "Монреаль, Канада",
     "description": "Моше Сафди предложил для Всемирной выставки плотную жилую застройку с частными садами. Ступенчатое расположение квартир открыло виды на реку Святого Лаврентия.",
-    "innovation": "Из 365 готовых железобетонных блоков собрали 158 квартир. За счёт сдвига объёмов крыша нижнего блока становится террасой верхнего жилища.",
+    "innovation": "Из сборных железобетонных коробок сформировали 158 первоначальных квартир. В проектном архиве указано 365 строительных модулей, в техническом отчёте Expo 67 — 354 сборные коробки; эти числа различаются в источниках. Кровля нижнего объёма становится террасой другого жилища.",
     "history": "Моше Сафди разработал жилой комплекс для выставки Expo 67 в Монреале как эксперимент по объединению плотности многоквартирного дома с качествами индивидуального жилища.",
     "structure": "Сборные железобетонные коробки сгруппированы со смещениями, так что кровля одного модуля может стать террасой другого. Несколько модулей образуют одну квартиру; доступ организован через пешеходные галереи. Комплекс демонстрирует как возможности пространственного модульного строительства, так и его сложность."
   },
@@ -25,7 +25,7 @@
     "example": "Habitat 67",
     "place": "Montreal, Canada",
     "description": "Moshe Safdie proposed high-density housing with private gardens for the World’s Fair. The stepped arrangement of the flats opened up views of the St Lawrence River.",
-    "innovation": "Builders assembled 158 flats from 365 precast reinforced concrete units. Offsetting the units turns the roof of one into a terrace for the dwelling above.",
+    "innovation": "Precast concrete boxes formed 158 original dwellings. The architectural archive gives 365 construction modules, whereas the Expo 67 engineering survey records 354 precast boxes; the sources use different counts. The roof of a lower volume becomes another dwelling’s terrace.",
     "history": "Moshe Safdie developed the housing complex for Expo 67 in Montreal as an experiment combining apartment-building density with qualities of individual houses.",
     "structure": "Precast concrete boxes are arranged with offsets, so the roof of one module can become a terrace for another. Several modules may form one apartment; pedestrian galleries provide access. The complex demonstrates both the spatial possibilities and complexity of modular construction."
   },
@@ -72,5 +72,113 @@
     "Моше Сафди",
     "Moshe Safdie"
   ],
-  "secondary": "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1"
+  "secondary": "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1",
+  "study": {
+    "original": "Habitat 67",
+    "architect": [
+      "Моше Сафди; совместно с David, Barott & Boulva",
+      "Moshe Safdie, with David, Barott & Boulva"
+    ],
+    "date": [
+      "1964–1967, открыт к Expo 67",
+      "1964–1967, opened for Expo 67"
+    ],
+    "era": [
+      "Послевоенный модернизм, 1960-е годы",
+      "Postwar modernism, 1960s"
+    ],
+    "style": [
+      "Экспериментальное пространственно-модульное жильё, брутализм",
+      "Experimental spatial modular housing, Brutalism"
+    ],
+    "type": [
+      "Жилой комплекс из объёмных сборных железобетонных элементов",
+      "Residential complex assembled from volumetric precast concrete elements"
+    ],
+    "intro": [
+      "Хабитат-67 построен на искусственном полуострове Сите-дю-Авр напротив Старого порта Монреаля. Вместо привычной многоэтажной плиты Моше Сафди предложил пространственное объединение квартир, где высокая плотность сочетается с индивидуальными входами, собственными открытыми площадками и видами на реку. С жилой улицы можно попасть к дверям на разных высотах. Архитектура здесь напоминает поселение на склоне, хотя рельеф создан самими строительными элементами.",
+      "Habitat 67 occupies Cité du Havre, an artificial peninsula opposite Montreal’s Old Port. Rather than another apartment slab, Moshe Safdie proposed a spatial neighbourhood that combines urban density with private entrances, personal outdoor spaces and river views. Elevated residential routes lead to front doors on different levels. The resulting architecture evokes a hillside settlement, although the apparent terrain is created by the building elements themselves."
+    ],
+    "history": [
+      "Концепция выросла из дипломной работы Сафди в Университете Макгилла о трёхмерной системе сборного жилья. В 1963 году его пригласили разработать проект для всемирной выставки; первоначальная программа была значительно шире реализованного комплекса. После сокращения замысла строительство началось в 1965 году, к выставке 1967 года объект открыли для посетителей. После Expo он остался жилым. Опыт оказался убедительным архитектурно, но техническая сложность и стоимость не позволили напрямую превратить этот эксперимент в массовое бюджетное жильё.",
+      "The concept grew out of Safdie’s architectural thesis at McGill University on three-dimensional prefabricated housing. Invited in 1963 to develop the idea for the World Exposition, he originally envisaged a much larger programme than the completed development. A reduced scheme entered construction in 1965 and opened for the 1967 fair. It remained in residential use afterwards. The experiment demonstrated architectural possibilities, but its technical complexity and cost prevented a straightforward translation into mass affordable housing."
+    ],
+    "composition": [
+      "Ансамбль достигает двенадцати этажей и организован как вытянутые ступенчатые группы. Технический отчёт Expo приводит размеры типовой коробки 38 футов 6 дюймов на 17 футов 6 дюймов, высота 10 футов (приблизительно 11,73 × 5,33 × 3,05 м). При сдвиге и соединении нескольких коробок получаются разные планы квартир; исходные 158 жилищ включали пятнадцать типов, от одной до четырёх спален. Кровли нижних элементов используются как открытые террасы. Три ядра вертикальных коммуникаций обслуживают пешеходные улицы на разных уровнях; лифты останавливаются через четыре этажа, от улиц к жилищам ведут локальные лестницы и проходы. Так планировочная вариативность не требует отдельного типа опалубки для каждой квартиры.",
+      "The complex rises to twelve storeys in elongated, stepped clusters. The Expo engineering survey records a typical box as 38 feet 6 inches by 17 feet 6 inches, 10 feet high (approximately 11.73 × 5.33 × 3.05 m). Combining and offsetting boxes yields different apartment layouts. The original 158 dwellings comprised fifteen types with one to four bedrooms. Lower roofs become outdoor terraces. Three vertical circulation cores serve pedestrian streets at different levels; lifts stop at four-storey intervals and local stairs and passages reach individual homes. Variations in apartment plans therefore do not require a unique mould for every dwelling."
+    ],
+    "materials": [
+      "Модули отливали в повторяемой опалубке из железобетона. На производственной площадке коробки получали окна, часть инженерных систем, готовые элементы кухни и санузла; затем их поднимали краном на проектное место. Это не набор свободно стоящих контейнеров: железобетонные объёмы, ядра и переходы образуют взаимосвязанную несущую систему. Для соединений применяли предварительное напряжение, высокопрочные стержни, тросы и сварку. Благодаря передаче усилий между элементами возможны смещения и консоли, но их точная работа зависит от конкретной схемы сборки.",
+      "The reinforced concrete boxes were cast using reusable moulds. Windows, portions of building services and prefabricated kitchen and bathroom components were fitted during production before cranes placed the boxes in their final positions. This is not a collection of independent containers: concrete volumes, cores and connecting walkways form an interdependent structural system. Post-tensioning, high-strength rods, cables and welded connections tie the elements together. The resulting continuity enables offsets and cantilevers, whose behaviour depends on the actual assembly arrangement."
+    ],
+    "features": [
+      "Внешний рисунок фасада возникает не из декоративной сетки, а из чередования выступающих коробок, пустот, теней, окон и террас. Одна и та же единица сборки становится различными по положению частями жилища. В отличие от обычного коридорного дома, приподнятые жилые улицы объединяют пути доступа и места общения. У каждой квартиры есть собственная открытая площадка, поэтому плотность не означает одинаковые изолированные жилища. При изучении планов важно отличать число строительных элементов от числа квартир и уровней.",
+      "The façade derives its pattern not from an ornamental grid but from projecting boxes, voids, shadows, windows and terraces. One repeatable component plays different spatial roles according to its position. Unlike a conventional corridor block, raised residential streets combine access routes with opportunities for encounters. Each dwelling has a private outdoor space, so density does not require identical isolated units. When reading plans, distinguish the number of construction elements from the number of apartments and occupied levels."
+    ],
+    "impact": [
+      "Проект стал ориентиром для исследований объёмной индустриализации, жилых мегаструктур и террасного жилья. Он показывает разницу между типовым модулем и типовым домом: стандартный элемент может создавать множество пространственных комбинаций. Однако повторяемость коробок сама по себе не гарантирует экономичность, если соединения и инженерные трассы сложны. В 2009 году комплекс получил охранный статус в Квебеке. Сопоставьте его с капсульной башней Накагин: у Сафди коробки являются частью постоянной взаимосвязанной системы, тогда как идея Курокавы предусматривала заменяемые капсулы.",
+      "The project became a precedent for volumetric industrialisation, residential megastructures and terraced housing. It distinguishes a standard component from a standard house: repetition can produce many spatial combinations. Yet repeating boxes alone does not guarantee economy if their connections and services are complex. The development received heritage designation in Quebec in 2009. Compare it with Nakagin Capsule Tower: Safdie’s boxes form a permanent interdependent assembly, whereas Kurokawa envisaged replaceable capsules."
+    ],
+    "fact": [
+      "В источниках расходятся числа модулей: архив Сафди и страница его бюро указывают 365 строительных модулей; федеральный технический отчёт об Expo и реестр топонимов Квебека фиксируют 354 сборные коробки. В атласе показана условная схема, основанная на первом подсчёте, а не точная раскладка существующих квартир. Причина различия подсчётов в использованных источниках не установлена.",
+      "The sources disagree on module counts: Safdie’s archive and practice describe 365 construction modules; the federal Expo engineering survey and Quebec’s toponymic record specify 354 precast boxes. The atlas shows a schematic assembly based on the former count, not a surveyed arrangement of the existing apartments. The reason for the differing counts is not established in these sources."
+    ],
+    "key": [
+      [
+        "12 этажей, ступенчатые группы и частные террасы.",
+        "158 первоначальных квартир, 15 типовых планировок.",
+        "Габарит стандартной коробки около 11,73 × 5,33 × 3,05 м.",
+        "Три ядра, приподнятые жилые улицы, локальные лестницы.",
+        "Объёмное заводское изготовление и сборка на площадке.",
+        "Постоянная связанная несущая система, не сменные капсулы."
+      ],
+      [
+        "Twelve storeys, stepped clusters and private terraces.",
+        "158 original dwellings in fifteen plan types.",
+        "Typical box approximately 11.73 × 5.33 × 3.05 m.",
+        "Three cores, elevated residential streets and local stairs.",
+        "Volumetric prefabrication and assembly on site.",
+        "Permanent interconnected structure, not replaceable capsules."
+      ]
+    ],
+    "sources": [
+      "https://www.safdiearchitects.com/projects/habitat-67",
+      "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1",
+      "https://publications.gc.ca/collections/collection_2019/isde-ised/id33/Id33-9-1969-eng.pdf#page=35",
+      "https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=98890&methode=consulter&type=bien",
+      "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=404656",
+      "https://ville.montreal.qc.ca/memoiresdesmontrealais/node/305",
+      "https://cac.mcgill.ca/moshesafdie/large/cac_habitat_67.pdf#page=11"
+    ],
+    "sourceTitles": {
+      "https://www.safdiearchitects.com/projects/habitat-67": [
+        "Safdie Architects: проект и пространственный принцип",
+        "Safdie Architects: project and spatial concept"
+      ],
+      "https://cac.mcgill.ca/moshesafdie/fullrecord.php?ID=10816&d=1": [
+        "Университет Макгилла: архив проекта, планы и разрезы",
+        "McGill University: project archive, plans and sections"
+      ],
+      "https://publications.gc.ca/collections/collection_2019/isde-ised/id33/Id33-9-1969-eng.pdf#page=35": [
+        "Федеральный технический отчёт Expo 67: габариты сборных элементов",
+        "Federal Expo 67 engineering survey: precast element dimensions"
+      ],
+      "https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=98890&methode=consulter&type=bien": [
+        "Реестр культурного наследия Квебека: история и охрана",
+        "Quebec cultural heritage register: history and designation"
+      ],
+      "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=404656": [
+        "Комиссия по топонимии Квебека: число коробок и квартир",
+        "Quebec toponymic commission: box and apartment counts"
+      ],
+      "https://ville.montreal.qc.ca/memoiresdesmontrealais/node/305": [
+        "Энциклопедия Монреаля: Expo 67 и история жилья",
+        "Montreal city encyclopedia: Expo 67 and housing history"
+      ],
+      "https://cac.mcgill.ca/moshesafdie/large/cac_habitat_67.pdf#page=11": [
+        "Архив Макгилла: проектные чертежи и сборочные схемы (внешняя ссылка)",
+        "McGill archive: design drawings and assembly diagrams (external link)"
+      ]
+    }
+  }
 }
