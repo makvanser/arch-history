@@ -2,7 +2,7 @@
 
 [← Contribution guide](../CONTRIBUTING.md)
 
-Arch History uses **Bob 1.3.2** for 169 packed schematic meshes, 32 inline analytical meshes, and JavaScript procedural geometry for 15 existing topics. Each model is educational and must correspond to the named monument or clearly identified part of it. Bob is a tool, not an image generator: a recipe builds deterministic 3D geometry from primitives and parameters.
+Arch History uses **Bob 1.3.2** for 169 packed schematic meshes, 42 inline analytical meshes, and JavaScript procedural geometry for 15 existing topics. Each model is educational and must correspond to the named monument or clearly identified part of it. Bob is a tool, not an image generator: a recipe builds deterministic 3D geometry from primitives and parameters.
 
 ## Recipe anatomy
 

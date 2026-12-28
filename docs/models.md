@@ -1,6 +1,6 @@
 # Atlas model pipeline
 
-The 216 cards use 15 procedural geometries, 169 packed Bob schematic meshes, and 32 inline analytical meshes. The inline geometry is embedded in object JSON and does not require Bob. These are educational models with approximate proportions and simplified surroundings, not surveyed or photogrammetric reconstructions. A city, ensemble, building type or technique may be represented by a clearly identified fragment.
+The 226 cards use 15 procedural geometries, 169 packed Bob schematic meshes, and 42 inline analytical meshes. The inline geometry is embedded in object JSON and does not require Bob. These are educational models with approximate proportions and simplified surroundings, not surveyed or photogrammetric reconstructions. A city, ensemble, building type or technique may be represented by a clearly identified fragment.
 
 For full modeling rules, see [3D model recipes](model-recipes.md); for sending work to the owner, see [Contributing](../CONTRIBUTING.md).
 

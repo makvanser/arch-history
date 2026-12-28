@@ -8,7 +8,7 @@ Images were prepared for web display (including resizing and WebP conversion whe
 
 Некоторые изображения памятников могут подпадать под дополнительные правила охраны культурного наследия или авторских прав на архитектурные произведения. A photographic license does not necessarily clear rights in the depicted building or all local heritage restrictions. The source pages for the Colosseum and Baths of Caracalla, for example, disclose Italian cultural-heritage notices; see [Article 108 of the Italian cultural heritage code](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=108&atto.codiceRedazionale=004G0066&atto.dataPubblicazioneGazzetta=2004-02-24). No new grant of those permissions is asserted here.
 
-## Image credits (369 files)
+## Image credits (400 files)
 
 | File | Creator / credit | Original source | License or status |
 | --- | --- | --- | --- |
@@ -396,3 +396,34 @@ For the exact project license scope see [LICENSE-CONTENT.md](LICENSE-CONTENT.md)
 | `assets/plates/edfu-diagram.webp` | ArchHistory; Wellcome Collection | [Source](https://commons.wikimedia.org/wiki/File:Plan_of_the_Temple_of_Horus_at_Edfu,_Egypt_Wellcome_M0002875.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `assets/plates/kom-ombo-diagram.webp` | ArchHistory | [Source](https://www-griffith.ames.ox.ac.uk/topbib/pdf/pm6.pdf#page=198) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `assets/plates/dendera-diagram.webp` | ArchHistory | [Source](https://www.griffith.ox.ac.uk/topbib/pdf/pm6.pdf#page=62) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/delphi-apollo.webp` | Helen Simonsson | [Source](https://commons.wikimedia.org/wiki/File:Delfi_Apollons_tempel.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/delphi-apollo-diagram.webp` | ArchHistory | [Source](https://didierlaroche.wixsite.com/delphes/blank-tvlg2) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/delphi-apollo-diagram.webp` | ArchHistory | [Source](https://didierlaroche.wixsite.com/delphes/blank-tvlg2) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/sounion-poseidon.webp` | Mathounette | [Source](https://commons.wikimedia.org/wiki/File:Temple_Pos%C3%A9idon.jpg) | [Public domain](https://commons.wikimedia.org/wiki/File:Temple_Pos%C3%A9idon.jpg#Licensing) |
+| `assets/photos/sounion-poseidon-diagram.webp` | ArchHistory | [Source](https://iiif.perseus.tufts.edu/iiif/3/1990.33.0349a/full/max/0/default.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/sounion-poseidon-diagram.webp` | ArchHistory | [Source](https://iiif.perseus.tufts.edu/iiif/3/1990.33.0349a/full/max/0/default.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/sounion-poseidon-cape.webp` | George E. Koronaios | [Source](https://commons.wikimedia.org/wiki/File:Cape_Sounion_and_the_Temple_of_Poseidon_on_June_9,_2018.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `assets/photos/miletus-city.webp` | Ken and Nyetta | [Source](https://commons.wikimedia.org/wiki/File:Remains_of_downtown_ancient_Miletus.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `assets/photos/miletus-city-diagram.webp` | ArchHistory; plan evidence: Armin von Gerkan / Wellcome Collection | [Source](https://commons.wikimedia.org/wiki/File:Plan_of_Miletus_in_A._Gerkan%27s_Griechische_Stadteanlagen_Wellcome_M0009549.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/miletus-city-diagram.webp` | ArchHistory; plan evidence: Armin von Gerkan / Wellcome Collection | [Source](https://commons.wikimedia.org/wiki/File:Plan_of_Miletus_in_A._Gerkan%27s_Griechische_Stadteanlagen_Wellcome_M0009549.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/athenian-agora.webp` | George E. Koronaios | [Source](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_archaeological_site_of_the_Ancient_Agora_from_the_Areopagus.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `assets/photos/athenian-agora-diagram.webp` | ArchHistory | [Source](https://www.ascsa.edu.gr/uploads/media/hesperia/147938.pdf#page=3) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/athenian-agora-diagram.webp` | ArchHistory | [Source](https://www.ascsa.edu.gr/uploads/media/hesperia/147938.pdf#page=3) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/priene-athena.webp` | Tomisti | [Source](https://commons.wikimedia.org/wiki/File:Athena_Temple_Priene_1.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `assets/photos/priene-athena-diagram.webp` | ArchHistory | [Source](https://perseus-aa.github.io/items/aa_348.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/priene-athena-diagram.webp` | ArchHistory | [Source](https://perseus-aa.github.io/items/aa_348.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/alexandria-pharos.webp` | Hermann Thiersch | [Source](https://commons.wikimedia.org/wiki/File:Lighthouse_-_Thiersch.png) | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) |
+| `assets/photos/alexandria-pharos-diagram.webp` | ArchHistory | [Source](https://www.cnrs.fr/sites/default/files/press_info/2026-11/Secrets%20of%20the%20Lighthouse%20of%20Alexandria%20PR%20final%2019%20Nov%202026.pdf) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/alexandria-pharos-diagram.webp` | ArchHistory | [Source](https://www.cnrs.fr/sites/default/files/press_info/2026-11/Secrets%20of%20the%20Lighthouse%20of%20Alexandria%20PR%20final%2019%20Nov%202026.pdf) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/temple-portunus.webp` | NateBergin | [Source](https://commons.wikimedia.org/wiki/File:01_Temple_of_Portunus.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/temple-portunus-diagram.webp` | ArchHistory | [Source](https://commons.wikimedia.org/wiki/File:Cella_temple_of_Fortuna_Virilis.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/temple-portunus-diagram.webp` | ArchHistory | [Source](https://commons.wikimedia.org/wiki/File:Cella_temple_of_Fortuna_Virilis.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/arch-titus.webp` | Hubert Steiner | [Source](https://commons.wikimedia.org/wiki/File:Arc_de_titus_frontal.jpg) | [Public domain (author release)](https://commons.wikimedia.org/wiki/Template:PD-author) |
+| `assets/photos/arch-titus-diagram.webp` | ArchHistory | [Source](https://upload.wikimedia.org/wikipedia/commons/3/3f/Supplementary_papers_of_the_American_School_of_Classical_Studies_in_Rome_%28IA_supplementarypap02amer_0%29.pdf#page=64) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/arch-titus-diagram.webp` | ArchHistory | [Source](https://upload.wikimedia.org/wikipedia/commons/3/3f/Supplementary_papers_of_the_American_School_of_Classical_Studies_in_Rome_%28IA_supplementarypap02amer_0%29.pdf#page=64) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/ara-pacis.webp` | Manfred Heyde | [Source](https://commons.wikimedia.org/wiki/File:Ara_Pacis_Rom.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/ara-pacis-diagram.webp` | ArchHistory | [Source](https://www.reed.edu/ara-pacis/altar/model-diagrams/model-diagrams-2/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/ara-pacis-diagram.webp` | ArchHistory | [Source](https://www.reed.edu/ara-pacis/altar/model-diagrams/model-diagrams-2/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/photos/forum-augustus.webp` | Louisana | [Source](https://commons.wikimedia.org/wiki/File:Forum_Augustus.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `assets/photos/forum-augustus-diagram.webp` | ArchHistory | [Source](https://publications.dainst.org/books/dai/catalog/view/2152/3201/6694#page=4) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `assets/plates/forum-augustus-diagram.webp` | ArchHistory | [Source](https://publications.dainst.org/books/dai/catalog/view/2152/3201/6694#page=4) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
