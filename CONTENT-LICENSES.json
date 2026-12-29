@@ -18,12 +18,12 @@
   "third_party_notices": "THIRD_PARTY_NOTICES.md",
   "authors": "AUTHORS.md",
   "counts": {
-    "objects": 380,
-    "links": 628,
-    "photos": 380,
-    "payloads": 365,
+    "objects": 383,
+    "links": 632,
+    "photos": 383,
+    "payloads": 368,
     "legacy_objects": 226,
-    "new_objects": 154
+    "new_objects": 157
   },
   "objects": {
     "abbasid": {
@@ -4401,6 +4401,71 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "djenne-great-mosque": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/djenne-great-mosque.json",
+      "record_sha256": "477b0bdb9781bc0e041442af8601ddb31594c13c8ee1dfd530d1414130839e90",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights held by the relevant rightsholders. No grant or claim of underlying architectural, cultural-heritage, traditional community, survey or map rights. Noncommercial educational display is not third-party authorization.",
+        "source_component": "src/objects/djenne-great-mosque.json#geometry",
+        "payload": {
+          "file": "payload/djenne-great-mosque.602d749385ddf374.js",
+          "type": "mesh",
+          "sha256": "602d749385ddf3749fa3264c902bb33379e65b3ec9895e8d4a8013c4ae650420",
+          "bytes": 933922
+        },
+        "rights_status": "Underlying traditional/community, architectural, survey and cultural-heritage permissions unresolved.",
+        "rights_status_ru": "Не установлены разрешения в отношении традиционного/общинного наследия, архитектуры, обмеров и культурного наследия.",
+        "commercial_licensing_status": "No commercial license for the complete model is currently offered; independent permissions may be needed.",
+        "legal_references": [
+          "https://www.wipo.int/wipolex/en/legislation/details/23943",
+          "https://sgg-mali.ml/JO/2022/mali-jo-2022-22.pdf#page=3",
+          "https://www.zamaniproject.org/site-mali-djenne-great-mosque.html",
+          "https://whc.unesco.org/en/list/116/"
+        ]
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/djenne-great-mosque.webp",
+          "credit": "JM (a hundred visions and revisions)",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Djenne_2.jpg",
+          "source_context": null,
+          "sha256": "532bfff2681584a00c050fe68e47186186fbb3044c3cb4dd02d243458896df15",
+          "rights_note": "Individual license covers only the actual rights of the identified licensor; underlying architecture, cultural heritage and survey/map rights are excluded from the project grant."
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/djenne-great-mosque-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://www.zamaniproject.org/site-mali-djenne-great-mosque.html",
+          "source_context": null,
+          "sha256": "6c5b74c895df3351c54ad6ce1a96cbb7bb0d7924aa9414fee9b468217d2fb735",
+          "rights_note": "Individual license covers only the actual rights of the identified licensor; underlying architecture, cultural heritage and survey/map rights are excluded from the project grant."
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/djenne-great-mosque-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://www.zamaniproject.org/site-mali-djenne-great-mosque.html",
+          "source_context": null,
+          "sha256": "6c5b74c895df3351c54ad6ce1a96cbb7bb0d7924aa9414fee9b468217d2fb735",
+          "rights_note": "Individual license covers only the actual rights of the identified licensor; underlying architecture, cultural heritage and survey/map rights are excluded from the project grant."
+        }
+      ],
+      "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "doges-palace": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/doges-palace.json",
@@ -6994,6 +7059,72 @@
           "source": "https://commons.wikimedia.org/wiki/File:Housesteads_Roman_Fort_aerial.jpg",
           "source_context": null,
           "sha256": "123e0205076363272d1bd17f38e88b7a8f328e3601c09c73e6ad58899b98cfc8"
+        }
+      ],
+      "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "hufeisensiedlung-britz": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/hufeisensiedlung-britz.json",
+      "record_sha256": "4743d3cf31286f01073f0b3cf0ccf30fd10e01d58a503512521706a67bdb3716",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights held by the relevant rightsholders. No grant or claim of underlying architectural, cultural-heritage, traditional community, survey or map rights. Noncommercial educational display is not third-party authorization.",
+        "source_component": "src/objects/hufeisensiedlung-britz.json#geometry",
+        "payload": {
+          "file": "payload/hufeisensiedlung-britz.7abbe2fbde2f4a13.js",
+          "type": "mesh",
+          "sha256": "7abbe2fbde2f4a1390c1a57b35c05557b97f4bfc0aa67d7b999d947270650eac",
+          "bytes": 608888
+        },
+        "rights_status": "Underlying ensemble architecture and source-map rights unresolved; Wagner died in 1957 and protection may remain under applicable law.",
+        "rights_status_ru": "Не установлены права на архитектурный ансамбль и исходные карты; Мартин Вагнер умер в 1957 году, охрана может сохраняться по применимому праву.",
+        "commercial_licensing_status": "No commercial license for the complete model is currently offered; independent permissions may be needed.",
+        "legal_references": [
+          "https://www.gesetze-im-internet.de/urhg/__59.html",
+          "https://www.gesetze-im-internet.de/urhg/__64.html",
+          "https://www.gesetze-im-internet.de/urhg/__65.html",
+          "https://www.gesetze-im-internet.de/urhg/__69.html",
+          "https://whc.unesco.org/uploads/nominations/1239.pdf"
+        ]
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/hufeisensiedlung-britz.webp",
+          "credit": "Colin Smith / Geograph Deutschland, 26 September 2013",
+          "license_or_status": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Hufeisensiedlung_-_Fritz-Reuter-Allee_(Horseshoe_Estate_-_Fritz_Reuter_Avenue)_-_geo.hlipp.de_-_42312.jpg",
+          "source_context": null,
+          "sha256": "7ef22b9bdd3158605ba7e1be72f767f516415b11b994209cfd624adf3e0459ed",
+          "rights_note": "Individual license covers only the actual rights of the identified licensor; underlying architecture, cultural heritage and survey/map rights are excluded from the project grant."
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/hufeisensiedlung-britz-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://www.berlin.de/landesdenkmalamt/_assets/bilder/welterbe/hufeisensiedlung_karte.jpg",
+          "source_context": null,
+          "sha256": "4e152954558ce8737354bbfe31f0aa424c99219f14b19cbd813d8384087ae869",
+          "rights_note": "Individual license covers only the actual rights of the identified licensor; underlying architecture, cultural heritage and survey/map rights are excluded from the project grant."
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/hufeisensiedlung-britz-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://www.berlin.de/landesdenkmalamt/_assets/bilder/welterbe/hufeisensiedlung_karte.jpg",
+          "source_context": null,
+          "sha256": "4e152954558ce8737354bbfe31f0aa424c99219f14b19cbd813d8384087ae869",
+          "rights_note": "Individual license covers only the actual rights of the identified licensor; underlying architecture, cultural heritage and survey/map rights are excluded from the project grant."
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
@@ -18036,6 +18167,59 @@
           "source": "https://commons.wikimedia.org/wiki/File:St._Petersburg,_Winter_Palace,_west_facade.jpg",
           "source_context": null,
           "sha256": "a6d8157916ffd86c30e178ac3ba2ff0f8d0043df7b5b1653e8bcbce71c3715bd"
+        }
+      ],
+      "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "wurzburg-residence-staircase": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/wurzburg-residence-staircase.json",
+      "record_sha256": "53e9a2cae298d0ac2d79ecba61b4a61f9a7417418d1ce0a271f0a736dc80a921",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable contributions and rights held by the relevant rightsholders; underlying buildings, artworks, historical facts, factual measurements and third-party source data excluded. No reproductions of the paintings, statuary or elaborate stucco in this schematic cutaway.",
+        "source_component": "src/objects/wurzburg-residence-staircase.json#geometry",
+        "payload": {
+          "file": "payload/wurzburg-residence-staircase.bd82a5b8164709e5.js",
+          "type": "mesh",
+          "sha256": "bd82a5b8164709e5637757d99449580e7c3f23439ba7d3e6f8229f00d6aeee49",
+          "bytes": 929693
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/wurzburg-residence-staircase.webp",
+          "credit": "Cornelius Gurlitt, Geschichte des Barockstiles und des Rococo in Deutschland (1889)",
+          "license_or_status": "Public Domain Mark 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Residenzschloss_W%C3%BCrzburg_Grundriss.jpg",
+          "source_context": null,
+          "sha256": "81068a79bca50a3ad6fb3b525f049bda2dcf72de3f5a4d272518422e76da9f90"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/wurzburg-residence-staircase-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://residenz-wuerzburg.de/englisch/residenz/treppe.htm",
+          "source_context": null,
+          "sha256": "fce4503e2ed98f4f6ff3b5f96376338eb084cbd9da1058cc5fd0a68074c194cc"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/wurzburg-residence-staircase-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://residenz-wuerzburg.de/englisch/residenz/treppe.htm",
+          "source_context": null,
+          "sha256": "fce4503e2ed98f4f6ff3b5f96376338eb084cbd9da1058cc5fd0a68074c194cc"
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
