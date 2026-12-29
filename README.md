@@ -4,7 +4,7 @@
 
 A bilingual interactive 3D encyclopedia with open-source software and accessible educational content subject to mixed licenses for architecture students. Explore the history of architecture from the Neolithic to the present, compare buildings across cultures, and understand how architectural composition, structures and construction techniques evolved.
 
-**383 architectural topics and schematic 3D models · 19 chapters · 632 documented or comparative connections.**
+**395 architectural topics and schematic 3D models · 19 chapters · 656 documented or comparative connections.**
 
 [![English interface of Arch History Atlas, showing the Ancient Rome chapter and linked architectural models](.github/rome-en.png)](https://makvanser.github.io/arch-history/?lang=en#rome)
 
@@ -52,7 +52,7 @@ If your browser restricts local files, start a local server from the directory c
 ## Source code and authoring
 
 - [Editable source and object cards](src/) — one JSON document per object, modular JavaScript and the build pipeline.
-- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 169 packed schematic meshes, 199 analytical meshes, loaded on demand, and 15 procedural topics.
+- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 169 packed schematic meshes, 211 analytical meshes, loaded on demand, and 15 procedural topics.
 - [Model recipe specification](docs/model-recipes.md) and [object authoring guide](docs/authoring.md).
 
 With Node.js 22 or newer, run:

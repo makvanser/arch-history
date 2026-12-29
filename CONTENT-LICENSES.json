@@ -18,12 +18,12 @@
   "third_party_notices": "THIRD_PARTY_NOTICES.md",
   "authors": "AUTHORS.md",
   "counts": {
-    "objects": 383,
-    "links": 632,
-    "photos": 383,
-    "payloads": 368,
+    "objects": 395,
+    "links": 656,
+    "photos": 395,
+    "payloads": 380,
     "legacy_objects": 226,
-    "new_objects": 157
+    "new_objects": 169
   },
   "objects": {
     "abbasid": {
@@ -664,6 +664,69 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "ananda-temple-bagan": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/ananda-temple-bagan.json",
+      "record_sha256": "b82f95620f181da5f425dc8424f6d8362469c3df505951e6612e0fc03d0a7af2",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/ananda-temple-bagan.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/ananda-temple-bagan.90845b6520af361e.js",
+          "sha256": "90845b6520af361e6b0eb83bbf0b8059c363aed71df18e989125629810822bee",
+          "bytes": 988276
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/ananda-temple-bagan.webp",
+          "credit": "Jakub Hałun",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:20160801_Ananda_Temple_Bagan_Myanmar_6682.jpg",
+          "source_context": null,
+          "sha256": "fc35dba367552c5707593beb16af070ef5744b61f59f71b0e47796be0f4e2ccf"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/ananda-temple-bagan-diagram.webp",
+          "credit": "ArchHistory; independent schematic from published factual dimensions",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://whc.unesco.org/document/166328#page=96",
+          "source_context": null,
+          "sha256": "192a1c6335792a572c001e08f63b5ff6c511a79edcc177312a28d17bd8d7d954"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ananda-temple-bagan-diagram.webp",
+          "credit": "ArchHistory; independent schematic from published factual dimensions",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://whc.unesco.org/document/166328#page=96",
+          "source_context": null,
+          "sha256": "192a1c6335792a572c001e08f63b5ff6c511a79edcc177312a28d17bd8d7d954"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ananda-temple-bagan-tower.webp",
+          "credit": "Hybernator",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ananda-Temple.JPG",
+          "source_context": null,
+          "sha256": "f8ceccc5f06fa9d7d511ce782c6e2cd4846ac2a6cbc2bc09a8a14b78a7564f19"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "andalusian": {
       "release_tier": "legacy",
@@ -2997,6 +3060,89 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "chateau-chenonceau": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/chateau-chenonceau.json",
+      "record_sha256": "fa816047d3008b2e718577781d3cb56a8acfdeb20bc0c42a5cac0c53bdbc6153",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/chateau-chenonceau.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/chateau-chenonceau.69629dab3fcad688.js",
+          "sha256": "69629dab3fcad6881d7d3b0fd8210fdafe59c46ccda3ec7679939b910b959637",
+          "bytes": 542466
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/chateau-chenonceau.webp",
+          "credit": "Olga.Mach",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_ch%C3%A2teau_de_Chenonceau_-3.jpg",
+          "source_context": null,
+          "sha256": "ba54f2cc4b01bc20242f1f468169d3b063bc11c6ac9089a6d5cb05ea01f34e79"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/chateau-chenonceau-diagram.webp",
+          "credit": "ArchHistory; original mesh rendered as plan",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chenonceau_(1865)_plan_g%C3%A9n%C3%A9ral_-_%C3%A9tat_ancien_(A05).jpg",
+          "source_context": null,
+          "sha256": "6b57b431205066d8ddb5c337d5d4af5529eea9c83300e6d2e80b7a65b794b1d4"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/chateau-chenonceau-diagram.webp",
+          "credit": "ArchHistory; original mesh rendered as plan",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chenonceau_(1865)_plan_g%C3%A9n%C3%A9ral_-_%C3%A9tat_ancien_(A05).jpg",
+          "source_context": null,
+          "sha256": "6b57b431205066d8ddb5c337d5d4af5529eea9c83300e6d2e80b7a65b794b1d4"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/chateau-chenonceau-historic-logis-plan.webp",
+          "credit": "Jacques I Androuet du Cerceau, before 1579",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:ChenonceauLogisPlanDuCerceau.png",
+          "source_context": null,
+          "sha256": "53cbde477adf44b221fded23f497ef864b6309c329d20183e20c797e1851bab6"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/chateau-chenonceau-historic-site-plan.webp",
+          "credit": "Félix Roguet (1823–1888), c. 1865; Château de Chenonceau collection",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chenonceau_(1865)_plan_g%C3%A9n%C3%A9ral_-_%C3%A9tat_ancien_(A05).jpg",
+          "source_context": null,
+          "sha256": "83aff9d713b2becee810ec79dadf4847a8cec17bf60def4d31d9559c77899ea6"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/chateau-chenonceau-river-approach.webp",
+          "credit": "SpottingHistory",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chenonceau,_Loire_Valley,_France.jpg",
+          "source_context": null,
+          "sha256": "2a2107dee10fc6a52ead60221c4583f541ac48d0cf814a12b3909d65c6df0c06"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "chateau-de-chambord": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/chateau-de-chambord.json",
@@ -5098,6 +5244,69 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "ely-cathedral-octagon": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/ely-cathedral-octagon.json",
+      "record_sha256": "f146984f69a3188e0b73718146c5ac3b432dc32892777a65ad82768779417291",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/ely-cathedral-octagon.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/ely-cathedral-octagon.49da463e885fbfae.js",
+          "sha256": "49da463e885fbfae1108c722b4ac5a252053360eb1b34e5e5c6f0e71cc2da17c",
+          "bytes": 1166866
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/ely-cathedral-octagon.webp",
+          "credit": "Brian Key (Smidgely)",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ely_Cathedral-Octagon_From_South_West.jpg",
+          "source_context": null,
+          "sha256": "d3bd2f2283e3de6ecaa8cf8f070a355dacd2f5f96fa6201335a9babe4623d513"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/ely-cathedral-octagon-diagram.webp",
+          "credit": "ArchHistory; original educational analytical drawing after the cited historical measurements",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Sessional_papers_read_at_the_Royal_Institute_of_British_Architects_%28IA_sessionalpapersr1875roya%29.pdf#page=90",
+          "source_context": null,
+          "sha256": "882059674bc9f99beeeeeba6f52a0df30ca9fe89d47cc4f1d2d85846f47452c2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ely-cathedral-octagon-diagram.webp",
+          "credit": "ArchHistory; original educational analytical drawing after the cited historical measurements",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Sessional_papers_read_at_the_Royal_Institute_of_British_Architects_%28IA_sessionalpapersr1875roya%29.pdf#page=90",
+          "source_context": null,
+          "sha256": "882059674bc9f99beeeeeba6f52a0df30ca9fe89d47cc4f1d2d85846f47452c2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ely-cathedral-octagon-interior.webp",
+          "credit": "David Iliff",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ely_Cathedral_Octagon_Lantern_2,_Cambridgeshire,_UK_-_Diliff.jpg",
+          "source_context": null,
+          "sha256": "0fd3d14da0727bcc44ec3292824db06bce1c3b71440d65d1955c63ca22441283"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "empire": {
       "release_tier": "legacy",
@@ -8503,6 +8712,132 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "kyiv-st-cyril": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/kyiv-st-cyril.json",
+      "record_sha256": "d565fc4ed22ba801e1e2a31ebc1c665fcc1793154643a9dc74db948f2945c97d",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/kyiv-st-cyril.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/kyiv-st-cyril.a9f6c82cc10ddbdb.js",
+          "sha256": "a9f6c82cc10ddbdbcfafbc7ef412a5d8376fa1d3abffc7bf0051fc97cec57e37",
+          "bytes": 530053
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/kyiv-st-cyril.webp",
+          "credit": "Galvm (Viacheslav Galievskyi), Wikimedia Commons",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Kyiv-St._Cyril%27s_Church-north-east_view.jpg",
+          "source_context": null,
+          "sha256": "ca45dea1ae1afe5713509d4b9f05afb1f52079a1e525c4cd33685491013412d4"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/kyiv-st-cyril-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://arheologija.ru/kiev-kirillovskaya-tserkov/",
+          "source_context": null,
+          "sha256": "d2add44a4568dc575b52e250238e57a8e856d616e0cb148f323ecb77a0e7ad13"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/kyiv-st-cyril-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://arheologija.ru/kiev-kirillovskaya-tserkov/",
+          "source_context": null,
+          "sha256": "d2add44a4568dc575b52e250238e57a8e856d616e0cb148f323ecb77a0e7ad13"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/kyiv-st-cyril-structural-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://hra.sias.ru/upload/hra/hra_t2_1_pp_30-157_zodchestvo_1pol-ser_12v.pdf#page=38",
+          "source_context": null,
+          "sha256": "84667a128fde53637ca2fb87e14b30e284dc55986681016643677ab0f35b395b"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "kyiv-tithes-foundations": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/kyiv-tithes-foundations.json",
+      "record_sha256": "0ef517b64fa40c5deb0a8af4eb6dddeaee4d3ef320195d79f8a1921086eb1a7e",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/kyiv-tithes-foundations.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/kyiv-tithes-foundations.7f5bfcea9f9df26d.js",
+          "sha256": "7f5bfcea9f9df26dd6ad33ac396163b00c51907a58c1ac957286c2eb287600e2",
+          "bytes": 106132
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/kyiv-tithes-foundations.webp",
+          "credit": "Star61, Wikimedia Commons",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Київ._Фундамент_Десятинної_церкви.jpg",
+          "source_context": null,
+          "sha256": "ee63ba1cb518f4bf4f298d714c59de7e170c71e7972b8a859ec8cd34f42666db"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/kyiv-tithes-foundations-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://mdch.kyiv.ua/node/584",
+          "source_context": null,
+          "sha256": "872a2aeeaa5556f521ac58ef42e113d07627711caf41145654eaf521369a62da"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/kyiv-tithes-foundations-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://mdch.kyiv.ua/node/584",
+          "source_context": null,
+          "sha256": "872a2aeeaa5556f521ac58ef42e113d07627711caf41145654eaf521369a62da"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/kyiv-tithes-foundations-structural-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://emuseum.ua/church-of-the-tithe/en/",
+          "source_context": null,
+          "sha256": "5caa266bbfeb54912c47b175abf9077440e088395091cf9a3e5d3b410e7cd58b"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "la-venta": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/la-venta.json",
@@ -9048,6 +9383,89 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "main-admiralty-spb": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/main-admiralty-spb.json",
+      "record_sha256": "d229ae24e357cce6525bef4637b7b9d09ad7c4c9fd179561d0cb7ef1938cf9a9",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/main-admiralty-spb.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/main-admiralty-spb.cb22d3511154bc1f.js",
+          "sha256": "cb22d3511154bc1f4a78bf2e37fde76ecf07f9cffb32bfb9b2e9cb989e594581",
+          "bytes": 1393835
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/main-admiralty-spb.webp",
+          "credit": "© Alex Fedorov, Wikimedia Commons",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Admiralty_SPB.jpg",
+          "source_context": null,
+          "sha256": "d79ae7094cbdb3b454ef6deeda3458978a7ce6c5c58c4d1911c07cd43a844c2c"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/main-admiralty-spb-diagram.webp",
+          "credit": "ArchHistory; original schematic geometry",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.maca.ru/attach/catalog/v_1935_151.pdf#page=71",
+          "source_context": null,
+          "sha256": "22b4738b4b9c78fdf132218a0bc6f63a09edf9f2e300023e64c54707b6e588c3"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/main-admiralty-spb-diagram.webp",
+          "credit": "ArchHistory; original schematic geometry",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.maca.ru/attach/catalog/v_1935_151.pdf#page=71",
+          "source_context": null,
+          "sha256": "22b4738b4b9c78fdf132218a0bc6f63a09edf9f2e300023e64c54707b6e588c3"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/main-admiralty-spb-historic.webp",
+          "credit": "Unknown photographer; Photoglob AG / Detroit Publishing Company; Library of Congress LC-DIG-ppmsc-03878",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:SPB_Admiralty_1890-1900.jpg",
+          "source_context": null,
+          "sha256": "b81acd774a4e8cbd67b5e47b5909e81baf0b248248ce42f445f4c46770266edf"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/main-admiralty-spb-pavilion.webp",
+          "credit": "© Alex Fedorov, Wikimedia Commons",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Admiralty_Eastern_Wing_SPB.jpg",
+          "source_context": null,
+          "sha256": "2690fa52cffe248c4f596ada8e42f68ea79322e9d0d4a8610d5b73f98fca1051"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/main-admiralty-spb-portico.webp",
+          "credit": "Jennifer Boyer",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Admiralty_St_Petersburg_01.jpg",
+          "source_context": null,
+          "sha256": "902fc65fd0edebc4cad61324a03515f28fb8403b7d82336aca30cee835b8bc8a"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "maison-carree": {
       "release_tier": "legacy",
@@ -12525,6 +12943,69 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "polotsk-transfiguration": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/polotsk-transfiguration.json",
+      "record_sha256": "1d267240fecbd53c3d01cf5a6e2fece13d915919cb6328ffe37d357718f8380e",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/polotsk-transfiguration.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/polotsk-transfiguration.028f226d9743a345.js",
+          "sha256": "028f226d9743a34563e37421ab9e09311cf88903efbd20db0404b76e4e03fbbc",
+          "bytes": 165683
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/polotsk-transfiguration.webp",
+          "credit": "Lion10~commonswiki, Wikimedia Commons",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Полоцк,Спасо-Преображенская_церковь.jpg",
+          "source_context": null,
+          "sha256": "bb096d43462bdcde7c724acc583446f17a9d2dc0b23ebc57bf57c9ae205701f8"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/polotsk-transfiguration-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://rusmedievalartbulletin.sias.ru/upload/rusmedievalartbulletin/Vestnik_2019-1_053-067_Belyaev.pdf#page=6",
+          "source_context": null,
+          "sha256": "4ec7d6d468098d173854e4ed6fabcfa8af0758d6fc649a0320c40d71618e4539"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/polotsk-transfiguration-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://rusmedievalartbulletin.sias.ru/upload/rusmedievalartbulletin/Vestnik_2019-1_053-067_Belyaev.pdf#page=6",
+          "source_context": null,
+          "sha256": "4ec7d6d468098d173854e4ed6fabcfa8af0758d6fc649a0320c40d71618e4539"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/polotsk-transfiguration-structural-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://rusmedievalartbulletin.sias.ru/upload/rusmedievalartbulletin/Vestnik_2019-1_053-067_Belyaev.pdf#page=6",
+          "source_context": null,
+          "sha256": "61ead78927898d55aff72e6e82d5f69d71f0e5e0e39f1722118f13fa58768c5b"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "pompeii": {
       "release_tier": "legacy",
       "record_path": "src/objects/pompeii.json",
@@ -13057,6 +13538,69 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "pskov-krom-dovmont-town": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/pskov-krom-dovmont-town.json",
+      "record_sha256": "eb5958058a619a2579f8186f43afe61f7fe53925168b3347384b6b3f30f6ac18",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/pskov-krom-dovmont-town.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/pskov-krom-dovmont-town.d586234429b598a9.js",
+          "sha256": "d586234429b598a9691fa8ed2466cc366c0122f4e65eaea0290a682c532c0e64",
+          "bytes": 223109
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/pskov-krom-dovmont-town.webp",
+          "credit": "Ludvig14",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Pskov_Kremlin_DovmontovTown.JPG",
+          "source_context": null,
+          "sha256": "2b304f34f4dc1faecfe5180d5fa3ece166eba82094329cc952352e658bd93e3f"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/pskov-krom-dovmont-town-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.old.archeo.ru/izdaniya-1/vagnejshije-izdanija/pdf/Drevnosti_SeveroZapada1993.pdf#page=85",
+          "source_context": null,
+          "sha256": "ccd4bf6a35cca6899a436a95cc836268822579f911ce747eb5ec31553bae7b4a"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pskov-krom-dovmont-town-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.old.archeo.ru/izdaniya-1/vagnejshije-izdanija/pdf/Drevnosti_SeveroZapada1993.pdf#page=85",
+          "source_context": null,
+          "sha256": "ccd4bf6a35cca6899a436a95cc836268822579f911ce747eb5ec31553bae7b4a"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pskov-krom-dovmont-town-historical-plan.webp",
+          "credit": "Unknown author / Presidential Library (historical map, 1845)",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Pskov_kremlin.png",
+          "source_context": null,
+          "sha256": "1f53cacc3705bca38b32a1501383aebede3ea523ebaa535c5a9910db5a44f9cb"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "pskov-pogankin-chambers": {
       "release_tier": "new-original-content",
@@ -14237,6 +14781,79 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "saint-sernin-toulouse": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/saint-sernin-toulouse.json",
+      "record_sha256": "c3935cd31ffcf89e3f788d4bb832014aa504c285f35155cdc4e51837404b5edb",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/saint-sernin-toulouse.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/saint-sernin-toulouse.aefbf95994ecfcc3.js",
+          "sha256": "aefbf95994ecfcc3dbda1d035d2f57879202b6afc945265b38fccc881008bee2",
+          "bytes": 1083132
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/saint-sernin-toulouse.webp",
+          "credit": "Frédéric Neupont",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Toulouse_-_St-Sernin_-_Est.jpg",
+          "source_context": null,
+          "sha256": "7b678dad5cf72c6f3c0ad9fe5b327c36d3827574f2dfb553d8e23d0ac082e791"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/saint-sernin-toulouse-diagram.webp",
+          "credit": "ArchHistory; original mesh rendered as plan",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://inventaire.patrimoines.laregion.fr/dossier/IA31104737",
+          "source_context": null,
+          "sha256": "9379ca9a83593e749051011c14221c0b67738ca3c3c4b8b90e5fe1820567280b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/saint-sernin-toulouse-diagram.webp",
+          "credit": "ArchHistory; original mesh rendered as plan",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://inventaire.patrimoines.laregion.fr/dossier/IA31104737",
+          "source_context": null,
+          "sha256": "9379ca9a83593e749051011c14221c0b67738ca3c3c4b8b90e5fe1820567280b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/saint-sernin-toulouse-schematic-plan.webp",
+          "credit": "ArchHistory; original analytical schematic from documented dimensions and historical drawings",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://inventaire.patrimoines.laregion.fr/dossier/IA31104737",
+          "source_context": null,
+          "sha256": "6df047537b4213121ef517d48b6dcab332bbc2a778249a15d957c636aff8ee91"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/saint-sernin-toulouse-historic-section.webp",
+          "credit": "Eugène Viollet-le-Duc (1814–1879), Dictionnaire raisonné, XIXe siècle",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Coupe.eglise.Saint.Sernin.Toulouse.png",
+          "source_context": null,
+          "sha256": "f9b432535c2f21eb7190d2515d7838de1e381ee6e4ce1d276838b5bf7cb65167"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "sainte-chapelle-paris": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/sainte-chapelle-paris.json",
@@ -14786,6 +15403,69 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "sanssouci-palace": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/sanssouci-palace.json",
+      "record_sha256": "b7ef8842b971466a05ce21713ecb70130919a5cf122ee1935978266c4367a20f",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/sanssouci-palace.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/sanssouci-palace.a0f5a66061b3fdb0.js",
+          "sha256": "a0f5a66061b3fdb07ce2648b9dc20b8af77ad838a4f4c1b03f4207ed83fb949c",
+          "bytes": 1521714
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/sanssouci-palace.webp",
+          "credit": "Unknown photographer; Photoglob AG / Detroit Publishing Co.; Library of Congress LC-DIG-ppmsca-00357",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Sanssouci_um_1900.jpg",
+          "source_context": null,
+          "sha256": "9d3459c8defb089aade2d2b25be11e043bf4c882219f0a4e3f053c13fa7f66eb"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/sanssouci-palace-plan.webp",
+          "credit": "Georg Wenzeslaus von Knobelsdorff; SPSG",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Grundriss_Sanssouci_1744.jpg",
+          "source_context": null,
+          "sha256": "dae443aa7d32d5669a544dee7769c862a5b496fa0f34115ddb82f16f4c9c2048"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sanssouci-palace-plan.webp",
+          "credit": "Georg Wenzeslaus von Knobelsdorff; SPSG",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Grundriss_Sanssouci_1744.jpg",
+          "source_context": null,
+          "sha256": "dae443aa7d32d5669a544dee7769c862a5b496fa0f34115ddb82f16f4c9c2048"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sanssouci-palace-garden.webp",
+          "credit": "Christian Ludwig Netcke; SPSG Plankammer",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Netcke_Sanssouci_1746_Abb._27.jpg",
+          "source_context": null,
+          "sha256": "82549b3217eb94d87a9db3166caee204566d1bc002785c909676df99981a2e9d"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "sant-apollinare-in-classe": {
       "release_tier": "new-original-content",
@@ -15710,15 +16390,34 @@
         "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
       },
       "geometry": {
-        "license": "CC-BY-SA-4.0",
-        "scope": "Only original copyrightable contributions and rights held by the relevant rightsholders; underlying buildings, artworks, historical facts, factual dimensions and third-party data excluded.",
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only the newly created, separately protectable original refinement and rights actually held. Prior CC BY-SA grants and any applicable share-alike obligations remain valid. The historical sculpture, measured factual dimensions, third-party survey and images, and cultural heritage rights are not licensed by the project.",
         "source_component": "assets/models/sphinx.mesh",
         "payload": {
-          "file": "payload/sphinx.c5a8e94b78738ea3.js",
           "type": "bob",
-          "sha256": "c5a8e94b78738ea3ca4b3ca7143dc9e8d6343e6459a21a9b45c5ff3747921e0b",
-          "bytes": 32260
-        }
+          "file": "payload/sphinx.b2e8a034bffaf2d0.js",
+          "sha256": "b2e8a034bffaf2d0d5a984c69188ce5de29e7d4c34ca45d326015c623f5be5a6",
+          "bytes": 459516
+        },
+        "previous_release": {
+          "base_commit": "c7621c136091f32409a5f3202742c1c7c80dfa6a",
+          "license": "CC-BY-SA-4.0",
+          "source_sha256": "33dc952901b9e390b632887481dc2938b23ed63abd06856d9afaa8857c12e55c",
+          "payload": {
+            "file": "payload/sphinx.c5a8e94b78738ea3.js",
+            "type": "bob",
+            "sha256": "c5a8e94b78738ea3ca4b3ca7143dc9e8d6343e6459a21a9b45c5ff3747921e0b",
+            "bytes": 32260
+          },
+          "scope": "Previously granted CC BY-SA rights remain irrevocable; the original payload remains available."
+        },
+        "source_sha256": "d56204f02c8bc63c17d7594682345b08283b238e59e19219424997d6aab54ef9",
+        "references": [
+          "https://artiraq.org/static/opencontext/giza-sphinx/full/Archaeology-of-an-Image.pdf#page=223",
+          "https://aeraweb.org/mapping-the-sphinx/",
+          "https://aeraweb.org/geology-of-the-sphinx/",
+          "https://egymonuments.gov.eg/monuments/the-great-sphinx/"
+        ]
       },
       "media": [
         {
@@ -16204,6 +16903,89 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "sultan-han-aksaray": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/sultan-han-aksaray.json",
+      "record_sha256": "ec6a3ec25fba4111c3fc7f3b34950bd6ec00f0a7eb3e58d01baf2812413603a2",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/sultan-han-aksaray.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/sultan-han-aksaray.613f62845070e5c7.js",
+          "sha256": "613f62845070e5c76ff8e2f82ceb478c45ba539f3d6d1af75d8240b08a2d377f",
+          "bytes": 867899
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/sultan-han-aksaray.webp",
+          "credit": "Wolfgang Sauber (Xenophon); crop by Tillman",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Sultanhani_-_Fassade.jpg",
+          "source_context": null,
+          "sha256": "aa50f19778e8be25f465d524f354923bf5d2ebc9532570ef9e2faac101209e2e"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/sultan-han-aksaray-diagram.webp",
+          "credit": "ArchHistory; original educational schematic, independent interpretation of cited factual plan dimensions",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://dergipark.org.tr/en/download/article-file/156956#page=15",
+          "source_context": null,
+          "sha256": "3da87b779faed0a15da62fe0a33cda3607ca5062cb69cef6be8dd0a16a94b426"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sultan-han-aksaray-diagram.webp",
+          "credit": "ArchHistory; original educational schematic, independent interpretation of cited factual plan dimensions",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://dergipark.org.tr/en/download/article-file/156956#page=15",
+          "source_context": null,
+          "sha256": "3da87b779faed0a15da62fe0a33cda3607ca5062cb69cef6be8dd0a16a94b426"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sultan-han-aksaray-kiosk.webp",
+          "credit": "Wolfgang Sauber (Xenophon)",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Sultanhani_-_Gebetshaus_1.jpg",
+          "source_context": null,
+          "sha256": "5b386f0c63ee298a13da418a73b4d222648dd69eb129b547fc5fae6254f93889"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sultan-han-aksaray-winter.webp",
+          "credit": "zolakoma",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Sultanhani_Arches_Aksaray.jpg",
+          "source_context": null,
+          "sha256": "e292202f5b848c998e55950bf220ccbe6d3f913a1c06784bffa9bef11e2a9675"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sultan-han-aksaray-lantern.webp",
+          "credit": "Claude Valette",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:AksaraySultanhaniCaravanserai3.jpg",
+          "source_context": null,
+          "sha256": "4e70c3d2ffc80e25ef3cd87ad988d0ce9d37656f7b2b45049f66a1354d179ef0"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "sultan-hasan-madrasa": {
       "release_tier": "new-original-content",
@@ -18339,6 +19121,79 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "yuryev-polsky-st-george": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/yuryev-polsky-st-george.json",
+      "record_sha256": "ef668b9998d9e59ad1c0f73fa25c3f28275c7b143246fe3f38ff3d6505e0cac0",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/yuryev-polsky-st-george.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/yuryev-polsky-st-george.3472d305e1f7a66f.js",
+          "sha256": "3472d305e1f7a66f0a9e5eae0e42e4327aad7ce7ed08244755fea8088fd6f7bf",
+          "bytes": 997352
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/yuryev-polsky-st-george.webp",
+          "credit": "carlfbagge",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:SDIM9197_Saint_George_Cathedral_in_Yuryev-Polsky_(%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%AE%D1%80%D1%8C%D0%B5%D0%B2-%D0%9F%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9)._1230-1234;_collapsed_and_rebuilt_in_15th_c._Northwest_view._(6350365444).jpg",
+          "source_context": null,
+          "sha256": "a895441423426687fe2b35601e5a9314cc0180eaab0d88b91d5b01c411a3fd5a"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/yuryev-polsky-st-george-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://history.org.ua/LiberUA/RapRusArkh_1982/RapRusArkh_1982.pdf#page=65",
+          "source_context": null,
+          "sha256": "c6bca452a3b51540c3a39acb527a8653caca01af29d428db7d6b29f5e59ccf57"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/yuryev-polsky-st-george-diagram.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://history.org.ua/LiberUA/RapRusArkh_1982/RapRusArkh_1982.pdf#page=65",
+          "source_context": null,
+          "sha256": "c6bca452a3b51540c3a39acb527a8653caca01af29d428db7d6b29f5e59ccf57"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/yuryev-polsky-st-george-structural-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://history.org.ua/LiberUA/RapRusArkh_1982/RapRusArkh_1982.pdf#page=65",
+          "source_context": null,
+          "sha256": "c3a279cb306e87b27f8ce3da2e52d2ab48bb8de4753491781ddf07253656b3e1"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/yuryev-polsky-st-george-east.webp",
+          "credit": "Ludvig14",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:YuP_StGeorgeChurch4p.jpg",
+          "source_context": null,
+          "sha256": "11f5dcc66fc0d7a7ab7cdb01643084313e16eeb39cf1b9be626c2da7497e07b7"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "zimbabwe": {
       "release_tier": "legacy",
