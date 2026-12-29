@@ -98,6 +98,71 @@ const graph=mountGraph(canvas,items,n=>n===active&&n.overview?read():select(n))
 const panel=$('#panel')
 const library=$('#library'),article=$('#article'),light=$('#light')
 const eraBar=$('#eras')
+// На телефоне граф получает реальный свободный прямоугольник, в CSS-пикселях.
+const mobileSheet=matchMedia('(max-width:960px) and (orientation:portrait)')
+const touchGuide=$('#touchGuide')
+touchGuide.textContent=tr('1 палец — вращение · 2 — масштаб и сдвиг','1 finger to rotate · 2 to zoom and pan')
+try{touchGuide.hidden=sessionStorage.getItem('atlas-gesture')==='1'}catch{}
+window.addEventListener('atlasgesture',()=>{
+  touchGuide.hidden=true
+  try{sessionStorage.setItem('atlas-gesture','1')}catch{}
+},{once:true})
+const shellHeader=$('header'),shellFooter=$('footer'),toolRail=$('#tools')
+let mobileFrame=null,layoutQueued=false,sheetScroll=0
+function measureMobileFrame(){
+  if(!mobileSheet.matches)return null
+  const top=shellHeader.getBoundingClientRect().bottom
+  const tools=toolRail.getBoundingClientRect()
+  const footer=shellFooter.getBoundingClientRect()
+  const wide=document.body.classList.contains('wide')
+  const detail=document.body.classList.contains('inspecting')
+  const state=wide?'hidden':detail?article.dataset.sheet:'overview'
+  let bottom=footer.top
+  if(!wide&&detail&&article.open)bottom=article.getBoundingClientRect().top
+  if(!wide&&!detail&&panel.childElementCount)bottom=Math.min(bottom,panel.getBoundingClientRect().top)
+  const horizontal=tools.width>tools.height
+  if(horizontal)bottom=Math.min(bottom,tools.top)
+  const left=Math.max(0,parseFloat(getComputedStyle(shellHeader).paddingLeft)||0)
+  const right=horizontal?footer.right:tools.left
+  return {left,top,right,bottom,width:right-left,height:Math.max(0,bottom-top),state}
+}
+window.atlasMobileFrame=()=>mobileSheet.matches?mobileFrame:null
+function refreshMobileFrame(){
+  if(!mobileSheet.matches&&!mobileFrame)return
+  mobileFrame=measureMobileFrame()
+  if(layoutQueued)return
+  layoutQueued=true
+  requestAnimationFrame(()=>{
+    layoutQueued=false
+    mobileFrame=measureMobileFrame()
+    window.dispatchEvent(new Event('atlaslayout'))
+  })
+}
+const layoutObserver=new ResizeObserver(refreshMobileFrame)
+for(const el of [article,panel,shellHeader,shellFooter,toolRail])layoutObserver.observe(el)
+window.addEventListener('resize',refreshMobileFrame)
+window.visualViewport?.addEventListener('resize',refreshMobileFrame)
+function setSheet(expanded){
+  const toggle=$('#sheetToggle')
+  if(!toggle)return
+  if(!expanded&&article.dataset.sheet==='expanded')sheetScroll=article.scrollTop
+  article.dataset.sheet=expanded?'expanded':'compact'
+  toggle.setAttribute('aria-expanded',String(expanded))
+  toggle.setAttribute('aria-label',expanded?tr('Свернуть карточку','Collapse details'):
+    tr('Развернуть карточку','Expand details')+' · '+article.getAttribute('aria-label'))
+  if(mobileSheet.matches)article.scrollTop=expanded?sheetScroll:0
+  refreshMobileFrame()
+}
+article.addEventListener('click',event=>{
+  if(event.target.closest('#sheetToggle'))setSheet(article.dataset.sheet!=='expanded')
+})
+mobileSheet.addEventListener('change',()=>{
+  if(article.open&&article.classList.contains('inspection')&&mobileSheet.matches&&article.scrollTop>0){
+    sheetScroll=article.scrollTop
+    setSheet(true)
+  }
+  refreshMobileFrame()
+})
 const shortChapters={13:tr('Византия','Byzantium'),15:tr('Азия','Asia'),16:tr('Африка','Africa'),17:tr('Америка','Americas'),7:tr('Модернизм','Modernism')}
 eraBar.innerHTML=chapters.map(({id,key,name})=>'<button data-era="'+key+'" data-section="'+id+'" title="'+name+'">'+(shortChapters[id]||name)+'</button>').join('')
 const cursor=$('#timeCursor')
@@ -142,6 +207,8 @@ function select(x,write=true,restore=null){
   article.classList.toggle('inspection',!x.overview)
   document.title=x.name+' · '+atlasName
   document.body.classList.remove('wide')
+  sheetScroll=0
+  delete article.dataset.sheet
   $('#wide').innerHTML=icon('wide')
   $('#wide').title=tr('Скрыть описание','Hide description')
   $('#wide').setAttribute('aria-label',$('#wide').title)
@@ -159,6 +226,7 @@ function select(x,write=true,restore=null){
   }
   $('#legend').innerHTML=x.id==='atlas'?'<span>'+tr('Развитие','Development')+'</span><span>'+tr('Контакт','Contact')+'</span><span>'+tr('Сравнение','Comparison')+'</span>':''
   panel.scrollTop=0
+  refreshMobileFrame()
   Array.from(eraBar.children).forEach(b=>b.setAttribute('aria-pressed',+b.dataset.section===x.era))
   const b=eraBar.querySelector('[aria-pressed=true]')
   if(restore?.scroll!=null){eraBar.scrollTo({left:restore.scroll,behavior:'instant'});return}
@@ -216,6 +284,7 @@ function read(){
     article.focus({preventScroll:true})
   }
   article.scrollTop=0
+  if(!x.overview)setSheet(false)
 }
 function step(n){
   if(active.id==='atlas')return select(index.get(n<0?'contemporary':'origins'))
@@ -254,8 +323,23 @@ $('#home').onclick=()=>{select(index.get('origins'));graph.reset()}
 $('#plus').onclick=()=>graph.zoom(1.23)
 $('#minus').onclick=()=>graph.zoom(1/1.23)
 $('#reset').onclick=graph.reset
-$('#wide').onclick=e=>{
+// Во время инерционного скролла карточки браузер может поглотить click.
+const wideButton=$('#wide')
+let wideTouch=null
+wideButton.addEventListener('touchstart',e=>{
+  wideTouch=e.touches.length===1?e.touches[0]:null
+},{passive:true})
+wideButton.addEventListener('touchcancel',()=>{wideTouch=null})
+wideButton.addEventListener('touchend',e=>{
+  const start=wideTouch,end=e.changedTouches[0]
+  wideTouch=null
+  if(!start||!end||start.identifier!==end.identifier||e.touches.length||!e.cancelable)return
+  e.preventDefault()
+  if(Math.hypot(start.clientX-end.clientX,start.clientY-end.clientY)<10)wideButton.click()
+},{passive:false})
+wideButton.onclick=e=>{
   const flag=document.body.classList.toggle('wide')
+  refreshMobileFrame()
   graph.request()
   const b=e.currentTarget
   b.innerHTML=icon(flag?'narrow':'wide')
@@ -288,9 +372,10 @@ window.addEventListener('keydown',e=>{
   if(e.key==='ArrowRight')step(1)
 })
 function rememberInspection(destination){
+  graph.remember(active.id)
   if(!returnView)return
   const relative=article.scrollTop/Math.max(1,article.scrollHeight-article.clientHeight)
-  try{sessionStorage.setItem('atlas-inspection',JSON.stringify({destination,returnView,relative,camera:graph.snapshot(),wide:document.body.classList.contains('wide')}))}catch{}
+  try{sessionStorage.setItem('atlas-inspection',JSON.stringify({destination,returnView,relative,camera:graph.snapshot(),wide:document.body.classList.contains('wide'),sheet:article.dataset.sheet}))}catch{}
 }
 function load(){
   const [id,section]=location.hash.slice(1).split('/')
@@ -305,11 +390,13 @@ function load(){
   if(!next.overview&&!returnView&&history.state?.returnView)returnView=history.state.returnView
   select(next,false,resume|| (next.id===saved?.id?saved:null))
   if(resume){
+    if(resume.sheet==='expanded')setSheet(true)
     if(resume.wide)$('#wide').click()
     document.fonts.ready.then(()=>{if(active===next)article.scrollTop=resume.relative*(article.scrollHeight-article.clientHeight)})
   }
   if(section==='read'||id==='vitruvius'&&section){
     if(active.overview)read()
+    else setSheet(true)
     if(section==='read')return
     const book=Number(section)
     const el=Number.isInteger(book)&&book>0&&book<=10?$('#book-'+book):$('#books')

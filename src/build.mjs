@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import {fileURLToPath} from 'node:url'
@@ -87,19 +88,41 @@ for(const [id,s] of Object.entries(studies)){
  }
 }
 // Общая для обоих языков упакованная геометрия работает и с file://.
-const meshes={},namedMeshes={},landmarks=JSON.parse(fs.readFileSync('src/bob/landmarks.json','utf8'))
-for(const {id,geometry} of items){
+const manifest={}
+const hash=data=>createHash('sha256').update(data).digest('hex')
+fs.mkdirSync(out+'payload',{recursive:true})
+function payload(id,type,value){
+ const body='atlasPayload('+JSON.stringify([id,value])+');'
+ const sha256=hash(body),file='payload/'+id+'.'+sha256.slice(0,16)+'.js'
+ assert(!Object.hasOwn(manifest,id)&&Buffer.byteLength(body)<100*1024**2,id)
+ save(file,body)
+ assert.equal(hash(fs.readFileSync(out+file)),sha256,id)
+ manifest[id]={type,file,sha256,bytes:Buffer.byteLength(body)}
+}
+const landmarks=JSON.parse(fs.readFileSync('src/bob/landmarks.json','utf8'))
+for(const [i,item] of items.entries()){
+ const {id,geometry}=item
+ const translation=en.items[i]
+ assert.equal(JSON.stringify(translation.geometry),JSON.stringify(geometry),id)
+ if(geometry&&typeof geometry==='object'){
+   assert(geometry.vertices.length&&geometry.faces.length,id)
+   payload(id,'mesh',geometry)
+   item.geometry=translation.geometry='mesh:'+id
+   continue
+ }
  if(geometry!=='bob:'+id && landmarks[id]!==geometry)continue
  const bytes=fs.readFileSync('assets/models/'+id+'.mesh')
  const vertices=bytes.readUInt16LE(0),faces=bytes.readUInt16LE(2)
  assert(vertices>=4&&vertices<32768&&faces>=4&&bytes.length===4+6*(vertices+faces),id+' — неверный размер модели')
  for(let i=4+6*vertices;i<bytes.length;i+=2)assert((bytes.readUInt16LE(i)&32767)<vertices,id+' — индекс вершины')
- const registry=landmarks[id]?namedMeshes:meshes
- registry[geometry]=bytes.toString('base64')
+ payload(id,landmarks[id]?'named':'bob',bytes.toString('base64'))
 }
-save('models.js','const bobMeshes='+JSON.stringify(meshes)+';const namedMeshes='+JSON.stringify(namedMeshes)+';')
-console.log('Bob',Object.keys(meshes).length+Object.keys(namedMeshes).length)
+for(const {geometry,id} of items){
+ if(geometry?.startsWith('mesh:')||geometry?.startsWith('bob:')||landmarks[id]===geometry)assert(manifest[id],id)
+}
+save('models.js','const modelManifest='+JSON.stringify(manifest)+';')
+console.log('Payloads',Object.keys(manifest).length)
 save('data.js','const archive='+JSON.stringify({chapters,items,photos,edges,books,romanIds,en,pairs,studies,details,groups,plates})+';')
-save('app.js',['i18n.js','pantheon.js','monuments.js','ancient.js','colosseum.js','roman-models.js','hologram.js','chronology.js','graph.js','inspection.js'].map(f=>read(f).replace('export function','function')).join('\n')+'\n'+read('app.js').replace(/^import .*$/m,''))
+save('app.js',['i18n.js','pantheon.js','monuments.js','ancient.js','colosseum.js','roman-models.js','hologram.js','payload.js','chronology.js','graph.js','inspection.js'].map(f=>read(f).replace('export function','function')).join('\n')+'\n'+read('app.js').replace(/^import .*$/m,''))
 save('.nojekyll','')
 console.log({topics:items.length,edges,photos:Object.values(photos).filter(Boolean).length,missing:items.filter(x=>!photos[x.id]).map(x=>x.id)})

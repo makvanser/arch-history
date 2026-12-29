@@ -2,17 +2,17 @@
 
 **An open, curated educational encyclopedia of architecture for architecture students.**
 
-Architects, historians, students and developers are welcome to suggest corrections, monuments, sources, translations and improved 3D models. The atlas is open source, but the official repository is maintained exclusively by its owner, Ivan Makogon. Contributors do not receive write access; submissions are reviewed before the owner decides whether to include them.
+Architects, historians, students and developers are welcome to suggest corrections, monuments, sources, translations and improved 3D models. The software is open source and the educational content has mixed licenses (see [LICENSE-CONTENT.md](LICENSE-CONTENT.md)), but the official repository is maintained exclusively by its owner, Ivan Makogon. Contributors do not receive write access; submissions are reviewed before the owner decides whether to include them.
 
 ## Submit your work for review
 
-1. [Open a contribution submission](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml). Use one submission per object or focused correction.
+1. [Open a contribution submission](https://github.com/makvanser/arch-history/issues/new?template=atlas-submission.yml). Use one submission per object or focused correction. The public issue is for a nonconfidential description and a request to arrange a private submission channel; do not upload files there.
 2. Identify the existing object ID, or propose a new unique ID. Include a description of the building, construction phase, architectural significance and evidence. Provide links to reliable plans, sections, elevations and photographs.
-3. Attach the finished object document as a plain UTF-8 JSON file using the [object template](docs/object-template.json) and [authoring guide](docs/authoring.md). Supply both English and Russian fields if possible; English-only proposals may be reviewed for translation.
-4. For a 3D model, attach the ready recipe as a plain UTF-8 TXT file or paste it in a fenced code block. Follow the [3D model recipe guide](docs/model-recipes.md); include the object ID, Bob version, recipe case, modeling assumptions and annotated PNG/JPEG previews from front, side, top and oblique views. The owner regenerates the final mesh from approved recipe source.
+3. Send the finished object document privately through the channel agreed with the owner as a plain UTF-8 JSON file using the [object template](docs/object-template.json) and [authoring guide](docs/authoring.md). Supply both English and Russian fields if possible; English-only proposals may be reviewed for translation.
+4. For a 3D model, send the ready recipe privately as a plain UTF-8 TXT file . Follow the [3D model recipe guide](docs/model-recipes.md); include the object ID, Bob version, recipe case, modeling assumptions and annotated PNG/JPEG previews from front, side, top and oblique views. The owner regenerates the final mesh from approved recipe source.
 5. State the sources and licenses of contributed material and whether the model depicts the current building, ruins, a documented reconstruction or a hypothetical reconstruction.
 
-**Do not create pull requests, request collaborator access or try to commit to the official repository.** You may clone and fork the open-source project for your own work, but submit your proposals through the issue form. Submitting an issue does not modify or publish any atlas files. Issues and attachments are public; do not include passwords, personal documents, private notes or confidential drawings.
+**Do not create pull requests, request collaborator access or try to commit to the official repository.** You may clone and fork the open-source project for your own work, but use the public issue form only for the inquiry and arrange private delivery of completed materials. Submitting an issue does not modify or publish any atlas files. Do not attach files, passwords, personal documents, private notes or confidential drawings to a public issue.
 
 ### Accepted submission formats
 
@@ -44,7 +44,7 @@ npm run qa:ui
 npm run qa:models
 ```
 
-Microsoft Edge is also supported if already installed; set ATLAS_BROWSER_CHANNEL=msedge. Send the finished files and visual checks through the issue form, not generated website bundles.
+Microsoft Edge is also supported if already installed; set ATLAS_BROWSER_CHANNEL=msedge. Send the finished files and visual checks only through the private channel agreed with the owner, not generated website bundles.
 
 ## How the owner reviews submissions
 
@@ -55,6 +55,8 @@ Microsoft Edge is also supported if already installed; set ATLAS_BROWSER_CHANNEL
 
 See the [maintainer review checklist](docs/submission-review.md). A submission is a proposal, not guaranteed publication; the owner may request revisions or decline it.
 
-## Licensing
+## Licensing and rights approval
 
-Original software code: [AGPL-3.0-only](LICENSE). Original educational material and model data: [CC BY-SA 4.0](LICENSE-CONTENT.md). By submitting your own work for inclusion, you agree that it may be used under the appropriate project license. Preserve other authors' credits and applicable licenses. Do not submit protected images, drawings or models without permission. See [third-party notices](THIRD_PARTY_NOTICES.md).
+Original software remains AGPL-3.0-only. Previously released original content retains CC BY-SA 4.0. Only separately identified original, newly released, right-controlled educational content is offered under CC BY-NC-SA 4.0. Individual third-party works and explicitly licensed diagram assets retain their actual terms. See [content licensing](LICENSE-CONTENT.md), [the component register](CONTENT-LICENSES.json) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+For an accepted contribution, agree the public name and role, exact identified current files and hashes, evidence of permissions, source credits and AI assistance, and the public license in writing before publication. A separate optional commercial authorization and agreed compensation/rights distribution are needed for paid commercial licensing of that contribution. Submission or public-license permission alone does not supply that authority. See the [intake checklist](CONTRIBUTOR-AGREEMENT.md). Do not submit protected material without permission, and never publish private agreements.

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use ArchHistory Atlas, please cite the project and the specific object with its applicable license and individual credits."
+title: "ArchHistory Atlas"
+type: software
+authors:
+  - family-names: "Makogon"
+    given-names: "Ivan"
+    affiliation: "ArchHistory Atlas"
+repository-code: "https://github.com/makvanser/arch-history"
+url: "https://makvanser.github.io/arch-history/"
+license: AGPL-3.0-only
+abstract: "Bilingual interactive educational architecture atlas. Software and educational content have separate license terms. See LICENSE-CONTENT.md and CONTENT-LICENSES.json for content."

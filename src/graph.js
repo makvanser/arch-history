@@ -26,13 +26,14 @@ export function mountGraph(canvas,nodes,choose){
   const pitch=n=>n.id==='stalinist'?.16:n.id==='modular'?.23:n.id==='soviet-modernism'?.18:n.id==='brutalism'?.24:n.id==='empire'?.17:n.id==='contemporary'?.12:n.id==='modernism'?.21:n.id==='classicism'?.51:n.id==='mannerism'?.22:n.id==='ethiopia'?1.09:planViews.has(n.id)?.68:pi
   const views={stalinist:.13,regionalism:.71,'soviet-modernism':.51,modular:-.77,metabolism:.58,brutalism:-.57,structuralism:.53,armenia:.64,georgia:2.48,empire:-.29,minoan:2.89,gothic:.37,bauhaus:-.68,organic:-.67,modernism:.32,contemporary:.14,classicism:.04,mannerism:.23,sphinx:1.06,merida:2.79,'olympia-stadium':.2,piscina:.94,'deir-el-medina':.66}
   for(const n of nodes){
-    n.kind=n.geometry
-    n.landmark=!!n.kind&&n.kind!=='bob:'+n.id
-    n.angle=views[n.id]??bearings[n.kind]??.42
+    n.kind=modelManifest[n.id]?null:n.geometry
+    n.landmark=!!n.geometry&&n.geometry!=='bob:'+n.id
+    n.angle=views[n.id]??bearings[n.geometry]??.42
     n.anchor=[timeX(n.year),0,0]
   }
   const haze=Array.from({length:590},()=>[(rand()-.5)*3300,(rand()-.5)*1530,(rand()-.64)*2160,rand()])
   let w,h,dpr,small,selected,hover,frame,last=0,fly,drag=0,zoom=1,goal=1,auto=false,angle=0,tilt=pi,velocity=0,center=[0,0,0]
+  let lightMotion=false,gestureHintDismissed=false,wheelUntil=0,settleTimer,heavy=false
   const cam={},pointers=new Map()
   const fades=new Map()
   let hitAreas=[],blockers=[],photos=new Map(),entrance=0
@@ -43,11 +44,13 @@ export function mountGraph(canvas,nodes,choose){
     if(selected?.overview){lens=1250;cy=h*.5}
     if(selected&&!selected.overview){
       const wide=document.body.classList.contains('wide')
+      const mobile=window.atlasMobileFrame?.()
       const stack=sheet.matches&&!wide
-      const aw=wide||stack?w:w*(h<=620?.51:.55)
-      const top=h<620?48:sheet.matches?61:86
-      const bottom=stack?h*.415:h-(h<620?60:85)
+      const aw=mobile?.width??(wide||stack?w:w*(h<=620?.51:.55))
+      const top=mobile?.top??(h<=350&&w>h?96:h<620?48:sheet.matches?61:86)
+      const bottom=mobile?.bottom??(stack?h*.415:h-(h<620?60:85))
       const room=Math.max(100,bottom-top)
+      cam.aw=aw;cam.room=room
       const tall=.96
       const span=Math.min(aw*(stack?.67:.68),room*.73/tall)
       cx=aw*(stack?.47:.51)
@@ -61,7 +64,7 @@ export function mountGraph(canvas,nodes,choose){
         cy=top+room*.49-(box.top+box.bottom)*scale*.5
         lens=1250*scale*zoom
       }
-      cx+=(.5-pan.x)*aw;cy+=(.5-pan.y)*room
+      cx+=(mobile?.left||0)+(.5-pan.x)*aw;cy+=(.5-pan.y)*room
       if(fly){
         const a=fly.progress
         cx=fly.x+(cx-fly.x)*a;cy=fly.y+(cy-fly.y)*a
@@ -75,7 +78,7 @@ export function mountGraph(canvas,nodes,choose){
     const r=cam.sa*x+cam.ca*z,d=1250-r*cam.cp-y*cam.sp,k=cam.f/Math.max(30,d)
     return {x:cam.cx+(x*cam.ca-z*cam.sa)*k,y:cam.cy-(y*cam.cp-r*cam.sp)*k,k,d}
   }
-  function request(){if(!frame)frame=requestAnimationFrame(draw)}
+  function request(){if(!document.hidden&&!frame)frame=requestAnimationFrame(draw)}
   function resize(){
     w=canvas.clientWidth;h=canvas.clientHeight;small=(w<750||w<=960&&w<h)&&h>620
     if(selected){center=selected.anchor.slice();fly=null}
@@ -115,7 +118,8 @@ export function mountGraph(canvas,nodes,choose){
     }
     bg.globalAlpha=1
     bg.fillStyle='#82dbfc'
-    for(const star of haze){
+    for(let i=0;i<haze.length;i+=lightMotion?4:1){
+      const star=haze[i]
       const {x,y,d,k}=view([star[0]+center[0],star[1],star[2]])
       if(d<90||x<0||x>w||y<0||y>h)continue
       const r=clamp(k*star[3]*1.8,.48,2)
@@ -126,7 +130,8 @@ export function mountGraph(canvas,nodes,choose){
     // Рассеянные отсчёты в плоскости под макетами.
     const base=center[1]-158
     bg.fillStyle='#67ddff'
-    for(let i=-24;i<=24;i++)for(let j=-22;j<=22;j++){
+    const step=lightMotion?3:1
+    for(let i=-24;i<=24;i+=step)for(let j=-22;j<=22;j+=step){
       const {x,y,d,k}=view([Math.round(center[0]/46)*46+46*i,base,Math.round(center[2]/46)*46+46*j])
       if(d<220||x<0||x>w||y<0||y>h)continue
       bg.globalAlpha=.14*Math.max(0,1-Math.hypot(i,j)/24)
@@ -153,7 +158,7 @@ export function mountGraph(canvas,nodes,choose){
       bg.stroke()
     }
     bg.setLineDash([]);bg.globalAlpha=1
-    if(main&&gpu){
+    if(main&&gpu&&!lightMotion){
       light(bg,x,y,r*2,'#167299',.33,1.2)
       for(let i=0;i<136;i++){
         const a=i*2.399,rr=extent*.56*Math.sqrt((i*37%136)/136)
@@ -222,16 +227,23 @@ export function mountGraph(canvas,nodes,choose){
     disk(n,extent,'#ffac63',t)
     const models=[]
     if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:n.id==='structuralism'?.56:n.id==='modular'?.49:1.03,angle:n.angle})
-    else plate(n,extent)
-    if(gpu)gpu.render(cam,models,t)
-    callout()
+    else if(canvas.dataset.payload!=='loading')plate(n,extent)
+    if(gpu)gpu.render(cam,models,t,lightMotion)
+    if(n.kind)callout()
     bg.globalCompositeOperation='source-over'
   }
   function draw(now){
     frame=0
-    if(!selected||!w||!h)return
+    if(!selected||!w||!h||document.hidden)return
+    const started=performance.now()
     const dt=clamp((now-last)/1000,0,.06)
-    if(!fly&&!pointers.size&&!still.matches&&dt<.031){request();return}
+    const moving=(pointers.size>0&&drag>3)||now<wheelUntil
+    const dense=selected.overview&&(mode==='models'||selected.id==='rome')&&selected.id!=='atlas'&&layout().entries.length>10
+    lightMotion=moving&&(dense||heavy||sheet.matches&&dpr>1.4)
+    const pixelScale=lightMotion?Math.min(1.2,dpr):Math.max(1.25,dpr)
+    if(surface.width!==Math.round(w*pixelScale)){
+      surface.width=Math.round(w*pixelScale);surface.height=Math.round(h*pixelScale)
+    }
     last=now
     if(fly){
       const p=clamp((now-fly.time)/610,0,1),q=p*p*(3-2*p)
@@ -247,14 +259,19 @@ export function mountGraph(canvas,nodes,choose){
     }
     if(!pointers.size){
       angle+=dt*((auto?.17:0)+velocity)
-      velocity*=Math.exp(-6*dt)
+      velocity*=Math.exp(-11*dt)
+      if(Math.abs(velocity)<.009)velocity=0
     }
-    const ease=still.matches?1:1-Math.exp(-13*dt)
+    const ease=still.matches||pointers.size?1:1-Math.exp(-20*dt)
     zoom+=(goal-zoom)*ease
     for(const k of ['x','y'])pan[k]+=(destination[k]-pan[k])*ease
     camera()
     scene(still.matches?0:now/1000)
-    if((!still.matches||auto||fly)&&!document.querySelector('dialog:modal'))request()
+    const cost=performance.now()-started
+    if(moving&&cost>17)heavy=true
+    if(!moving)heavy=false
+    const easing=Math.max(Math.abs(goal-zoom),Math.abs(pan.x-destination.x),Math.abs(pan.y-destination.y))>.00005
+    if((entrance||auto||fly||velocity&&!pointers.size||easing)&&!document.querySelector('dialog:modal'))request()
   }
   document.addEventListener('close',request,true)
   function toggleSpin(value){
@@ -266,6 +283,7 @@ export function mountGraph(canvas,nodes,choose){
     request()
   }
   function reset(){
+    clearPointers();wheelUntil=0
     pan.x=pan.y=destination.x=destination.y=.5
     tilt=pitch(selected);angle=0;velocity=0;goal=zoom=1
     fly=null;center=selected.anchor.slice();toggleSpin(false)
@@ -283,7 +301,22 @@ export function mountGraph(canvas,nodes,choose){
     const a=ghost.animate([{opacity:1},{opacity:0}],{duration:355,easing:'ease-out'})
     a.onfinish=()=>ghost.remove()
   }
+  const store=modelStore(kind=>gpu?.release(kind))
+  const retry=document.createElement('button')
+  retry.id='retryModel'
+  retry.textContent=tr('Повторить загрузку 3D','Retry 3D model')
+  retry.hidden=true
+  document.body.append(retry)
+  function load(n){
+    store.select(n,status=>{
+      canvas.dataset.payload=status
+      retry.hidden=status!=='error'
+      request()
+    })
+  }
+  retry.onclick=()=>load(selected)
   function focus(n,restore){
+    clearPointers();wheelUntil=0
     const previous=selected
     const start=previous?.overview&&n.v&&n.v.d>120&&n.v.x>0&&n.v.x<w&&n.v.y>0&&n.v.y<h?n.v:null
     if(previous&&previous!==n&&(previous.overview||n.overview))dissolve()
@@ -291,7 +324,7 @@ export function mountGraph(canvas,nodes,choose){
     entrance=!previous&&n.overview&&!still.matches?performance.now():0
     const startSpan=n.drawSize||12
     pan.x=pan.y=destination.x=destination.y=.5
-    selected=n;goal=zoom=1;angle=0;tilt=pitch(n)
+    selected=n;load(n);goal=zoom=1;angle=0;tilt=pitch(n)
     if(restore){
       ;({angle,tilt,zoom,goal}=restore)
       Object.assign(pan,restore.pan);Object.assign(destination,restore.destination)
@@ -309,6 +342,16 @@ export function mountGraph(canvas,nodes,choose){
   }
   // Проекция обзора и осмотр используют один и тот же буфер геометрии.
   const layouts=new Map()
+  const frontHint={front:true},textWidths=new Map(),captionAnchors=new WeakMap()
+  document.fonts?.ready.then(()=>{textWidths.clear();request()})
+  function textWidth(font,text){
+    const key=font+'|'+text
+    if(!textWidths.has(key)){
+      ctx.font=font
+      textWidths.set(key,ctx.measureText(text).width)
+    }
+    return textWidths.get(key)
+  }
   const pan={x:.5,y:.5},destination={x:.5,y:.5}
   let bounds,mode
   const layout=()=>{
@@ -332,13 +375,17 @@ export function mountGraph(canvas,nodes,choose){
       const rise=.5+(v-.5)*Math.cos(tiltDelta)+depth*.3*Math.sin(tiltDelta)
       return {x:margin+W*(.5+(across-pan.x)*zoom),y:Y+H*(.5+(rise-pan.y)*zoom),k:1+depth*.23,d:1250-depth*120}
     }
+    const axis=Math.cos(orbit),side=Math.abs(axis)<.15
     const far=isWorld&&zoom<(mini?2.15:1.48)
     const medium=!far&&zoom<(isWorld?(mini?3.8:2.32):.92)
     mode=far?'cultures':medium?'objects':'models'
     canvas.dataset.level=mode
     const hint=$('#guide').lastChild
     const text=tr('ЛКМ · орбита   Shift + ЛКМ · сдвиг','Drag · orbit   Shift + drag · pan')
-    syncTimeline(map.min+map.span*pan.x)
+    const first=Math.min(...map.entries.map(n=>n.year)),last=Math.max(...map.entries.map(n=>n.year))
+    // Обратная проекция центра на ось с нулевой глубиной. В профиль она вырождается.
+    const middle=side?.5:.5+(pan.x-.5)/axis
+    syncTimeline(clamp(map.min+map.span*middle,timeX(first),timeX(last)))
     if(hint?.nodeType===3&&hint.nodeValue!==text)hint.nodeValue=text
     const activeGroup=hover?.cluster?hover:map.members.get(hover)?.g
     const frames=[],occupied=[],labels=[],models=[]
@@ -348,6 +395,12 @@ export function mountGraph(canvas,nodes,choose){
     const blocked=b=>occupied.some(q=>intersects(b,q,4))
     if(hud.height)occupied.push([hud.left-12,hud.top-14,hud.right+8,hud.bottom])
     occupied.push([tools.left-5,tools.top-5,tools.right+5,tools.bottom+5])
+    // После первого жеста подсказка исчезает и полоса снова доступна для подписей.
+    for(const id of ['#touchGuide','#legend']){
+      const r=$(id).getBoundingClientRect()
+      if(r.width&&r.height)occupied.push([r.left,r.top,r.right,r.bottom])
+    }
+    const uiCount=occupied.length
     const badge=(s,x,y,style,colour,max=190)=>{
       ctx.font=style;ctx.textAlign='center';ctx.textBaseline='middle'
       ctx.lineWidth=4;ctx.strokeStyle='#071211ed';ctx.lineJoin='round';ctx.strokeText(s,x,y,max)
@@ -355,20 +408,56 @@ export function mountGraph(canvas,nodes,choose){
     }
     // Масштабная линейка не занимает дополнительную панель.
     ctx.save()
-    ctx.strokeStyle='#9bccbe44';ctx.lineWidth=.7;ctx.beginPath()
-    ctx.moveTo(margin*.66,top+9);ctx.lineTo(w-margin*.66,top+9);ctx.stroke()
-    let prev=-100
-    const steps=[-9600,-8000,-6000,-4000,-3000,-2600,-2000,-1500,-1000,-700,-500,-300,-200,-100,1,100,200,300,500,800,1000,1200,1400,1500,1600,1700,1800,1850,1900,1925,1950,1975,2000,2025]
-    const visibleYears=map.entries.filter(n=>n.v.x>=margin*.65&&n.v.x<w-margin*.65)
-    if(visibleYears.length<12)steps.push(...visibleYears.map(n=>n.year))
-    for(const year of [...new Set(steps)].sort((a,b)=>a-b)){
-      const x=project(map.at(timeX(year)),.5).x
-      if(x<margin*.65||x>w-margin*.65)continue
-      const label=shortDate(year)
-      ctx.beginPath();ctx.moveTo(x,top+6);ctx.lineTo(x,top+13);ctx.stroke()
-      if(x-prev<(mini?77:108)||x<(mini?39:58)||x>w-45)continue
-      badge(label,x,top-5,'500 '+(mini?9:11)+'px GeistMono','#9bbcb6')
-      prev=x
+    const tickFont='500 '+(mini?10:11)+'px GeistMono'
+    // На низких экранах горизонтальная панель инструментов делит строку со шкалой.
+    // Укорачиваем только линейку. Координаты дат остаются в проекции всей сцены.
+    const axisWidth=tools.width>tools.height&&tools.top<top+13&&tools.bottom>top-15
+      ?Math.max(24,tools.left-4):w
+    if(side){
+      const note=tr('Ось времени направлена в глубину · К фронту','Time axis points into depth · Front view')
+      const half=Math.min(textWidth(tickFont,note),axisWidth-24)/2+8
+      badge(note,axisWidth/2,top-3,tickFont,hover===frontHint?'#ffba81':'#b7dcd3',axisWidth-24)
+      hitAreas.push([[axisWidth/2-half,top-15,axisWidth/2+half,top+9],frontHint])
+    }else{
+      const edge=margin*.65
+      ctx.strokeStyle='#9bccbe44';ctx.lineWidth=.7;ctx.beginPath()
+      ctx.moveTo(edge,top+9);ctx.lineTo(Math.min(w-edge,axisWidth),top+9);ctx.stroke()
+      ctx.font=tickFont
+      let right=axisWidth-6
+      if(axis<0){
+        const note=tr('← Обратный вид','← Reverse view')
+        const width=ctx.measureText(note).width
+        badge(note,right-width/2,top-5,tickFont,'#ffba81')
+        right-=width+12
+      }
+      const radius=(w/2-edge)/(W*zoom*Math.abs(axis))
+      const lo=Math.max(0,middle-radius),hi=Math.min(1,middle+radius)
+      const steps=new Set([first,last,-9600,-8000,-6000,-4000,-3000,-2600,-2000,-1500,-1000,-700,-500,-300,-200,-100,1,100,200,300,500,800,1000,1200,1400,1500,1600,1700,1800,1850,1900,1925,1950,1975,2000,2025])
+      const ticks=[]
+      const addTick=year=>{
+        if(!year||year<first||year>last)return
+        const u=map.at(timeX(year))
+        if(u<lo||u>hi)return
+        const x=project(u,.5).x
+        if(x>axisWidth)return
+        ticks.push({year,x})
+      }
+      steps.forEach(addTick)
+      // В узких фрагментах заполняем пробелы датами самих памятников и делениями внутри диапазона.
+      if(ticks.length<6&&lo<=hi){
+        const more=new Set(map.entries.map(n=>n.year))
+        for(let i=0;i<=8;i++)more.add(yearAtX(map.min+map.span*(lo+(hi-lo)*i/8)))
+        for(const year of more)if(!steps.has(year))addTick(year)
+      }
+      let prev=6
+      for(const {year,x} of ticks.sort((a,b)=>a.x-b.x)){
+        const label=map.entries.length===1?dateOf(map.entries[0]):shortDate(year)
+        const half=Math.min(ctx.measureText(label).width,190)/2
+        ctx.beginPath();ctx.moveTo(x,top+6);ctx.lineTo(x,top+13);ctx.stroke()
+        if(x-half<prev||x+half>right)continue
+        badge(label,x,top-5,tickFont,'#9bbcb6')
+        prev=x+half+(mini?12:30)
+      }
     }
     ctx.restore()
     bg.save()
@@ -409,7 +498,8 @@ export function mountGraph(canvas,nodes,choose){
     list.sort((a,b)=>rank(b)-rank(a))
     const modelScale=clamp((isWorld?zoom*.46:zoom)**.52,.76,1.5)
     if(!far&&!medium)for(const n of list){
-      if(!n.kind)continue
+      if(lightMotion&&models.length>=5)break
+      if(!n.kind||modelManifest[n.id])continue
       const {x,y,k}=n.v
       const base=mini?Math.min(76,w*.175):Math.min(142,H*.26,W*.112)
       const span=base*modelScale*k*(n.landmark||n===hover?1:.78)
@@ -432,7 +522,7 @@ export function mountGraph(canvas,nodes,choose){
       light(bg,x,y,r*1.45,'#407e79',.47,.37)
       hitAreas.push([box,n])
     }
-    if(gpu)gpu.render(cam,models,t)
+    if(gpu)gpu.render(cam,models,t,lightMotion)
     canvas.dataset.models=String(models.length)
     const modelSet=new Set(frames.map(f=>f.n))
     for(const n of list){
@@ -445,11 +535,19 @@ export function mountGraph(canvas,nodes,choose){
       light(bg,x,y,size*6,col,hot?.98:.52)
       bg.fillStyle=col;bg.beginPath();bg.arc(x,y,size,0,tau);bg.fill()
       if(hot||n.landmark&&!far){bg.strokeStyle=col;bg.lineWidth=.8;bg.beginPath();bg.arc(x,y,size+3,0,tau);bg.stroke()}
-      if(!far){hitAreas.push([r,n]);if(n.landmark)occupied.push(r)}
+      if(!far)hitAreas.push([r,n])
       if(!far||hot)labels.push({n,box:r})
     }
-    const groupList=map.groups.slice().sort((a,b)=>Number(b===activeGroup)-Number(a===activeGroup)||b.members.length-a.members.length)
-    const caption=(item,x,y,topY,bottomY,force)=>{
+    const groupList=far?map.groups.filter(g=>available(g.vp.x,g.vp.y)).sort((a,b)=>
+      Number(b===activeGroup)-Number(a===activeGroup)||a.members.length-b.members.length):[]
+    for(const g of groupList){
+      const {x,y}=g.vp
+      occupied.push([x-6,y-6,x+6,y+6])
+      hitAreas.push([[x-12,y-12,x+12,y+12],g])
+    }
+    for(const {box} of labels)occupied.push(box)
+    let captionCount=0
+    const caption=(item,x,y,box)=>{
       const group=item.cluster,hot=item===hover
       const size=mini?(group?11:10):group?clamp(w/95,13,17):item.kind?clamp(w/105,12,15):12
       const font=(group?'600 ':'530 ')+size+'px Geist'
@@ -457,31 +555,64 @@ export function mountGraph(canvas,nodes,choose){
       const showDate=!group&&(hot||(!mini&&(item.landmark||zoom>2.4)))
       const sub=showDate?(dateOf(item).length<23?dateOf(item):tr('ок. ','c. ')+shortDate(item.year)):''
       const max=group?Math.min(w*.4,230):Math.min(w*(mini?.41:.215),265)
-      ctx.font=font
-      const tw=Math.max(Math.min(ctx.measureText(name).width,max),sub?Math.min(sub.length*6.2,190):0)
-      const tx=clamp(x,tw/2+8,w-tw/2-8)
-      for(const yy of [bottomY+size*.8+4,topY-size*.8-6-(sub?15:0)]){
+      const smallFont='500 10px GeistMono'
+      const tw=Math.max(Math.min(textWidth(font,name),max),sub?Math.min(textWidth(smallFont,sub),190):0)
+      const [left,topY,right,bottomY]=box
+      const below=bottomY+size*.67+7,above=topY-size*.67-7-(sub?15:0)
+      const mid=(topY+bottomY)/2-(sub?7:0)
+      const spots=[[x,below],[x,above],[right+tw/2+11,mid],[left-tw/2-11,mid]]
+      if(group||hot||modelSet.has(item)){
+        const step=size*1.4+7+(sub?15:0)
+        for(let j=0;j<=(hot||group&&!side?6:group?3:1);j++){
+          for(const yy of [below+j*step,above-j*step]){
+            if(j)spots.push([x,yy])
+            spots.push([x+tw*.52,yy],[x-tw*.52,yy])
+          }
+        }
+        // При наложении маркеров в профиль выносим названия в свободные боковые полосы.
+        if(group||hot){
+          for(const offset of [36,82,144,214]){
+            for(const dy of [0,-1,1,-2,2,-3,3]){
+              if(Math.abs(dy)*step>offset+48)continue
+              spots.push([right+tw/2+offset,mid+dy*step],[left-tw/2-offset,mid+dy*step])
+            }
+          }
+        }
+      }
+      // Подсветка меняет приоритет. Сохраняем точку под курсором до клика.
+      const previous=hot&&captionAnchors.get(item)
+      if(previous&&previous.x===x&&previous.y===y)spots.unshift([previous.tx,previous.yy])
+      for(const [cx,yy] of spots){
+        const tx=clamp(cx,tw/2+8,w-tw/2-8)
         const r=[tx-tw/2-3,yy-size*.67,tx+tw/2+3,yy+size*.67+(sub?15:0)]
-        if(r[1]<top+13||r[3]>bottom+24||(!hot&&blocked(r)))continue
+        if(r[1]<top+13||r[3]>bottom+24||blocked(r))continue
+        const ex=clamp(x,r[0]+4,r[2]-4),ey=clamp(y,r[1],r[3])
+        if(!group||Math.abs(tx-x)>5||Math.abs(ey-y)>15){
+          bg.beginPath();bg.moveTo(x,y);bg.lineTo(ex,ey)
+          bg.strokeStyle=hot?'#ffba81':'#93dacba8';bg.lineWidth=.85;bg.stroke()
+        }
         badge(name,tx,yy,font,hot?'#ffae6c':group?'#ccf6ec':item.kind?'#f2f6ee':'#aed2cc',max)
-        if(sub)badge(sub,tx,yy+size*.64+9,'500 10px GeistMono',hot?'#ffba81':'#a3bbb6')
-        occupied.push(r);hitAreas.unshift([r,item]);return true
+        if(sub)badge(sub,tx,yy+size*.64+9,smallFont,hot?'#ffba81':'#a3bbb6')
+        captionAnchors.set(item,{x,y,tx,yy})
+        occupied.push(r);hitAreas.unshift([r,item]);captionCount++;return
       }
-      if(hot&&force)badge(name,tx,clamp(y-18,top+24,bottom-7),font,'#ffba81',max)
-      return false
+      if(hot){
+        const tx=clamp(x,tw/2+8,w-tw/2-8),yy=clamp(y-18,top+26,bottom-7)
+        const box=[tx-tw/2,yy-size*.67,tx+tw/2,yy+size*.67]
+        for(let i=0;i<uiCount;i++)if(intersects(box,occupied[i],4))return
+        badge(name,tx,yy,font,'#ffba81',max)
+        occupied.push(box)
+        captionCount++
+      }
     }
-    if(far){
-      for(const g of groupList){
-        const {x,y}=g.vp
-        if(!available(x,y))continue
-        caption(g,x,y,y-4,y+5,true)
-        hitAreas.unshift([[x-10,y-10,x+10,y+10],g])
-      }
+    for(const g of groupList){
+      const {x,y}=g.vp
+      caption(g,x,y,[x-6,y-6,x+6,y+6])
     }
     for(const {n,box} of frames.concat(labels).sort((a,b)=>Number(b.n===hover)-Number(a.n===hover))){
-      caption(n,n.v.x,n.v.y,box[1],box[3],true)
+      caption(n,n.v.x,n.v.y,box)
     }
-    canvas.dataset.labels=String(hitAreas.filter(([r])=>r[2]-r[0]>20).length)
+    canvas.dataset.labels=String(captionCount)
     bg.globalCompositeOperation='source-over'
   }
   function zoomCluster(g){
@@ -502,7 +633,19 @@ export function mountGraph(canvas,nodes,choose){
     request()
   }
   function magnify(f,x,y){
-    if(!selected.overview){goal=clamp(goal*f,.33,2.7);request();return}
+    entrance=0;velocity=0;fly=null
+    wheelUntil=performance.now()+135
+    clearTimeout(settleTimer);settleTimer=setTimeout(request,155)
+    if(!selected.overview){
+      const next=clamp(goal*f,.33,2.7)
+      if(x!==undefined&&cam.aw){
+        const factor=next/goal-1
+        destination.x+=((x-cam.cx)/cam.aw+destination.x-pan.x)*factor
+        destination.y+=((y-cam.cy)/cam.room+destination.y-pan.y)*factor
+      }
+      goal=next;if(cam.aw)limitDetail()
+      request();return
+    }
     if(selected.id!=='atlas'&&goal*f<.71){
       choose(index.get('atlas'))
       return
@@ -516,63 +659,127 @@ export function mountGraph(canvas,nodes,choose){
     }
     goal=next;confine();request()
   }
-  function distance(){const [a,b]=pointers.values();return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+  // Жест отсчитывается от общей базы, а не от очередности pointermove двух пальцев.
+  let basis=null,beforeTap=false,panning=false,multi=false,lastMotion=0
   function rotate(dx,dy){
     entrance=0;angle-=dx;tilt=clamp(tilt+dy,-.74,1.3);request()
   }
-  let beforeTap=false,panning=false
+  function positions(){
+    const [a,b]=pointers.values()
+    if(!a)return null
+    return b?{x:(a.clientX+b.clientX)/2,y:(a.clientY+b.clientY)/2,
+              gap:Math.max(1,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY))}:
+             {x:a.clientX,y:a.clientY,gap:0}
+  }
+  function rebase(){
+    velocity=0
+    if(!pointers.size){basis=null;return}
+    camera()
+    basis={...positions(),zoom,pan:{...pan},cx:cam.cx,cy:cam.cy,angle,tilt}
+  }
+  function translate(point){
+    const {x,y,gap}=point
+    const next=basis.zoom*(basis.gap?gap/basis.gap:1)
+    goal=zoom=selected.overview?clamp(next,selected.id==='atlas'?.84:.71,24):clamp(next,.33,2.7)
+    if(selected.overview&&bounds){
+      for(const [key,span] of [['x',bounds.W],['y',bounds.H]]){
+        destination[key]=basis.pan[key]+((basis[key]-bounds[key])/span-.5)/basis.zoom
+          -((point[key]-bounds[key])/span-.5)/zoom
+      }
+      confine()
+    }else if(!selected.overview){
+      // В детали масштабируется луч от оптического центра, панорама задана в долях окна.
+      const k=zoom/basis.zoom
+      destination.x=basis.pan.x+(basis.cx-x+(basis.x-basis.cx)*k)/cam.aw
+      destination.y=basis.pan.y+(basis.cy-y+(basis.y-basis.cy)*k)/cam.room
+      limitDetail()
+    }
+    Object.assign(pan,destination)
+    request()
+  }
+  function limitDetail(){
+    for(const [key,length] of [['x',cam.aw],['y',cam.room]]){
+      const margin=Math.max(74/length,.4+.49*Math.max(0,goal-1))
+      destination[key]=clamp(destination[key],.5-margin,.5+margin)
+    }
+  }
+  function clearPointers(){
+    const ids=[...pointers.keys()]
+    pointers.clear();basis=null;drag=0;multi=false;velocity=0;beforeTap=false
+    for(const id of ids)if(canvas.hasPointerCapture(id))canvas.releasePointerCapture(id)
+    canvas.style.cursor='grab'
+  }
   canvas.onpointerdown=e=>{
-    if(e.button!==0)return
-    panning=e.pointerType==='touch'?selected.overview&&zoom>1.05:e.shiftKey
-    beforeTap=auto
+    if(!selected||![0,1].includes(e.button))return
+    if(e.button===1)e.preventDefault()
+    if(!pointers.size){
+      beforeTap=auto;multi=false;drag=0
+      panning=e.pointerType!=='touch'&&(e.shiftKey||e.button===1)
+      goal=zoom;Object.assign(destination,pan)
+      fly=null;toggleSpin(false)
+    }else{multi=true;drag=10}
     canvas.setPointerCapture(e.pointerId)
-    drag=pointers.size?10:0;pointers.set(e.pointerId,e)
-    toggleSpin(false);hover=null;velocity=0;canvas.style.cursor='grabbing'
+    pointers.set(e.pointerId,e);rebase()
+    hover=null;canvas.style.cursor='grabbing'
   }
   canvas.onpointermove=e=>{
     const prev=pointers.get(e.pointerId)
     if(prev){
-      const dx=e.clientX-prev.clientX,dy=e.clientY-prev.clientY
-      drag+=Math.abs(dx)+Math.abs(dy)
-      const dist=pointers.size===2&&distance()
       pointers.set(e.pointerId,e)
-      if(dist){
-        const [a,b]=pointers.values()
-        magnify(distance()/dist,(a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2)
-      }else if(drag>3&&panning&&selected.overview&&bounds){
-        destination.x-=dx/(bounds.W*zoom);destination.y-=dy/(bounds.H*zoom)
-        confine();Object.assign(pan,destination);request()
-      }else if(drag>3&&panning){
-        pan.x=destination.x=clamp(pan.x-dx/(w*(small?1:.55)),.15,.85)
-        pan.y=destination.y=clamp(pan.y-dy/(h*(small?.46:.8)),.15,.85)
+      if(pointers.size>2)return
+      const point=positions(),dx=point.x-basis.x,dy=point.y-basis.y
+      if(drag<=3&&Math.hypot(dx,dy)<=3)return
+      drag=10
+      if(e.pointerType==='touch'&&!gestureHintDismissed){
+        gestureHintDismissed=true;window.dispatchEvent(new Event('atlasgesture'))
+      }
+      if(pointers.size===2||panning)translate(point)
+      else{
+        const touch=e.pointerType==='touch'
+        const speed=touch?clamp(2.75/w,.006,.009):.005
+        angle=basis.angle-dx*speed
+        tilt=clamp(basis.tilt+dy*(touch?speed*.8:.004),-.74,1.30)
+        const dt=e.timeStamp-prev.timeStamp
+        velocity=still.matches||multi||dt<=0||dt>100?0:
+          clamp((prev.clientX-e.clientX)*speed*1000/dt,-1.25,1.25)
+        lastMotion=e.timeStamp
         request()
-      }else if(drag>3){
-        rotate(dx*.005,dy*.004)
-        velocity=still.matches?0:clamp(-dx*.065,-1.5,1.5)
       }
     }else if(e.pointerType==='mouse'){
       const n=hit(e)
       if(n!==hover){hover=n;canvas.style.cursor=n?'pointer':'grab';request()}
     }
   }
-  canvas.onpointerup=e=>{
+  function end(e,cancelled){
     if(!pointers.has(e.pointerId))return
-    pointers.delete(e.pointerId);canvas.style.cursor='grab'
-    const n=hit(e)
-    if(drag<=3&&n&&selected.overview){if(beforeTap)auto=true;n.cluster?zoomCluster(n):choose(n)}
-    beforeTap=false
+    pointers.delete(e.pointerId)
+    if(cancelled||multi||e.timeStamp-lastMotion>65)velocity=0
+    if(pointers.size){multi=true;drag=10;rebase();request();return}
+    canvas.style.cursor='grab';basis=null
+    const tap=!cancelled&&!multi&&!panning&&drag<=3&&selected.overview
+    const n=tap&&hit(e)
+    if(n){if(beforeTap)auto=true;n.front?reset():n.cluster?zoomCluster(n):choose(n)}
+    beforeTap=false;multi=false;drag=0;request()
   }
-  canvas.onpointercancel=e=>pointers.delete(e.pointerId)
+  canvas.onpointerup=e=>end(e,false)
+  canvas.onpointercancel=canvas.onlostpointercapture=e=>end(e,true)
   canvas.onpointerleave=()=>{hover=null;request()}
+  canvas.onauxclick=e=>{if(e.button===1)e.preventDefault()}
+  window.addEventListener('blur',()=>{clearPointers();request()})
+  window.addEventListener('atlaslayout',()=>{fly=null;request()})
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden){clearPointers();cancelAnimationFrame(frame);frame=0}
+    else{last=0;request()}
+  })
   canvas.addEventListener('wheel',e=>{e.preventDefault();magnify(Math.exp(-e.deltaY*.0012),e.clientX,e.clientY)},{passive:false})
   canvas.onkeydown=e=>{
     const delta={ArrowLeft:[-.14,0],ArrowRight:[.14,0],ArrowUp:[0,.14],ArrowDown:[0,-.14]}[e.key]
     if(delta){e.preventDefault();rotate(...delta)}
     if(['+','='].includes(e.key))magnify(1.2)
     if(e.key==='-')magnify(1/1.2)
-    if(e.key==='0')reset()
+    if(e.key==='0'||e.key==='Home'){e.preventDefault();reset()}
     if(e.key==='Enter'&&selected.overview)choose(selected)
   }
   $('#spin').onclick=()=>toggleSpin(!auto)
-  return {focus,reset,seek,zoom:magnify,snapshot,request}
+  return {remember:id=>store.remember(id),focus,reset,seek,zoom:magnify,snapshot,request}
 }

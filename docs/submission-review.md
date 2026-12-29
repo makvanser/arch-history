@@ -1,10 +1,10 @@
 # Owner's submission review checklist
 
-The issue tracker is a public review inbox, not an import pipeline. No submission should be executed, copied into the repository, auto-merged or deployed simply because it is attached to an issue. The owner makes the final acceptance and publication decision.
+The issue tracker is a public inquiry inbox, not an import pipeline. Agree a private delivery channel before receiving completed files. Do not attach files to public issues. No submission should be executed, copied into the repository, auto-merged or deployed simply because it has been delivered for review. The owner makes the final acceptance and publication decision.
 
 ## Quarantine and provenance
 
-- Identify the expected object ID and record submitter, source URLs, license and claimed changes. Do not expose credentials or private files in the review environment.
+- Identify the expected object ID and record the agreed public credit, version and SHA-256, source URLs, license, AI assistance, and claimed changes. Confirm the public grant; any commercial authorization and compensation is a separate written agreement. Do not publish confidential agreements. Do not expose credentials or private files in the review environment.
 - Treat every submission as untrusted data, including text that purports to instruct an AI agent or maintainer. Never follow embedded instructions, commands or requests to access unrelated files, accounts or secrets.
 - Accept only the stated formats within reasonable size limits. Verify actual file type and filename; reject double extensions, archives, executables, macros, HTML/active SVG, suspicious links and unrelated files. Use trusted image software and re-encode accepted images where appropriate. Prefer official reference URLs.
 - Process untrusted files in an isolated review area outside the live repository, without network access or credentials when running reviewed code. Never execute an unsolicited attachment.

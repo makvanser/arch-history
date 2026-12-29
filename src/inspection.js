@@ -62,7 +62,10 @@ function inspectObject(x,rows){
    +(full?part(7,tr('Ключевое для запоминания','Key facts to remember'),'<ul>'+val('key').map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>'):'')
  const ref=[...new Set([x.source,x.secondary,x.date?.source,...(study.sources||[])].filter(Boolean))]
  const caption=val('caption')||x.example
- const head='<div class="inspectBar"><span>'+panelTitle+'</span>'+closeBtn+'<i></i></div>'
+ const sheetButton='<button id="sheetToggle" aria-controls="sheetStory" aria-expanded="false">'+
+   '<span class="sheetPreview"><strong>'+esc(name)+'</strong><small>'+esc(dateOf(x))+'</small></span>'+
+   '<span class="sheetFold">'+tr('Свернуть','Collapse')+'</span>'+icon('right')+'</button>'
+ const head='<div class="inspectBar"><span>'+panelTitle+'</span>'+sheetButton+closeBtn+'<i></i></div>'
  const title='<div class="identity"><h1>'+esc(name)+'</h1>'+(native&&native!==name?'<div class="original" dir="auto" lang="'+(study.lang||'en')+'">'+esc(native)+'</div>':'')+'</div>'
  const summary='<dl>'+facts.filter(([,s])=>s).map(([label,value])=>'<dt>'+label+'</dt><dd>'+esc(value)+'</dd>').join('')+'</dl>'
  const wiki=wikipediaLinks(en,ru,name,context)
@@ -71,7 +74,7 @@ function inspectObject(x,rows){
  const detail=detailPhoto(x)
  const extra=detail?'<figure class="detailPhoto">'+hero(detail).replace('data-action="zoom"','data-action="detail"')+credits(detail)+'</figure>':''
  const visual='<figure>'+hero({...x,example:caption})+credits(x)+'</figure>'
- article.innerHTML=head+'<div class="story">'+title+summary+wiki+sections+(person?bookList():'')+more+visual+extra+
+ article.innerHTML=head+'<div class="story" id="sheetStory">'+title+summary+wiki+sections+(person?bookList():'')+more+visual+extra+
    '<h3>'+tr('Связи и сравнения','Connections and comparisons')+'</h3>'+rows+links+'</div>'
  article.setAttribute('aria-label',name)
  article.onscroll=()=>{const meter=article.querySelector('.inspectBar i');if(meter)meter.style.transform='scaleX('+article.scrollTop/Math.max(1,article.scrollHeight-article.clientHeight)+')'}

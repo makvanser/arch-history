@@ -85,8 +85,14 @@ function makeProjector(surface,glow){
   const coord=gl.getAttribLocation(program,'point'),normal=gl.getAttribLocation(program,'normal')
   gl.enableVertexAttribArray(coord);gl.enableVertexAttribArray(normal)
   const cache=new Map()
+  let cacheBytes=0
+  const budget=matchMedia('(pointer:coarse)').matches?48*1024*1024:96*1024*1024
   function shape(kind){
-    if(cache.has(kind))return cache.get(kind)
+    if(cache.has(kind)){
+      const data=cache.get(kind)
+      cache.delete(kind);cache.set(kind,data)
+      return data
+    }
     const triangles=[],wire=[],grain=[]
     let seed=531
     function rnd(){seed=(1664525*seed+1013904223)>>>0;return seed/4294967296}
@@ -94,22 +100,23 @@ function makeProjector(surface,glow){
       face(points,b=1){
         for(let i=2;i<points.length;i++){
           const a=points[0],v=points[i-1],w=points[i]
-          const l=v.map((x,j)=>x-a[j]),r=w.map((x,j)=>x-a[j])
-          const m=[l[1]*r[2]-l[2]*r[1],l[2]*r[0]-l[0]*r[2],l[0]*r[1]-l[1]*r[0]]
-          const size=Math.hypot(...m)
+          const lx=v[0]-a[0],ly=v[1]-a[1],lz=v[2]-a[2]
+          const rx=w[0]-a[0],ry=w[1]-a[1],rz=w[2]-a[2]
+          let nx=ly*rz-lz*ry,ny=lz*rx-lx*rz,nz=lx*ry-ly*rx
+          const size=Math.hypot(nx,ny,nz)
           if(size<1e-9)continue
-          const n=m.map(d=>d/size)
-          for(const p of [a,v,w])triangles.push(...p,b,...n)
+          nx/=size;ny/=size;nz/=size
+          triangles.push(a[0],a[1],a[2],b,nx,ny,nz,v[0],v[1],v[2],b,nx,ny,nz,w[0],w[1],w[2],b,nx,ny,nz)
           const count=Math.floor(size*(kind==='pantheon'?1550:380)+rnd())
           for(let j=0;j<count;j++){
             const s=Math.sqrt(rnd()),t=rnd()
-            for(let k=0;k<3;k++)grain.push(a[k]+s*(t*l[k]+(1-t)*r[k]))
-            grain.push(b*(.3+1.8*rnd()),...n)
+            grain.push(a[0]+s*(t*lx+(1-t)*rx),a[1]+s*(t*ly+(1-t)*ry),
+              a[2]+s*(t*lz+(1-t)*rz),b*(.3+1.8*rnd()),nx,ny,nz)
           }
         }
       },
       line(points,b=1){
-        for(let i=1;i<points.length;i++)for(const p of [points[i-1],points[i]])wire.push(...p,b,0,0,0)
+        for(let i=1;i<points.length;i++)for(const p of [points[i-1],points[i]])wire.push(p[0],p[1],p[2],b,0,0,0)
       }
     }
     if(typeof kind==='string'&&kind.startsWith('bob:')){
@@ -140,23 +147,30 @@ function makeProjector(surface,glow){
     else makeMonument(g,kind)
     const buffer=gl.createBuffer()
     gl.bindBuffer(gl.ARRAY_BUFFER,buffer)
-    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(triangles.concat(wire,grain)),gl.STATIC_DRAW)
+    const upload=new Float32Array(triangles.length+wire.length+grain.length)
+    upload.set(triangles);upload.set(wire,triangles.length);upload.set(grain,triangles.length+wire.length)
+    gl.bufferData(gl.ARRAY_BUFFER,upload,gl.STATIC_DRAW)
     // Выборка вершин для кадрирования и привязки выносной линии к силуэту.
     const samples=[]
     for(const array of [triangles,wire]){
       const step=7*Math.max(1,Math.floor(array.length/7/950))
       for(let i=0;i<array.length;i+=step)samples.push(array[i],array[i+1],array[i+2])
     }
-    const data={samples,buffer,faces:triangles.length/7,lines:wire.length/7,dots:grain.length/7}
-    if(cache.size>=36){
+    const data={samples,buffer,bytes:upload.byteLength,faces:triangles.length/7,lines:wire.length/7,dots:grain.length/7}
+    // Выгружаем давно не использованные буферы. Текущий набор нужен и для линий.
+    while(cache.size>=64||cacheBytes+data.bytes>budget&&cache.size>1){
       const oldest=cache.keys().next().value
+      if(visible.has(oldest))break
+      cacheBytes-=cache.get(oldest).bytes
       gl.deleteBuffer(cache.get(oldest).buffer)
       cache.delete(oldest)
     }
-    cache.set(kind,data)
+    cache.set(kind,data);cacheBytes+=data.bytes
     return data
   }
-  function render(cam,models,t){
+  const visible=new Set()
+  function render(cam,models,t,quick=false){
+    visible.clear();for(const m of models)visible.add(m.kind)
     const {w,h,cy,f,ca,sa,cp,sp,center,dpr}=cam
     gl.viewport(0,0,surface.width,surface.height)
     gl.clearColor(0,0,0,0)
@@ -189,12 +203,13 @@ function makeProjector(surface,glow){
     for(const m of models){
       const b=bind(m)
       gl.uniform1f(u.mode,2);gl.drawArrays(gl.LINES,b.faces,b.lines)
+      if(quick)continue
       gl.uniform1f(u.mode,3);gl.drawArrays(gl.POINTS,b.faces+b.lines,b.dots)
       gl.depthFunc(gl.GREATER);gl.uniform1f(u.mode,0)
       gl.drawArrays(gl.LINES,b.faces,b.lines);gl.depthFunc(gl.LEQUAL)
     }
     bloom.clearRect(0,0,glow.width,glow.height)
-    bloom.drawImage(surface,0,0,glow.width,glow.height)
+    if(!quick&&models.length)bloom.drawImage(surface,0,0,glow.width,glow.height)
   }
   function outline(kind,bearing,size,cam){
     const v=shape(kind).samples,c=Math.cos(bearing)*size,s=Math.sin(bearing)*size
@@ -209,5 +224,13 @@ function makeProjector(surface,glow){
     }
     return {left,right,top,bottom,tip}
   }
-  return {render,outline}
+  function release(kind){
+    visible.delete(kind)
+    const data=cache.get(kind)
+    if(!data)return
+    cacheBytes-=data.bytes
+    gl.deleteBuffer(data.buffer)
+    cache.delete(kind)
+  }
+  return {render,outline,release}
 }

@@ -1,63 +1,53 @@
-name: Atlas contribution submission
-description: Send an object, correction, or ready 3D recipe for owner review.
-title: "[Submission]: "
+name: Atlas contribution or licensing inquiry
+description: Start a nonconfidential owner-reviewed contribution or commercial licensing inquiry.
+title: "[Inquiry]: "
 body:
   - type: markdown
     attributes:
       value: |
-        This is a public review inbox, not a pull request or direct upload to the repository.
-        Only the owner approves and commits reviewed files. Do not include private information.
-        Read [the submission rules](https://github.com/makvanser/arch-history/blob/main/CONTRIBUTING.md).
+        This is a public inquiry, not a direct upload or pull request. Do not attach files, private documents, payment details, or confidential contract terms.
+        The maintainer will arrange a private channel for completed contributions or commercial discussions.
+        Read [the rules](https://github.com/makvanser/arch-history/blob/main/CONTRIBUTING.md) and [commercial licensing](https://github.com/makvanser/arch-history/blob/main/COMMERCIAL-LICENSING.md).
   - type: dropdown
     id: kind
     attributes:
-      label: Submission type
+      label: Inquiry type
       options:
         - New object
         - Existing object correction
         - 3D model or recipe improvement
         - Historical evidence or translation
+        - Commercial licensing inquiry
         - Other educational improvement
     validations:
       required: true
   - type: input
     id: object
     attributes:
-      label: Object name and stable ID
-      description: For a new object, propose an ID.
-      placeholder: "Example: Bauhaus Dessau (bauhaus)"
+      label: Object name, stable ID or release
+      placeholder: "Example: Pantheon (pantheon)"
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Description and architectural significance
-      description: What is corrected or added? Identify the represented phase, state, limitations and how you checked it.
+      label: Nonconfidential description or intended use
+      description: Describe the proposal or general use. Do not provide personal information, confidential details or attachments; request a private follow-up.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Sources and rights
-      description: Provide authoritative reference URLs, author/credit and license, and identify reconstruction assumptions.
-    validations:
-      required: true
-  - type: textarea
-    id: files
-    attributes:
-      label: Finished materials
-      description: Attach JSON (object data), TXT (recipe or description), and PNG/JPEG previews if applicable. No ZIP, executable scripts, binaries, active HTML/SVG, or private files. The owner regenerates the final mesh after review.
-      placeholder: Attach the allowed files or paste the recipe in a fenced text block.
+      label: Public reference URLs (optional)
+      description: For contribution inquiries only, supply public references and claimed source/license information if available.
     validations:
       required: false
   - type: checkboxes
-    id: consent
+    id: understand
     attributes:
-      label: Submission agreement
+      label: Inquiry acknowledgement
       options:
-        - label: I own or have permission to submit these materials and agree that my original contribution may be used under the relevant atlas license.
+        - label: I understand the issue is public and does not grant repository write access, acceptance, commercial permission, or a license to the owner.
           required: true
-        - label: I understand that this is a public proposal, not direct repository write access, and only the owner decides whether to include the work.
-          required: true
-        - label: My submission contains no executable attachments, archives, private information, or unlicensed material.
+        - label: I have not attached private information, materials, executable content or confidential terms.
           required: true
