@@ -21,7 +21,7 @@
     "objects": 395,
     "links": 656,
     "photos": 395,
-    "payloads": 380,
+    "payloads": 381,
     "legacy_objects": 226,
     "new_objects": 169
   },
@@ -12432,15 +12432,34 @@
     "pantheon": {
       "release_tier": "legacy",
       "record_path": "src/objects/pantheon.json",
-      "record_sha256": "e9893bfd0320d94146e1a1a461d3e465670b854434fc3ca0a57f94f2c1568546",
+      "record_sha256": "22bc65d99eb383bfa7c30ff76df17a0e99d038a508897f327e5aae38c9d92d53",
       "editorial_text": {
         "license": "CC-BY-SA-4.0",
         "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
       },
       "geometry": {
-        "license": "CC-BY-SA-4.0",
-        "scope": "Only original copyrightable contributions and rights held by the relevant rightsholders; underlying buildings, artworks, historical facts, factual dimensions and third-party data excluded.",
-        "source_component": "procedural educational geometry; copyrightable software remains AGPL-3.0-only"
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only newly created independently authored original protectable model contributions and rights actually held. Prior CC BY-SA grants and applicable share-alike obligations remain valid. The historic building, measured dimensions, historical facts, third-party source works, and Italian cultural heritage reproduction rights are excluded. No permission for commercial reproduction of the cultural property itself is asserted.",
+        "source_component": "src/objects/pantheon.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/pantheon.99f164cb16af022b.js",
+          "sha256": "99f164cb16af022b752e58b7b9869aaeec50543cb3d7f3c73a836503e4ec521e",
+          "bytes": 1508408
+        },
+        "previous_release": {
+          "base_commit": "a1479813169ef561eefe027118bba55b07c5e47b",
+          "license": "CC-BY-SA-4.0",
+          "source_component": "procedural educational geometry; copyrightable software remains AGPL-3.0-only",
+          "source_record_sha256": "e9893bfd0320d94146e1a1a461d3e465670b854434fc3ca0a57f94f2c1568546",
+          "scope": "Previous CC BY-SA content grants irrevocable; the existing procedural code remains AGPL-3.0-only, available in its original source file and prior release."
+        },
+        "references": [
+          "https://link.springer.com/article/10.1007/s00004-025-00843-x",
+          "https://infinitemeasure.com/wp-content/uploads/NNJ_v21n2_Fletcher-Pantheon_pp329-345.pdf#page=14",
+          "https://www.mpiwg-berlin.mpg.de/project/pantheon",
+          "https://www.topoi.org/wp-content/uploads/2014/07/Decoding-the-Pantheon-Columns.pdf#page=5"
+        ]
       },
       "media": [
         {

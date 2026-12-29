@@ -52,7 +52,7 @@ If your browser restricts local files, start a local server from the directory c
 ## Source code and authoring
 
 - [Editable source and object cards](src/) — one JSON document per object, modular JavaScript and the build pipeline.
-- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 169 packed schematic meshes, 211 analytical meshes, loaded on demand, and 15 procedural topics.
+- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 169 packed schematic meshes, 212 analytical meshes, loaded on demand, and 14 procedural topics.
 - [Model recipe specification](docs/model-recipes.md) and [object authoring guide](docs/authoring.md).
 
 With Node.js 22 or newer, run:
