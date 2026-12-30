@@ -18,12 +18,12 @@
   "third_party_notices": "THIRD_PARTY_NOTICES.md",
   "authors": "AUTHORS.md",
   "counts": {
-    "objects": 497,
-    "links": 857,
-    "photos": 497,
-    "payloads": 483,
+    "objects": 518,
+    "links": 903,
+    "photos": 518,
+    "payloads": 504,
     "legacy_objects": 226,
-    "new_objects": 271
+    "new_objects": 292
   },
   "objects": {
     "abbasid": {
@@ -439,6 +439,59 @@
           "source": "https://georgianencyclopedia.ge/index.php/en/form_eng/388",
           "source_context": null,
           "sha256": "a433f2d926676ded677a20b10afc6683b00a2c3bb36dad7c475b92366b5452b7"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "albi-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/albi-cathedral.json",
+      "record_sha256": "c1a055a159346abaf04d39d8baa09847f5ea9d2bba7aaab2ec0affc7302e4b9a",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/albi-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/albi-cathedral.5956812891ff2b62.js",
+          "sha256": "5956812891ff2b6218728b6b7f3fe25eb5ebacccd785919d8bee9380ad7021db",
+          "bytes": 978458
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/albi-cathedral.webp",
+          "credit": "Pom²",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Albi_cathedral_-_outdoor_view.jpg",
+          "source_context": null,
+          "sha256": "2c4d69c58e4835139361e06550b01f1b3dd46dbb04c46647aa90ef9a92fdabd7"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/albi-cathedral-detail.webp",
+          "credit": "Georgiad",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Sainte_C%C3%A9cile,_Albi.jpg",
+          "source_context": null,
+          "sha256": "e51bd71554c0c7000d5043ec742cf7fe74fd0c9cc6db61df9a192d86419c7a6a"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/albi-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "a82fb358b0ddabf7df04f315cbef5c17ccea38ac4b8f800cf9cced80702b0ce2"
         }
       ],
       "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
@@ -1762,6 +1815,49 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "auditorium-building-chicago": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/auditorium-building-chicago.json",
+      "record_sha256": "5d9f1e38c01d7fa742e8e8711830cb799019c8e6b2c15927d56b862f7f97b53e",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/auditorium-building-chicago.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/auditorium-building-chicago.cf4ef6b8104c85b4.js",
+          "sha256": "cf4ef6b8104c85b4892ed86515d887fbbaf5b9e75ec0a27fa4f3b3e8fc210166",
+          "bytes": 1133676
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/auditorium-building-chicago.webp",
+          "credit": "John W. Taylor, Library of Congress HABS ILL,16-CHIG,39-75",
+          "license_or_status": "Public domain (US)",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Chicago_Auditorium_Building,_exterior_from_Michigan_Avenue.jpg",
+          "source_context": null,
+          "sha256": "831b687b8d034e9194422d0a8c11c49fe78c3468d1f09da4abb69255c7f6e701"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/auditorium-building-chicago-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.loc.gov/item/il0091/",
+          "source_context": null,
+          "sha256": "ad4d517afa0fa8f30d75ec08a3e3fa293be6b5f47d021db4c1854a2a207c9c14"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "aula-palatina": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/aula-palatina.json",
@@ -2069,6 +2165,69 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "bamberg-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/bamberg-cathedral.json",
+      "record_sha256": "b62500340dcb64acaae35e20aa5ba8b49a333a562b1f154ef348af4c0e8ed5b6",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/bamberg-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/bamberg-cathedral.acbc2e83b7c65997.js",
+          "sha256": "acbc2e83b7c65997b21051e98f1003dbbbfdaffd8fa560f88530e962a7acc834",
+          "bytes": 923292
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/bamberg-cathedral.webp",
+          "credit": "Berthold Werner",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Bamberg_Dom.jpg",
+          "source_context": null,
+          "sha256": "4bf1ec08465f6b601716644f541af31a300a772a848c889c3a465b21a7956e50"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/bamberg-cathedral-detail.webp",
+          "credit": "Samuel Friedrich Klein",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_von_S%C3%BCdwesten.jpg",
+          "source_context": null,
+          "sha256": "35152c3b8baa9167f0879587e6616ed086c01f35e0b11d28cf177645e9597bab"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/bamberg-cathedral-historic-plan.webp",
+          "credit": "Michael Pfister (1826)",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Grundriss_Bamberger_Dom_v_Michael_Pfister_1826.jpg",
+          "source_context": null,
+          "sha256": "dcd65f69a60753534eb3d048c0aff0d4d6b9a39eb39507de9d003d18f5e983b9"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/bamberg-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "25c59346eb54035ef63e0769628107e4ef5b6e675b236b143074e1a29f4c2f4c"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "banpo": {
       "release_tier": "legacy",
@@ -3173,6 +3332,49 @@
       ],
       "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "boston-public-library-mckim": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/boston-public-library-mckim.json",
+      "record_sha256": "cefd1d8323d7f2a0220d051d98e6299eac25040d2dff84d65041e3ea310d3aaa",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/boston-public-library-mckim.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/boston-public-library-mckim.deabe0c3e2ba2cd4.js",
+          "sha256": "deabe0c3e2ba2cd4a3ef5924525d8440a4dacef38e46a835823a2fb53eaec23e",
+          "bytes": 556951
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/boston-public-library-mckim.webp",
+          "credit": "Beyond My Ken",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:2017_Boston_Public_Library_McKim_Building.jpg",
+          "source_context": null,
+          "sha256": "84db493cf3739fba4871f8aed3e75b095b49f6ec9d92c57a3bfd0a4c8537ba06"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/boston-public-library-mckim-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.boston.gov/sites/default/files/embed/file/2016-11/boston_public_library_central_branch_99.pdf",
+          "source_context": null,
+          "sha256": "11c6060446bf8d0be33b2bc0bba1cf9f3fb508363dc24dc13eca388cfe73536e"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "brasilia": {
       "release_tier": "legacy",
       "record_path": "src/objects/brasilia.json",
@@ -3205,6 +3407,49 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "brooklyn-bridge-new-york": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/brooklyn-bridge-new-york.json",
+      "record_sha256": "5723e462dc8a4f7309cfa887e54ba9dad21cacf6e238767fd9b148478067005a",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/brooklyn-bridge-new-york.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/brooklyn-bridge-new-york.91dae27ddfb0acb6.js",
+          "sha256": "91dae27ddfb0acb6e1bc97c0bc2760d0f6c149d8147ea7a0fbe5adc5edc3b35c",
+          "bytes": 1173642
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/brooklyn-bridge-new-york.webp",
+          "credit": "Hakilon",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Brücke.jpg",
+          "source_context": null,
+          "sha256": "ad1a65bc5456177c60550193c0fe037ce0d06c55d871d3ec83523f1e7724f170"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/brooklyn-bridge-new-york-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.loc.gov/item/ny1234/",
+          "source_context": null,
+          "sha256": "387781e721b7c98a7bdf4e2a43a4408606138cbe46001e91399be99890bdf785"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "brutalism": {
       "release_tier": "legacy",
@@ -8334,6 +8579,59 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "ghent-gravensteen": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/ghent-gravensteen.json",
+      "record_sha256": "7bb2c53d33fe91f7c4041e1b5fd8cbe48995649766e98deb6f1055adfbda8a45",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/ghent-gravensteen.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/ghent-gravensteen.28e91a10df0ddb54.js",
+          "sha256": "28e91a10df0ddb54c666a4375bc5159e3b203c2345aae026ee59e13ecc92c59f",
+          "bytes": 613087
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/ghent-gravensteen.webp",
+          "credit": "Maros M r a z (Maros); shifted by Rabanus Flavus",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Gravensteen,_Gent.jpg",
+          "source_context": null,
+          "sha256": "3d0bda79293b7219eaa35f613e65409221dadb99feb0fff70d839ca4b70e0703"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/ghent-gravensteen-detail.webp",
+          "credit": "Torsade de Pointes",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Gravensteen_poortgebouw.JPG",
+          "source_context": null,
+          "sha256": "6060fadfcbdcc2328d72d7e2c4303f3d6d50d9895884ad73bc3fcc7ddbe6221a"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ghent-gravensteen-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "11adf58922bc8b289c7050c5616c234687ffe394f46491cc55bdcb32a4d3638f"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "giza": {
       "release_tier": "legacy",
       "record_path": "src/objects/giza.json",
@@ -8366,6 +8664,69 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "gloucester-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/gloucester-cathedral.json",
+      "record_sha256": "979c7d54cd267556904cd1ff45981c73cba46492b1d73d132e5771db6e963312",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/gloucester-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/gloucester-cathedral.f883d028e88c6bee.js",
+          "sha256": "f883d028e88c6bee92f0ba0daf683932119b5a6c0b8c2f78474ec779498c829e",
+          "bytes": 949913
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/gloucester-cathedral.webp",
+          "credit": "Saffron Blaze",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gloucester_Cathedral_exterior_front.jpg",
+          "source_context": null,
+          "sha256": "ffd33e337309189fe4151f403c39492c377d46f5503087a02a3c47969c033e27"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/gloucester-cathedral-detail.webp",
+          "credit": "Diliff",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gloucester_Cathedral_from_Cloister,_Gloucestershire,_UK_-_Diliff.jpg",
+          "source_context": null,
+          "sha256": "d228733ba1ed16f2217e1481330916a0931d7e8891462f292e4646ffaf151f48"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gloucester-cathedral-historic-plan.webp",
+          "credit": "H. J. L. J. Massé, historical publication (1904)",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://www.gutenberg.org/files/25682/25682-h/25682-h.htm",
+          "source_context": null,
+          "sha256": "dd9626193535979b387d1febc34958af9124dfa6b85354c71c297cfcc5762b8f"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gloucester-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "ad112bdd41fbae4cac009f0780ce8dadf9a48619e0eb019c74ae61e23cf57db9"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "gol-gumbaz-bijapur": {
       "release_tier": "new-original-content",
@@ -8608,6 +8969,49 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "guaranty-building-buffalo": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/guaranty-building-buffalo.json",
+      "record_sha256": "81767e687c528429a1194953e11cc64eb0cb8ccb6ddd33264a060b41955da677",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/guaranty-building-buffalo.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/guaranty-building-buffalo.9c04e8e587d589fb.js",
+          "sha256": "9c04e8e587d589fb897e7815a0855f3b5295fcfc9365ff35dc5544938cd7abac",
+          "bytes": 330377
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/guaranty-building-buffalo.webp",
+          "credit": "xiquinhosilva",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Guaranty_Building,_Buffalo.jpg",
+          "source_context": null,
+          "sha256": "c0191f12d806c7402e8ce8c5dfa28aa1c98e086fee074cd15c219c6e28f2e12c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/guaranty-building-buffalo-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.loc.gov/item/ny0204/",
+          "source_context": null,
+          "sha256": "591a1387fbd1fcfa4d8debc4dcf5d8ec6aff62a5b49c7d30a47cd1fad660100f"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "gum-upper-trading-rows": {
       "release_tier": "new-original-content",
@@ -12269,6 +12673,59 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "lubeck-holstentor": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/lubeck-holstentor.json",
+      "record_sha256": "115a16625639beb6c1f48ecfaeae6de70dc05cf5a370cd425a5de9d44f7ea636",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/lubeck-holstentor.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/lubeck-holstentor.bec5541f269a0d52.js",
+          "sha256": "bec5541f269a0d526afec0f1d21f8d92f848f73244dd58cbda170267efb157af",
+          "bytes": 1003497
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/lubeck-holstentor.webp",
+          "credit": "Christian Wolf (www.c-w-design.de)",
+          "license_or_status": "CC BY-SA 3.0 de",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Holstentor_in_L%C3%BCbeck_Frontseite_-_Zuschnitt.jpg",
+          "source_context": null,
+          "sha256": "16bcf590238039434c1e25137a7924fe627206adc438f8b7654acd7983475425"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/lubeck-holstentor-city.webp",
+          "credit": "W. Bulach",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:00_73774_Holstentor_-_L%C3%BCbeck.jpg",
+          "source_context": null,
+          "sha256": "4a7e8375b00a16b10ea451cb8f4c7aa8db3ccc68d8a34fe635e1e2e0ff5cad08"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/lubeck-holstentor-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "fd000cd15f0417fdb703772e2722b7ccf4f510b75e104486c558006665f8123b"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "luxor-temple": {
       "release_tier": "legacy",
       "record_path": "src/objects/luxor-temple.json",
@@ -12563,6 +13020,59 @@
           "source": "https://commons.wikimedia.org/wiki/File:Admiralty_St_Petersburg_01.jpg",
           "source_context": null,
           "sha256": "902fc65fd0edebc4cad61324a03515f28fb8403b7d82336aca30cee835b8bc8a"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "mainz-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/mainz-cathedral.json",
+      "record_sha256": "ca5282a68f1fc308cc5c01c0e18bb305b4a077ec1311bba1fc1f9b09fba4079b",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/mainz-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/mainz-cathedral.64701b39d9656704.js",
+          "sha256": "64701b39d96567043c140cb011c924934fdf228dd2c4c452b848fe4ba3f60cad",
+          "bytes": 972427
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/mainz-cathedral.webp",
+          "credit": "Lothar Spurzem",
+          "license_or_status": "CC BY-SA 2.0 de",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Mainzer_Dom,_S%C3%BCdwest_(2008-04-23_Sp).JPG",
+          "source_context": null,
+          "sha256": "7ee333af28e82265f1889249d1e4f5db38c18f8d9c88ac9955cc7acdfab3a421"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/mainz-cathedral-detail.webp",
+          "credit": "Catstecc",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mainzer_Dom.jpg",
+          "source_context": null,
+          "sha256": "791dc94a6fa535b0496119b7cf05e63de940bf7a4bae8c173aa877b2d4edfdab"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mainz-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "8b8e529eee532b0867c5e451357974a4d339bf100b1b663b64863655825b98c9"
         }
       ],
       "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
@@ -13882,6 +14392,49 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "monadnock-building-chicago": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/monadnock-building-chicago.json",
+      "record_sha256": "474e65a66c05be4dcc55c4e38506ff74b1cf5b260a3757b9acaf0ddf81dd3608",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/monadnock-building-chicago.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/monadnock-building-chicago.cbc12f3455d7943e.js",
+          "sha256": "cbc12f3455d7943e46a6fed56ddbe4811b92836d663e4506eaad1dceb194be69",
+          "bytes": 391767
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/monadnock-building-chicago.webp",
+          "credit": "David K. Staub",
+          "license_or_status": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "source": "https://commons.wikimedia.org/wiki/File:Monadnock_Building,_Chicago.jpg",
+          "source_context": null,
+          "sha256": "f13127d313f3c5fc434ff3d25256138d7eab001f73fb7d793b06bfc25f1b27ed"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/monadnock-building-chicago-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.loc.gov/item/il0049/",
+          "source_context": null,
+          "sha256": "7fac04835342b0d8c69f997b61f55d3a453d487469d54534976db82fc76df2e3"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "mont-saint-michel-abbey-merveille": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/mont-saint-michel-abbey-merveille.json",
@@ -14750,6 +15303,69 @@
           "source": "https://dspace.www1.vlsu.ru/bitstream/123456789/11605/1/02708.pdf#page=158",
           "source_context": null,
           "sha256": "b206238abc9060fc07c37db638f4d8aedc055a5aad8fcc7e21322b78e4307ae7"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "neues-museum-berlin-historic": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/neues-museum-berlin-historic.json",
+      "record_sha256": "9ca2bed1352951fecddaf156fe905593d9465c9a4377de0aa48c587c6f73dd72",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/neues-museum-berlin-historic.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/neues-museum-berlin-historic.de204d945bd66f92.js",
+          "sha256": "de204d945bd66f9272d7769084ef985114f0f235914734b8449486a6effb9071",
+          "bytes": 329242
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/neues-museum-berlin-historic.webp",
+          "credit": "Henry Albert Payne, steel engraving c.1850",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Neues_Museum_Ansicht_Payne_um_1850.jpg",
+          "source_context": null,
+          "sha256": "5228db8ea9f6bb634aac2110b0132212a1b4ef70bdf8b5eaa7fa50569191b7b7"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/neues-museum-berlin-historic-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09030058",
+          "source_context": null,
+          "sha256": "0f50f34ee11e80131bb5a00f19cf960c8b0ddcc8e680a274c0347b592eb330cb"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/neues-museum-berlin-historic-elevation.webp",
+          "credit": "Friedrich August Stüler, 1862",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Berlin_Neues_Museum_Ostfassade.jpg",
+          "source_context": null,
+          "sha256": "99be6c53ffd30491ec9ca95755376d097a8636946f21d1c028dafdfda9219287"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/neues-museum-berlin-historic-plan.webp",
+          "credit": "Grieben Berlin und Umgebung, 1909",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_Neues_Museum_mit_Nummern.png",
+          "source_context": null,
+          "sha256": "77617ca5cf6ec194c09b98bdfc18ba4735b9ab3b29ab98d7595d99a747e78b55"
         }
       ],
       "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
@@ -21540,6 +22156,69 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "st-albans-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/st-albans-cathedral.json",
+      "record_sha256": "5de862ff3efe8b409935fe16546b8d06a951ea24b141c24e554d570f36e81ee8",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/st-albans-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/st-albans-cathedral.5b3e5c5c5632aa42.js",
+          "sha256": "5b3e5c5c5632aa427e0a0cabf6e73d59e6fc56df2be7da983ec65c39803f1e76",
+          "bytes": 1122166
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/st-albans-cathedral.webp",
+          "credit": "Diliff",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:St_Albans_Cathedral_Exterior_from_west,_Herfordshire,_UK_-_Diliff.jpg",
+          "source_context": null,
+          "sha256": "5166fdd8b9646eaf4e1fdb2cdf4c5d1dc2cc6a0c5e34e60b7f5b60956e837c80"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/st-albans-cathedral-detail.webp",
+          "credit": "Przemysław Sakrajda",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:StAlbansCathedral-PS01.JPG",
+          "source_context": null,
+          "sha256": "213ac788e93fe9c86472b1d25b6de894e2f4a0f92aaf58351f0148be5446c601"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/st-albans-cathedral-historic-plan.webp",
+          "credit": "A. K. Morgan, published in Thomas Perkins, 1903",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://www.gutenberg.org/files/19494/19494-h/19494-h.htm#illus_51",
+          "source_context": null,
+          "sha256": "62a4ac1ba2b6eb2ef66b4f64bf5a75f02f144d5750517cd8ed2352d67a520014"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/st-albans-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "d70d8a513ca1c40efe098164177ada512c56414b514c9a16b562c1a1b012ba0f"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "st-georges-hall-liverpool": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/st-georges-hall-liverpool.json",
@@ -21855,6 +22534,69 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "st-stephen-walbrook": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/st-stephen-walbrook.json",
+      "record_sha256": "c192e71123dbe0ec082e003934f120120326707bf915b69fea3fcc139eca7052",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/st-stephen-walbrook.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/st-stephen-walbrook.29098d5451441067.js",
+          "sha256": "29098d5451441067a9e3809878d7501bc0a4198b61691dcd79d9e2d17a9870ad",
+          "bytes": 597702
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/st-stephen-walbrook-exterior.webp",
+          "credit": "J. Salmon",
+          "license_or_status": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:St_Stephen%27s,_Walbrook.jpg",
+          "source_context": null,
+          "sha256": "d07dfdaed651215b371db290245acf2c88cd14f8132b94a84400fbbd12afb4b4"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/st-stephen-walbrook-dome.webp",
+          "credit": "Ruskinmonkey",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:St_Stephen_Walbrook_dome_and_windows.jpg",
+          "source_context": null,
+          "sha256": "2f9358ec138e9fcf5217a58ed0af1584da687d9db1ad90fa29075165b35139b2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/st-stephen-walbrook-historic.webp",
+          "credit": "Donald Macleish, Wonderful London (1927)",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Wonderful_London_(1927)_06_%E2%80%93_St_Stephen_Walbrook.jpg",
+          "source_context": null,
+          "sha256": "1242a821e9a8d8b7072cafb09e6235dee62698af1e5d685e46b769ec8416ae1b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/st-stephen-walbrook-dome-plan.webp",
+          "credit": "Atlas Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.ststephenwalbrook.net/st-stephen-walbrook",
+          "source_context": null,
+          "sha256": "7cb46b33b7316390e6fff5a99da5378ccc250f89cfc777832e6e1973a2fff616"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "stalinist": {
       "release_tier": "legacy",
       "record_path": "src/objects/stalinist.json",
@@ -21897,6 +22639,69 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "steinhausen-pilgrimage-church": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/steinhausen-pilgrimage-church.json",
+      "record_sha256": "d965285e84c3930c93c7f416c5a17e1ffc3264b4a8a7039c47d2aed7f6fcfe24",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/steinhausen-pilgrimage-church.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/steinhausen-pilgrimage-church.e69f328fa0bffdbe.js",
+          "sha256": "e69f328fa0bffdbe316b41120b9a7db88382a5c554997796b6c4da68e3c0a021",
+          "bytes": 440221
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/steinhausen-pilgrimage-church-front.webp",
+          "credit": "Helmlechner",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Steinhausen_Wallfahrtskirche.jpg",
+          "source_context": null,
+          "sha256": "96059c21e7122afb3e1e3d609aa10cec4bc8892d8f7196dfb0c082ebb4107a8a"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/steinhausen-pilgrimage-church-vault.webp",
+          "credit": "dierk schaefer",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Wallfahrtskirche_Steinhausen_vault.jpg",
+          "source_context": null,
+          "sha256": "4a192ff195fb174fb2e0a2a6eb47fded7ed284017be6ea3a3aec375d8d7b6a9d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/steinhausen-pilgrimage-church-plan.webp",
+          "credit": "Dominikus Zimmermann (historic plan)",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Grundriss_Steinhausen.jpg",
+          "source_context": null,
+          "sha256": "72d2ccc4a1cdeef39d9dd4b1b889fe0fa74e6389a27c7a91e0b8c97b164c116a"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/steinhausen-pilgrimage-church-side.webp",
+          "credit": "Adrian Michael",
+          "license_or_status": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "source": "https://commons.wikimedia.org/wiki/File:Kirche_Steinhausen.JPG",
+          "source_context": null,
+          "sha256": "1785c4a39d566304da16ef67ea55b13f045678fe1de24f8d1d31fdfb12d996be"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "streamline": {
       "release_tier": "legacy",
@@ -22756,6 +23561,69 @@
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "tewkesbury-abbey": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/tewkesbury-abbey.json",
+      "record_sha256": "77a3a76f76d123606ce8f542677b34c994d68f30cd37cc2863bd3949dbc79056",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/tewkesbury-abbey.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/tewkesbury-abbey.3e3c69d94183fc5a.js",
+          "sha256": "3e3c69d94183fc5a17dbc46d0371e9fdc19ca291fe4fdef8eb8974fcc78e2bb9",
+          "bytes": 1041264
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/tewkesbury-abbey.webp",
+          "credit": "JohnArmagh",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:TewkesburyAbbey.JPG",
+          "source_context": null,
+          "sha256": "fc3061a7332442f7cb5dbd625bd6db28ab9afb25ef959c145ae0a4449ec9016c"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/tewkesbury-abbey-detail.webp",
+          "credit": "Bellminsterboy",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tewkesbury_Abbey_West_Front.jpg",
+          "source_context": null,
+          "sha256": "1b4c8aed144e148d2582e059fb846bd1d70fcd7f6413e259227308b330c5af42"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/tewkesbury-abbey-historic-plan.webp",
+          "credit": "File: Tewkesbury Abbey floorplan (VM 5) (cropped).tif: Society of Antiquaries of London\nderivative work: Bellminsterboy",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Tewkesbury_Abbey_plan.jpg",
+          "source_context": null,
+          "sha256": "59042c89cfa294d8da8258fc3db30eb14d427440881807dbb8a8cf86ab32d510"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/tewkesbury-abbey-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "97ffc2c5eb5d2e9bbd3a3e9e5f765012c429e44f8691a4f4b7c45d7b352175f2"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "theodoric-mausoleum": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/theodoric-mausoleum.json",
@@ -23236,6 +24104,49 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "trinity-church-boston": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/trinity-church-boston.json",
+      "record_sha256": "e4c6ab0fb98c37a666fcff83d30e33735a664f0db2f78233c0862e959ced3182",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/trinity-church-boston.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/trinity-church-boston.f42a623064f857c6.js",
+          "sha256": "f42a623064f857c6a83ba75b3a591c9355b1cdca778213b38789584c5a1007ad",
+          "bytes": 598222
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/trinity-church-boston.webp",
+          "credit": "Choinowski",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Trinity_Church_Boston.jpg",
+          "source_context": null,
+          "sha256": "f2ba9e39915b9b82cc4ee8abe695faa0dbc98b2768fab432984789a55bd69b8e"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/trinity-church-boston-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.loc.gov/item/ma1359/",
+          "source_context": null,
+          "sha256": "79a068de61b01a71872ee72054da392eb037cdf326d2072221c0625466cef82a"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "trinity-lavra-cathedral": {
       "release_tier": "new-original-content",
@@ -24109,6 +25020,122 @@
       ],
       "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "vienna-state-opera-historic": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/vienna-state-opera-historic.json",
+      "record_sha256": "ce7da0891744b850d9723240de6ba7e72589dbf1eae6ed0bb56c2c87e2e836fd",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/vienna-state-opera-historic.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/vienna-state-opera-historic.0c949ab1696bb5c7.js",
+          "sha256": "0c949ab1696bb5c7f36462553c76f801c02f75c55e0283983e1a295e4bbb13a3",
+          "bytes": 1044752
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/vienna-state-opera-historic.webp",
+          "credit": "Josef Löwy (1834–1902); published by Julius Laurenčič, 1898",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Staatsoper_(ca.1898).jpg",
+          "source_context": null,
+          "sha256": "b531c9f20df32f5839a58f36be0f7837df1b15787d6cf312fb5dcc63c4aa2601"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/vienna-state-opera-historic-plan-historic.webp",
+          "credit": "Heinrich Bültemayer after Gustav Gugitz, 1885; Wien Museum inv. 218034/16",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://sammlung.wienmuseum.at/objekt/820062-staatsoper-hofoper-grundriss-im-strassenniveau/",
+          "source_context": null,
+          "sha256": "9e08e6332a44f6475fa87fd9688d2dd85c749c38bdee415ebfa97791bbee46b3"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/vienna-state-opera-historic-section-historic.webp",
+          "credit": "Heinrich Bültemayer after Gustav Gugitz, 1885; Wien Museum inv. 218034/5",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://sammlung.wienmuseum.at/objekt/820051-staatsoper-hofoper-laengenschnitt-durch-den-zuschauerraum/",
+          "source_context": null,
+          "sha256": "578fedc2bdf24d073a454f9b828a6c2ae51bb4450088051fe5f7870ecb19a919"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/vienna-state-opera-historic-plan-model.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://sammlung.wienmuseum.at/objekt/820062-staatsoper-hofoper-grundriss-im-strassenniveau/",
+          "source_context": null,
+          "sha256": "55e4613eac871002aae150b7f64155dd68e6d82b3eb4e9dac466e07f042df4d2"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "vierzehnheiligen-basilica": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/vierzehnheiligen-basilica.json",
+      "record_sha256": "5cf27c41fb217806b30f61eaefcb8152a8694c65df93160abcde7d28f16f31ef",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/vierzehnheiligen-basilica.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/vierzehnheiligen-basilica.5b4cb183e7b19b4f.js",
+          "sha256": "5b4cb183e7b19b4fec5f736ea025e4394616d10ef002253a1ff94fb3dca54df2",
+          "bytes": 1086524
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/vierzehnheiligen-basilica-front.webp",
+          "credit": "Christian Reitwießner",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Vierzehnheiligen_Frontansicht.jpg",
+          "source_context": null,
+          "sha256": "9aa89a5a11a6257b111b963b2dbd0e5f5a8743b09ae2386284f9a08c3c98ad0c"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/vierzehnheiligen-basilica-altar.webp",
+          "credit": "Zairon",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Bad_Staffelstein_Basilika_Vierzehnheiligen_Innen_Gnadenaltar_01.JPG",
+          "source_context": null,
+          "sha256": "49e7a8a452c4c458caf755c7f8c62faac6e1c80e4af195c72039e8f69d7aa54e"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/vierzehnheiligen-basilica-plan.webp",
+          "credit": "Wilhelm Lübke, 1890",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:VierzehnheiligenPlan.jpg",
+          "source_context": null,
+          "sha256": "5e5891f004e170364270281de0648e28b8a25cedf77437cf6b186eb2560cedb2"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "villa-deste-tivoli": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/villa-deste-tivoli.json",
@@ -24464,6 +25491,69 @@
       ],
       "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
+    "weingarten-basilica": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/weingarten-basilica.json",
+      "record_sha256": "9a7458be426e2296916223228aa9cdc1ccd776a5ad0abadbfb8d65b0af502845",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/weingarten-basilica.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/weingarten-basilica.fba833b929dc4b12.js",
+          "sha256": "fba833b929dc4b127f06d23847b4fd806880d2b8e8caeab564d7c0b85d11c0d2",
+          "bytes": 1064766
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/weingarten-basilica-front.webp",
+          "credit": "FoxR",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilica_Weingarten.jpg",
+          "source_context": null,
+          "sha256": "5bdf9028c202c96f73a315c6ae1733e4cba32dd35fb6f4141f74f5b82a24bd4f"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/weingarten-basilica-fresco.webp",
+          "credit": "Clemens v. Vogelsang",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Weingarten_Basilika_interior_1.jpg",
+          "source_context": null,
+          "sha256": "4fff93ed80f73fab72aecc2853bc8cfa1eb9b84bff802da6c8099036d710c32b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/weingarten-basilica-historic-plan.webp",
+          "credit": "Dr. Arthur Schlegel (1924), Konrad Baier Verlag, p. 16",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilika_Weingarten_Grundriss.jpg",
+          "source_context": null,
+          "sha256": "da2806c9724c1caffb2fe4c9176051d2644efeeef35a0fd59c13096054eba79f"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/weingarten-basilica-organ.webp",
+          "credit": "Memorino",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilika_Weingarten_Orgel.jpg",
+          "source_context": null,
+          "sha256": "412147cee691de24f487aee526f42bbbc1c1662ab61b130d67ecb73880afed35"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
     "wells-cathedral": {
       "release_tier": "new-original-content",
       "record_path": "src/objects/wells-cathedral.json",
@@ -24782,6 +25872,69 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "worms-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/worms-cathedral.json",
+      "record_sha256": "9da289e9d6d22773055ae11e1ea8b3abfb6e1b1b86ff70eba7bb65ba48140900",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/worms-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/worms-cathedral.2c3ea02128f032f6.js",
+          "sha256": "2c3ea02128f032f6077387669b61ef221ba5eb2b7d6ae23bbe1c71aa1f811ca7",
+          "bytes": 1011114
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/worms-cathedral.webp",
+          "credit": "H.Helmlechner",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Wormser_Dom_Nordfassade.jpg",
+          "source_context": null,
+          "sha256": "a03f17e94a89843cbd763d43fde5533ecd0d009021c937f107904392314633bb"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/worms-cathedral-detail.webp",
+          "credit": "Franzfoto",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Worms_-_Dom_Sankt_Peter,_Sicht_von_Westen.JPG",
+          "source_context": null,
+          "sha256": "77c983b478a28f3d22ab6d5c1f5f28c370b7b3e3fd56580af2c9712dabd97abe"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/worms-cathedral-historic-plan.webp",
+          "credit": "Moller et al.",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Grundriss_des_Wormser_Doms_1854.jpg",
+          "source_context": null,
+          "sha256": "a29b6e2fcd031e5fc80841421555fc19ebb4254edc5d84aa787321254a856df3"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/worms-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": null,
+          "sha256": "5ad19919e2211d497262ccf7c054637eba28e9f8e190559bbc8475575f056342"
+        }
+      ],
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     },
     "wurzburg-residence-staircase": {
       "release_tier": "new-original-content",
