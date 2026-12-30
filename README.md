@@ -4,7 +4,7 @@
 
 A bilingual interactive 3D encyclopedia with open-source software and accessible educational content subject to mixed licenses for architecture students. Explore the history of architecture from the Neolithic to the present, compare buildings across cultures, and understand how architectural composition, structures and construction techniques evolved.
 
-**518 architectural topics and schematic 3D models · 19 chapters · 903 documented or comparative connections.**
+**585 architectural topics and schematic 3D models · 19 chapters · 1,034 documented or comparative connections.**
 
 [![English interface of Arch History Atlas, showing the Ancient Rome chapter and linked architectural models](.github/rome-en.png)](https://makvanser.github.io/arch-history/?lang=en#rome)
 
@@ -27,7 +27,7 @@ Time runs from left to right in the initial view. Chapters can overlap chronolog
 | Search | `/` |
 | Close a card | `Esc` |
 
-The 3D models are educational schematics, not survey-grade reconstructions. Proportions are approximate; uncertain or lost portions may admit different interpretations.
+The 3D models are educational schematics, not survey-grade reconstructions. Proportions are approximate; uncertain or lost portions may admit different interpretations. The licenses do not grant underlying architectural or site reproduction rights; see [per-object notices](CONTENT-LICENSES.json) and [third-party credits](THIRD_PARTY_NOTICES.md).
 
 ## Run locally
 
@@ -52,7 +52,7 @@ If your browser restricts local files, start a local server from the directory c
 ## Source code and authoring
 
 - [Editable source and object cards](src/) — one JSON document per object, modular JavaScript and the build pipeline.
-- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 169 packed schematic meshes, 335 analytical meshes, loaded on demand, and 14 procedural topics.
+- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 169 packed schematic meshes, 402 analytical meshes, loaded on demand, and 14 procedural topics.
 - [Model recipe specification](docs/model-recipes.md) and [object authoring guide](docs/authoring.md).
 
 With Node.js 22 or newer, run:
