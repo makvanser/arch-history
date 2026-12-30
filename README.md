@@ -4,7 +4,7 @@
 
 A bilingual interactive 3D encyclopedia with open-source software and accessible educational content subject to mixed licenses for architecture students. Explore the history of architecture from the Neolithic to the present, compare buildings across cultures, and understand how architectural composition, structures and construction techniques evolved.
 
-**585 architectural topics and schematic 3D models · 19 chapters · 1,034 documented or comparative connections.**
+**627 architectural topics and schematic 3D models · 19 chapters · 1,124 documented or comparative connections.**
 
 [![English interface of Arch History Atlas, showing the Ancient Rome chapter and linked architectural models](.github/rome-en.png)](https://makvanser.github.io/arch-history/?lang=en#rome)
 

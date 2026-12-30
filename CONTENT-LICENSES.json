@@ -18,12 +18,12 @@
   "third_party_notices": "THIRD_PARTY_NOTICES.md",
   "authors": "AUTHORS.md",
   "counts": {
-    "objects": 585,
-    "links": 1034,
-    "photos": 585,
-    "payloads": 571,
+    "objects": 627,
+    "links": 1124,
+    "photos": 627,
+    "payloads": 613,
     "legacy_objects": 226,
-    "new_objects": 359
+    "new_objects": 401
   },
   "objects": {
     "abbasid": {
@@ -31024,6 +31024,3222 @@
         }
       ],
       "credit": "ArchHistory Atlas — project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "marburg-elisabethkirche": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/marburg-elisabethkirche.json",
+      "record_sha256": "79aaf61846de216c363a90d673bb4c8b85ea29377146d2d877ebb267547f1011",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/marburg-elisabethkirche.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/marburg-elisabethkirche.62eefbb7e52e1ad4.js",
+          "sha256": "62eefbb7e52e1ad49bf41ba235848396c3e45c212350882b96da5f2c5f422973",
+          "bytes": 1040420
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/marburg-elisabethkirche.webp",
+          "credit": "Hydro",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Elisabethkirche_Marburg_(04).jpg",
+          "source_context": null,
+          "sha256": "8d67b4d55ab3a2047ae2e0a27213f32fe7db4d9a08e2ec980ceb37cadd47172e"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/marburg-elisabethkirche-detail.webp",
+          "credit": "Hydro",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Elisabethkirche_(Marburg)_Nordseite.jpg",
+          "source_context": null,
+          "sha256": "151923e14bad6fc1feb4a0c9b56ce3a22c0ddbdc5bb7f9617d3f502a51ef92b6"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/marburg-elisabethkirche-historic-plan.webp",
+          "credit": "Georg Dehio and Gustav von Bezold, 1901",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:ElizabethkircheMarburgDG453.jpg",
+          "source_context": null,
+          "sha256": "35faa3484420a0fce26403b0e5e19bffad454ffb7fd7e9d1dd6440387c4977b3"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/marburg-elisabethkirche-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": "Original analytical model diagram from this object",
+          "sha256": "5940fe47a2c7101a82743d1285a3d80d3b7ddac509e682186b45065ed75ac139"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/marburg-elisabethkirche-front-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://digital.ub.uni-paderborn.de/download/pdf/7082388.pdf#page=33",
+          "source_context": null,
+          "sha256": "b3055b5220dd32d668f33c915ecba4fe0ed31e06af7862bae83753995b515be5"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/marburg-elisabethkirche-west-portal-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://digital.ub.uni-paderborn.de/download/pdf/7082388.pdf#page=33",
+          "source_context": null,
+          "sha256": "0ebb41e76b3879d563c06e8d3d8f65af8ab9450000778dee4c007dada0fdd3cb"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/marburg-elisabethkirche-side-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://digital.ub.uni-paderborn.de/download/pdf/7082388.pdf#page=33",
+          "source_context": null,
+          "sha256": "bc7b1b1c2209fca9f36aef42fc9cfc5ee8b9ef6a71a1d70dae55ba9b86667b2b"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: release rights review pending",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "san-zeno-verona": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/san-zeno-verona.json",
+      "record_sha256": "ea06878be767c92d2245a9dce104df1b387a1f38ed1c6030f40c0a40e341f231",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/san-zeno-verona.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/san-zeno-verona.31989391e4cb36d2.js",
+          "sha256": "31989391e4cb36d24e22244bbbdaf4a6919ae60b475cb1d297334520c9fba2f6",
+          "bytes": 1224074
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/san-zeno-verona.webp",
+          "credit": "NorbertNagel",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Zeno_Maggiore_-_Verona_-_West_facade_and_towers_-_2026_-_03.jpg",
+          "source_context": null,
+          "sha256": "013dd1463d84896ebf1c1420c0ce2511413ce55e1892340103238407485bb6d6"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/san-zeno-verona-detail.webp",
+          "credit": "Zairon",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Verona_Basilica_di_San_Zeno_Maggiore_03.jpg",
+          "source_context": null,
+          "sha256": "1ae804729b9c2f0b90bebe68372e50c44664d6345a04a50b4753afb2da9bd51e"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/san-zeno-verona-historic-plan.webp",
+          "credit": "Andrea Bertozzi",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pianta_di_San_Zeno.jpg",
+          "source_context": null,
+          "sha256": "d38447fceebe44eaebbdf2829e2c5849b58cf38d8ce5911a116769dc1f06b6c6"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/san-zeno-verona-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": "Original analytical model diagram from this object",
+          "sha256": "f119fcfc3cf73d5cda864c73efc2260487cd6359dcd2f0f78718dbc51365a985"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Italian heritage/site reproduction and commercial-use permissions not independently cleared. Published as original educational schematic after project-owner decision; no underlying building or site-reproduction rights granted. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "potosi-casa-nacional-moneda": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/potosi-casa-nacional-moneda.json",
+      "record_sha256": "3373df82ee4c64b30ace206db041e29002377a9ee46892362f9c828de4d47cbe",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/potosi-casa-nacional-moneda.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/potosi-casa-nacional-moneda.d71d134b51c0e3bd.js",
+          "sha256": "d71d134b51c0e3bd4f9086095474508b581f3a2de1f9e3a41f272bc59a41badb",
+          "bytes": 1198697
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/potosi-casa-nacional-moneda.webp",
+          "credit": "Caleidoscopic",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Fachada_principal_casa_de_moneda.jpg",
+          "source_context": null,
+          "sha256": "3aaad838ea74d0eee94b18187e909f5df12b77deee0f3da7ee5316ad48c461a6"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/potosi-casa-nacional-moneda-context-1.webp",
+          "credit": "EEJCC",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Patio_principal_Casa_de_la_Moneda_en_Potos%C3%AD.jpg",
+          "source_context": null,
+          "sha256": "e44a238a7731f0b4853427bffce4897c89d59faffb15adb32828a2fe08b9bd62"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/potosi-casa-nacional-moneda-context-2.webp",
+          "credit": "Azulazul5",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_Nacional_de_la_Moneda_de_Potos%C3%AD,_segundo_patio.jpg",
+          "source_context": null,
+          "sha256": "553ae14f64c60595098008f9d84d9857e4e824340282f061f05c54cbf2fbb78c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/potosi-casa-nacional-moneda-context-3.webp",
+          "credit": "José Porras (Elemaki)",
+          "license_or_status": "CC BY 2.5",
+          "license_url": "https://creativecommons.org/licenses/by/2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_de_la_moneda.jpg",
+          "source_context": null,
+          "sha256": "93ddf6b45706a43897f07a2ffe00560f529b6ad5a1673bfe2dee7889f27d3e98"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/potosi-casa-nacional-moneda-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.juntadeandalucia.es/fomentoyvivienda/estaticas/sites/consejeria/areas/arquitectura/fomento/guias_arquitectura/adjuntos_ga/Potosi_ex1x.pdf#page=65",
+          "source_context": null,
+          "sha256": "596ee932d96e1299a6b8d2b3bbaeb5f3d8eeb4537e7e40874470ce9ee265fe73"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/potosi-casa-nacional-moneda-mascaron.webp",
+          "credit": "Marclo Claros Marzana",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Casa_de_la_Moneda_Potosi.jpg",
+          "source_context": null,
+          "sha256": "76514cb52e772160b3ca39317a4854601db0acd1d13253d7a5909eb1d50684c2"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "gremi-archangels-citadel": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/gremi-archangels-citadel.json",
+      "record_sha256": "ab577c6302100b1b967981ec6d8e6d60eeafefe9da7460b458229adf8d988cce",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/gremi-archangels-citadel.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/gremi-archangels-citadel.76ec4d808b50afc4.js",
+          "sha256": "76ec4d808b50afc42fe17d43d6ce9c089ebf9cc7437cc22e032a0e82d50f8984",
+          "bytes": 419312
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/gremi-archangels-citadel.webp",
+          "credit": "Lika Kharazishvili",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gremi_Monastery1.jpg",
+          "source_context": null,
+          "sha256": "3ddd9f732871ec70bb8e84b0f2574f95ec309fd3f7643f3c61663d5655fa138c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gremi-archangels-citadel-context-1.webp",
+          "credit": "Bernard Gagnon",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Archangels_(Gremi)_01.jpg",
+          "source_context": null,
+          "sha256": "f81eac2e04b5cef6b328a79d38ca8bf91a073d7bc0a99479d9dbb1ae1a35dbbe"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gremi-archangels-citadel-context-2.webp",
+          "credit": "Arian Zwegers from Brussels, Belgium",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gremi_(35282856333).jpg",
+          "source_context": null,
+          "sha256": "fa833adbc335a88b4db55e0daf1d981731dae76e1ea51910db68186dce366b80"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gremi-archangels-citadel-context-3.webp",
+          "credit": "Rymfoley",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gremi_Dome_Interior.jpg",
+          "source_context": null,
+          "sha256": "f1ef6181b9881f5d639434e224e7c15f73f75fab5dd1ae97a9741b14daf6bc1b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gremi-archangels-citadel-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.spekali.tsu.ge/index.php/en/article/viewArticle/15/271",
+          "source_context": null,
+          "sha256": "dfa15cbc22f1d91d304b082fcb7f66ee573f402b57b0cd62829a5d0f35a754f4"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "orbelian-caravanserai": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/orbelian-caravanserai.json",
+      "record_sha256": "73ec07227e45484f168756ac57b7b326adf1c3f898b67a3c16aef201cefaa0d1",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/orbelian-caravanserai.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/orbelian-caravanserai.873206731bd6c5cd.js",
+          "sha256": "873206731bd6c5cdf7c4172a885e57c533e1b17874ec2a0c3046936cd2739d14",
+          "bytes": 1191475
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/orbelian-caravanserai.webp",
+          "credit": "Photographer: Mosbatho",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Orbelian%27s_Caravanserai,_Armenia.jpg",
+          "source_context": null,
+          "sha256": "30d6b4e55ead669d23ec97a7c3d44b7b89edcd8364b5f6f46dbe71215b0272b6"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/orbelian-caravanserai-context-1.webp",
+          "credit": "Palickap",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Selim_caravanserai_(1).jpg",
+          "source_context": null,
+          "sha256": "c81a7c664c2df8e42a57e3e85cb552045b1cc2b6890c1503f0ef29d78808abe3"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/orbelian-caravanserai-context-2.webp",
+          "credit": "Shaun Dunphy from Lindfield, United Kingdom",
+          "license_or_status": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Selim_Caravanserai_interior.jpg",
+          "source_context": null,
+          "sha256": "78b79a84d6c1f881d610371c7324bc1ac1b9da478c3c066202f616e3760276be"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/orbelian-caravanserai-context-3.webp",
+          "credit": "Armen888",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Orbelian%27s_Caravanserai.jpg",
+          "source_context": null,
+          "sha256": "1a0f04cb149123798f4d222ab41da8fb34a9fba80952daa90f9ce56a873b649d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/orbelian-caravanserai-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://vemjournal.org/en/archives/2515?lang=en",
+          "source_context": null,
+          "sha256": "396df8d55fb5ef7217f6765baea497a956e78c94aced2329b8e53f891a701725"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/orbelian-caravanserai-section.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://armenianculturalheritageinstitute.org/en/sites/orbelians-caravanserai---copy",
+          "source_context": null,
+          "sha256": "9695dec201c726a86409397404107c6ec3aee5ea3e24e3bd219408241ba15dab"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/orbelian-caravanserai-portal.webp",
+          "credit": "Rita Willaert",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Selim_Caravanserai_1.jpg",
+          "source_context": null,
+          "sha256": "ad0870c60cb0a806f4971e0ed768e178143c54b7a4337f470466be0f34da06cf"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/orbelian-caravanserai-rear.webp",
+          "credit": "Liveon001 (Travis K. Witt)",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Selim_Rear.JPG",
+          "source_context": null,
+          "sha256": "eba89519f396d873080c359971300b3bb7b104479d519a1edbd20de4b70a24ce"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/orbelian-caravanserai-relief.webp",
+          "credit": "Rita Willaert",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Selim_Caravanserai_2.jpg",
+          "source_context": null,
+          "sha256": "aa67660bbec13d0f0cc6ebd96c777d4a72a603f53df36b188448c02717ae4bd0"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "gyeongbokgung-geunjeongjeon": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/gyeongbokgung-geunjeongjeon.json",
+      "record_sha256": "ae264c1ce5debda01d2f660a7f2298fc3754f1601e0af1aac9dc73b1f8146114",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/gyeongbokgung-geunjeongjeon.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/gyeongbokgung-geunjeongjeon.b0dd55baaf29a061.js",
+          "sha256": "b0dd55baaf29a061487d9f82eb3ac53a621e0d83a808f696823ea274e268ba0f",
+          "bytes": 1291964
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/gyeongbokgung-geunjeongjeon.webp",
+          "credit": "Basile Morin",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
+          "source_context": null,
+          "sha256": "fd22c0a84510666a98f045e049d90661b2f3862ac7ae23f0a6905a6c04c56062"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gyeongbokgung-geunjeongjeon-context-1.webp",
+          "credit": "Basile Morin",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Eastern_side_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "source_context": null,
+          "sha256": "564e3afb7e8648bf8db6d8cba92f550c51ae7069e4d586ac251848bcb43cbc9c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gyeongbokgung-geunjeongjeon-context-2.webp",
+          "credit": "Asadal",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Geunjeongjeon.jpg",
+          "source_context": null,
+          "sha256": "11f4c384d4612b5fc11106de86b69e82627ef8208d3b1b2d9c8257bdcdda25ea"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gyeongbokgung-geunjeongjeon-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://digital.khs.go.kr/heri/heriDetail.do?ctptUid=13898859666526200071",
+          "source_context": null,
+          "sha256": "9220ba66c5d3170ddeb620c162606322d12ee47e55fb9f3e458c79f98b5fddb0"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/gyeongbokgung-geunjeongjeon-east.webp",
+          "credit": "Basile Morin",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Eastern_side_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+          "source_context": null,
+          "sha256": "564e3afb7e8648bf8db6d8cba92f550c51ae7069e4d586ac251848bcb43cbc9c"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "glasgow-city-chambers": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/glasgow-city-chambers.json",
+      "record_sha256": "f0291eeb46473215673b266396075d4125b4e09f843ad30864b9b0f98f088b64",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/glasgow-city-chambers.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/glasgow-city-chambers.a6dc34e2010606d8.js",
+          "sha256": "a6dc34e2010606d86b4652f846e6c9fd41dabdd807acdaf755f1a0469e526354",
+          "bytes": 1623674
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/glasgow-city-chambers.webp",
+          "credit": "Michael D Beckwith",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Glasgow_City_Chambers_Exterior.jpg",
+          "source_context": null,
+          "sha256": "897075cb60344917a33e03c0d0e6c8d454dd8a1dd58642d792890c82a639e5a7"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/glasgow-city-chambers-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CLB32691",
+          "source_context": null,
+          "sha256": "bd1568b67ec32338b4df539c0874bd5ddc040b8eeefbc559cc5304e9fea56971"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/glasgow-city-chambers-oblique-facade.webp",
+          "credit": "Raymond McCrae",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Glasgow_City_Chambers.jpg",
+          "source_context": null,
+          "sha256": "a2cfc073d284a026e1a682ad892a7763e4ab6eda605c86708038b429e0932a5d"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent educational geometry; named media credits; no separate commercial/site clearance.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "pattadakal-virupaksha": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/pattadakal-virupaksha.json",
+      "record_sha256": "6d0a0366d5ab8597f23808c3bcd9598dfab1fbfcb15981934226cb31b9af8ca1",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/pattadakal-virupaksha.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/pattadakal-virupaksha.5c82ac81ff1f1279.js",
+          "sha256": "5c82ac81ff1f127967754c1633fee5b9b356f54e8f1e75a59cbf48c4d7f47139",
+          "bytes": 1751176
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/pattadakal-virupaksha.webp",
+          "credit": "Dineshkannambadi",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Virupaksha_temple_at_Pattadakal.jpg",
+          "source_context": null,
+          "sha256": "b798ac2ffe01f84cacc349a30063364ef3beddbfef2c2beb026c5c7643d3ace7"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pattadakal-virupaksha-porch.webp",
+          "credit": "Sachin Ravikumar",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple-Pattadakal-Karnataka-01.jpg",
+          "source_context": null,
+          "sha256": "5a79b7d36b632d03c7feefe2964421f853300411b31fed1b41b3713121b77e13"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pattadakal-virupaksha-1855.webp",
+          "credit": "Thomas Biggs",
+          "license_or_status": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple,_Pattadakal_view_from_south,_with_residence_in_the_ruins_1855_photo.jpg",
+          "source_context": null,
+          "sha256": "61f8e7859549e9597ae35a13435208480e03f1cd6596fd2d75049c067d355db7"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pattadakal-virupaksha-front.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://ignca.gov.in/Asi_data/36615.pdf#page=23",
+          "source_context": null,
+          "sha256": "1852427f2f63bf2acd22715fc340d36292b2e4cc42213519c87bb438330ad6c8"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pattadakal-virupaksha-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://ignca.gov.in/Asi_data/36615.pdf#page=23",
+          "source_context": null,
+          "sha256": "cc60da4a79c6239cafce7b80821ff2c444f89b88c14687671f879a11437fc3d2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pattadakal-virupaksha-tower-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.asidharwadcircle.in/the-virupaksha-temple-the-great-virupaksha-temple-in-use-pattadakal-district-bagalkote/",
+          "source_context": null,
+          "sha256": "3522b3ae2cf173aa9fe34e2c06ff22548f3ddd05aad87caf2a7b878bafae2cb4"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pattadakal-virupaksha-tower-east-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.asidharwadcircle.in/the-virupaksha-temple-the-great-virupaksha-temple-in-use-pattadakal-district-bagalkote/",
+          "source_context": null,
+          "sha256": "119a2833a120795813ed5894420f03719d93c6db3a68712d57095b736ddce001"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent analytical temple mesh and credited photos; ASI/cultural heritage and commercial rights not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "nikko-yomeimon-gate": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/nikko-yomeimon-gate.json",
+      "record_sha256": "411ef0a41b982adf19b85ac07ef01540444746e420db8c0c1dad43f516cf617a",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/nikko-yomeimon-gate.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/nikko-yomeimon-gate.6029122d2e5edc70.js",
+          "sha256": "6029122d2e5edc70d3de29218d2e95a78bf0680f5714a5ddc5f51bdebd43202e",
+          "bytes": 1511626
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/nikko-yomeimon-gate.webp",
+          "credit": "Nerotaso",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Nikko_Tosho-gu_Yomeimon_Gate.jpg",
+          "source_context": null,
+          "sha256": "b31b3cf5be60257214de3ccae77be3420701169133a9ee857f0dca4e2b7e2447"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/nikko-yomeimon-gate-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_03_en.html",
+          "source_context": null,
+          "sha256": "6470e9d5241c2f9b07feeb395c7bd27dca38b1257cf759e45438fa3b056f1ca4"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/nikko-yomeimon-gate-front.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202210/202210_03_en.html",
+          "source_context": null,
+          "sha256": "9609f8c021a9d5cf0102b1112aa7519cfbee051aa80daca98087e1d128b839e0"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/nikko-yomeimon-gate-side-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://whc.unesco.org/uploads/nominations/913.pdf#page=93",
+          "source_context": null,
+          "sha256": "401e68f0e23822a8e45d4e451ba021cf204171e4bbca6ea17863a9033ee1e4ce"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/nikko-yomeimon-gate-oblique-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://whc.unesco.org/uploads/nominations/913.pdf#page=93",
+          "source_context": null,
+          "sha256": "7357f57accc6dd1d2f7ff5393d746f6db94a259b7181b76a54156a9e75c30502"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "sant-agnese-in-agone-rome": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/sant-agnese-in-agone-rome.json",
+      "record_sha256": "b2231c633e8c974e6bd239b99261562906e43a7d1edefdb8e340f52273091338",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/sant-agnese-in-agone-rome.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/sant-agnese-in-agone-rome.67e1a00c0dcc9834.js",
+          "sha256": "67e1a00c0dcc9834acaee0955bf0a2701d548faf15a28516f376f011d13abbd6",
+          "bytes": 1582374
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/sant-agnese-in-agone-rome-front.webp",
+          "credit": "Wilfredor",
+          "license_or_status": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Façade_of_Sant'Agnese_in_Agone,_Piazza_Navona,_Rome.jpg",
+          "source_context": null,
+          "sha256": "276e25508ca49852979e0802464293af05b5a126155e6a06f6dbfa85be3267fc"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/sant-agnese-in-agone-rome-dome.webp",
+          "credit": "Jebulon",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_Sant'Agnese_in_Agone,_Dome_and_towers,_Rome,_Italy.jpg",
+          "source_context": null,
+          "sha256": "08faa95cd83846b1fe3fa5d7db1cf9d36e13f165d2b6c51fad095bc6690e6eac"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sant-agnese-in-agone-rome-plan.webp",
+          "credit": "Francesco Borromini (architect); KU Leuven lantern slide collection",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Roma._Chiesa_di_Sant'Agnese_in_Agone_Grondplan,_GD005511.jpg",
+          "source_context": null,
+          "sha256": "132afa99768e116cd5c7df7dc24958773fa1df776f1f8bebcd7837e1c818826a"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sant-agnese-in-agone-rome-interior.webp",
+          "credit": "LivioAndronico",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Sant'Agnese_in_Agone_(Rome)_-_Dome_interior_(Wide_view).jpg",
+          "source_context": null,
+          "sha256": "d81c4f6c9518fb02c029bb4a4c37ff84cb2aa73c0eb1e9363101c298c5ac553d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/sant-agnese-in-agone-rome-side.webp",
+          "credit": "Jean-Pol GRANDMONT",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:0_Sant'Agnese_in_Agone_-_Piazza_Nanona_-_Rome_2.JPG",
+          "source_context": null,
+          "sha256": "244c900daab01f68a5cd462841b8068daa40710ec804ea79ad358b51dd69cd44"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Italian heritage/site reproduction and commercial-use permissions not independently cleared. Published as original educational schematic after project-owner decision; no underlying building or site-reproduction rights granted. Prior review flag: Independent educational model, imagery individually licensed/PD; Italian site and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "hampi-lotus-mahal": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/hampi-lotus-mahal.json",
+      "record_sha256": "1f0a0327c0e47e70853e7b3a505399a31926eeae3e06dfbd246969c937ea6698",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/hampi-lotus-mahal.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/hampi-lotus-mahal.452b9986de5cde59.js",
+          "sha256": "452b9986de5cde59ff7105f280af318a7dc1646cd576479fe4db7221347c0875",
+          "bytes": 1359700
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/hampi-lotus-mahal.webp",
+          "credit": "Ingo Mehling",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Hampi_-_Lotus_Mahal.jpg",
+          "source_context": null,
+          "sha256": "082db24ef2da7a99a941a61692e11a75ce1c11664216067657c56e4b9a929bdf"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/hampi-lotus-mahal-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://architexturez.net/file/michell1993-2-jpg",
+          "source_context": null,
+          "sha256": "6093a9cadb0f9e5ba03159da35fd6df66f1f61d1c9590d326fb1bdd13a29a62c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/hampi-lotus-mahal-front.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://architexturez.net/file/michell1993-2-jpg",
+          "source_context": null,
+          "sha256": "98a0a3ef0ea5ac577d5b09c4d794e675d30242a6302482e878c3f5a53570bf65"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "agra-fort-jahangir-mahal": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/agra-fort-jahangir-mahal.json",
+      "record_sha256": "71761bd73083d232be4d444c6b6fb7cd690f7b1f25ef54622022f42a36d0c5eb",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/agra-fort-jahangir-mahal.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/agra-fort-jahangir-mahal.f264be94f470b336.js",
+          "sha256": "f264be94f470b336d6a9d2b07219fff24c07aac0b41cf539c00875fd361dbbee",
+          "bytes": 1703103
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/agra-fort-jahangir-mahal.webp",
+          "credit": "Daniel VILLAFRUELA",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Agra_Fort-Jahangiri_Mahal-20131018.jpg",
+          "source_context": null,
+          "sha256": "77a250f26168700a1ad07d721b24d1ecba893df54b563c27f27991a2fb22857c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/agra-fort-jahangir-mahal-court.webp",
+          "credit": "ABHIJITJAWANJAL",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Jahangir_Mahal,_Agra_Fort_1.jpg",
+          "source_context": null,
+          "sha256": "f20f5314a51d47e0f474452721c0c2adf868b75685c66183b45110c5fa960c82"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/agra-fort-jahangir-mahal-front.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://ignca.gov.in/Asi_data/84996.pdf#page=304",
+          "source_context": null,
+          "sha256": "bf31f50bdfe068bb5ccf6db018cef8701696f4bffcdadcf986021710f6c690cc"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/agra-fort-jahangir-mahal-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://ignca.gov.in/Asi_data/84996.pdf#page=304",
+          "source_context": null,
+          "sha256": "423d02a01967a441552ebee0f91f8dbb9e982da2b4de3db41497320b6c52923c"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent educational reconstruction and named licensed photographs; India ASI/site and commercial clearance not independently confirmed.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "chiquitos-san-javier-mission": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/chiquitos-san-javier-mission.json",
+      "record_sha256": "5e0252c9143e43293b3b5a3154963636ce99e34a916edfcded421cf1082a2d27",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/chiquitos-san-javier-mission.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/chiquitos-san-javier-mission.4f7982ab7aafc03e.js",
+          "sha256": "4f7982ab7aafc03e9aa24fe8b1bdb21a16005e97d8a8c3bd8c59e6f7fd52d231",
+          "bytes": 1058431
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/chiquitos-san-javier-mission.webp",
+          "credit": "Bamse",
+          "license_or_status": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Javier_church.JPG",
+          "source_context": null,
+          "sha256": "e7ecba616a6186f88d4759ea41b537723134a2ce684005373e3f6339e4d8d309"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/chiquitos-san-javier-mission-court.webp",
+          "credit": "Bamse",
+          "license_or_status": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Javier_church_courtyard.JPG",
+          "source_context": null,
+          "sha256": "f247d369cb1bdb57fd86d00537b7c019fb62488cdb01eac9f7c08ca601423dbc"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/chiquitos-san-javier-mission-nave.webp",
+          "credit": "Bamse",
+          "license_or_status": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Javier_church_interior.JPG",
+          "source_context": null,
+          "sha256": "981df66eeca4dddd38735beac184d5ba46d032d59ede79932419ec4bbbb3b670"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/chiquitos-san-javier-mission-front.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://upcommons.upc.edu/server/api/core/bitstreams/5e17da74-7d71-458a-8b61-06541c5a8516/content#page=157",
+          "source_context": null,
+          "sha256": "752be668a3e0710d9bd756fb5517e35116193c876b5a0a728620e55b346d99f9"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/chiquitos-san-javier-mission-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://upcommons.upc.edu/server/api/core/bitstreams/5e17da74-7d71-458a-8b61-06541c5a8516/content#page=157",
+          "source_context": null,
+          "sha256": "6d25f500337be2b35281e32778547b893a7e117e841c27a9ff4f331c53bb7330"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Original educational reconstruction and exact named CC BY-SA images; cultural heritage and commercial rights not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "divrigi-mosque-hospital": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/divrigi-mosque-hospital.json",
+      "record_sha256": "02715865272c1b37017ad22b763eff64835e894c67fc76430f4557ec5ec75369",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/divrigi-mosque-hospital.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/divrigi-mosque-hospital.04ffad3ec6d5dcd3.js",
+          "sha256": "04ffad3ec6d5dcd38e9a33816886874f3d3d6ae3874b745026411de81aec407c",
+          "bytes": 1807418
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/divrigi-mosque-hospital.webp",
+          "credit": "Mxcil",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Divrigi_Darussifa.JPG",
+          "source_context": null,
+          "sha256": "d9cecac67c7be8672a51a5f4f1a9235b06a6d8387c738476e50b2dd02a5615e0"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/divrigi-mosque-hospital-north.webp",
+          "credit": "R Prazeres",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Divrigi_Mosque_north_portal_DSCF3149.jpg",
+          "source_context": null,
+          "sha256": "f118216882a02e7d273af874255a33bd19f4447d05ca99dc7ad193834aee3c74"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/divrigi-mosque-hospital-front.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.scipedia.com/wd/images/7/76/Draft_Content_128545575p1095.pdf#page=4",
+          "source_context": null,
+          "sha256": "c1541c5a5c8e60a23860a973afb0906730a6385ec8ddc3de468169d2293a0e2c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/divrigi-mosque-hospital-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.scipedia.com/wd/images/7/76/Draft_Content_128545575p1095.pdf#page=4",
+          "source_context": null,
+          "sha256": "c0775fa6d7d99dc62178e6c2b295501c9c00c76b54c305202c52ee917a395150"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/divrigi-mosque-hospital-north-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://dergipark.org.tr/tr/pub/vakiflar/article/2036051",
+          "source_context": null,
+          "sha256": "2c2687b3a5577f0a971080d121626729e6e42b21e74c397bd39a4e280f79fade"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/divrigi-mosque-hospital-west-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://dergipark.org.tr/tr/pub/vakiflar/article/2036051",
+          "source_context": null,
+          "sha256": "34c450a68d39a86546eb529fa0f8b793e004ea047b35bc4a6852b23a5472da0b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/divrigi-mosque-hospital-hospital-model.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://dergipark.org.tr/tr/pub/vakiflar/article/2036051",
+          "source_context": null,
+          "sha256": "d9a7a44d1f0f17431fcdc5da1f2a6d44d31fa019ac356ca6465f7326ea9f6853"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent educational mesh and credited CC-BY-SA sources, local/site commercial clearance separate.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "royal-exhibition-building-melbourne": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/royal-exhibition-building-melbourne.json",
+      "record_sha256": "d0d5acdf8683d9a441637db922e071a456859d14a3248fb1dc94d364e887e97d",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/royal-exhibition-building-melbourne.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/royal-exhibition-building-melbourne.d758bd8f94f799c0.js",
+          "sha256": "d758bd8f94f799c08e8455d0b33b8c91838a934c99e7dbc31eec9b9a1c8c3bc0",
+          "bytes": 1854470
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/royal-exhibition-building-melbourne.webp",
+          "credit": "dawvon",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Royal_Exhibition_Building_and_Carlton_Gardens.jpg",
+          "source_context": null,
+          "sha256": "9e425f1d9443dce24ee86b0c3275d79a96b05388c7ef91ec830d4833e94f4804"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/royal-exhibition-building-melbourne-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://whc.unesco.org/en/list/1131",
+          "source_context": null,
+          "sha256": "b9d20eb2b106ac3ce3ca518c4bc2cbdb8b8cd5dff63c6750fb9ee3dc018e2924"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/royal-exhibition-building-melbourne-portal-detail.webp",
+          "credit": "Rexness",
+          "license_or_status": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Royal_Exhibition_Building_Detail_(4505243100).jpg",
+          "source_context": null,
+          "sha256": "5b4a0a664518b61901ea2a5b6474261e36a6f1f5b87445e3cc3cdbf9b9f16a3b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/royal-exhibition-building-melbourne-aerial.webp",
+          "credit": "Tim Sabo",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Royal_Exhibition_Building_Aerial_View.jpg",
+          "source_context": null,
+          "sha256": "f1e9870474361f8edc0abe28a9fb7bfed3d5a9feaea0d60bcabb31ce69dbc9eb"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent educational geometry; named media credits; no separate commercial/site clearance.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "barcelona-santa-maria-del-mar": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/barcelona-santa-maria-del-mar.json",
+      "record_sha256": "7b1fc596cae86fcbedfbb317564505bee64211b2390bea22e2da043904ec345a",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/barcelona-santa-maria-del-mar.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/barcelona-santa-maria-del-mar.7accf22a649c93c5.js",
+          "sha256": "7accf22a649c93c523e4ba4635c7f89139f93a3275749d1a873c2336b9e0e745",
+          "bytes": 1700035
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/barcelona-santa-maria-del-mar.webp",
+          "credit": "PMRMaeyaert",
+          "license_or_status": "CC BY-SA 3.0 es",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Barcelona,_Esgl%C3%A9sia_de_Santa_Maria_del_Mar-PM_06419.jpg",
+          "source_context": null,
+          "sha256": "a134ad8526672ec4184f6b9b891e101923807d8d427974f57dc0830685be9b10"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/barcelona-santa-maria-del-mar-detail.webp",
+          "credit": "José Luiz",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Fossar_de_les_Moreres_and_Basilica_de_Santa_Maria_del_Mar_-_Barcelona_2014.jpg",
+          "source_context": null,
+          "sha256": "db36b97390c0a08376fe2cc5356015e645e57cfde122842953e7e3451f68393d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/barcelona-santa-maria-del-mar-historic-plan.webp",
+          "credit": "Georg Dehio and Gustav von Bezold",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_of_Santa_Maria_del_Mar,_Barcelona.png",
+          "source_context": null,
+          "sha256": "105480f74a29e7c397f205f8f6e7067f777a48d9a39a24991c47bdee63229fc2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/barcelona-santa-maria-del-mar-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": "Original analytical model diagram from this object",
+          "sha256": "5f1bbd795a87aaa6786c31e009375dcc3bdc300f1b88d4e1b3d2fa7fffa7a971"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: release rights review pending",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "avignon-papal-palace": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/avignon-papal-palace.json",
+      "record_sha256": "3f8862ad59182cea62f0728c009bd739e57581b20190188fd9a1ed6b777caa24",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/avignon-papal-palace.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/avignon-papal-palace.afc21f49e20392af.js",
+          "sha256": "afc21f49e20392afc43fdbe5fc94458b47b3a21e7f085d27d938c9b5f4911a95",
+          "bytes": 1134652
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/avignon-papal-palace.webp",
+          "credit": "Daniel VILLAFRUELA",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Avignon-Palais_des_papes.jpg",
+          "source_context": null,
+          "sha256": "35b44ed7aad6e9c39b461c08f098fcff4adb0df39a5216ddeb7a275405356576"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/avignon-papal-palace-detail.webp",
+          "credit": "Rémih",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:West_facade_Palais_des_Papes_%40_Roofs.jpg",
+          "source_context": null,
+          "sha256": "36aa30ae8aea91a7c8f8edeef9a062774d6878151bea6d6832c6ee76a5f63501"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/avignon-papal-palace-historic-plan.webp",
+          "credit": "Joseph Rosier; Jean-Marc Rosier from http://www.rosier.pro",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_du_palais_des_Papes_d%27Avignon_par_Joseph_ROSIER.jpg",
+          "source_context": null,
+          "sha256": "aff3233586f44389b290f1d8b7812b56a8a0215dac1d51d1a6cf1e80a44ba661"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/avignon-papal-palace-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": "Original analytical model diagram from this object",
+          "sha256": "243b350bc2b2f92d7de45dbbafd043cbdb2a539c7a7020fda30032a1317f3d19"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "burgos-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/burgos-cathedral.json",
+      "record_sha256": "a0bfc7eb968ae01ca0b6a33aacadd07a3019e7af5ce915384bb7d364030e7c07",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/burgos-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/burgos-cathedral.0ea9546f0f0e90f1.js",
+          "sha256": "0ea9546f0f0e90f10d5a27e659978317ebae26ac066eafa45b7a20bb0247d956",
+          "bytes": 1702490
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/burgos-cathedral.webp",
+          "credit": "Daniel Canton; assembled by Xavax",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Burgos_Cathedral_01.jpg",
+          "source_context": null,
+          "sha256": "a03d3902c32c32f000a69c75776276ed894281894d573772f11dc5930b2539cc"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/burgos-cathedral-detail.webp",
+          "credit": "José Luiz Bernardes Ribeiro",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Burgos_-_South_facade.JPG",
+          "source_context": null,
+          "sha256": "adbfa323d9c91efe69848b1ceb47e2c9a2bc79ca58490a2c0a32fdc9d3e0a916"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/burgos-cathedral-historic-plan.webp",
+          "credit": "Gerardo Rosa Grosasm, 2008",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Burgos_Catedral_Planta.png",
+          "source_context": null,
+          "sha256": "8de00e0618b1289a63660940aabef3aa4a9cf98ed28e80535fd27d3afdbaaf18"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/burgos-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": "Original analytical model diagram from this object",
+          "sha256": "fd1d3b6a8e886a627b3827360b8166e70afcab9ff5c0fb28fc513f954dc9697b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/burgos-cathedral-lantern-detail.webp",
+          "credit": "Zarateman",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Burgos_-_Catedral_164_-_cimborrio.jpg",
+          "source_context": null,
+          "sha256": "5e3e9d9ae4213063e55855debbffa2a609ab154884bc862ebdd2a81115c0ff51"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/burgos-cathedral-sarmental.webp",
+          "credit": "Zarateman",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Burgos_-_Catedral_022_-_Fachada_del_Sarmental.JPG",
+          "source_context": null,
+          "sha256": "f8c8eb4bc303346206f0265b568bf811cef321991980b6bfa6bf15e9bfe9bf85"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "bukhara-kalyan-mosque-minaret": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/bukhara-kalyan-mosque-minaret.json",
+      "record_sha256": "e50ad65dcb1144c8251f2d7064b5b0028d2cb5a8836a12cdf00915e208a828e5",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/bukhara-kalyan-mosque-minaret.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/bukhara-kalyan-mosque-minaret.7ed406130079391a.js",
+          "sha256": "7ed406130079391ae142697019d47351404af963ebc924373a80f642f58e03a2",
+          "bytes": 1787929
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/bukhara-kalyan-mosque-minaret.webp",
+          "credit": "Patrickringgenberg",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Bukhara_Kalyan_Mosque_and-minaret.JPG",
+          "source_context": null,
+          "sha256": "b9b5529415fdef5e29fa263c5a01d4c3e78af75927bf9169c38fc71c21c2444d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/bukhara-kalyan-mosque-minaret-minaret.webp",
+          "credit": "Dudva",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Kalyan_Minaret,_Bukhara.jpg",
+          "source_context": null,
+          "sha256": "50b86fe69b6e77a788ab967fcdd4b3ccd6c12a748a0cd4093b2ef4e7d3f193fb"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/bukhara-kalyan-mosque-minaret-front.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://isrgpublishers.com/wp-content/uploads/2023/07/ISRGJAHSS222023FT.pdf#page=25",
+          "source_context": null,
+          "sha256": "fc2a2a3026beb59d83cfe6dc0d375208205d007bca790244311ab157adade5f5"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/bukhara-kalyan-mosque-minaret-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://isrgpublishers.com/wp-content/uploads/2023/07/ISRGJAHSS222023FT.pdf#page=25",
+          "source_context": null,
+          "sha256": "b6df66b435e822e59dcaf9d85dbacbedecb67efed2bab23a1449a2f568162b6c"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "montepulciano-san-biagio": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/montepulciano-san-biagio.json",
+      "record_sha256": "f3b319d443b352ff7c161ff1f81c9c2dfeafd76e66f2cf188c4bd5c44ab0da0c",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/montepulciano-san-biagio.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/montepulciano-san-biagio.e179e29e0a004537.js",
+          "sha256": "e179e29e0a0045378852521e0ee3ef9c9c2f363de38a67fb66aba42d3155ab0c",
+          "bytes": 904096
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/montepulciano-san-biagio-front.webp",
+          "credit": "Sailko",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Montepulciano,_tempio_di_san_biagio,_14,0.jpg",
+          "source_context": null,
+          "sha256": "aa1b8eb53e4faff663588bf8226d98c0e846193de2816d73b8a82317df47241b"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/montepulciano-san-biagio-aerial.webp",
+          "credit": "PROPOLI87; crop/color by Anna.Massini",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:CHIESA_DI_SAN_BIAGIO_MONTEPULCIANO.jpg",
+          "source_context": null,
+          "sha256": "e52ef697a6a9fa19edbbe4352f861777f82a7e609733284c09b4372d3cb7e4c8"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/montepulciano-san-biagio-plan.webp",
+          "credit": "Franz Stoedtner, Berlin; KU Leuven lantern slide collection",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Montepulciano._Antonio_da_Sangallo_I._Chiesa_di_San_Biagio_Voorgevel_en_plattegrond,_GD003728.jpg",
+          "source_context": null,
+          "sha256": "37205cb52b7b385000553fbed309ade8f1951a932b6c0dd1033e89a7eacf1e99"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/montepulciano-san-biagio-interior.webp",
+          "credit": "Josep Renalias",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Montepulciano_-_Madonna_di_San_Biagio_-_Interior.JPG",
+          "source_context": null,
+          "sha256": "40d8b0c6950c7184340fc212e74111acdeb3751414eda6aeddbb83697c887ce0"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/montepulciano-san-biagio-side.webp",
+          "credit": "Sailko",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Montepulciano,_tempio_di_san_biagio,_08,0.jpg",
+          "source_context": null,
+          "sha256": "1040a9f9fa23122e46365464cf9dfef08fc540d297551132bf4e6e99c78e17f7"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Italian heritage/site reproduction and commercial-use permissions not independently cleared. Published as original educational schematic after project-owner decision; no underlying building or site-reproduction rights granted. Prior review flag: Independent analytical mesh, credited CC-BY/CC-BY-SA/PD teaching plate; Italy heritage and commercial rights not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "moscow-old-english-court": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/moscow-old-english-court.json",
+      "record_sha256": "fd375ddc76572279e55aefe18d512454380deed82013d8e54c70666f35b7e8cb",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/moscow-old-english-court.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/moscow-old-english-court.c22c64f2aae794ff.js",
+          "sha256": "c22c64f2aae794ff4c68089960f03f96163a6d71336a66e36d4e3d3785e3fdda",
+          "bytes": 336862
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/moscow-old-english-court.webp",
+          "credit": "Reda Kerbush",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Old_English_Court_in_Moscow.jpg",
+          "source_context": null,
+          "sha256": "45e3504c0a273ca94c4a1aff2829f8a3f335906bce6c740b5683c60fbcefd0d4"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/moscow-old-english-court-context-1.webp",
+          "credit": "NVO",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Moscow,_English_Court_(1).jpg",
+          "source_context": null,
+          "sha256": "143f2b6358c29f87e19820f5004c61c0fe72cf84ad65fc2f68903b6ff3270e59"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/moscow-old-english-court-context-2.webp",
+          "credit": "NVO",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Moscow,_English_Court_(2).jpg",
+          "source_context": null,
+          "sha256": "da273755d5d3561071a181a81ccab6a6682caae8dc8c751e092f9ffbf5c1c000"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/moscow-old-english-court-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.mos.ru/upload/documents/files/5522/Moskovskoenasledie31.pdf#page=7",
+          "source_context": null,
+          "sha256": "26a499154764c2a219d72618cb798ea4236d297769a321573d068ea2930ae7b4"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "cincinnati-music-hall": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/cincinnati-music-hall.json",
+      "record_sha256": "c6034a58198f2c6b62a5d69a00916488eb7c903d8f706b8d231f964b2a57e7b1",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/cincinnati-music-hall.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/cincinnati-music-hall.9a96ad006a4b7410.js",
+          "sha256": "9a96ad006a4b741040b27c3a81c93358932748a2126b632b2fd5b1fb344afe7f",
+          "bytes": 2076860
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/cincinnati-music-hall.webp",
+          "credit": "Ohio Redevelopment Projects - ODSA",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cincinnati_Music_Hall_(right-facing).jpg",
+          "source_context": null,
+          "sha256": "e3ddddf03f1e2df433c9362c9b9254979fbdfcd401849a368cecc75e82e75a55"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/cincinnati-music-hall-historic-1.webp",
+          "credit": "Library of Congress, LCCN 2003680888, 1879",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cincinnati_music_hall_and_exposition_buildings_LCCN2003680888.jpg",
+          "source_context": null,
+          "sha256": "ee8b54af2bc1d29ce1b402eb0468d8f4b57bd842de73524f1b64c793f21a4a63"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/cincinnati-music-hall-historic-2.webp",
+          "credit": "Historic architectural illustration, 1875; National Park Service nomination",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/70000496_text#page=24",
+          "source_context": null,
+          "sha256": "49475be1cf88f2d2c74e5744da7994ac6bfabfe041839cd75a90f24983a194e2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/cincinnati-music-hall-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/70000496_text",
+          "source_context": null,
+          "sha256": "0a1bbeedd2b4b050c878128c59d474335d33d820ae5557a00e1091d97b926f9a"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent geometry, source photos CC BY and PD; no commercial underlying/site clearance asserted.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "mantua-san-sebastiano": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/mantua-san-sebastiano.json",
+      "record_sha256": "9c49b01bca7547bd8381f4598d43a624f4f290cd9049261a955db3f2e631fb75",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/mantua-san-sebastiano.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/mantua-san-sebastiano.1d3aea0a9a06b6fc.js",
+          "sha256": "1d3aea0a9a06b6fcc51c8cf7e054fbc7cae02611417d348064702942ecefd103",
+          "bytes": 293687
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/mantua-san-sebastiano.webp",
+          "credit": "Christoph Becker",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Sebastiano,_Mantua,_Front_Facade.jpg",
+          "source_context": null,
+          "sha256": "97d267f5f7930dbcc8a94809c7b9b5affce3fcb56fd9fb5bb7eb9e6e8f346b97"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mantua-san-sebastiano-context-1.webp",
+          "credit": "Sailko",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mantova,_san_sebastiano,_esterno_03.jpg",
+          "source_context": null,
+          "sha256": "adcc3d51cd7d1e72a3f4e02de2ad424a9e4ce2724990a01d56ff53df923d0eee"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mantua-san-sebastiano-context-2.webp",
+          "credit": "Sailko",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Mantova,_san_sebastiano,_esterno,_portico_della_chiesa_superiore_01.jpg",
+          "source_context": null,
+          "sha256": "878069b15711caf677c8d0ae10623060b0670bed07b4d98ab80dd943d2a89957"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mantua-san-sebastiano-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.lombardiabeniculturali.it/architetture/schede/MN360-01055/?hid=10&offset=37&sort=sort_int&view=percorsi",
+          "source_context": null,
+          "sha256": "5f09a7aac9dccd18c1677f3e3d86a682aabbc29abb92f5872a6966aada3f7ff2"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Italian heritage/site reproduction and commercial-use permissions not independently cleared. Published as original educational schematic after project-owner decision; no underlying building or site-reproduction rights granted. Prior review flag: Independent analytical geometry with attributed CC media; Italy site/commercial clearance not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "oratorio-dei-filippini-rome": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/oratorio-dei-filippini-rome.json",
+      "record_sha256": "5dce59d7eea286a4bcd4ecae7d6ba454c45f7221e20593de3a3d5745e6c914b5",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/oratorio-dei-filippini-rome.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/oratorio-dei-filippini-rome.4865e176f31c3d81.js",
+          "sha256": "4865e176f31c3d81b7bd7c7bee9aea3acc3c57faa4e59c999766491d9472c46a",
+          "bytes": 1126981
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/oratorio-dei-filippini-rome-front.webp",
+          "credit": "Jensens",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Oratorio_dei_Filippini_Rome.jpg",
+          "source_context": null,
+          "sha256": "56f221c0ae7a79b210fc243cb53ad3a974db87b990a2bb3b02e83ac7d545bf95"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/oratorio-dei-filippini-rome-oblique.webp",
+          "credit": "Krzysztof Golik",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Oratorio_dei_Filippini_in_Rome_(1).jpg",
+          "source_context": null,
+          "sha256": "a242877c5c33c7c5653544d8392120e323d7f6da49c686182bc6f11fc836dd31"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/oratorio-dei-filippini-rome-historic.webp",
+          "credit": "Domenico Barrière (1658); public-domain engraving",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Borromini_Drawing_01.jpg",
+          "source_context": null,
+          "sha256": "ea7832dd95af69fc12493fc61bcdf703b94d78ea62b20fb522c373a91f9cf168"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/oratorio-dei-filippini-rome-plan.webp",
+          "credit": "Sebastiano Giannini, Opus Architectonicum, 1725; Getty Research Institute scan via Archive.org / Envisioning Baroque Rome",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://www.baroquerome.org/wp-content/uploads/2021/03/Figure18_Opus_CN.jpg",
+          "source_context": null,
+          "sha256": "22d0d951b3ea93e464f20a4c30bf832c2e1df31b33f2390cb35ad48e77c3e944"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/oratorio-dei-filippini-rome-detail.webp",
+          "credit": "MiguelHermoso",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Detalle_Oratorio.JPG",
+          "source_context": null,
+          "sha256": "0e86d3eb73344efcfe9be40d9e904ff054de4fb51fa1ae96948861247a166385"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Italian heritage/site reproduction and commercial-use permissions not independently cleared. Published as original educational schematic after project-owner decision; no underlying building or site-reproduction rights granted. Prior review flag: Independent educational geometry and individually credited licensed/PD images; Italian heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "mafra-national-palace": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/mafra-national-palace.json",
+      "record_sha256": "24316f86af3e147fa9b540873450ccf8f804dfd6f2ecff132a4b154d20e1684e",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/mafra-national-palace.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/mafra-national-palace.623f13b152206342.js",
+          "sha256": "623f13b152206342209447222b0b0279e68d6f5210b6c2ea7166c5281dce9956",
+          "bytes": 1451896
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/mafra-national-palace-front.webp",
+          "credit": "Alvesgaspar",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mafra_May_2013-2.jpg",
+          "source_context": null,
+          "sha256": "a04507f9f5d48148f1cd41585f845a02cbee220ad9ccc0a2c8bfa12f78eb2830"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/mafra-national-palace-church.webp",
+          "credit": "Alvesgaspar",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mafra_May_2013-1.jpg",
+          "source_context": null,
+          "sha256": "504ce2b361243f2e176ae5e9b052ac6fe6467aa2e620af1f7ac50df047deef9e"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mafra-national-palace-aerial.webp",
+          "credit": "Pedro S Bello; crop by Cristiano Tomás",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Europa_-_Portugal_-_Lisboa_-_Mafra_-_Palacio_(cropped).jpg",
+          "source_context": null,
+          "sha256": "6b470de57313d6b67fa58c4c0e72c8a759b6dece385acdf83e49cf52515c5187"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mafra-national-palace-library.webp",
+          "credit": "Rosino (exposure adjustment: Lojwe, brightness: Alonso de Mendoza)",
+          "license_or_status": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:MafraPalace-Library.jpg",
+          "source_context": null,
+          "sha256": "aedcd51d2c6eb5f8ee1f5ae7fc120ee18d02ed9b2eac00ec03c9e0ffafff8e01"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mafra-national-palace-west-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:2640_Mafra,_Portugal_-_panoramio_(1_cropped).jpg",
+          "source_context": null,
+          "sha256": "6d6ba4eabfda4811c7b91c8f9ef1d94ecf9dfc24f6e618d2bb04efeec6db16b7"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mafra-national-palace-portal-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:2640_Mafra,_Portugal_-_panoramio_(1_cropped).jpg",
+          "source_context": null,
+          "sha256": "e8c78d22ab06d3cd9dbdf40e24c64ce37cf5e08729bfcc342d7b694fb401a6bc"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/mafra-national-palace-belfry-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:2640_Mafra,_Portugal_-_panoramio_(1_cropped).jpg",
+          "source_context": null,
+          "sha256": "6a2da4b35db3e7b13ffcb2979bab1817ab6017df2aa47810da97ef55539b8ff1"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "villa-giulia-rome": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/villa-giulia-rome.json",
+      "record_sha256": "17b56f7c9c3791e40622beb027f2adb47874d4fad81f5e8ff07ccaa5648e05b4",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/villa-giulia-rome.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/villa-giulia-rome.cea81edc33d27eec.js",
+          "sha256": "cea81edc33d27eecacbf9f663b182368d172a7702b2a646882c8e2493aeca7f6",
+          "bytes": 964574
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/villa-giulia-rome-front.webp",
+          "credit": "Carlomorino",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:VillaGiulia.jpg",
+          "source_context": null,
+          "sha256": "37a63099594651db035d0539e591354528477faac89281cc14880aaf6127c8aa"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/villa-giulia-rome-court.webp",
+          "credit": "Jean-Pierre Dalbéra",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:La_cour_dentr%C3%A9e_de_la_Villa_Giulia_(Rome)_(5883873822).jpg",
+          "source_context": null,
+          "sha256": "3e872f048f17741c80fa8ea45bb6326650d28d1af747b951aa0ae2d3631bff8b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/villa-giulia-rome-plan.webp",
+          "credit": "Anonymous, 16th century; Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1941",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://www.metmuseum.org/art/collection/search/403119",
+          "source_context": null,
+          "sha256": "4398167ca3286328e698bcf9cde7008920be17db8166b5f4bfb64a4cd7b2a82e"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/villa-giulia-rome-nymph.webp",
+          "credit": "Jean-Pierre Dalbéra",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_nymph%C3%A9e_de_la_Villa_Giulia_(Rome)_(5883871878).jpg",
+          "source_context": null,
+          "sha256": "76c8156fd798c05cda3a743b2a3f363c9f227f2a401bf69f87e9854872b05eb1"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/villa-giulia-rome-niche.webp",
+          "credit": "NateBergin",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:01_Villa_Giulia_Nymphaeum.jpg",
+          "source_context": null,
+          "sha256": "a9ea88adf2cf90ca48cbd1ea177c286a8a2627bedde4cf67918a6c5920949c98"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/villa-giulia-rome-plan2.webp",
+          "credit": "Anonymous, French, 16th century; Metropolitan Museum of Art, gift of Janos Scholz and Anne Bigelow Scholz, 1949",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://www.metmuseum.org/art/collection/search/360523",
+          "source_context": null,
+          "sha256": "57d1c3dc68ae062b37273207a922e428675b6b92e4fd50c9e8af7824de0c47f2"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Italian heritage/site reproduction and commercial-use permissions not independently cleared. Published as original educational schematic after project-owner decision; no underlying building or site-reproduction rights granted. Prior review flag: Original educational mesh and independently attributed media; Italian site/commercial rights not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "pskov-menshikov-chambers": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/pskov-menshikov-chambers.json",
+      "record_sha256": "164923f29a4428d56c7bc61fd39d9730dc15842975411203650437c26a939f6d",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/pskov-menshikov-chambers.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/pskov-menshikov-chambers.067a726ba17c5013.js",
+          "sha256": "067a726ba17c501360810366079e84edef63a4d76fdc02e0e3331d68c5e2645a",
+          "bytes": 356242
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/pskov-menshikov-chambers.webp",
+          "credit": "Ludvig14",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pskov_MenshikovChambers.JPG",
+          "source_context": null,
+          "sha256": "f49b09b78b7d93e256a9b438eb2f488c2bfbc79d0e8a2b0f3bcb341f6b955746"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pskov-menshikov-chambers-context-1.webp",
+          "credit": "Ludvig14",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Pskov_MenshikovChambers_p2.jpg",
+          "source_context": null,
+          "sha256": "ad1db23cf5e2d28b7c882df802dec42b75131edad7d49f2911370684ac43250d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pskov-menshikov-chambers-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://spegalsky.narod.ru/biblioteka/zdan17/pal_mensh1.html",
+          "source_context": null,
+          "sha256": "2cbd2687a2f57c32cfb69efdc56be376b19341c27c88fce51c0d3465fcb6221b"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "les-halles-baltard-pavilion-historic": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/les-halles-baltard-pavilion-historic.json",
+      "record_sha256": "a37ceff52b5eb14d33f4f471dbd32442ec725531a89f8445d5ed66e84bdadd99",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/les-halles-baltard-pavilion-historic.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/les-halles-baltard-pavilion-historic.a59d71121911d44c.js",
+          "sha256": "a59d71121911d44cdd33a2b9fc47c36e4e9278556de6377bb28bebd74824cde3",
+          "bytes": 1168377
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/les-halles-baltard-pavilion-historic.webp",
+          "credit": "Hippolyte Blancard, ca. 1890; Musée Carnavalet, PH76318",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_d%27un_pavillon_des_Halles,_angle_de_la_rue_Baltar_et_de_la_rue_Berger,_1er_arrondissement,_Paris,_PH76318.jpg",
+          "source_context": null,
+          "sha256": "97c8d0a85e8e6ee8fa0824093be2c7a268a7cb67fa61531af302a109cda4b54f"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/les-halles-baltard-pavilion-historic-historic-1.webp",
+          "credit": "Nouvelles annales de la Construction, 1856; Paris Musées / Musée Carnavalet",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://www.parismuseescollections.paris.fr/en/node/123422",
+          "source_context": null,
+          "sha256": "a8ed9d33848d4f3757a087fc612e573b107fa0f16ed00e3348ff167439b39889"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/les-halles-baltard-pavilion-historic-historic-2.webp",
+          "credit": "Victor Baltard, 1854; Paris Musées / Musée Carnavalet, D 14285",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://parismuseescollections.paris.fr/en/node/85671",
+          "source_context": null,
+          "sha256": "537075d75995aad623026da8f9988339b2f03df5386f64f494311002ae2952ef"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/les-halles-baltard-pavilion-historic-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/presentation/victor-baltard-1805-1874-iron-and-paintbrush",
+          "source_context": null,
+          "sha256": "b56ffa83bee0e21098206cd1c9c0ecbf01d39bb8a21fe5beb465a7dd39da8bc4"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent historical scheme; Paris Musées CC0 historic archive; no third-party 3D model.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "biertan-fortified-church": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/biertan-fortified-church.json",
+      "record_sha256": "a21bce2ed616ea5d8ae418b294b00532a0d80eb5a21bfe4f8bbcad82d5983ce6",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/biertan-fortified-church.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/biertan-fortified-church.b04e418e9a8b9cca.js",
+          "sha256": "b04e418e9a8b9cca829c0ad885877d26373d895073b0145ad955153337c24b29",
+          "bytes": 1140588
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/biertan-fortified-church.webp",
+          "credit": "Daniel Rosca",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Fortified_Church_In_Biertan_Romania_(254853333).jpeg",
+          "source_context": null,
+          "sha256": "7fa76a843f04aec23e825eaabf39e199b4ed0632f11aed193d0def913ff2e73b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/biertan-fortified-church-context-1.webp",
+          "credit": "Adrian Alexandru Gheorghe",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Biserica_Fortificata_din_Biertan.jpg",
+          "source_context": null,
+          "sha256": "435724f41f05beb31225558ced75dcd017725c5b19ee693a2df60570e6c9a814"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/biertan-fortified-church-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://whc.unesco.org/document/153838#page=5",
+          "source_context": null,
+          "sha256": "191606a867ad99557f21040985cbde92bba8badd9c11e7ada5cff799ee07b0b7"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/biertan-fortified-church-east.webp",
+          "credit": "Florio1974",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Biertan_fortified_Church.jpg",
+          "source_context": null,
+          "sha256": "338c3e8273449bea48f6294e89afe5aecf4197447116b1a68f3c489793c2721c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/biertan-fortified-church-south.webp",
+          "credit": "Ioan Bodean",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vedere_Biserica_fortificata_Biertan.jpg",
+          "source_context": null,
+          "sha256": "1fa099f18de87b8c2a56cfbc0cc05ad7992852d6245074a43402e3bb5209a391"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "pennsylvania-academy-fine-arts-philadelphia": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/pennsylvania-academy-fine-arts-philadelphia.json",
+      "record_sha256": "db8f6c7d4798b4da4473f4adb8fd5a91321f8eca389c6355f0d0783c0bd865a0",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/pennsylvania-academy-fine-arts-philadelphia.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/pennsylvania-academy-fine-arts-philadelphia.c452c12ee09f9e7b.js",
+          "sha256": "c452c12ee09f9e7b44793ceee4b6316248ea62db0ce5fb0856e8f8f731379545",
+          "bytes": 841556
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/pennsylvania-academy-fine-arts-philadelphia.webp",
+          "credit": "Beyond My Ken",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Pennsylvania_Academy_of_the_Fine_Arts.jpg",
+          "source_context": null,
+          "sha256": "f1a59defb4264970938468743ed308363592061e0151bb596b4b009b274606e4"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pennsylvania-academy-fine-arts-philadelphia-historic-1.webp",
+          "credit": "Frank Furness and George Wattson Hewitt, 1873–1876; PAFA 1876.6.4",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://www.pafa.org/museum/collection/item/plan-2nd-floor-beams-academy-fine-arts",
+          "source_context": null,
+          "sha256": "a26989d7ac633ed421bd78a6ea1098851e17caf5f11b3f95c12a8dab5617eb2d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pennsylvania-academy-fine-arts-philadelphia-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/71000731_text",
+          "source_context": null,
+          "sha256": "fbf947e44e0804a23bf1e257ca1e3035f4050c54c932788b4c1230a1ea4d773e"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/pennsylvania-academy-fine-arts-philadelphia-entrance-close.webp",
+          "credit": "Beyond My Ken",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Pennsylvania_Academy_of_the_Fine_Arts_entrance.jpg",
+          "source_context": null,
+          "sha256": "71a0b3dac3431f25885d332ebe1d32f39d7bffe5ef167e4068c6daeb46f6dfda"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent analytic scheme with individually credited CC-BY-SA and PD sources; site/commercial rights not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "antwerp-central-station-historic": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/antwerp-central-station-historic.json",
+      "record_sha256": "f3580d3e0c645823b806dada62dc524bd20e8f03644e4a9f3e6d1c3287217dd5",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/antwerp-central-station-historic.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/antwerp-central-station-historic.8966e72d75076f31.js",
+          "sha256": "8966e72d75076f313b7fd9bb57d60062a304e8a590d0c53d87b5204525662d43",
+          "bytes": 1467456
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/antwerp-central-station-historic.webp",
+          "credit": "ÉDIT. W.V.S. Bruxelles (Van Stalle), 1906",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Anvers_%E2%80%94_Gare_Centrale_%E2%80%94_(Station_Antwerpen-Centraal).jpg",
+          "source_context": null,
+          "sha256": "496fc2b69967647fc62d218675b3f3b86820176970af2de8aa6766d38600a5e2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/antwerp-central-station-historic-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://inventaris.onroerenderfgoed.be/erfgoedobjecten/7051",
+          "source_context": null,
+          "sha256": "8da3a5761d23b33e19954655762b1adc2c37234eab059ea87f22878d7a6439d2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/antwerp-central-station-historic-modern-reference.webp",
+          "credit": "DRG-fan",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Antwerpen-Centraal_aerial_1.jpg",
+          "source_context": null,
+          "sha256": "40d1fe22574b0ce531aca205ba9044db366673cef0971f377768fab96a9385ee"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/antwerp-central-station-historic-historic-front-model.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Anvers_%E2%80%94_Gare_Centrale_%E2%80%94_(Station_Antwerpen-Centraal).jpg",
+          "source_context": null,
+          "sha256": "7734808843d69ef6d4f507494a633a1c5c572fab4d43b03917ed4e295c4feb41"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent educational geometry; named media credits; no separate commercial/site clearance.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "natural-history-museum-london": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/natural-history-museum-london.json",
+      "record_sha256": "ca14fbada32341c3f3c5924e76d768b8a40ca8cbe3cd10337eb234419561d469",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/natural-history-museum-london.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/natural-history-museum-london.a171812357d5466f.js",
+          "sha256": "a171812357d5466fa02ec25d71196c66f261c53783da01cf672e5ea2d03f89ac",
+          "bytes": 1912409
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/natural-history-museum-london.webp",
+          "credit": "David Iliff (Diliff)",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_Jan_2006.jpg",
+          "source_context": null,
+          "sha256": "1dc750df9b90d0a7f6e789e468810c7d144761bb7902b7f75ef13b75babe6c37"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/natural-history-museum-london-historic-1.webp",
+          "credit": "Alfred Waterhouse, 1881; via Wikimedia Commons",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_1881.JPG",
+          "source_context": null,
+          "sha256": "2b387745533ede1ea7b0deec68ad618682e51495f344f3c679376a3d32c5f36d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/natural-history-museum-london-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://historicengland.org.uk/listing/the-list/list-entry/1080675",
+          "source_context": null,
+          "sha256": "765abffe5ade0f37083fe89af4235bc7ea406cd459189bac48f2a6a4eee1ade9"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent model and CC BY-SA/PD photo/plan; site rights not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "arkhangelsk-gostiny-dvor": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/arkhangelsk-gostiny-dvor.json",
+      "record_sha256": "ab5ed503920be43a6d94906830c13ff396c5441a98acbcaf0357512cfff07e36",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/arkhangelsk-gostiny-dvor.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/arkhangelsk-gostiny-dvor.5c5583618d82d522.js",
+          "sha256": "5c5583618d82d522164b503d4108afdbf6acc8edaca5665f08984e1faf58d352",
+          "bytes": 453598
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/arkhangelsk-gostiny-dvor.webp",
+          "credit": "Godot13",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:RUS-2016-Arkhangelsk-Gostiny_Dvor_01.jpg",
+          "source_context": null,
+          "sha256": "6f9c43b2b824aa33174788e75486ceaa5b21dd0c2ef9b68d3be7767601debde2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/arkhangelsk-gostiny-dvor-context-1.webp",
+          "credit": "Olga1969",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BA,_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80.jpg",
+          "source_context": null,
+          "sha256": "ec885548f20e85103c21ad3f15be619f9c1c0f74244e3fdcfc4af3a9ad967026"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/arkhangelsk-gostiny-dvor-context-2.webp",
+          "credit": "Александр Антонов гугл-картовский",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81_%D1%81_%D0%B1%D0%B8%D1%80%D0%B6%D0%B5%D0%B9_%D0%B8_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%B1%D0%B0%D1%88%D0%BD%D0%B5%D0%B9_3.jpg",
+          "source_context": null,
+          "sha256": "095284d6f0f809177bc8487a9f6bc1ed2a9d69b749bc32eab5108198c3a7e10e"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/arkhangelsk-gostiny-dvor-context-3.webp",
+          "credit": "Александр Антонов гугл-картовский",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81_%D1%81_%D0%B1%D0%B8%D1%80%D0%B6%D0%B5%D0%B9_%D0%B8_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9_%D0%B1%D0%B0%D1%88%D0%BD%D0%B5%D0%B9_2.jpg",
+          "source_context": null,
+          "sha256": "7419a46ae69e9aeec81aa8f8398cd9e02c2c658d8985043b889bc6c8b1b5a1cf"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/arkhangelsk-gostiny-dvor-plan.webp",
+          "credit": "ArchHistory",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://kraeved29.ru/objekty/",
+          "source_context": null,
+          "sha256": "d02d826de6243a352a1e3772fc81ab5756e40a21874480ba96c30e3b7995be2d"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/arkhangelsk-gostiny-dvor-exchange-close.webp",
+          "credit": "Екатерина Борисова",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%8007.jpg",
+          "source_context": null,
+          "sha256": "7e45c585a4418b45de3eadf5454b207fa62937432b9b416e935d71c2d994ae51"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/arkhangelsk-gostiny-dvor-tower-close.webp",
+          "credit": "Екатерина Борисова",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%2C_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%B1%D0%B0%D1%88%D0%BD%D1%8F.jpg",
+          "source_context": null,
+          "sha256": "6e7257dd74b24a5601f0ed98380ad6ced0f5ccb7df6be2ddbb88ae8a53e8e758"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "ottobeuren-abbey-basilica": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/ottobeuren-abbey-basilica.json",
+      "record_sha256": "e0525d1064dbff6f8b114e2f179c2ab52f9c6d018fc8cadcb23ec392c4b57dd3",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/ottobeuren-abbey-basilica.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/ottobeuren-abbey-basilica.70ec22dcf3961e81.js",
+          "sha256": "70ec22dcf3961e8178e38af9c9d23164b85c4625eaaf1fd661cd04179d888334",
+          "bytes": 1401292
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/ottobeuren-abbey-basilica-north-front.webp",
+          "credit": "Simon Brixel (Wbrix)",
+          "license_or_status": "CC BY-SA 2.0 DE",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ottobeuren_Basilika_Fassade.jpg",
+          "source_context": null,
+          "sha256": "961a9032038f79e91a37ac74437c7e47323a16872618078257579d847a0ff7f1"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/ottobeuren-abbey-basilica-northwest.webp",
+          "credit": "Flodur63",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilika_in_Ottobeuren_von_Nordwesten.jpg",
+          "source_context": null,
+          "sha256": "ce975063413d31f1b80c50229f49bbea139ff46304c49c3dafba19a1d3c95021"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ottobeuren-abbey-basilica-ensemble.webp",
+          "credit": "Simisa",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ottobeuren_01.jpg",
+          "source_context": null,
+          "sha256": "f9e027b5adb72ff5fcaf13f2807d5817aca1bdc85835af38aab4791039beb0ce"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ottobeuren-abbey-basilica-choir.webp",
+          "credit": "Digital cat",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilika_Ottobeuren_-_Blick_in_den_Chorraum_und_zum_Hochaltar.jpg",
+          "source_context": null,
+          "sha256": "308df46b89c1a936fa7373325f16bb7e8fb9b2c33d2d33c4da7b0ada6fe09e17"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ottobeuren-abbey-basilica-north-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.strebewerk.de/projekte/ottobeuren-basilika",
+          "source_context": null,
+          "sha256": "8e83be51e27a0d16b222a466121a657ffbf66cf87d55c445532ec782ed3a6c4c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ottobeuren-abbey-basilica-side-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.strebewerk.de/projekte/ottobeuren-basilika",
+          "source_context": null,
+          "sha256": "1b3588ab4fef60115349e38ff02314bb3fb050724835107dc59370f466de2bd4"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/ottobeuren-abbey-basilica-belfry-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.strebewerk.de/projekte/ottobeuren-basilika",
+          "source_context": null,
+          "sha256": "f106b13cbf22729ccabe4a98b6c8c71cd1299317a2ca1a5d27045ba09e3c4cba"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "shah-i-zinda-stair-route": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/shah-i-zinda-stair-route.json",
+      "record_sha256": "d0d5c5444862d2260796843f38402ed90d60121d658f6c0dbe0da40388feaaa1",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/shah-i-zinda-stair-route.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/shah-i-zinda-stair-route.f4200481bcfec01f.js",
+          "sha256": "f4200481bcfec01ff3f631df572c55097221da0b87bfb3d09092c59e96af5b34",
+          "bytes": 401050
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/shah-i-zinda-stair-route.webp",
+          "credit": "David Revelj",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Shahr-i-Zindah_entrance.jpg",
+          "source_context": null,
+          "sha256": "99483b3d866682212a60788a4308d537adb9a8e407a7f7db85ebc6352cbf00d1"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/shah-i-zinda-stair-route-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://archaeolog.ru/media/books_sov_archaeology/1981_book04.pdf#page=130",
+          "source_context": null,
+          "sha256": "5d2a61651edb6da43e948322aaafaa6c8138d5588f2a77bce0a6071ecf33ff94"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/shah-i-zinda-stair-route-front.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://archaeolog.ru/media/books_sov_archaeology/1981_book04.pdf#page=130",
+          "source_context": null,
+          "sha256": "007231e46265ace2b9bc025784f6784e159300299dd1f2e7207e5302c63d3f74"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "bourges-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/bourges-cathedral.json",
+      "record_sha256": "bacf0f82980dddbe039048951be09389da69e6e662fd40e4610f30cd460d18c5",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/bourges-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/bourges-cathedral.03d33b46f3755090.js",
+          "sha256": "03d33b46f3755090faeaa9e00d21ecc79263707b2c959fa2ecef96d78a63d682",
+          "bytes": 1619004
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/bourges-cathedral.webp",
+          "credit": "JPRoche",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-%C3%89tienne_7SC2336CFP.jpg",
+          "source_context": null,
+          "sha256": "7127daa6d54c664578b5f562630a200c1f3597965f81876dfa073cc67adb9af8"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/bourges-cathedral-detail.webp",
+          "credit": "KoS",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cathedrale_Bourges.JPG",
+          "source_context": null,
+          "sha256": "764a54dd15cf99898814a702536603bacf0a639d2d60b2b4812fedf8e8f6f311"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/bourges-cathedral-historic-plan.webp",
+          "credit": "Eugène Viollet-le-Duc, 1856",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan.cathedrale.Bourges.png",
+          "source_context": null,
+          "sha256": "560590f7f5a3584eb1d4d5d29fef2411d5089b40320c3d8b4d1c8401bcbe4b9b"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/bourges-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": "Original analytical model diagram from this object",
+          "sha256": "4dbe0806335a904d04094d0de64d671955ee78bae1ac787d64b677b550ce5a84"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "siena-palazzo-pubblico": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/siena-palazzo-pubblico.json",
+      "record_sha256": "bf689d57867ae4f9e33c444c613ae3b0302215e6d9bd249e5abdc8b77c54765a",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/siena-palazzo-pubblico.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/siena-palazzo-pubblico.4054f738ec78284e.js",
+          "sha256": "4054f738ec78284ed02c6d92f17c8f534121c298381b340c4917e167f2f4e3fb",
+          "bytes": 1444528
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/siena-palazzo-pubblico.webp",
+          "credit": "Myrabella",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:03_Palazzo_Pubblico_Torre_del_Mangia_Siena.jpg",
+          "source_context": null,
+          "sha256": "b594817e826b8655c6f8e8adc2911cfbfa6cb8f19eb216c4a134309433b867ce"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/siena-palazzo-pubblico-detail.webp",
+          "credit": "LigaDue",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:SienaPalazzoPubblicoPiazzaDelMercato.jpg",
+          "source_context": null,
+          "sha256": "84ca8deb8f22a70b2167a34dadce467d6a0deb9db73e3c84bc16e309f4077453"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/siena-palazzo-pubblico-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": "Original analytical model diagram from this object",
+          "sha256": "28dfb00eee0272cefef427cda6a7b73dbe90988d6e35ac1470298524cd0a4ca7"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/siena-palazzo-pubblico-cappella-detail.webp",
+          "credit": "José Luiz Bernardes Ribeiro",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cappella_di_Piazza_-_Palazzo_Pubblico_-_Siena_2016_(2).jpg",
+          "source_context": null,
+          "sha256": "66f4ff951b24218ff6799012697bdb890405631107ae7fa84c78f1386a813ab0"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Italian heritage/site reproduction and commercial-use permissions not independently cleared. Published as original educational schematic after project-owner decision; no underlying building or site-reproduction rights granted. Prior review flag: held for release review",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "strasbourg-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/strasbourg-cathedral.json",
+      "record_sha256": "0778af8a6c164a564c82ec4506bd713fdd6dedb545068b67c22985c4339de99f",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/strasbourg-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/strasbourg-cathedral.05af203294f04a3c.js",
+          "sha256": "05af203294f04a3c2f78d7ff16df723b9f8b4cc99ab5fe75c8ec7db20989e071",
+          "bytes": 1785909
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/strasbourg-cathedral.webp",
+          "credit": "David Iliff (Diliff)",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+          "source_context": null,
+          "sha256": "2f0584b35ff79320b940f7bb0e8e835aa2588ef8cf2cf6d3ff7cbdf99ac4469b"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/strasbourg-cathedral-detail.webp",
+          "credit": "Norbert Nagel",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Nave%2C_crossing_tower_and_south_transept_of_Strasbourg_Cathedral_from_Place_du_Ch%C3%A2teau_-_2026-12-20_-_A7R00137.jpg",
+          "source_context": null,
+          "sha256": "d6ffa38019ecfd2a4c927fa5b28d57dfe4806a9c3d6bba243e4d67d7d07321b2"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/strasbourg-cathedral-historic-plan.webp",
+          "credit": "Unknown author, Lorenz et Schuler, 1788; BnF / Gallica",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Grundriss_des_Muensters_zu_Strassburg_Plan_de_la_Cath%C3%A9drale_de_Strasbourg_-_btv1b10109207x.jpg",
+          "source_context": null,
+          "sha256": "131fe6ab604b844d1389f7ae0c3505e15f7c3b68b58f933388beaba1ba2c2e3c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/strasbourg-cathedral-model-plan.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": null,
+          "source_context": "Original analytical model diagram from this object",
+          "sha256": "61b20ba2fc37303922b34776acfcfe6c80eea2994918b6877d31c838ab00df0c"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/strasbourg-cathedral-spire.webp",
+          "credit": "Playing Futures: Applied Nomadology",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_-_Towers_Spire_(7699288654).jpg",
+          "source_context": null,
+          "sha256": "ff8f4f6126e79addfa39ede9d8c7d81a08a95a7dc6a5aaed227f159be16c0a27"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/strasbourg-cathedral-north-tower.webp",
+          "credit": "Playing Futures: Applied Nomadology",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_-_North_Tower_-_Mid_Section_(7684403352).jpg",
+          "source_context": null,
+          "sha256": "7a48e98280d3a9194fde3308544203cb96d5994de0dec40d7e306d7d6421e118"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent educational geometry and exact media credits; commercial/site restrictions not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "prato-santa-maria-delle-carceri": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/prato-santa-maria-delle-carceri.json",
+      "record_sha256": "2cc186efc759dbd62211c5724c81049a5099ed252e27e654d40ba732ad2aad3b",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/prato-santa-maria-delle-carceri.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/prato-santa-maria-delle-carceri.214c8cff4e78ff4c.js",
+          "sha256": "214c8cff4e78ff4c6bae11854b988f03ba1bf64385541f6fddb17a182a252be6",
+          "bytes": 758101
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/prato-santa-maria-delle-carceri-west.webp",
+          "credit": "Sailko",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Prato,_palazzo_pretorio,_terrazza_superiore,_vedute_03_le_carceli_e_castello_imperatore.jpg",
+          "source_context": null,
+          "sha256": "35ca144b998f4102126e9369f8f5684756fe729eab39b50288267e05eef62cbe"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/prato-santa-maria-delle-carceri-facade.webp",
+          "credit": "Massimilianogalardi",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_delle_Carceri-facade_2.jpg",
+          "source_context": null,
+          "sha256": "9ef91502bb4be6da85795931b672e1251a3f4d2b6eae69ec7aff11cb117cd4cb"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/prato-santa-maria-delle-carceri-plan.webp",
+          "credit": "Paul Laspeyres (1882); Bryn Mawr scan",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:LaspeyresPrato.jpg",
+          "source_context": null,
+          "sha256": "cad3784a6ffa16927451c046f7d168618f559e6a70d1a4264fb7d80db8cadebc"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/prato-santa-maria-delle-carceri-section.webp",
+          "credit": "Paul Laspeyres (1882); Bryn Mawr scan",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:LaspeyresPrato2.jpg",
+          "source_context": null,
+          "sha256": "f8aefde86a153bc6123f4929f015762ba0ac1f8dd9b4dd077ae5741369cb3da0"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/prato-santa-maria-delle-carceri-interior.webp",
+          "credit": "Massimilianogalardi",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_delle_Carceri-internal_dome_2.jpg",
+          "source_context": null,
+          "sha256": "1a9e3774537d43420e9dfcf8ddb26c6508ba09a80923d5e0d0b84a9e4d0053ed"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/prato-santa-maria-delle-carceri-drum-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Lehrveranstaltungen/Vorlesungen/2022_FS/Baugeschichte_II/2022FS_VL05__Kuppel.pdf#page=69",
+          "source_context": null,
+          "sha256": "8f8b48b813fffe4a9aaa2424b6ee4c0060aea5bddff12f8f4d8c9bfb6a3baa97"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/prato-santa-maria-delle-carceri-entrance-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://cris.unibo.it/retrieve/handle/11585/813932/e1dcb337-9eff-7715-e053-1705fe0a6cc9/JSAH8001_04_Frommel.pdf#page=11",
+          "source_context": null,
+          "sha256": "3d57d643d7ca7890be2653eedffe60d6b3a6c087dcddf76c4f561ae676bbacc8"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/prato-santa-maria-delle-carceri-street-entrance-native.webp",
+          "credit": "ArchHistory Model Lab",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://cris.unibo.it/retrieve/handle/11585/813932/e1dcb337-9eff-7715-e053-1705fe0a6cc9/JSAH8001_04_Frommel.pdf#page=11",
+          "source_context": null,
+          "sha256": "c10474bfda90598700f0982548c222dfede8890d5629ac6934a0ff364d3caeef"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Italian heritage/site reproduction and commercial-use permissions not independently cleared. Published as original educational schematic after project-owner decision; no underlying building or site-reproduction rights granted. Prior review flag: Independent educational reconstruction, credited CC-BY/CC-BY-SA/PD sources. Italy heritage/commercial clearance not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "brussels-palace-of-justice": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/brussels-palace-of-justice.json",
+      "record_sha256": "ec3f96b53fb2190cdaeebaf528aa1c3eceaf25e269384a4f4c6ec7482c407d09",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/brussels-palace-of-justice.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/brussels-palace-of-justice.218ae78b659626d1.js",
+          "sha256": "218ae78b659626d1181e8b0531e7a11d1f352025e8d9503232aa276bdb67a24d",
+          "bytes": 1362182
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/brussels-palace-of-justice.webp",
+          "credit": "Photoglob Co., Library of Congress, 1890",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Bruxelles._Palais_de_Justice_LCCN2017659130.jpg",
+          "source_context": null,
+          "sha256": "a1783de824d303502636210e6b24d1995f21b056333419b2033ab4622b8e5bdd"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/brussels-palace-of-justice-historic-1.webp",
+          "credit": "Römmler & Jonas after Joseph Poelaert, 1888–1893; Rijksmuseum RP-F-2001-7-1563-65",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://id.rijksmuseum.nl/200728318",
+          "source_context": null,
+          "sha256": "22760c738e2bb9af28b40ba21e3f1b04af6465f9623ae5e2623ba3f806b7b87a"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/brussels-palace-of-justice-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://monument.heritage.brussels/fr/buildings/30442",
+          "source_context": null,
+          "sha256": "040fce7be678aa74d8508b0af3d41fedafe7b2dfb333cbbb5c0ffb1563e5c9df"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "paris-gare-orsay-1900": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/paris-gare-orsay-1900.json",
+      "record_sha256": "215078f125f96caa87dd8d96f795f011d8c9b66e7fe3168c7fc626cd84e898f0",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/paris-gare-orsay-1900.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/paris-gare-orsay-1900.b60c4c7e7cddb926.js",
+          "sha256": "b60c4c7e7cddb92650537d99ac53a8454114cba0221b17f9b2f82460744c7fbb",
+          "bytes": 1419247
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/paris-gare-orsay-1900.webp",
+          "credit": "Agence Rol, Bibliothèque nationale de France, 1923",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Gare_d%27Orsay_-_btv1b53105650j.jpg",
+          "source_context": null,
+          "sha256": "43ea1c06a8e2a76d231fde777fbc797faea0ffbfaafa7d8cef1561f99c099ac7"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/paris-gare-orsay-1900-historic-1.webp",
+          "credit": "Published engineering plan, 1897",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Gare_d%27Orl%C3%A9ans_-_plan_du_sous-sol_1897.png",
+          "source_context": null,
+          "sha256": "02f4a6b3a7561ed0762e6b2f278f367fbec92d88aa043b1948be8b943b459cc3"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/paris-gare-orsay-1900-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://www.musee-orsay.fr/en/node/283773",
+          "source_context": null,
+          "sha256": "5ee8e536d1a69eea0657d02f5a6902ffc3394495e2e5f442e021a2339b5bfed3"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/paris-gare-orsay-1900-historic-2.webp",
+          "credit": "H. L., before 25 July 1908; scan Claude Villetaneuse",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:HL_-_PARIS_-_Gare_d%27Orl%C3%A9ans_(Quai_d%27Orsay).JPG",
+          "source_context": null,
+          "sha256": "cfbcf7d3fc6ea69c85c16d26c9c569248b228312c88cd9582bcb287122bb11cb"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent educational model and credited media; historical station scope, commercial/site rights not separately cleared.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "philadelphia-city-hall": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/philadelphia-city-hall.json",
+      "record_sha256": "2e36c1d8aeafa900df8be1bc536ce42fafe03d3b1b9dde1ee2cce100bc864f75",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/philadelphia-city-hall.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/philadelphia-city-hall.9dfb64314e79c2cc.js",
+          "sha256": "9dfb64314e79c2cca0f6f74c5d24b131458edf17a74cc9b98328b7ce137a8eb5",
+          "bytes": 1626896
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/philadelphia-city-hall.webp",
+          "credit": "Toniklemm",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Philadelphia_City_Hall,_aerial_view,_cropped.png",
+          "source_context": null,
+          "sha256": "3306653990729b0560b6cb468a1b4fa9ecee99170020f07cc64f0da9a44751d9"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/philadelphia-city-hall-historic-1.webp",
+          "credit": "John M. Bunker, Bureau of City Property, 1902",
+          "license_or_status": "Public domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://www.loc.gov/item/tmp92006609/",
+          "source_context": null,
+          "sha256": "5c9f398c01b54f3fb002c08609fa017b4efd5a4cadcd8b466fadcaeb5f921776"
+        },
+        {
+          "role": "plate",
+          "path": "assets/plates/philadelphia-city-hall-model-plan.webp",
+          "credit": "ArchHistory, original educational mesh",
+          "license_or_status": "CC BY-NC-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+          "source_context": null,
+          "sha256": "c1ad8b303511716dcd0a4f1491090d515baaaf70f956437db9fb8bd691866d2e"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
     }
   }
 }
