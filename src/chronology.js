@@ -63,6 +63,38 @@ function chronologyLayout(nodes,mode,groups){
    members.set(n,p);grid.push(p)
   }
  }
+ // Только общий обзор. Размещаем целые группы один раз при построении
+ // раскладки. Соседство проверяется спереди, сбоку и по диагонали.
+ if(all&&list.length>1){
+  const placed=[]
+  for(const g of [...list].sort((a,b)=>b.members.length-a.members.length)){
+   const start=g.v,phase=stable(g.id),weight=Math.min(1,Math.sqrt(g.members.length)/6)
+   // Ограничиваем глубину у краёв хронологии, чтобы крайние
+   // даты не выходили из кадра при повороте.
+   const range=Math.min(.29,Math.sqrt(Math.max(0,.52**2-Math.max(.5-g.lo,g.hi-.5)**2)))
+   let best=-Infinity
+   // 64 воспроизводимых варианта смещения центра. Внутри группы
+   // у всех памятников одинаковый сдвиг, X и локальная глубина сохранены.
+   for(let i=0;i<64;i++){
+    const v=Math.max(.04,Math.min(.96,start+((phase+i*.618034)%1-.5)*.44))
+    const z=((phase+i*.414214)%1*2-1)*range
+    let score=.045
+    for(const other of placed){
+     const dx=g.u-other.u,dz=z-other.depth,dy=(v-other.v)*1.22
+     // Для близких по времени центров важен именно зазор по Y.
+     const across=Math.abs(dx)<.12?0:Math.min(dx*dx,dz*dz,(dx-dz)**2*.53,(dx+dz)**2*.53)
+     const distance=(dy*dy+across)/(1+weight+other.weight)
+     score=Math.min(score,distance)
+     if(score<best)break
+    }
+    score-=.01*(v-start)**2
+    if(score>best){best=score;g.v=v;g.depth=z}
+   }
+   g.weight=weight
+   placed.push(g)
+   for(const n of g.members)members.get(n).v+=g.v-start
+  }
+ }
  const paths=[]
  for(const n of entries)for(const [m,l] of n.near)if(m.i>n.i&&members.has(m))paths.push({a:n,b:m,type:l.type})
  return {groups:list,members,entries,paths,min,span,at}

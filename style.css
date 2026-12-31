@@ -339,6 +339,18 @@ footer>button:disabled{color:var(--muted)}
 
 @media(max-height:350px) and (orientation:landscape){#retryModel:not([hidden]){top:calc(var(--header-end) + 46px)}}
 
+/* В альбомном обзоре оставляем карте всю ширину над нижней строкой. */
+@media(orientation:landscape) and (max-height:460px) and (min-width:560px){
+  body:has(#all[aria-pressed=true]):not(.wide) #panel:not(:empty){
+    width:auto;max-width:none;right:calc(var(--safe-right) + 48px);bottom:calc(var(--base) + 3px)
+  }
+  body:has(#all[aria-pressed=true]) #panel .summary{
+    display:grid;grid-template-columns:1fr auto;align-items:center
+  }
+  body:has(#all[aria-pressed=true]) #panel h1{margin:0}
+  body:has(#all[aria-pressed=true]) #panel .actions{grid-column:2;grid-row:1/3;margin:0}
+}
+
 /* Осмотр занимает ту же сцену, что и граф. Центр проекции задаёт graph.js. */
 .inspecting{--dock:55%;--rail:clamp(78px,10vh,105px)}
 .inspecting #panel,.inspecting #guide,.inspecting #legend,.inspecting.wide #article{display:none}

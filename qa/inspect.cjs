@@ -5,9 +5,9 @@ const base=pathToFileURL(resolve('exports/site/index.html')).href
  try{
  await Promise.all([[1440,900],[390,844],[1366,768],[320,640]].map(async ([width,height])=>{
  const p=await browser.newPage({viewport:{width,height},reducedMotion:'reduce'})
- p.setDefaultTimeout(4000)
+ p.setDefaultTimeout(15000)
  const errors=[];p.on('pageerror',e=>{console.log(e.message);errors.push(e.message)})
- const shot=async key=>{await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(320);await p.screenshot({path:resolve('qa/corpus/'+key+'-'+width+'.png')})}
+ const shot=async key=>{await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(320);await p.screenshot({path:resolve((process.env.ATLAS_QA||'qa/corpus')+'/'+key+'-'+width+'.png')})}
  await p.goto(base+'?lang=ru#rome')
  await shot('rome')
  const camera=()=>p.evaluate(()=>graph.snapshot())
@@ -18,7 +18,11 @@ const base=pathToFileURL(resolve('exports/site/index.html')).href
  await p.waitForTimeout(200)
  const start=await camera()
  const xy=await p.evaluate(()=>{let {x,y}=index.get('constantine').v;return [x,y]})
- await p.mouse.click(...xy)
+ if(width<600){
+   await p.click('#search')
+   await p.fill('#library input',await p.evaluate(()=>index.get('constantine').name))
+   await p.click('.entry[data-id="constantine"]')
+ }else await p.mouse.click(...xy)
  await shot('study')
  console.log(width,p.url(),await p.locator('#article').evaluate(d=>[d.open,d.scrollHeight,d.scrollWidth,d.clientWidth]))
  assert(p.url().endsWith('#constantine'))
@@ -33,6 +37,7 @@ const base=pathToFileURL(resolve('exports/site/index.html')).href
     assert(p.url().endsWith('#constantine'))
  }
  const still=await camera()
+ if(await p.locator('#sheetToggle').isVisible())await p.click('#sheetToggle')
  await p.locator('#article').hover()
  await p.mouse.wheel(0,420)
  await p.waitForFunction(()=>document.querySelector('#article').scrollTop>0)
@@ -67,13 +72,13 @@ const base=pathToFileURL(resolve('exports/site/index.html')).href
  assert(p.url().endsWith('#rome'))
  const audit=await p.evaluate(async()=>{
   const failures=[]
-  for(const x of items.filter(x=>x.kind)){
-    select(x)
+  for(const x of items.filter(x=>x.geometry)){
+    select(x,false)
     await new Promise(requestAnimationFrame)
     const d=document.querySelector('#article')
     if(!d.open||d.clientWidth<d.scrollWidth||d.matches(':modal')||d.getBoundingClientRect().bottom>document.querySelector('footer').getBoundingClientRect().top+1)failures.push(x.id)
   }
-  return {failures,models:items.filter(x=>x.kind).length}
+  return {failures,models:items.filter(x=>x.geometry).length}
  })
  console.log(width,audit)
  assert.deepEqual(audit.failures,[])

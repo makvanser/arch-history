@@ -213,16 +213,15 @@ function makeProjector(surface,glow){
   }
   function outline(kind,bearing,size,cam){
     const v=shape(kind).samples,c=Math.cos(bearing)*size,s=Math.sin(bearing)*size
-    let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity,score=-Infinity,tip
+    let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity
     for(let i=0;i<v.length;i+=3){
       const x=c*v[i]-s*v[i+2],y=v[i+1]*size,z=s*v[i]+c*v[i+2]
       const depth=cam.sa*x+cam.ca*z
       const k=cam.f/(1250-depth*cam.cp-y*cam.sp)
       const u=(x*cam.ca-z*cam.sa)*k,b=(depth*cam.sp-y*cam.cp)*k
       left=Math.min(left,u);right=Math.max(right,u);top=Math.min(top,b);bottom=Math.max(bottom,b)
-      if(u-b>score){score=u-b;tip=[u,b]}
     }
-    return {left,right,top,bottom,tip}
+    return {left,right,top,bottom}
   }
   function release(kind){
     visible.delete(kind)

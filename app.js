@@ -1426,16 +1426,15 @@ function makeProjector(surface,glow){
   }
   function outline(kind,bearing,size,cam){
     const v=shape(kind).samples,c=Math.cos(bearing)*size,s=Math.sin(bearing)*size
-    let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity,score=-Infinity,tip
+    let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity
     for(let i=0;i<v.length;i+=3){
       const x=c*v[i]-s*v[i+2],y=v[i+1]*size,z=s*v[i]+c*v[i+2]
       const depth=cam.sa*x+cam.ca*z
       const k=cam.f/(1250-depth*cam.cp-y*cam.sp)
       const u=(x*cam.ca-z*cam.sa)*k,b=(depth*cam.sp-y*cam.cp)*k
       left=Math.min(left,u);right=Math.max(right,u);top=Math.min(top,b);bottom=Math.max(bottom,b)
-      if(u-b>score){score=u-b;tip=[u,b]}
     }
-    return {left,right,top,bottom,tip}
+    return {left,right,top,bottom}
   }
   function release(kind){
     visible.delete(kind)
@@ -1447,6 +1446,7 @@ function makeProjector(surface,glow){
   }
   return {render,outline,release}
 }
+
 // Общие для обеих локалей файлы. Для file: браузер разрешает соседние
 // классические скрипты, но блокирует fetch. Устаревший скрипт не меняет сцену.
 const bobMeshes=Object.create(null),namedMeshes=Object.create(null)
@@ -1606,6 +1606,38 @@ function chronologyLayout(nodes,mode,groups){
     if(score>best){best=score;p={n,u,v,z:stable(n.id+'z')-.5,g}}
    }
    members.set(n,p);grid.push(p)
+  }
+ }
+ // Только общий обзор. Размещаем целые группы один раз при построении
+ // раскладки. Соседство проверяется спереди, сбоку и по диагонали.
+ if(all&&list.length>1){
+  const placed=[]
+  for(const g of [...list].sort((a,b)=>b.members.length-a.members.length)){
+   const start=g.v,phase=stable(g.id),weight=Math.min(1,Math.sqrt(g.members.length)/6)
+   // Ограничиваем глубину у краёв хронологии, чтобы крайние
+   // даты не выходили из кадра при повороте.
+   const range=Math.min(.29,Math.sqrt(Math.max(0,.52**2-Math.max(.5-g.lo,g.hi-.5)**2)))
+   let best=-Infinity
+   // 64 воспроизводимых варианта смещения центра. Внутри группы
+   // у всех памятников одинаковый сдвиг, X и локальная глубина сохранены.
+   for(let i=0;i<64;i++){
+    const v=Math.max(.04,Math.min(.96,start+((phase+i*.618034)%1-.5)*.44))
+    const z=((phase+i*.414214)%1*2-1)*range
+    let score=.045
+    for(const other of placed){
+     const dx=g.u-other.u,dz=z-other.depth,dy=(v-other.v)*1.22
+     // Для близких по времени центров важен именно зазор по Y.
+     const across=Math.abs(dx)<.12?0:Math.min(dx*dx,dz*dz,(dx-dz)**2*.53,(dx+dz)**2*.53)
+     const distance=(dy*dy+across)/(1+weight+other.weight)
+     score=Math.min(score,distance)
+     if(score<best)break
+    }
+    score-=.01*(v-start)**2
+    if(score>best){best=score;g.v=v;g.depth=z}
+   }
+   g.weight=weight
+   placed.push(g)
+   for(const n of g.members)members.get(n).v+=g.v-start
   }
  }
  const paths=[]
@@ -1819,19 +1851,6 @@ function mountGraph(canvas,nodes,choose){
     bg.globalAlpha=1;bg.strokeStyle='#78dbfa';bg.lineWidth=1;bg.strokeRect(-r/2,-height,r,height)
     bg.restore()
   }
-  function callout(){
-    if(sheet.matches||document.body.classList.contains('wide'))return
-    const n=selected,r=(n.kind==='pantheon'?165:140)
-    const tip=n.kind&&gpu?gpu.outline(n.kind,n.angle,r,cam).tip:[.88*r*cam.f/1250,-1.27*r*cam.f/1250]
-    const x=cam.cx+tip[0],y=cam.cy+tip[1],panel=$('#article').getBoundingClientRect()
-    const y2=panel.top+22
-    if(x>=panel.left-18||y<y2||y>panel.bottom)return
-    ctx.save();ctx.globalAlpha=fly?fly.progress:1
-    ctx.beginPath();ctx.moveTo(x,y)
-    ctx.lineTo(Math.min(x+y-y2,panel.left-14),y2);ctx.lineTo(panel.left,y2)
-    ctx.strokeStyle='#ffac69ac';ctx.lineWidth=1;ctx.stroke()
-    ctx.fillStyle='#ffb675';ctx.beginPath();ctx.arc(x,y,2.6,0,tau);ctx.fill();ctx.restore()
-  }
   function scene(t){
     ctx.clearRect(0,0,w,h);background()
     if(selected.overview)return renderTimeline(t)
@@ -1844,7 +1863,6 @@ function mountGraph(canvas,nodes,choose){
     if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:n.id==='structuralism'?.56:n.id==='modular'?.49:1.03,angle:n.angle})
     else if(canvas.dataset.payload!=='loading')plate(n,extent)
     if(gpu)gpu.render(cam,models,t,lightMotion)
-    if(n.kind)callout()
     bg.globalCompositeOperation='source-over'
   }
   function draw(now){
@@ -1957,6 +1975,7 @@ function mountGraph(canvas,nodes,choose){
   }
   // Проекция обзора и осмотр используют один и тот же буфер геометрии.
   const layouts=new Map()
+  const pointRows=[]
   const frontHint={front:true},textWidths=new Map(),captionAnchors=new WeakMap()
   document.fonts?.ready.then(()=>{textWidths.clear();request()})
   function textWidth(font,text){
@@ -1976,21 +1995,27 @@ function mountGraph(canvas,nodes,choose){
   }
   function renderTimeline(t){
     const map=layout(),isWorld=selected.id==='atlas'
-    const compact=sheet.matches,mini=compact&&w<550
+    const compact=sheet.matches,landscape=isWorld&&h<=460&&w>h,mini=compact&&w<550||landscape
     const bar=$('header').getBoundingClientRect(),tools=$('#tools').getBoundingClientRect()
     const hud=$('#panel').getBoundingClientRect()
     const top=bar.bottom+(compact?16:20),bottom=compact&&tools.width>tools.height?tools.top-26:Math.min(h-80,hud.height?hud.top+50:h-92)
     const margin=compact?w*.085:w*.086
-    const W=w-margin*2,H=Math.max(130,bottom-top-36),Y=top+34
+    const legend=$('#legend').getBoundingClientRect()
+    // Не прячем крайние группы за панелью и легендой при повороте.
+    const limit=isWorld&&hud.height?Math.min(bottom,hud.top-16,legend.height?legend.top-8:bottom):bottom
+    const W=w-margin*2,H=Math.max(130,limit-top-36),Y=top+34
     bounds={x:margin,y:Y,W,H}
     const orbit=angle,tiltDelta=tilt-pi
-    const project=(u,v,z=0)=>{
-      const a=u-.5,c=Math.cos(orbit),s=Math.sin(orbit)
-      const across=.5+a*c-z*.18*s,depth=z*c+.35*a*s
-      const rise=.5+(v-.5)*Math.cos(tiltDelta)+depth*.3*Math.sin(tiltDelta)
+    const c=Math.cos(orbit),s=Math.sin(orbit),cp=Math.cos(tiltDelta),sp=Math.sin(tiltDelta)
+    // Отступ центра и локальный рельеф разделены. Ось времени
+    // проецируется в нулевой плоскости, без смещений групп.
+    const project=(u,v,z=0,offset=0)=>{
+      const a=u-.5
+      const across=.5+a*c-(z*.18+offset)*s,depth=(z+offset)*c+.35*a*s
+      const rise=.5+(v-.5)*cp+depth*.3*sp
       return {x:margin+W*(.5+(across-pan.x)*zoom),y:Y+H*(.5+(rise-pan.y)*zoom),k:1+depth*.23,d:1250-depth*120}
     }
-    const axis=Math.cos(orbit),side=Math.abs(axis)<.15
+    const axis=c,side=Math.abs(axis)<.15
     const far=isWorld&&zoom<(mini?2.15:1.48)
     const medium=!far&&zoom<(isWorld?(mini?3.8:2.32):.92)
     mode=far?'cultures':medium?'objects':'models'
@@ -2005,14 +2030,16 @@ function mountGraph(canvas,nodes,choose){
     const activeGroup=hover?.cluster?hover:map.members.get(hover)?.g
     const frames=[],occupied=[],labels=[],models=[]
     hitAreas=[]
-    for(const p of map.members.values()){p.n.v=project(p.u,p.v,p.z);p.n.drawSize=12}
+    for(const p of map.members.values()){p.n.v=project(p.u,p.v,p.z,p.g.depth);p.n.drawSize=12}
     const available=(x,y,extra=0)=>x>=4-extra&&x<w-4+extra&&y>top+13-extra&&y<bottom+extra
-    const blocked=b=>occupied.some(q=>intersects(b,q,4))
+    function blocked(b){
+      for(let i=occupied.length-1;i>=0;i--)if(intersects(b,occupied[i],4))return true
+      return false
+    }
     if(hud.height)occupied.push([hud.left-12,hud.top-14,hud.right+8,hud.bottom])
     occupied.push([tools.left-5,tools.top-5,tools.right+5,tools.bottom+5])
     // После первого жеста подсказка исчезает и полоса снова доступна для подписей.
-    for(const id of ['#touchGuide','#legend']){
-      const r=$(id).getBoundingClientRect()
+    for(const r of [$('#touchGuide').getBoundingClientRect(),legend]){
       if(r.width&&r.height)occupied.push([r.left,r.top,r.right,r.bottom])
     }
     const uiCount=occupied.length
@@ -2087,13 +2114,13 @@ function mountGraph(canvas,nodes,choose){
       if(type==='compare')bg.setLineDash([3,4])
       const dx=(B.x-A.x)*.49,dy=(A.y-B.y)*.16
       bg.beginPath();bg.moveTo(A.x,A.y);bg.bezierCurveTo(A.x+dx,A.y-dy,B.x-dx,B.y+dy,B.x,B.y);bg.stroke()
-      bg.setLineDash([])
+      if(type==='compare')bg.setLineDash([])
     }
     bg.globalAlpha=1
     for(const g of map.groups){
-      g.vp=project(g.u,g.v)
+      g.vp=project(g.u,g.v,0,g.depth)
       if(!far)continue
-      const a=project(g.lo,g.v),b=project(g.hi,g.v),hot=g===activeGroup
+      const a=project(g.lo,g.v,0,g.depth),b=project(g.hi,g.v,0,g.depth),hot=g===activeGroup
       const x=g.vp.x,y=g.vp.y
       bg.strokeStyle=hot?'#ffb475':'#72e3d878'
       bg.lineWidth=hot?1.6:.87;bg.beginPath();bg.moveTo(a.x,y);bg.lineTo(b.x,y);bg.stroke()
@@ -2153,8 +2180,28 @@ function mountGraph(canvas,nodes,choose){
       if(!far)hitAreas.push([r,n])
       if(!far||hot)labels.push({n,box:r})
     }
+    // На узком экране оставляем свободными ядра скоплений.
+    const crowded=mini&&far
+    // Проверяем только точки из полос по высоте будущей надписи.
+    if(far){
+      for(const row of pointRows)if(row)row.length=0
+      for(const n of list){
+        const p=n.v
+        const row=pointRows[p.y>>4]??=[]
+        row.push(p)
+      }
+    }
+    function coversPoint([l,t,r,b]){
+      for(let i=(t-3)>>4;i<=(b+3)>>4;i++){
+        const row=pointRows[i]
+        if(!row)continue
+        for(const p of row)if(p.x>=l-3&&p.x<=r+3&&p.y>=t-3&&p.y<=b+3)return true
+      }
+      return false
+    }
+    const labelBudget=landscape?Math.max(10,Math.floor(w/56)):Math.max(10,Math.floor(H/32))
     const groupList=far?map.groups.filter(g=>available(g.vp.x,g.vp.y)).sort((a,b)=>
-      Number(b===activeGroup)-Number(a===activeGroup)||a.members.length-b.members.length):[]
+      Number(b===activeGroup)-Number(a===activeGroup)||(crowded?b.members.length-a.members.length:a.members.length-b.members.length)):[]
     for(const g of groupList){
       const {x,y}=g.vp
       occupied.push([x-6,y-6,x+6,y+6])
@@ -2164,6 +2211,7 @@ function mountGraph(canvas,nodes,choose){
     let captionCount=0
     const caption=(item,x,y,box)=>{
       const group=item.cluster,hot=item===hover
+      if(crowded&&!hot&&captionCount>=labelBudget)return
       const size=mini?(group?11:10):group?clamp(w/95,13,17):item.kind?clamp(w/105,12,15):12
       const font=(group?'600 ':'530 ')+size+'px Geist'
       const name=group?item.label:item.shortName?.[+english]||(item.area||item.group==='rome'?item.name:item.example)
@@ -2176,9 +2224,10 @@ function mountGraph(canvas,nodes,choose){
       const below=bottomY+size*.67+7,above=topY-size*.67-7-(sub?15:0)
       const mid=(topY+bottomY)/2-(sub?7:0)
       const spots=[[x,below],[x,above],[right+tw/2+11,mid],[left-tw/2-11,mid]]
-      if(group||hot||modelSet.has(item)){
+      const moreSpots=()=>{
+        if(!group&&!hot&&!modelSet.has(item))return
         const step=size*1.4+7+(sub?15:0)
-        for(let j=0;j<=(hot||group&&!side?6:group?3:1);j++){
+        for(let j=0;j<=(crowded&&!hot?3:hot||group&&!side?6:group?3:1);j++){
           for(const yy of [below+j*step,above-j*step]){
             if(j)spots.push([x,yy])
             spots.push([x+tw*.52,yy],[x-tw*.52,yy])
@@ -2186,7 +2235,7 @@ function mountGraph(canvas,nodes,choose){
         }
         // При наложении маркеров в профиль выносим названия в свободные боковые полосы.
         if(group||hot){
-          for(const offset of [36,82,144,214]){
+          for(const offset of crowded&&!hot?[30,48]:[36,82,144,214]){
             for(const dy of [0,-1,1,-2,2,-3,3]){
               if(Math.abs(dy)*step>offset+48)continue
               spots.push([right+tw/2+offset,mid+dy*step],[left-tw/2-offset,mid+dy*step])
@@ -2197,10 +2246,26 @@ function mountGraph(canvas,nodes,choose){
       // Подсветка меняет приоритет. Сохраняем точку под курсором до клика.
       const previous=hot&&captionAnchors.get(item)
       if(previous&&previous.x===x&&previous.y===y)spots.unshift([previous.tx,previous.yy])
-      for(const [cx,yy] of spots){
+      const initial=spots.length
+      let extended=false
+      for(let i=0;i<=spots.length;i++){
+        if(i===initial)moreSpots()
+        if(i===spots.length&&group&&!crowded&&!extended){
+          // При тесном соседстве ищем резервное место в боковых полях.
+          extended=true
+          for(const dx of [100,190,280,370])for(const dy of [0,-1,1,-2,2,-3,3,-4,4]){
+            spots.push([x-dx,mid+dy*29],[x+dx,mid+dy*29])
+          }
+        }
+        if(i===spots.length)break
+        const [cx,yy]=spots[i]
         const tx=clamp(cx,tw/2+8,w-tw/2-8)
         const r=[tx-tw/2-3,yy-size*.67,tx+tw/2+3,yy+size*.67+(sub?15:0)]
-        if(r[1]<top+13||r[3]>bottom+24||blocked(r))continue
+        if((crowded&&hud.height&&r[3]>hud.top-6)||r[1]<top+13||r[3]>bottom+24||blocked(r))continue
+        if(group&&!hot){
+          if(crowded&&(Math.abs(tx-x)>tw/2+58||Math.abs(yy-y)>72))continue
+          if(coversPoint(r))continue
+        }
         const ex=clamp(x,r[0]+4,r[2]-4),ey=clamp(y,r[1],r[3])
         if(!group||Math.abs(tx-x)>5||Math.abs(ey-y)>15){
           bg.beginPath();bg.moveTo(x,y);bg.lineTo(ex,ey)
