@@ -1,0 +1,219 @@
+{
+  "pantheon": {
+    "sources": [
+      [
+        "https://direzionemuseiroma.cultura.gov.it/pantheon/cenni-storici/",
+        "Национальные музеи Рима",
+        "National Museums of Rome"
+      ],
+      [
+        "https://direzionemuseiroma.cultura.gov.it/pantheon/",
+        "Дирекция музеев Рима",
+        "Rome museums directorate"
+      ]
+    ],
+    "dimensions": [
+      [
+        [
+          "Диаметр зала",
+          "Hall diameter"
+        ],
+        43.3,
+        "m",
+        0
+      ],
+      [
+        [
+          "Высота зала",
+          "Hall height"
+        ],
+        43.3,
+        "m",
+        0
+      ]
+    ],
+    "materials": [
+      "В портике стоят гранитные колонны. Купол ротонды выполнен из римского бетона.",
+      "Granite columns support the portico. The rotunda is vaulted in Roman concrete."
+    ]
+  },
+  "maison-carree": {
+    "sources": [
+      [
+        "https://www.nimes.fr/fileadmin/mediatheque/maison-carree/reglementation/charte-protection-utilisation-maison-carree-abords.pdf#page=4",
+        "Город Ним · с. 4",
+        "City of Nîmes · p. 4"
+      ],
+      [
+        "https://www.arenes-nimes.com/histoire-de-la-maison-carree/",
+        "Арены Нима",
+        "Arènes de Nîmes"
+      ]
+    ],
+    "dimensions": [
+      [
+        [
+          "Ширина храма",
+          "Temple width"
+        ],
+        15,
+        "m",
+        0
+      ],
+      [
+        [
+          "Высота храма",
+          "Temple height"
+        ],
+        17,
+        "m",
+        0
+      ],
+      [
+        [
+          "Длина по данным города",
+          "Length reported by the city"
+        ],
+        32,
+        "m",
+        0
+      ],
+      [
+        [
+          "Длина по данным Арен Нима",
+          "Length reported by Arènes de Nîmes"
+        ],
+        26,
+        "m",
+        1
+      ]
+    ],
+    "note": [
+      "Источники расходятся в длине. Границы обмера не уточнены.",
+      "The two sources disagree on length. They do not specify the measurement limits."
+    ],
+    "style": [
+      "Римская архитектура эпохи Августа, коринфский ордер",
+      "Augustan Roman architecture, Corinthian order"
+    ],
+    "type": [
+      "Храм императорского культа",
+      "Temple of the imperial cult"
+    ],
+    "composition": [
+      "Перед храмом на высоком подиуме расположена фронтальная лестница. С северной стороны она ведёт в портик перед закрытым залом, целлой.",
+      "A frontal stair climbs the high podium on the north side. It leads into the portico in front of the enclosed chamber, the cella."
+    ],
+    "materials": [
+      "Храм построен из известняка. Из 30 колонн 20 частично утоплены в стены.",
+      "The temple is built of limestone. Of its 30 columns, 20 are engaged in the walls."
+    ],
+    "features": [
+      "По фризу проходит растительный орнамент с птицами. Первоначальный интерьер римского храма не сохранился.",
+      "A scroll of foliage with birds runs along the frieze. The original Roman interior has not survived."
+    ]
+  },
+  "colosseum": {
+    "sources": [
+      [
+        "https://marble.nd.edu/item/142b49cb-48a3-4f1e-8de9-38d69e52ce13",
+        "Университет Нотр-Дам",
+        "University of Notre Dame"
+      ],
+      [
+        "https://www.turismoroma.it/it/node/1155",
+        "Город Рим",
+        "City of Rome"
+      ]
+    ],
+    "dimensions": [
+      [
+        [
+          "Большая ось амфитеатра",
+          "Major axis of amphitheatre"
+        ],
+        188,
+        "m",
+        0
+      ],
+      [
+        [
+          "Большая ось по данным города",
+          "Major axis reported by the city"
+        ],
+        189,
+        "m",
+        1
+      ],
+      [
+        [
+          "Малая ось",
+          "Minor axis"
+        ],
+        156,
+        "m",
+        0
+      ],
+      [
+        [
+          "Высота фасада",
+          "Façade height"
+        ],
+        48.5,
+        "m",
+        0
+      ]
+    ],
+    "note": [
+      "Две публикации расходятся на метр по большой оси. Это размеры здания, без привязки к размерам арены.",
+      "The published lengths differ by one metre. These figures describe the building, not the arena floor."
+    ],
+    "materials": [
+      "Фасад сложен из травертина. Деревянный настил арены закрывал подземные помещения.",
+      "The façade is built of travertine. A wooden arena floor covered the underground chambers."
+    ]
+  },
+  "library-celsus": {
+    "sources": [
+      [
+        "https://www.oeaw.ac.at/en/news/preserving-world-cultural-heritage-austrian-researchers-start-conservation-of-the-celsus-library-in-ephesos",
+        "Австрийская академия наук",
+        "Austrian Academy of Sciences"
+      ]
+    ],
+    "dimensions": [
+      [
+        [
+          "Ширина фасада",
+          "Façade width"
+        ],
+        21,
+        "m",
+        0
+      ],
+      [
+        [
+          "Высота фасада",
+          "Façade height"
+        ],
+        16,
+        "m",
+        0,
+        ">"
+      ],
+      [
+        [
+          "Площадь зала",
+          "Hall area"
+        ],
+        178,
+        "m²",
+        0
+      ]
+    ],
+    "materials": [
+      "Двухъярусный фасад сложен из мрамора. При его повторной сборке в 1970–1978 годах к сохранившимся деталям добавили новые материалы.",
+      "The two-storey façade is made of marble. Its reassembly in 1970–1978 combined surviving elements with new material."
+    ]
+  }
+}

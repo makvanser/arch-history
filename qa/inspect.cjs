@@ -1,7 +1,7 @@
 const {chromium}=require('playwright'), assert=require('node:assert/strict'),{pathToFileURL}=require('node:url'),{resolve}=require('node:path')
 const base=pathToFileURL(resolve('exports/site/index.html')).href
 ;(async()=>{
- const browser=await chromium.launch({channel:process.env.ATLAS_BROWSER_CHANNEL || undefined})
+ const browser=await chromium.launch({channel:'msedge'})
  try{
  await Promise.all([[1440,900],[390,844],[1366,768],[320,640]].map(async ([width,height])=>{
  const p=await browser.newPage({viewport:{width,height},reducedMotion:'reduce'})

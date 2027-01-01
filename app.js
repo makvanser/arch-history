@@ -1,3 +1,4 @@
+const comparisonData={"pantheon":{"sources":[["https://direzionemuseiroma.cultura.gov.it/pantheon/cenni-storici/","Национальные музеи Рима","National Museums of Rome"],["https://direzionemuseiroma.cultura.gov.it/pantheon/","Дирекция музеев Рима","Rome museums directorate"]],"dimensions":[[["Диаметр зала","Hall diameter"],43.3,"m",0],[["Высота зала","Hall height"],43.3,"m",0]],"materials":["В портике стоят гранитные колонны. Купол ротонды выполнен из римского бетона.","Granite columns support the portico. The rotunda is vaulted in Roman concrete."]},"maison-carree":{"sources":[["https://www.nimes.fr/fileadmin/mediatheque/maison-carree/reglementation/charte-protection-utilisation-maison-carree-abords.pdf#page=4","Город Ним · с. 4","City of Nîmes · p. 4"],["https://www.arenes-nimes.com/histoire-de-la-maison-carree/","Арены Нима","Arènes de Nîmes"]],"dimensions":[[["Ширина храма","Temple width"],15,"m",0],[["Высота храма","Temple height"],17,"m",0],[["Длина по данным города","Length reported by the city"],32,"m",0],[["Длина по данным Арен Нима","Length reported by Arènes de Nîmes"],26,"m",1]],"note":["Источники расходятся в длине. Границы обмера не уточнены.","The two sources disagree on length. They do not specify the measurement limits."],"style":["Римская архитектура эпохи Августа, коринфский ордер","Augustan Roman architecture, Corinthian order"],"type":["Храм императорского культа","Temple of the imperial cult"],"composition":["Перед храмом на высоком подиуме расположена фронтальная лестница. С северной стороны она ведёт в портик перед закрытым залом, целлой.","A frontal stair climbs the high podium on the north side. It leads into the portico in front of the enclosed chamber, the cella."],"materials":["Храм построен из известняка. Из 30 колонн 20 частично утоплены в стены.","The temple is built of limestone. Of its 30 columns, 20 are engaged in the walls."],"features":["По фризу проходит растительный орнамент с птицами. Первоначальный интерьер римского храма не сохранился.","A scroll of foliage with birds runs along the frieze. The original Roman interior has not survived."]},"colosseum":{"sources":[["https://marble.nd.edu/item/142b49cb-48a3-4f1e-8de9-38d69e52ce13","Университет Нотр-Дам","University of Notre Dame"],["https://www.turismoroma.it/it/node/1155","Город Рим","City of Rome"]],"dimensions":[[["Большая ось амфитеатра","Major axis of amphitheatre"],188,"m",0],[["Большая ось по данным города","Major axis reported by the city"],189,"m",1],[["Малая ось","Minor axis"],156,"m",0],[["Высота фасада","Façade height"],48.5,"m",0]],"note":["Две публикации расходятся на метр по большой оси. Это размеры здания, без привязки к размерам арены.","The published lengths differ by one metre. These figures describe the building, not the arena floor."],"materials":["Фасад сложен из травертина. Деревянный настил арены закрывал подземные помещения.","The façade is built of travertine. A wooden arena floor covered the underground chambers."]},"library-celsus":{"sources":[["https://www.oeaw.ac.at/en/news/preserving-world-cultural-heritage-austrian-researchers-start-conservation-of-the-celsus-library-in-ephesos","Австрийская академия наук","Austrian Academy of Sciences"]],"dimensions":[[["Ширина фасада","Façade width"],21,"m",0],[["Высота фасада","Façade height"],16,"m",0,">"],[["Площадь зала","Hall area"],178,"m²",0]],"materials":["Двухъярусный фасад сложен из мрамора. При его повторной сборке в 1970–1978 годах к сохранившимся деталям добавили новые материалы.","The two-storey façade is made of marble. Its reassembly in 1970–1978 combined surviving elements with new material."]}};
 // URL имеет приоритет над последним выбором. Сайт работает и без localStorage.
 const langCode=new URLSearchParams(location.search).get('lang')
 let remembered
@@ -1332,8 +1333,8 @@ function makeProjector(surface,glow){
         for(let i=1;i<points.length;i++)for(const p of [points[i-1],points[i]])wire.push(p[0],p[1],p[2],b,0,0,0)
       }
     }
-    if(typeof kind==='string'&&kind.startsWith('bob:')){
-      const {faces,edges}=unpackBob(kind)
+    if(kind?.packed||typeof kind==='string'&&kind.startsWith('bob:')){
+      const {faces,edges}=kind.packed?unpackBob('packed',kind):unpackBob(kind)
       for(const face of faces)g.face(face,.75)
       for(const edge of edges)g.line(edge,.78)
     }else if(Object.hasOwn(namedMeshes,kind)&&kind!=='pyramid'){
@@ -1706,8 +1707,12 @@ function mountGraph(canvas,nodes,choose){
       if(gpu&&selected.kind){
         const size=selected.kind==='pantheon'?165:140
         const box=selected.bounds??=gpu.outline(selected.kind,selected.angle,size,{ca:1,sa:0,cp:Math.cos(pitch(selected)),sp:Math.sin(pitch(selected)),f:1250})
-        const scale=Math.min(aw*.70/(box.right-box.left),room*.70/(box.bottom-box.top),aw*.78/(size*2))
-        cx=aw*(stack?.46:.52)-(box.right+box.left)*scale*.5
+        // В полном портретном виде рамка уже исключает шапку, инструменты и подвал.
+        // Базовый силуэт фиксирован, чтобы при вращении не менялся масштаб.
+        const full=wide&&sheet.matches&&mobile
+        const bw=Math.max(1,box.right-box.left),bh=Math.max(1,box.bottom-box.top)
+        const scale=full?Math.min(aw*.89/bw,room*.82/bh):Math.min(aw*.70/bw,room*.70/bh,aw*.78/(size*2))
+        cx=aw*(full?.5:stack?.46:.52)-(box.right+box.left)*scale*.5
         cy=top+room*.49-(box.top+box.bottom)*scale*.5
         lens=1250*scale*zoom
       }
@@ -1858,7 +1863,8 @@ function mountGraph(canvas,nodes,choose){
     hitAreas=[]
     n.v=view(n.anchor)
     const extent=n.kind==='pantheon'?330:280
-    disk(n,extent,'#ffac63',t)
+    const full=sheet.matches&&document.body.classList.contains('wide')
+    disk(n,full?Math.min(extent,cam.aw*.73*1250*zoom/cam.f):extent,'#ffac63',t)
     const models=[]
     if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:n.id==='structuralism'?.56:n.id==='modular'?.49:1.03,angle:n.angle})
     else if(canvas.dataset.payload!=='loading')plate(n,extent)
@@ -1940,8 +1946,9 @@ function mountGraph(canvas,nodes,choose){
   retry.textContent=tr('Повторить загрузку 3D','Retry 3D model')
   retry.hidden=true
   document.body.append(retry)
+  let pending
   function load(n){
-    store.select(n,status=>{
+    pending=store.select(n,status=>{
       canvas.dataset.payload=status
       retry.hidden=status!=='error'
       request()
@@ -1976,6 +1983,30 @@ function mountGraph(canvas,nodes,choose){
   // Проекция обзора и осмотр используют один и тот же буфер геометрии.
   const layouts=new Map()
   const pointRows=[]
+  // Плотность считаем в плоскости экрана, а не по числу объектов в эпохе.
+  // Билинейное распределение по четырём соседним ячейкам сглаживает переходы
+  // при орбите и приближении. Координаты и области выбора не меняются.
+  let density=new Float32Array(0)
+  function measureDensity(entries){
+    const cell=16,cols=Math.ceil(w/cell)+4,rows=Math.ceil(h/cell)+4
+    if(density.length<cols*rows)density=new Float32Array(cols*rows)
+    else density.fill(0,0,cols*rows)
+    for(const n of entries){
+      const p=n.v,u=p.x/cell+1,v=p.y/cell+1
+      if(u<0||v<0||u>=cols-1||v>=rows-1)continue
+      const i=Math.floor(u),j=Math.floor(v),x=u-i,y=v-j,k=i+j*cols
+      p.bin=k;p.dx=x;p.dy=y
+      density[k]+=(1-x)*(1-y);density[k+1]+=x*(1-y)
+      density[k+cols]+=(1-x)*y;density[k+cols+1]+=x*y
+    }
+    for(const n of entries){
+      const p=n.v,{bin:k,dx:x,dy:y}=p
+      if(k===undefined){p.gain=1;continue}
+      const total=(density[k]*(1-x)+density[k+1]*x)*(1-y)+(density[k+cols]*(1-x)+density[k+cols+1]*x)*y
+      const self=(1-2*x*(1-x))*(1-2*y*(1-y))
+      p.gain=1/Math.sqrt(1+1.45*Math.max(0,total-self))
+    }
+  }
   const frontHint={front:true},textWidths=new Map(),captionAnchors=new WeakMap()
   document.fonts?.ready.then(()=>{textWidths.clear();request()})
   function textWidth(font,text){
@@ -2031,6 +2062,7 @@ function mountGraph(canvas,nodes,choose){
     const frames=[],occupied=[],labels=[],models=[]
     hitAreas=[]
     for(const p of map.members.values()){p.n.v=project(p.u,p.v,p.z,p.g.depth);p.n.drawSize=12}
+    measureDensity(map.entries)
     const available=(x,y,extra=0)=>x>=4-extra&&x<w-4+extra&&y>top+13-extra&&y<bottom+extra
     function blocked(b){
       for(let i=occupied.length-1;i>=0;i--)if(intersects(b,occupied[i],4))return true
@@ -2102,6 +2134,8 @@ function mountGraph(canvas,nodes,choose){
       }
     }
     ctx.restore()
+    // Суммирование света сотен рёбер засвечивало центры плотных созвездий.
+    if(isWorld)bg.globalCompositeOperation='source-over'
     bg.save()
     bg.beginPath();bg.rect(0,top+13,w,Math.max(10,bottom-top+23));bg.clip()
     for(const {a,b,type} of map.paths){
@@ -2109,7 +2143,9 @@ function mountGraph(canvas,nodes,choose){
       const same=a.culture===b.culture
       if((A.x<0&&B.x<0)||(A.x>w&&B.x>w)||(A.y>bottom&&B.y>bottom)||(A.y<top&&B.y<top))continue
       bg.strokeStyle=hot?'#ffab65':type==='contact'?'#efa95d':same?'#91e6d7':'#8bbdb9'
-      bg.globalAlpha=hot?.98:far?(same?.57:.055):hover?.115:same?.47:.25
+      const attenuation=Math.min(A.gain,B.gain)
+      bg.globalAlpha=hot?(a===hover||b===hover?.98:.28+.5*attenuation):
+        (far?(same?.49:.05):hover?.115:same?.47:.25)*attenuation
       bg.lineWidth=hot?1.6:far?.72:.93
       if(type==='compare')bg.setLineDash([3,4])
       const dx=(B.x-A.x)*.49,dy=(A.y-B.y)*.16
@@ -2126,13 +2162,11 @@ function mountGraph(canvas,nodes,choose){
       bg.lineWidth=hot?1.6:.87;bg.beginPath();bg.moveTo(a.x,y);bg.lineTo(b.x,y);bg.stroke()
       for(const n of g.members){
         const p=n.v
-        bg.globalAlpha=hot?.28:.075;bg.beginPath();bg.moveTo(p.x,p.y);bg.lineTo(x,y);bg.stroke()
+        bg.globalAlpha=(hot?.28:.075)*p.gain;bg.beginPath();bg.moveTo(p.x,p.y);bg.lineTo(x,y);bg.stroke()
         bg.globalAlpha=1
       }
       if(!available(x,y))continue
-      light(bg,x,y,hot?35:25,hot?'#ffac64':'#6ae8dc',hot?.86:.58)
-      bg.beginPath();bg.arc(x,y,hot?8:5,0,tau);bg.stroke()
-      bg.fillStyle=hot?'#ffae6b':'#cef8eb';bg.fillRect(x-2,y-2,4,4)
+      light(bg,x,y,hot?30:20,hot?'#ffac64':'#6ae8dc',hot?.75:.38)
     }
     bg.restore()
     const list=map.entries.filter(n=>available(n.v.x,n.v.y))
@@ -2173,10 +2207,13 @@ function mountGraph(canvas,nodes,choose){
       if(blocked(r))continue
       const hot=hover===n,lit=activeGroup===map.members.get(n).g
       const col=hot?'#ffae6c':lit?'#b0fff5':n.kind?'#a7f9ea':'#65bbbd'
-      const size=(hot?4.6:n.landmark?3.1:1.9)*k
-      light(bg,x,y,size*6,col,hot?.98:.52)
+      const gain=n.v.gain
+      const size=(hot?4.6:(n.landmark?3.1:1.9)*(.43+.57*gain))*k
+      if(hot||gain>.25)light(bg,x,y,size*6,col,hot?.98:.52*gain*gain)
+      bg.globalAlpha=hot?1:(lit?.65:.32)+(lit?.35:.68)*gain
       bg.fillStyle=col;bg.beginPath();bg.arc(x,y,size,0,tau);bg.fill()
-      if(hot||n.landmark&&!far){bg.strokeStyle=col;bg.lineWidth=.8;bg.beginPath();bg.arc(x,y,size+3,0,tau);bg.stroke()}
+      if(hot||n.landmark&&!far&&gain>.5){bg.strokeStyle=col;bg.lineWidth=.8;bg.beginPath();bg.arc(x,y,size+3,0,tau);bg.stroke()}
+      bg.globalAlpha=1
       if(!far)hitAreas.push([r,n])
       if(!far||hot)labels.push({n,box:r})
     }
@@ -2191,19 +2228,26 @@ function mountGraph(canvas,nodes,choose){
         row.push(p)
       }
     }
-    function coversPoint([l,t,r,b]){
+    // Ядра групп и соседние подписи всегда защищены occupied.
+    // На малом экране крупная группа может заслонить до трёх фоновых точек.
+    function coversPoint([l,t,r,b],budget){
       for(let i=(t-3)>>4;i<=(b+3)>>4;i++){
         const row=pointRows[i]
         if(!row)continue
-        for(const p of row)if(p.x>=l-3&&p.x<=r+3&&p.y>=t-3&&p.y<=b+3)return true
+        for(const p of row)if(p.x>=l-3&&p.x<=r+3&&p.y>=t-3&&p.y<=b+3&&--budget<0)return true
       }
       return false
     }
     const labelBudget=landscape?Math.max(10,Math.floor(w/56)):Math.max(10,Math.floor(H/32))
     const groupList=far?map.groups.filter(g=>available(g.vp.x,g.vp.y)).sort((a,b)=>
-      Number(b===activeGroup)-Number(a===activeGroup)||(crowded?b.members.length-a.members.length:a.members.length-b.members.length)):[]
+      Number(b===activeGroup)-Number(a===activeGroup)||b.members.length-a.members.length):[]
     for(const g of groupList){
       const {x,y}=g.vp
+      const hot=g===activeGroup
+      bg.beginPath();bg.arc(x,y,hot?7:5,0,tau)
+      bg.fillStyle='#0b191c';bg.fill()
+      bg.strokeStyle=hot?'#ffb475':'#75d5c7';bg.lineWidth=hot?1.6:.9;bg.stroke()
+      bg.fillStyle=hot?'#ffae6b':'#cef8eb';bg.fillRect(x-2,y-2,4,4)
       occupied.push([x-6,y-6,x+6,y+6])
       hitAreas.push([[x-12,y-12,x+12,y+12],g])
     }
@@ -2214,7 +2258,7 @@ function mountGraph(canvas,nodes,choose){
       if(crowded&&!hot&&captionCount>=labelBudget)return
       const size=mini?(group?11:10):group?clamp(w/95,13,17):item.kind?clamp(w/105,12,15):12
       const font=(group?'600 ':'530 ')+size+'px Geist'
-      const name=group?item.label:item.shortName?.[+english]||(item.area||item.group==='rome'?item.name:item.example)
+      const name=group?item.label+' · '+item.members.length:item.shortName?.[+english]||(item.area||item.group==='rome'?item.name:item.example)
       const showDate=!group&&(hot||(!mini&&(item.landmark||zoom>2.4)))
       const sub=showDate?(dateOf(item).length<23?dateOf(item):tr('ок. ','c. ')+shortDate(item.year)):''
       const max=group?Math.min(w*.4,230):Math.min(w*(mini?.41:.215),265)
@@ -2264,7 +2308,7 @@ function mountGraph(canvas,nodes,choose){
         if((crowded&&hud.height&&r[3]>hud.top-6)||r[1]<top+13||r[3]>bottom+24||blocked(r))continue
         if(group&&!hot){
           if(crowded&&(Math.abs(tx-x)>tw/2+58||Math.abs(yy-y)>72))continue
-          if(coversPoint(r))continue
+          if(coversPoint(r,crowded&&item.members.length>=12?(w<360?3:1):0))continue
         }
         const ex=clamp(x,r[0]+4,r[2]-4),ey=clamp(y,r[1],r[3])
         if(!group||Math.abs(tx-x)>5||Math.abs(ey-y)>15){
@@ -2461,7 +2505,7 @@ function mountGraph(canvas,nodes,choose){
     if(e.key==='Enter'&&selected.overview)choose(selected)
   }
   $('#spin').onclick=()=>toggleSpin(!auto)
-  return {remember:id=>store.remember(id),focus,reset,seek,zoom:magnify,snapshot,request}
+  return {remember:id=>store.remember(id),ready:n=>n===selected?pending:null,focus,reset,seek,zoom:magnify,snapshot,request}
 }
 
 // Единая панель. Состав статьи определяется проверенными полями записи.
@@ -2485,6 +2529,34 @@ function wikipediaLinks(en,ru,name,context=false){
 function detailPhoto(x){
  const photo=archive.details[x.id+'-detail']
  return photo&&{photo,example:photo.caption?.[+english]||x.example,place:x.place}
+}
+// Навигация остаётся внутри прокрутки статьи и не меняет маршрут объекта.
+function bindInspectionSections(){
+ const select=$('#inspectionSections'),bar=select.closest('.inspectBar')
+ const targets=[]
+ const add=(target,title)=>{
+   target.tabIndex=-1
+   select.add(new Option(title,String(targets.length)))
+   targets.push(target)
+ }
+ add(article.querySelector('.identity h1'),tr('В начало','Back to top'))
+ for(const el of article.querySelectorAll('.story > .chapterBlock h3, .story > h3, #books > h3, .story > .asideFact, .story > figure:not(.detailPhoto)')){
+   if(el.matches('figure'))add(el,tr('Иллюстрации','Illustrations'))
+   else if(el.matches('aside'))add(el,el.querySelector('strong').textContent)
+   else{
+     const next=el.nextElementSibling
+     if(next?.matches('h3')||next?.matches('.references:empty'))continue
+     add(el,el.textContent.slice(el.querySelector('b')?.textContent.length||0))
+   }
+ }
+ select.onchange=()=>{
+   const target=targets[Number(select.value)]
+   select.selectedIndex=0
+   if(!target)return
+   const delta=target.getBoundingClientRect().top-bar.getBoundingClientRect().bottom
+   article.scrollTop=target===targets[0]?0:article.scrollTop+delta-12
+   target.focus({preventScroll:true})
+ }
 }
 function inspectObject(x,rows){
  const lang=+english,other=archive.en.items[x.i]
@@ -2529,9 +2601,13 @@ function inspectObject(x,rows){
  const ref=[...new Set([x.source,x.secondary,x.date?.source,...(study.sources||[])].filter(Boolean))]
  const caption=val('caption')||x.example
  const sheetButton='<button id="sheetToggle" aria-controls="sheetStory" aria-expanded="false">'+
-   '<span class="sheetPreview"><strong>'+esc(name)+'</strong><small>'+esc(dateOf(x))+'</small></span>'+
-   '<span class="sheetFold">'+tr('Свернуть','Collapse')+'</span>'+icon('right')+'</button>'
- const head='<div class="inspectBar"><span>'+panelTitle+'</span>'+sheetButton+closeBtn+'<i></i></div>'
+   '<span class="sheetPreview"><strong>'+esc(x.shortName?.[lang]||name)+'</strong><span><small>'+esc(dateOf(x))+'</small><b>'+tr('Описание','Description')+'</b></span></span>'+
+   '<span class="sheetFold">3D</span>'+icon('right')+'</button>'
+ const sectionsLabel=tr('Разделы','Sections')
+ const jump='<div class="inspectJump"><select id="inspectionSections" aria-label="'+sectionsLabel+'" aria-controls="sheetStory"><option value="" disabled selected>'+sectionsLabel+'</option></select>'+icon('right')+'</div>'
+ const compareLabel=tr('Сравнить','Compare')
+ const compare='<button type="button" id="compare-open" aria-haspopup="dialog" aria-label="'+compareLabel+'" title="'+compareLabel+'">'+icon('compare')+'<span>'+compareLabel+'</span></button>'
+ const head='<div class="inspectBar"><span>'+panelTitle+'</span>'+sheetButton+jump+compare+closeBtn+'<i></i></div>'
  const title='<div class="identity"><h1>'+esc(name)+'</h1>'+(native&&native!==name?'<div class="original" dir="auto" lang="'+(study.lang||'en')+'">'+esc(native)+'</div>':'')+'</div>'
  const summary='<dl>'+facts.filter(([,s])=>s).map(([label,value])=>'<dt>'+label+'</dt><dd>'+esc(value)+'</dd>').join('')+'</dl>'
  const wiki=wikipediaLinks(en,ru,name,context)
@@ -2543,13 +2619,752 @@ function inspectObject(x,rows){
  article.innerHTML=head+'<div class="story" id="sheetStory">'+title+summary+wiki+sections+(person?bookList():'')+more+visual+extra+
    '<h3>'+tr('Связи и сравнения','Connections and comparisons')+'</h3>'+rows+links+'</div>'
  article.setAttribute('aria-label',name)
+ bindInspectionSections()
+ $('#compare-open').onclick=()=>comparison.start(x)
  article.onscroll=()=>{const meter=article.querySelector('.inspectBar i');if(meter)meter.style.transform='scaleX('+article.scrollTop/Math.max(1,article.scrollHeight-article.clientHeight)+')'}
+}
+
+// Обе камеры работают в долях окна. Масштаб 1 означает вписанный силуэт,
+// а не одинаковое число метров на пиксель.
+function comparisonViews(slots,linked){
+  const stages=Array.from(slots)
+  const clamp=(x,a,b)=>Math.max(a,Math.min(b,x))
+  const home=()=>({angle:0,tilt:.31,zoom:1,x:0,y:0})
+  const views=stages.map(()=>({camera:home(),model:null,gpu:null,surface:null,glow:null}))
+  const gestures=stages.map(()=>({points:new Map(),start:null}))
+  const events=new AbortController()
+  const origin=[0,0,0]
+  let frame=0,closed=false,last=0
+
+  function fit(view){
+    const {model,camera}=view
+    const {angle,tilt}=camera
+    const projection={ca:Math.cos(angle),sa:Math.sin(angle),cp:Math.cos(tilt),sp:Math.sin(tilt),f:1250}
+    const box=view.gpu.outline(model.kind,model.angle,model.size,projection)
+    const width=box.right-box.left,height=box.bottom-box.top
+    if(!Number.isFinite(width+height)||Math.max(width,height)<=0)throw Error('Invalid model bounds')
+    return {projection,box,width,height}
+  }
+
+  function paint(view){
+    if(!view.model||!view.gpu)return
+    const stage=stages[views.indexOf(view)]
+    const w=stage.clientWidth,h=stage.clientHeight
+    if(!w||!h)return
+    const dpr=clamp(window.devicePixelRatio||1,1,2)
+    for(const [canvas,ratio] of [[view.surface,dpr],[view.glow,.35]]){
+      const width=Math.max(1,Math.round(w*ratio)),height=Math.max(1,Math.round(h*ratio))
+      if(canvas.width!==width)canvas.width=width
+      if(canvas.height!==height)canvas.height=height
+    }
+    const {projection,box,width,height}=fit(view)
+    const {x,y,zoom}=view.camera
+    const scale=.80*zoom*Math.min(w/width,h/height)
+    const cx=w*(.5+x)-(box.left+box.right)*scale*.5
+    const cy=h*(.5+y)-(box.top+box.bottom)*scale*.5
+    view.gpu.render({...projection,w,h,dpr,cx,cy,center:origin,f:1250*scale},[view.model],0)
+  }
+
+  function request(){
+    if(closed||frame)return
+    frame=requestAnimationFrame(()=>{
+      frame=0
+      for(const view of views){
+        try{paint(view)}
+        catch(error){
+          const i=views.indexOf(view)
+          clear(i)
+          stages[i].dispatchEvent(new CustomEvent('cmp-render-error',{detail:error}))
+        }
+      }
+    })
+  }
+
+  function init(i){
+    const view=views[i]
+    if(view.gpu)return
+    const surface=document.createElement('canvas'),glow=document.createElement('canvas')
+    surface.className='cmp-surface'
+    glow.className='cmp-glow'
+    for(const c of [surface,glow])c.setAttribute('aria-hidden','true')
+    view.surface=surface;view.glow=glow
+    view.gpu=makeProjector(surface,glow)
+    if(!view.gpu||surface.getContext('webgl').isContextLost())throw Error('WebGL unavailable')
+    surface.addEventListener('webglcontextlost',()=>{
+      if(closed||view.surface!==surface)return
+      const index=views.indexOf(view)
+      clear(index)
+      dispose(view)
+      stages[index].dispatchEvent(new CustomEvent('cmp-render-error',{detail:Error('WebGL context lost')}))
+    },{signal:events.signal})
+    stages[i].append(surface,glow)
+  }
+
+  function dispose(view){
+    const surface=view.surface
+    if(!surface)return
+    view.surface=null
+    view.gpu=null
+    surface.getContext('webgl')?.getExtension('WEBGL_lose_context')?.loseContext()
+    surface.remove();view.glow.remove()
+    view.glow=null
+  }
+
+  function cancel(i){
+    const {points}=gestures[i],stage=stages[i]
+    const ids=[...points.keys()]
+    points.clear()
+    gestures[i].start=null
+    for(const id of ids)if(stage.hasPointerCapture(id))stage.releasePointerCapture(id)
+  }
+
+  function clear(i){
+    cancel(i)
+    const view=views[i]
+    if(view.model)view.gpu?.release(view.model.kind)
+    view.model=null
+    if(!linked)view.camera=home()
+    if(view.surface){
+      view.surface.width=1
+      view.glow.width=1
+    }
+  }
+
+  function set(i,node,kind){
+    if(closed)throw Error('Comparison closed')
+    if(!kind)throw Error('Missing geometry')
+    const view=views[i]
+    if(view.model)clear(i)
+    try{
+      init(i)
+      view.model={kind,angle:node.angle??0,size:kind==='pantheon'?165:140,at:origin,
+        tint:[.52,.97,.94],light:node.id==='structuralism'?.56:node.id==='modular'?.49:1.03}
+      // Загружаем буфер синхронно даже при пока скрытом окне.
+      if(stages[i].clientWidth&&stages[i].clientHeight)paint(view)
+      else fit(view)
+    }catch(error){
+      clear(i);dispose(view)
+      throw error
+    }
+  }
+
+  function update(i,camera){
+    last=i
+    views[i].camera=camera
+    if(linked)views[1-i].camera={...camera}
+    request()
+  }
+
+  function reset(i){
+    if(i==null||linked){
+      cancel(0);cancel(1)
+      views[0].camera=home();views[1].camera=home()
+      request()
+    }else{
+      cancel(i);update(i,home())
+    }
+  }
+
+  function link(flag){
+    cancel(0);cancel(1)
+    linked=!!flag
+    if(linked)update(last,views[last].camera)
+  }
+
+  function swap(){
+    cancel(0);cancel(1)
+    views.reverse()
+    last=1-last
+    // Перенос контекста вместе с его canvas сохраняет буфер уже загруженной сетки.
+    views.forEach((view,i)=>{if(view.surface)stages[i].append(view.surface,view.glow)})
+    request()
+  }
+
+  function snapshot(){return views.map(v=>({...v.camera}))}
+  function restore(pair){
+    if(!Array.isArray(pair)||pair.length!==2)return
+    views.forEach((v,i)=>{
+      cancel(i)
+      const c=home()
+      for(const key in c)if(Number.isFinite(pair[i]?.[key]))c[key]=pair[i][key]
+      c.tilt=clamp(c.tilt,-1.4,1.5)
+      c.zoom=clamp(c.zoom,.35,5)
+      c.x=clamp(c.x,-c.zoom*.5,c.zoom*.5)
+      c.y=clamp(c.y,-c.zoom*.5,c.zoom*.5)
+      v.camera=c
+    })
+    if(linked)views[1].camera={...views[0].camera}
+    request()
+  }
+
+  function point(i){
+    const [a,b]=gestures[i].points.values()
+    if(!a)return null
+    return b?{x:(a.x+b.x)*.5,y:(a.y+b.y)*.5,gap:Math.max(1,Math.hypot(b.x-a.x,b.y-a.y))}:a
+  }
+  function rebase(i){
+    const p=point(i)
+    gestures[i].start=p&&{...p,camera:views[i].camera}
+  }
+  function orbit(i,c,angle,tilt){
+    update(i,{...c,angle:c.angle+angle,tilt:clamp(c.tilt+tilt,-1.4,1.5)})
+  }
+  function transform(i,c,from,to,factor){
+    const {width,height}=stages[i].getBoundingClientRect()
+    if(!width||!height)return
+    const zoom=clamp(c.zoom*factor,.35,5),k=zoom/c.zoom
+    const x=to.x/width-.5-(from.x/width-.5-c.x)*k
+    const y=to.y/height-.5-(from.y/height-.5-c.y)*k
+    update(i,{...c,zoom,x:clamp(x,-zoom*.5,zoom*.5),y:clamp(y,-zoom*.5,zoom*.5)})
+  }
+
+  const resize=new ResizeObserver(request)
+  stages.forEach((stage,i)=>{
+    resize.observe(stage)
+    const listen=(name,handler)=>stage.addEventListener(name,handler,{signal:events.signal,passive:false})
+    const {points}=gestures[i]
+    const local=e=>{
+      const r=stage.getBoundingClientRect()
+      return {x:e.clientX-r.left,y:e.clientY-r.top}
+    }
+    listen('pointerdown',e=>{
+      if(!views[i].model||![0,1].includes(e.button)||points.size>=2)return
+      e.preventDefault()
+      if(linked)cancel(1-i)
+      stage.focus({preventScroll:true})
+      stage.setPointerCapture(e.pointerId)
+      points.set(e.pointerId,{...local(e),pan:e.pointerType!=='touch'&&(e.shiftKey||e.button===1)})
+      rebase(i)
+    })
+    listen('pointermove',e=>{
+      if(!points.has(e.pointerId))return
+      Object.assign(points.get(e.pointerId),local(e))
+      const base=gestures[i].start,p=point(i)
+      if(base.gap||base.pan)transform(i,base.camera,base,p,base.gap?p.gap/base.gap:1)
+      else{
+        const speed=e.pointerType==='touch'?.009:.006
+        orbit(i,base.camera,(base.x-p.x)*speed,(p.y-base.y)*speed)
+      }
+    })
+    const end=e=>{if(points.delete(e.pointerId))rebase(i)}
+    for(const name of ['pointerup','pointercancel','lostpointercapture'])listen(name,end)
+    listen('wheel',e=>{
+      if(!views[i].model)return
+      e.preventDefault()
+      const p=local(e),unit=e.deltaMode===1?16:e.deltaMode===2?stage.clientHeight:1
+      transform(i,views[i].camera,p,p,Math.exp(-clamp(e.deltaY*unit,-300,300)*.0017))
+      rebase(i)
+    })
+    listen('keydown',e=>{
+      if(!views[i].model||e.ctrlKey||e.metaKey||e.altKey)return
+      const c=views[i].camera
+      const dx=Number(e.key==='ArrowRight')-Number(e.key==='ArrowLeft')
+      const dy=Number(e.key==='ArrowDown')-Number(e.key==='ArrowUp')
+      const center={x:stage.clientWidth/2,y:stage.clientHeight/2}
+      if(dx||dy){
+        if(e.shiftKey)transform(i,c,center,{x:center.x+dx*20,y:center.y+dy*20},1)
+        else orbit(i,c,dx*.12,dy*.1)
+      }else if(['+','=','-','_'].includes(e.key)){
+        transform(i,c,center,center,'+='.includes(e.key)?1.16:1/1.16)
+      }else if(e.key==='0'||e.key==='Home')reset(i)
+      else return
+      e.preventDefault()
+      e.stopPropagation()
+      rebase(i)
+    })
+  })
+  window.addEventListener('blur',()=>{cancel(0);cancel(1)},{signal:events.signal})
+  function destroy(){
+    if(closed)return
+    closed=true
+    resize.disconnect();events.abort()
+    if(frame)cancelAnimationFrame(frame)
+    views.forEach((view,i)=>{clear(i);dispose(view)})
+  }
+  return {set,clear,link,reset,swap,snapshot,restore,destroy}
+}
+
+// Модальное сравнение сохраняет исходную сцену, статью и её прокрутку.
+function mountComparison(){
+  const dialog=document.createElement('dialog')
+  dialog.id='comparison'
+  dialog.setAttribute('aria-label',tr('Сравнение','Compare'))
+  document.body.append(dialog)
+  const find=s=>dialog.querySelector(s)
+  const labels=['A','B'],lang=+english
+  const empty=tr('Нет данных','No data')
+  const study=x=>archive.studies[x.id]||{}
+  const value=(x,k)=>study(x)[k]?.[lang]||comparisonData[x.id]?.[k]?.[lang]
+  const name=x=>x.shortName?.[lang]||value(x,'title')||(x.area||x.group==='rome'?x.name:x.example)||x.name
+  const date=x=>value(x,'date')||dateOf(x)
+  const chapter=x=>chapterById.get(x.era).name
+  const country=x=>norm(x.place.split(',').pop().trim())
+  const button=(id,title,shape,text='')=>'<button type="button" '+id+' aria-label="'+esc(title)+'" title="'+esc(title)+'">'+(shape?icon(shape):'')+(text?'<span>'+esc(text)+'</span>':'')+'</button>'
+  const closeTitle=tr('Закрыть сравнение','Close comparison')
+  const linkTitle=tr('Связать камеры','Link views')
+  const swapTitle=tr('Поменять местами','Swap buildings')
+  const tabs=[tr('Паспорт','Record'),tr('Архитектура','Architecture'),tr('Источники','Sources')]
+  const tip=tr('Потяните для вращения. Shift и перетаскивание — сдвиг, колесо — масштаб. На сенсорном экране используйте два пальца для сдвига и масштаба.','Drag to orbit. Shift-drag to pan, scroll to zoom. Use two fingers to pan and zoom on touchscreens.')
+  const langButton=()=>button('data-cmp-lang',tr('Switch to English','На русский'),null,tr('EN','RU'))
+  let pair=[],jobs=[],views,linked=true,side=0,tab=0,editing=null,all=false,choices=[],originHash
+  const compact=matchMedia('(max-height:620px) and (orientation:landscape)')
+  let single=false,pane='',help=false
+  const modes=()=>'<div class="cmp-modes" role="group" aria-label="'+tr('Вид сравнения','Comparison layout')+'">'+
+    button('data-single="0"',tr('Две модели','Two models'),null,tr('Две модели','Two models'))+
+    button('data-single="1"',tr('Одна модель','One model'),null,tr('Одна модель','One model'))+
+    button('data-pane="scene"',tr('Развернуть 3D','Expand 3D'),null,'3D')+
+    button('data-pane="data"',tr('Развернуть данные','Expand details'),null,tr('Данные','Data'))+'</div>'
+  const helpTitle=tr('Управление','Controls')
+  function instructions(){
+    const rows=[
+      ['chain',tr('Связанные камеры вращаются и приближаются вместе. Нажмите на цепочку для независимого управления.','Linked cameras rotate and zoom together. Tap the chain to control them separately.')],
+      ['swap',tr('Поменяйте A и B местами. В режиме одной модели нажмите заголовок A или B для переключения.','Swap A and B. In single view, select a heading to switch between A and B.')],
+      ['replace',tr('Замените объект рядом с этим значком. В поиске можно выбрать любую эпоху.','Replace the building next to this icon. Search across all eras if needed.')],
+      ['focus',tr('Сбросьте ракурс, сдвиг и масштаб. При связанных камерах сбросятся оба вида.','Reset rotation, position and zoom. When linked, both views reset.')]
+    ]
+    return '<section class="cmp-help" id="cmp-help" tabindex="0" hidden><h3>'+helpTitle+'</h3><p>'+
+      tr('Один палец вращает модель. Два пальца сдвигают её и меняют масштаб.','Use one finger to rotate. Use two fingers to move and zoom.')+
+      '</p><p>'+tr('Мышь вращает модель, Shift с перетаскиванием сдвигает её, колесо меняет масштаб.','Drag to rotate, Shift-drag to move and scroll to zoom.')+
+      '</p><p>'+tr('Стрелки вращают модель, Shift со стрелками сдвигает её, + и − меняют масштаб, Home сбрасывает вид.','Use arrow keys to rotate, Shift and arrows to pan, + and − to zoom, Home to reset.')+
+      '</p>'+rows.map(([symbol,text])=>'<div>'+icon(symbol)+'<p>'+text+'</p></div>').join('')+
+      button('data-guide',tr('Назад к сравнению','Back to comparison'),null,tr('Назад к сравнению','Back to comparison'))+'</section>'
+  }
+  function toggleHelp(){
+    help=!help
+    layout()
+    find(help?'.cmp-help':'#cmp-guide').focus({preventScroll:true})
+  }
+  function snapshot(){
+    if(!dialog.open)return null
+    return {single,pane,origin:active.id,picker:editing!==null,editing,all,query:find('.cmp-query')?.value,side,linked,tab,cameras:views?.snapshot(),scroll:find('.cmp-scroll')?.scrollTop}
+  }
+  function dismiss(){
+    if(!dialog.open)return
+    for(const job of jobs)job.controller.abort()
+    views?.destroy()
+    views=null;jobs=[];pair=[];choices=[];editing=null
+    dialog.close()
+    dialog.replaceChildren()
+    $('#compare-open')?.focus({preventScroll:true})
+    graph.request()
+  }
+  function close(){
+    if(help){toggleHelp();return}
+    if(editing!==null&&views){
+      const i=editing
+      find('.cmp-picker').remove()
+      find('.cmp-main').inert=false
+      editing=null;choices=[]
+      find('[data-change="'+i+'"]').focus()
+      return
+    }
+    const back=views&&history.state?.compareFrom
+    if(back){history.back();return}
+    dismiss()
+    if(location.hash.startsWith('#compare/'))history.replaceState({returnView},'',originHash)
+  }
+  function writePair(push){
+    const hash='#compare/'+pair.map(n=>n.id).join('/')
+    const state={returnView,compareFrom:push?active.id:history.state?.compareFrom}
+    history[push?'pushState':'replaceState'](state,'',hash)
+  }
+  function start(x,state){
+    pair=[x,null]
+    openPicker(1,state)
+  }
+  function openPicker(i,restore){
+    editing=i
+    const base=pair[1-i],title=tr('Выберите объект ','Choose building ')+labels[i]
+    all=restore?.all??!items.some(n=>n!==base&&n.era===base.era)
+    if(views)find('.cmp-main').inert=true
+    dialog.insertAdjacentHTML('beforeend','<section class="cmp-picker"><div class="cmp-bar"><h2>'+title+'</h2>'+langButton()+
+      button('data-exit',tr('Отмена','Cancel'),'close')+'</div><div class="cmp-base"><b>'+labels[1-i]+'</b><strong>'+esc(name(base))+'</strong><small>'+esc(base.place)+'</small></div>'+
+      '<label class="cmp-search">'+icon('search')+'<input class="cmp-query" type="search" autocomplete="off" aria-label="'+tr('Поиск объекта','Find a building')+'" placeholder="'+tr('Название, город, страна или стиль','Name, city, country or style')+'"></label>'+
+      '<div class="cmp-filters"><button data-scope="era">'+esc(chapter(base))+'</button><button data-scope="all">'+tr('Все эпохи','All eras')+'</button></div>'+
+      '<div class="cmp-count" role="status"></div><div class="cmp-list"></div></section>')
+    const input=find('.cmp-query')
+    input.value=restore?.query||''
+    input.oninput=results
+    input.onkeydown=e=>{
+      if(e.key==='Enter'||e.key==='ArrowDown'){
+        e.preventDefault()
+        const first=find('[data-choice]:not(:disabled)')
+        if(e.key==='Enter')first?.click()
+        else first?.focus()
+      }
+    }
+    const rank=x=>(country(x)!==country(base)?0:2)+(x.place===base.place?1:0)
+    choices=items.filter(n=>n!==base).map(n=>({
+      n,rank:rank(n),search:norm([n,otherLanguage.items[n.i]].flatMap(y=>[y.name,y.example,y.region,y.place,y.wiki,y.year,...(y.shortName||[])]).concat(study(n).title||[],study(n).style||[],study(n).original||'',chapter(n)).join(' '))
+    })).sort((a,b)=>a.rank-b.rank||Math.abs(a.n.year-base.year)-Math.abs(b.n.year-base.year))
+    results()
+    if(!dialog.open)dialog.showModal()
+    input.focus({preventScroll:true})
+  }
+  function results(){
+    const query=norm(find('.cmp-query').value).trim().split(/\s+/)
+    const base=pair[1-editing]
+    const list=choices.filter(({n,search})=>(all||n.era===base.era)&&query.every(w=>search.includes(w)))
+    for(const b of dialog.querySelectorAll('[data-scope]'))b.setAttribute('aria-pressed',all===(b.dataset.scope==='all'))
+    find('.cmp-count').textContent=list.length?list.length+tr(' · Сначала другие регионы',' · Other regions first'):tr('Ничего не найдено. Попробуйте все эпохи.','No results. Try all eras.')
+    const root=find('.cmp-list')
+    root.innerHTML=list.map(({n})=>'<button data-choice="'+n.id+'"'+(n===pair[editing]?' disabled':'')+'><span><strong>'+esc(name(n))+'</strong><small>'+esc(n.place)+' · '+esc(date(n))+'</small></span>'+(n===pair[editing]?labels[editing]:icon('plus'))+'</button>').join('')
+    root.scrollTop=0
+  }
+  function choose(n){
+    if(!n||n===pair[1-editing]||n===pair[editing])return
+    const i=editing
+    pair[i]=n
+    if(!views){writePair(true);show(pair);return}
+    close()
+    side=i
+    writePair(false)
+    headings();facts();loadModel(i)
+  }
+
+  // Число метров на единицу сетки не задано. Геометрия не служит источником габаритов.
+  const citation=([url,...label])=>link(url,label[lang])
+  function dimensions(x){
+    const entry=comparisonData[x.id]
+    if(!entry?.dimensions?.length)return tr('Нет подтверждённых размеров','No verified measurements')
+    const values=entry.dimensions.map(([label,v,unit,ref,op])=>{
+      const number=v.toLocaleString(english?'en':'ru')
+      const suffix=english?unit:unit.replace('m','м')
+      return '<div class="cmp-measure">'+esc(label[lang])+' <strong>'+(op?'&gt; ':'')+number+'&nbsp;'+suffix+'</strong> <sup>['+(ref+1)+']</sup></div>'
+    }).join('')
+    return values+(entry.note?'<p class="cmp-note">'+esc(entry.note[lang])+'</p>':'')+entry.sources.map(([url,...name],i)=>link(url,'['+(i+1)+'] '+name[lang])).join('')
+  }
+  function materials(x){
+    const entry=comparisonData[x.id]
+    const full=study(x).materials?.[lang]
+    if(!entry?.materials)return esc(full||empty)
+    return esc(entry.materials[lang])+entry.sources.map(citation).join('')+
+      (full?'<details><summary>'+tr('Подробнее из паспорта','More from the record')+'</summary>'+esc(full)+'</details>':'')
+  }
+  function facts(){
+    const scroll=find('.cmp-scroll')
+    dialog.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.tab===tab))
+    const record=[
+      [tr('Раздел','Chapter'),chapter],
+      [tr('Датировка','Date'),date],
+      [tr('Местоположение','Location'),x=>x.place],
+      [tr('Эпоха','Period'),x=>value(x,'era')||x.period],
+      [tr('Стиль','Style'),x=>value(x,'style')||(!x.shortName&&!x.area&&x.name!==name(x)?x.name:'')],
+      [tr('Типология','Building type'),x=>value(x,'type')||typeNames[x.type]?.[lang]],
+      [tr('Архитектор','Architect'),x=>value(x,'architect')||x.architect?.[lang]],
+    ]
+    if(pair.some(x=>comparisonData[x.id]?.dimensions?.length))record.push([tr('Размеры','Dimensions'),dimensions,true])
+    const architecture=[
+      [tr('Композиция','Composition'),x=>value(x,'composition')||x.structure],
+      [tr('Конструкции и материалы','Construction and materials'),materials,true],
+      [tr('Особенности','Features'),x=>value(x,'features')||x.innovation],
+      [tr('Что показано','Model scope'),x=>x.modelScope?.[lang]]
+    ]
+    if(pair.some(x=>value(x,'scale')))architecture.push([tr('Точность модели','Model accuracy'),x=>value(x,'scale')])
+    const sources=x=>{
+      const extra=comparisonData[x.id]?.sources||[]
+      const refs=[...new Set([x.source,x.secondary,x.date?.source,...(study(x).sources||[])].filter(Boolean))]
+      return extra.map(citation).join('')+refs.filter(url=>!extra.some(([href])=>href===url)).map(url=>link(url,study(x).sourceTitles?.[url]?.[lang]||new URL(url).hostname.replace(/^www\./,''))).join('')||empty
+    }
+    scroll.dataset.section=tab
+    const fields=tab===0?record:tab===1?architecture:[[tabs[2],sources,true]]
+    const content=fields.map(([label,get,html])=>{
+      const v=pair.map(get),same=!html&&v[0]&&v[0]===v[1]
+      const title=i=>'<dt data-col="'+labels[i]+'">'+label+(same?'<em>'+tr('Совпадает','Same')+'</em>':'')+'</dt>'
+      return '<div class="cmp-row'+(get===dimensions?' cmp-dimensions':'')+'">'+v.map((s,i)=>'<div data-col="'+labels[i]+'">'+title(i)+'<dd aria-label="'+labels[i]+' · '+label+'">'+(html?s:esc(s||empty))+'</dd></div>').join('')+'</div>'
+    }).join('')
+    const passports=pair.map(x=>'<a class="cmp-record" target="_blank" rel="noopener" href="?lang='+tr('ru','en')+'#'+x.id+'/read">'+tr('Полный паспорт','Full record')+icon('external')+'</a>').join('')
+    scroll.innerHTML='<dl>'+content+'</dl><div class="cmp-row cmp-records">'+passports+'</div>'
+    scroll.scrollTop=0
+  }
+  function headings(){
+    pair.forEach((x,i)=>{
+      const el=find('[data-side="'+i+'"]')
+      el.innerHTML='<b>'+labels[i]+'</b><span><strong>'+esc(name(x))+'</strong><small>'+esc(x.place)+' · '+esc(date(x))+'</small></span>'
+      const region=find('[data-stage="'+i+'"]')
+      region.setAttribute('aria-label',name(x)+' · '+tip)
+      const action=tr('Заменить ','Replace ')+labels[i]+' · '+name(x)
+      find('[data-change="'+i+'"]').setAttribute('aria-label',action)
+    })
+    layout()
+  }
+  function layout(){
+    if(!find('.cmp-main'))return
+    const panel=pane||(compact.matches?'scene':'both')
+    dialog.dataset.side=side
+    dialog.dataset.single=single
+    dialog.dataset.pane=panel
+    dialog.dataset.help=help
+    find('#cmp-guide').setAttribute('aria-expanded',help)
+    find('.cmp-help').hidden=!help
+    for(const el of dialog.querySelectorAll('[data-single]'))el.setAttribute('aria-pressed',single===Boolean(+el.dataset.single))
+    for(const el of dialog.querySelectorAll('[data-pane]'))el.setAttribute('aria-pressed',panel===el.dataset.pane)
+    find('.cmp-views').hidden=panel==='data'
+    find('.cmp-meta').hidden=panel==='data'
+    find('.cmp-scroll').hidden=panel==='scene'
+    find('.cmp-tabs').hidden=panel==='scene'
+    dialog.querySelectorAll('.cmp-side').forEach((el,i)=>{
+      el.setAttribute('aria-pressed',i===side)
+      el.tabIndex=0
+      find('[data-viewport="'+i+'"]').hidden=single&&i!==side
+    })
+  }
+  compact.addEventListener('change',layout)
+  function status(i,state){
+    const el=find('[data-stage="'+i+'"]')
+    el.dataset.state=state
+    const feedback=find('[data-feedback="'+i+'"]')
+    feedback.innerHTML=state==='ready'?'':state==='loading'?tr('Загрузка 3D…','Loading 3D…'):
+     (state==='missing'?tr('Нет данных 3D','No 3D data'):tr('Модель недоступна','Model unavailable')+' <button data-retry="'+i+'">'+tr('Повторить','Retry')+'</button>')
+  }
+  async function loadModel(i){
+    jobs[i]?.controller.abort()
+    views.clear(i)
+    const n=pair[i],controller=new AbortController(),meta=modelManifest[n.id]
+    const job=jobs[i]={controller}
+    if(!n.geometry){status(i,'missing');return}
+    status(i,'loading')
+    const timer=setTimeout(()=>controller.abort(),15000)
+    try{
+      // Открытая карточка уже загружает свою сетку. Для второй стороны
+      // не записываем ничего в кэш и глобальные реестры основной сцены.
+      if(n===active&&!n.kind)await graph.ready(n)
+      if(!jobs.includes(job))return
+      let kind=n.kind
+      if(!kind){
+        if(!meta||controller.signal.aborted)throw Error(n.id)
+        const [id,data]=await readPayload(meta,controller.signal)
+        if(id!==n.id)throw Error('Wrong model')
+        if(meta.type==='mesh'&&data?.vertices?.length&&data.faces?.length)kind=data
+        else if(typeof data==='string'&&data)kind={packed:data}
+        else throw Error('Invalid payload')
+      }
+      const at=jobs.indexOf(job)
+      if(at<0)return
+      if(controller.signal.aborted)throw Error('Timeout')
+      views.set(at,n,kind)
+      status(at,'ready')
+    }catch{
+      const at=jobs.indexOf(job)
+      if(at>=0)status(at,'error')
+    }finally{clearTimeout(timer)}
+  }
+  function linkState(){
+    const control=find('#cmp-link')
+    control.setAttribute('aria-pressed',linked)
+    const label=linked?tr('Камеры связаны','Views linked'):tr('Камеры раздельно','Views independent')
+    control.querySelector('span').textContent=label
+    control.dataset.short=linked?tr('Связаны','Linked'):tr('Раздельно','Separate')
+    control.setAttribute('aria-label',label+'. '+(linked?tr('Разъединить','Unlink'):linkTitle))
+    control.title=linked?tr('Разъединить камеры','Unlink views'):linkTitle
+  }
+  function show(objects,state){
+    pair=objects.slice()
+    single=state?.single??false;pane=state?.pane||'';help=false
+    linked=state?.linked??true;side=state?.side||0;tab=state?.tab||0
+    originHash='#'+active.id
+    editing=null;choices=[]
+    dialog.innerHTML='<div class="cmp-main"><div class="cmp-bar"><h2 tabindex="-1">'+icon('compare')+tr('Сравнение','Compare')+'</h2>'+
+      button('id="cmp-link"',linkTitle,'chain',linkTitle)+button('id="cmp-swap"',swapTitle,'swap',swapTitle)+
+      button('id="cmp-guide" data-guide aria-controls="cmp-help"',helpTitle,null,'?')+langButton()+button('data-exit',closeTitle,'close')+'</div>'+
+      instructions()+modes()+
+      '<div class="cmp-heads">'+labels.map((label,i)=>'<div class="cmp-head"><button class="cmp-side" data-side="'+i+'"></button>'+button('data-change="'+i+'"',tr('Заменить ','Replace ')+label,'replace',tr('Заменить','Replace'))+'</div>').join('')+'</div>'+
+      '<div class="cmp-views">'+labels.map((l,i)=>'<div class="cmp-viewport" data-viewport="'+i+'"><div class="cmp-stage" data-stage="'+i+'" tabindex="0" role="application"></div><div role="status" data-feedback="'+i+'"></div>'+button('class="cmp-reset" data-reset="'+i+'"',tr('Вернуть ракурс ','Reset view ')+l,'focus')+'</div>').join('')+'</div>'+
+      '<div class="cmp-meta">'+tr('Масштаб разный · модели вписаны в окна','Models fitted independently')+'</div>'+
+      '<div class="cmp-tabs">'+tabs.map((t,i)=>'<button data-tab="'+i+'">'+t+'</button>').join('')+'</div>'+
+      '<div class="cmp-scroll" tabindex="0" role="region" aria-label="'+tr('Сопоставление данных','Comparison details')+'"></div></div>'
+    linkState()
+    headings();facts()
+    if(!dialog.open)dialog.showModal()
+    const slots=[...dialog.querySelectorAll('.cmp-stage')]
+    views=comparisonViews(slots,linked)
+    slots.forEach((slot,i)=>slot.addEventListener('focus',()=>{if(side!==i){side=i;layout()}}))
+    slots.forEach((el,i)=>{el.addEventListener('cmp-render-error',()=>status(i,'error'));loadModel(i)})
+    if(state?.cameras)views.restore(state.cameras)
+    find('.cmp-scroll').scrollTop=state?.scroll||0
+    find('.cmp-main h2').focus({preventScroll:true})
+    if(state?.picker)openPicker(state.editing,state)
+  }
+  // После прерванного pinch WebView может подавить следующий нативный click.
+  // Обрабатываем только короткое касание неподвижных кнопок, не списков.
+  let tap
+  dialog.addEventListener('touchstart',e=>{
+    const b=e.target.closest('.cmp-reset,.cmp-modes button,.cmp-head button,.cmp-bar button,.cmp-tabs button,.cmp-filters button')
+    tap=b&&e.touches.length===1?{b,start:e.touches[0]}:null
+  },{passive:true})
+  dialog.addEventListener('touchcancel',()=>{tap=null})
+  dialog.addEventListener('touchend',e=>{
+    const end=e.changedTouches[0],hit=tap
+    tap=null
+    if(!hit||!end||e.touches.length||!e.cancelable)return
+    const {b,start}=hit
+    if(start.identifier!==end.identifier||Math.hypot(start.clientX-end.clientX,start.clientY-end.clientY)>=10)return
+    e.preventDefault()
+    b.click()
+  },{passive:false})
+  dialog.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return
+    e.preventDefault()
+    e.stopPropagation()
+    if(!e.repeat)close()
+  })
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close()})
+  dialog.addEventListener('click',e=>{
+    e.stopPropagation()
+    const b=e.target.closest('button')
+    if(!b)return
+    const d=b.dataset
+    if('guide' in d){toggleHelp();return}
+    if('single' in d){single=Boolean(+d.single);if(dialog.dataset.pane==='data')pane='';layout()}
+    if('pane' in d){
+      pane=dialog.dataset.pane!==d.pane?d.pane:compact.matches?(d.pane==='scene'?'data':'scene'):''
+      layout()
+    }
+    if('exit' in d)close()
+    if('cmpLang' in d)$('#language').click()
+    if('scope' in d){all=d.scope==='all';results()}
+    if('choice' in d)choose(index.get(d.choice))
+    if('change' in d)openPicker(+d.change)
+    if('side' in d){side=+d.side;layout();if(dialog.dataset.pane!=='data')find('[data-stage="'+side+'"]').focus()}
+    if('retry' in d)loadModel(+d.retry)
+    if('reset' in d)views.reset(+d.reset)
+    if('tab' in d){tab=+d.tab;facts()}
+    if(b.id==='cmp-link'){linked=!linked;views.link(linked);linkState()}
+    if(b.id==='cmp-swap'){
+      pair.reverse();jobs.reverse();views.swap()
+      const states=labels.map((_,i)=>find('[data-stage="'+i+'"]').dataset.state)
+      states.reverse().forEach((v,i)=>status(i,v))
+      headings();facts();writePair(false)
+    }
+  })
+  return {start,show,snapshot,dismiss,get open(){return dialog.open}}
+}
+
+// Каталог использует те же ID и даты, что и хронологическая сцена.
+// Индекс строится по первому запросу, а не при загрузке сцены.
+function mountCatalogue(){
+  const input=$('#library input'),root=$('#results'),filters=$('#filters')
+  input.placeholder=tr('Здание, стиль или город','Building, style or city')
+  const states=new Map(),all=tr('Все эпохи','All eras')
+  const periods=[{id:-1,name:all},...chapters]
+  const aliases={byzantine:['Собор Святой Софии','Айя София','Софийский собор в Константинополе','Hagia Sophia'],organic:['Дом над водопадом','Fallingwater','Falling Water'],bauhaus:['Баухауз','Bauhaus Dessau'],colosseum:['Колизей','Coliseum']}
+  const flat=s=>norm(String(s??'')).replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+  const terms=a=>[...new Set(a.flat().map(flat).filter(Boolean))]
+  const lang=+english
+  const fields=[tr('Название','Name'),tr('Оригинал','Original name'),tr('Здание','Building'),tr('Место','Location'),tr('Архитектор','Architect'),tr('Стиль или период','Style or period'),tr('В тексте','In the text'),tr('Возможно, вы искали','Did you mean')]
+  function build(x){
+    const other=otherLanguage.items[x.i],s=archive.studies[x.id]||{},d=comparisonData[x.id]||{}
+    const names=terms([x.name,other.name,x.shortName||[],s.title||[]])
+    const original=terms([s.original])
+    const examples=terms([x.example,other.example,aliases[x.id]||[],archive.pairs[x.id].slice(0,2),x.wiki])
+    const meta=[terms([x.place,other.place]),terms([s.architect||[],x.architect||[]]),terms([s.style||[],d.style||[],x.region,other.region,x.period,other.period,archive.groups[x.culture]])]
+    const text=flat([...[x,other].flatMap(v=>[v.description,v.innovation,v.history,v.structure,v.legacy,v.year,v.date?.ru,v.date?.en]),JSON.stringify(s),JSON.stringify(d),x.id==='vitruvius'?JSON.stringify([books,otherLanguage.books]):''].join(' '))
+    const full=[names,original,examples,...meta,text].flat().join(' ')
+    return {x,names,original,examples,meta,full}
+  }
+  // Только одна вставка, удаление, замена или перестановка соседних букв.
+  function near(a,b){
+    if(Math.abs(a.length-b.length)>1)return false
+    let i=0
+    while(i<a.length&&a[i]===b[i])i++
+    if(a.length!==b.length)return a.length>b.length?a.slice(i+1)===b.slice(i):b.slice(i+1)===a.slice(i)
+    return a.slice(i+1)===b.slice(i+1)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2))
+  }
+  let db,context
+  const pool=(x)=>filter<0||x.era===filter
+  function ranked(q){
+    if(!q)return items.filter(pool).map(x=>({x}))
+    db??=items.map(build)
+    const words=q.split(' '),hits=[]
+    for(const {x,names,original,examples,meta,full} of db){
+      if(!pool(x)||!words.every(w=>full.includes(w)))continue
+      const ids=[names,original,examples]
+      let field=-1,score=99
+      for(let tier=0;tier<3&&field<0;tier++){
+        field=ids.findIndex(a=>a.some(t=>tier===0?t===q:tier===1?t.startsWith(q):t.includes(q)))
+        if(field>=0)score=tier*3+field
+      }
+      if(field<0){
+        const idx=meta.findIndex(a=>a.some(t=>words.every(w=>t.includes(w))))
+        field=idx<0?6:idx+3
+        score=idx<0?20:10+(meta[idx].includes(q)?0:3)+idx
+      }
+      hits.push({x,field,score})
+    }
+    if(!hits.length&&q.length>=5&&q.length<=60){
+      for(const {x,names,original,examples} of db)
+        if(pool(x)&&[...names,...original,...examples].some(t=>near(q,t)))hits.push({x,score:30,field:7})
+    }
+    return hits.sort((a,b)=>a.score-b.score||a.x.i-b.x.i)
+  }
+  function row({x,field}){
+    const building=field===2||field===1||field===7
+    const first=building?(x.shortName?.[lang]||archive.studies[x.id]?.title?.[lang]||(!x.area&&x.group!=='rome'?x.example:x.name)):x.name
+    const secondary=first===x.name?x.example:x.name
+    const why=field==null?'':'<small>'+fields[field]+'</small>'
+    const sub=[secondary!==first&&secondary,x.place].filter(Boolean).join(' · ')
+    return '<button class="entry" data-id="'+x.id+'">'+photo(x,true)+'<span><strong>'+esc(first)+'</strong>'+esc(sub)+why+'</span><time>'+esc(dateOf(x))+'</time>'+icon('right')+'</button>'
+  }
+  filters.innerHTML=periods.map(c=>'<button data-filter="'+c.id+'">'+esc(c.name)+'</button>').join('')
+  filters.insertAdjacentHTML('afterend','<div class="catalogTools"><select id="catalogEra" aria-label="'+tr('Эпоха','Era')+'">'+periods.map(c=>'<option value="'+c.id+'">'+esc(c.name)+'</option>').join('')+'</select><output id="matches" aria-live="polite"></output><button id="catalogClear">'+tr('Сбросить','Reset')+'</button></div>')
+  const selectEra=$('#catalogEra')
+  function render(){
+    const list=ranked(flat(input.value))
+    root.innerHTML=list.map(row).join('')||'<p>'+tr('Ничего не найдено. Проверьте запрос или выберите все эпохи.','No results. Check the spelling or select all eras.')+'</p>'
+    root.scrollTop=0
+    $('#matches').textContent=list.length+' / '+items.length
+    selectEra.value=String(filter)
+    for(const b of filters.children)b.setAttribute('aria-pressed',+b.dataset.filter===filter)
+  }
+  function open(search){
+    const era=search?-1:active.era??-1
+    context=search?'search':'catalog:'+era
+    const last=states.get(context)
+    filter=last?.filter??era
+    input.value=last?.q||''
+    const title=search?tr('Поиск','Search'):tr('Каталог','Catalogue')
+    library.querySelector('h2').textContent=title
+    library.setAttribute('aria-label',title)
+    render()
+    library.showModal()
+    if(search)input.focus({preventScroll:true})
+    root.scrollTop=last?.scroll||0
+  }
+  function remember(){
+    if(context)states.set(context,{q:input.value,filter,scroll:root.scrollTop})
+  }
+  // После close() скрытый диалог сообщает scrollTop=0. Снимаем состояние до закрытия.
+  library.addEventListener('beforetoggle',e=>{if(e.newState==='closed')remember()})
+  library.addEventListener('keydown',e=>{if(e.key==='Escape')remember()},true)
+  library.addEventListener('cancel',remember)
+  root.addEventListener('scroll',()=>{if(library.open)remember()},{passive:true})
+  library.addEventListener('click',e=>{if(e.target.closest('.entry,[data-close]'))remember()},true)
+  selectEra.onchange=()=>{filter=Number(selectEra.value);render()}
+  $('#catalogClear').onclick=()=>{filter=-1;input.value='';render();input.focus()}
+  input.oninput=render
+  input.onkeydown=e=>{
+    if(e.isComposing)return
+    if(e.key==='Escape'){e.preventDefault();e.stopPropagation();library.close()}
+    if(e.key==='Enter'){e.preventDefault();root.querySelector('.entry')?.click()}
+    if(e.key==='ArrowDown'){e.preventDefault();root.querySelector('.entry')?.focus()}
+  }
+  root.onkeydown=e=>{
+    if(!['ArrowDown','ArrowUp'].includes(e.key))return
+    e.preventDefault()
+    if(e.key==='ArrowDown')e.target.nextElementSibling?.focus()
+    else (e.target.previousElementSibling||input).focus()
+  }
+  return {open,render}
 }
 
 
 
 const $=s=>document.querySelector(s)
 const shapes={
+ compare:'M3 5h7v14H3z M14 5h7v14h-7z',
+ swap:'M3 8h17l-4-4 M21 16H4l4 4',
+ chain:'M10 13a5 5 0 0 0 7 .2l3-3a5 5 0 0 0-7-7l-1.7 1.7 M14 11a5 5 0 0 0-7-.2l-3 3a5 5 0 0 0 7 7l1.7-1.7',
+ replace:'M3 7h16l-3-3m3 3-3 3M21 17H5l3-3m-3 3 3 3',
  network:'M14 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M7 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M22 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M10 7l-4 8M13 7l5 8M7 17h10',
  search:'M16 16l5 5 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0',
  grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
@@ -2696,8 +3511,8 @@ function setSheet(expanded){
   if(!expanded&&article.dataset.sheet==='expanded')sheetScroll=article.scrollTop
   article.dataset.sheet=expanded?'expanded':'compact'
   toggle.setAttribute('aria-expanded',String(expanded))
-  toggle.setAttribute('aria-label',expanded?tr('Свернуть карточку','Collapse details'):
-    tr('Развернуть карточку','Expand details')+' · '+article.getAttribute('aria-label'))
+  toggle.setAttribute('aria-label',expanded?tr('3D · Свернуть описание','3D · Collapse details'):
+    tr('Описание','Description')+' · '+article.getAttribute('aria-label'))
   if(mobileSheet.matches)article.scrollTop=expanded?sheetScroll:0
   refreshMobileFrame()
 }
@@ -2845,24 +3660,9 @@ function zoomPhoto(detail=false){
   light.showModal()
 }
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll(/[-–—]/g,' ')
-function results(){
-  const q=norm($('#library input').value).trim().split(/\s+/)
-  const list=items.filter(x=>(filter<0||filter===x.era) && q.every(w=>[x,otherLanguage.items[x.i]].some(v=>norm([v.name,v.example,v.region,v.place,v.wiki,v.year,v.date?.ru,v.date?.en,...archive.groups[v.culture],v.description,v.innovation,v.period,v.history,v.structure,v.legacy,JSON.stringify(archive.studies[x.id]||{}),archive.pairs[v.id].slice(0,2).join(" ")].join(' ')).includes(w))||(x.id==='vitruvius'&&[...books,...otherLanguage.books].some(b=>bookMatches(b,w)))))
-  $('#results').innerHTML=list.map(x=>'<button class="entry" data-id="'+x.id+'">'+photo(x,true)+'<span><strong>'+esc(x.name)+'</strong>'+esc(x.example)+' · '+esc(x.place)+'</span><time>'+esc(dateOf(x))+'</time>'+icon('right')+'</button>').join('')||'<p>'+tr('Тем не найдено. Попробуйте другое слово или выберите все эпохи.','No results. Try another word or select all periods.')+'</p>'
-  $('#results').scrollTop=0
-  $('#filters').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',+b.dataset.filter===filter))
-}
-$('#filters').innerHTML=[{id:-1,name:tr('Все разделы','All chapters')},...chapters].map(c=>'<button data-filter="'+c.id+'">'+c.name+'</button>').join('')
-function browse(search){
-  filter=-1
-  $('#library input').value=''
-  results()
-  library.showModal()
-  $('#filters').scrollLeft=0
-  if(search)$('#library input').focus()
-}
-$('#library input').oninput=results
-$('#library input').onkeydown=e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();library.close()}if(e.key==='Enter'){e.preventDefault();$('.entry')?.click()}}
+const catalogue=mountCatalogue()
+function results(){catalogue.render()}
+function browse(search){catalogue.open(search)}
 $('#count').textContent=items.length+tr(' тем, ',' topics, ')+edges+tr(' связи. Стили, региональные традиции, инженерные приёмы и архитектурные движения.',' links. Styles, regional traditions, construction techniques and movements.')
 $('#search').onclick=()=>browse(true)
 $('#list').onclick=()=>browse(false)
@@ -2919,22 +3719,31 @@ window.addEventListener('keydown',e=>{
   if(e.key==='ArrowLeft')step(-1)
   if(e.key==='ArrowRight')step(1)
 })
+const comparison=mountComparison()
 function rememberInspection(destination){
   graph.remember(active.id)
   if(!returnView)return
   const relative=article.scrollTop/Math.max(1,article.scrollHeight-article.clientHeight)
-  try{sessionStorage.setItem('atlas-inspection',JSON.stringify({destination,returnView,relative,camera:graph.snapshot(),wide:document.body.classList.contains('wide'),sheet:article.dataset.sheet}))}catch{}
+  try{sessionStorage.setItem('atlas-inspection',JSON.stringify({destination,returnView,relative,camera:graph.snapshot(),wide:document.body.classList.contains('wide'),sheet:article.dataset.sheet,comparison:comparison.snapshot()}))}catch{}
 }
 function load(){
-  const [id,section]=location.hash.slice(1).split('/')
-  const next=index.get(id)||index.get('origins')
-  const saved=returnView
+  const parts=location.hash.slice(1).split('/')
+  const pair=parts[0]==='compare'&&parts.length===3&&parts[1]!==parts[2]&&parts.slice(1).every(key=>Number.isInteger(index.get(key)?.i))?parts.slice(1).map(key=>index.get(key)):null
   let resume
   try{
     const state=JSON.parse(sessionStorage.getItem('atlas-inspection'))
     sessionStorage.removeItem('atlas-inspection')
-    if(state?.destination===location.href&&!next.overview){resume=state;returnView=state.returnView}
+    if(state?.destination===location.href)resume=state
   }catch{}
+  const origin=resume?.comparison?.origin||history.state?.compareFrom
+  if(comparison.open){
+    comparison.dismiss()
+    if(!pair&&parts[0]===active.id)return
+  }
+  const [id,section]=pair?[Number.isInteger(index.get(origin)?.i)?origin:pair[0].id]:parts
+  const next=index.get(id)||index.get('origins')
+  const saved=returnView
+  if(resume&&!next.overview)returnView=resume.returnView
   if(!next.overview&&!returnView&&history.state?.returnView)returnView=history.state.returnView
   select(next,false,resume|| (next.id===saved?.id?saved:null))
   if(resume){
@@ -2942,6 +3751,8 @@ function load(){
     if(resume.wide)$('#wide').click()
     document.fonts.ready.then(()=>{if(active===next)article.scrollTop=resume.relative*(article.scrollHeight-article.clientHeight)})
   }
+  if(pair)comparison.show(pair,resume?.comparison)
+  else if(resume?.comparison?.picker&&!next.overview)comparison.start(next,resume.comparison)
   if(section==='read'||id==='vitruvius'&&section){
     if(active.overview)read()
     else setSheet(true)

@@ -18,12 +18,12 @@
   "third_party_notices": "THIRD_PARTY_NOTICES.md",
   "authors": "AUTHORS.md",
   "counts": {
-    "objects": 627,
-    "links": 1124,
-    "photos": 627,
-    "payloads": 613,
+    "objects": 657,
+    "links": 1209,
+    "photos": 657,
+    "payloads": 643,
     "legacy_objects": 226,
-    "new_objects": 401
+    "new_objects": 431
   },
   "objects": {
     "abbasid": {
@@ -34237,6 +34237,1286 @@
       "underlying_rights_notice": {
         "status": "not-independently-cleared",
         "note": "Original educational schematic. Underlying architectural, heritage/site reproduction and commercial permissions not independently cleared; no rights grant for underlying works. Preserve individual media terms. Prior review flag: Independent original educational reconstruction; exact credited media licenses; site/heritage and commercial clearance not separately verified.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "buseoksa-muryangsujeon": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/buseoksa-muryangsujeon.json",
+      "record_sha256": "4a18f3edffec4cc14897955bdfda447e4296e0d788d9b05318b9e21ada57526e",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/buseoksa-muryangsujeon.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/buseoksa-muryangsujeon.5f731452138a552d.js",
+          "sha256": "5f731452138a552d3828f7877edb580271f75d3eff9856e9740496c9553d3502",
+          "bytes": 504556
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/buseoksa-muryangsujeon.webp",
+          "credit": "Bernard Gagnon",
+          "license_or_status": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Muryangsujeon_at_Buseoksa_02.jpg",
+          "source_context": null,
+          "sha256": "50f3d96e0c80c44eae0a9828dd02dd8c2f9f389d1ef4e82a00bb0985542bab0f"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/buseoksa-muryangsujeon-detail.webp",
+          "credit": "Bernard Gagnon",
+          "license_or_status": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Muryangsujeon_at_Buseoksa_01.jpg",
+          "source_context": null,
+          "sha256": "672fd875dcabb9396bf567285707109638c587eaeb97bf31c4de82f3ac9206fc"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Южная Корея: условия использования памятника и сакрального объекта не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "cahokia-monks-mound": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/cahokia-monks-mound.json",
+      "record_sha256": "ab0a04f8c15040dd9726ef04931f4ea7ae21fcf2f1d9b38e1de8882dcfc2f6cf",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/cahokia-monks-mound.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/cahokia-monks-mound.e51bd072d938bb64.js",
+          "sha256": "e51bd072d938bb64b9c27eea1deda5d35dff92245ad10f83b127a46a5ae36e9f",
+          "bytes": 538973
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/cahokia-monks-mound.webp",
+          "credit": "U.S. Department of Transportation / National Archives and Records Administration",
+          "license_or_status": "Public Domain (US)",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_River_Road_-_An_Aerial_View_of_Monks_Mound_-_NARA_-_7718947.jpg",
+          "source_context": null,
+          "sha256": "d78270ccf5e01c72d14ff2b72b4f0d5ff29de5a847ad90698a6416866b34121c"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): США: живое культурное наследие коренных народов, местные условия и коммерческое использование не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "casa-grande-great-house": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/casa-grande-great-house.json",
+      "record_sha256": "db1e572a8b5a65f67125ac41b9bd461e4ff9683c5c7d595a8c5869838eebd823",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/casa-grande-great-house.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/casa-grande-great-house.61b27f569f3d6cda.js",
+          "sha256": "61b27f569f3d6cda734ec2948b8de949917648d85e2a5c5750710947e610ef33",
+          "bytes": 829113
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/casa-grande-great-house.webp",
+          "credit": "U.S. Bureau of American Ethnology, Cosmos Mindeleff (1896)",
+          "license_or_status": "Public Domain (US)",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://www.gutenberg.org/files/17487/17487-h/17487-h.htm#plate53",
+          "source_context": null,
+          "sha256": "c0ec19ba4d6d97f8931b035d4553495e4459bb1f29a45687d688a06c98399e79"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Исторические фото федерального издания PD-US; культурное наследие коренных народов не является собственностью проекта.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "chichen-itza-great-ball-court": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/chichen-itza-great-ball-court.json",
+      "record_sha256": "33c372f5b78b0197927649c3ab19854c84a838d98647585062ca5fc77720d5c1",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/chichen-itza-great-ball-court.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/chichen-itza-great-ball-court.e0d217b6a34616c5.js",
+          "sha256": "e0d217b6a34616c5f33cd68a7fc23629ce02cbd326ea4091c9a98a8e0ff3f08d",
+          "bytes": 64074
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/chichen-itza-great-ball-court.webp",
+          "credit": "StephenARang",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Ballcourtpanorama.jpg",
+          "source_context": null,
+          "sha256": "def56c5def2c0813f44b8a941e8bf4c3cc75173b8cd458fabf504844d5179030"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Мексика: разрешения INAH и условия коммерческого использования памятника не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "fengguo-temple-daxiongbaodian": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/fengguo-temple-daxiongbaodian.json",
+      "record_sha256": "c96fc6e2be1c174f4a51a7decdf3fe5f0905843e8b6acc735c71682a3919a02f",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/fengguo-temple-daxiongbaodian.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/fengguo-temple-daxiongbaodian.35e9a70f523a599a.js",
+          "sha256": "35e9a70f523a599ae7922bf1431f6070b97e13085fabfc9b5ee6a72be89affca",
+          "bytes": 1034282
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/fengguo-temple-daxiongbaodian.webp",
+          "credit": "ScareCriterion12",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E5%A5%89%E5%9B%BD%E5%AF%BA%E5%A4%A7%E6%AE%BF%E5%85%A8%E6%99%AF%E5%9B%BE2019%EF%BC%882%EF%BC%89.jpg",
+          "source_context": null,
+          "sha256": "1677b2de951bb2529a9c24f9ab77c07a736735a8d0f815ae88ebf3316da4b676"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/fengguo-temple-daxiongbaodian-detail.webp",
+          "credit": "Haier7917",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%89%E5%8E%BF%E5%A5%89%E5%9B%BD%E5%AF%BA%E5%A4%A7%E6%AE%BF%E6%96%97%E6%8B%B1%EF%BC%88%E8%BE%BD%E4%BB%A3%E5%8E%9F%E6%9E%84%EF%BC%89.JPG",
+          "source_context": null,
+          "sha256": "34fbd014ec4a43e10dac02365e3b8a52e82b536ebe0894377e8cd3952ac1a1b0"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Китай: условия коммерческого использования культурного памятника не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "gedi-great-mosque": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/gedi-great-mosque.json",
+      "record_sha256": "67c1eb3f3abf8677a5c636c427e46adfb7985d065b570d3f60803c6b89745922",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/gedi-great-mosque.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/gedi-great-mosque.778aace5508ccf0b.js",
+          "sha256": "778aace5508ccf0bf58d0797a3c7d2d10378dd87e3adc1cd3cd923242c173047",
+          "bytes": 229653
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/gedi-great-mosque.webp",
+          "credit": "Mgiganteus",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Gede.jpg",
+          "source_context": null,
+          "sha256": "2695f43330336dbcb08ddd31cd0d9185caf77a87942a7226213a8024d77c3829"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Кения: памятник культурного наследия; условия местного и коммерческого использования не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "gondar-fasilides-castle": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/gondar-fasilides-castle.json",
+      "record_sha256": "5f036bf92ddff89bd6ac741862c8ad627674f2ab36ea665442593d215befef44",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/gondar-fasilides-castle.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/gondar-fasilides-castle.623ee2acfd81387c.js",
+          "sha256": "623ee2acfd81387c1b2a1e3c13663327b8fef1acfcbf9baeeb0f49308b3faa25",
+          "bytes": 992057
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/gondar-fasilides-castle.webp",
+          "credit": "Mike Cotterill",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Fasilides_Palace_in_Fasil_Ghebbi,_Gondat,_Ethiopia_(27153847865).jpg",
+          "source_context": null,
+          "sha256": "7a488da4a93c6430b98694d3f67d456cc3a6882fe19c126d69c48de11a8d0892"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Эфиопия: коммерческое разрешение на использование памятника не подтверждено.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "gordion-tumulus-mm": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/gordion-tumulus-mm.json",
+      "record_sha256": "4b28d7efddfeb4595822058b196ac5ed699ff3b67c353e01e8eb32980af3cf1f",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/gordion-tumulus-mm.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/gordion-tumulus-mm.804c1b8b56e0c18c.js",
+          "sha256": "804c1b8b56e0c18ccf81e57499bcf9154c9868b7a02dd60f37c23df4caee32fb",
+          "bytes": 612017
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/gordion-tumulus-mm.webp",
+          "credit": "Archaeologist1950",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Gordion_Tumulus_MM_Tumulus_P.jpg",
+          "source_context": null,
+          "sha256": "49cffe628d423ba2e64b790a92857be9c2b8201f9a14d4a08ab432dfc6d8c0cf"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/gordion-tumulus-mm-detail.webp",
+          "credit": "Dosseman (Dick Osseman)",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Gordion_Midas_grave_chamber_in_tumulus_0894.jpg",
+          "source_context": null,
+          "sha256": "65b326c7008cded225bc77655e079a5d59f8e50c11d16d9c358b82eafd183528"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Турция: местные условия культурного памятника и коммерческое использование не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "gracanica-monastery-church": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/gracanica-monastery-church.json",
+      "record_sha256": "604933d5dc2053e734c5d46f411e8d5ad196d92d1d981b35e6e3f677f3b76a04",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/gracanica-monastery-church.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/gracanica-monastery-church.7daa934ac1ece793.js",
+          "sha256": "7daa934ac1ece7933e8cc69afeae5aa942a3c3ebf5a9e0ffdf4d94a8fba6ec62",
+          "bytes": 1349436
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/gracanica-monastery-church.webp",
+          "credit": "BLAGO Fund, Inc.",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Southeast_view%2C_GRACANICA_1_090A0271.jpg",
+          "source_context": null,
+          "sha256": "e246ae5c96d998b5a08e40018aa5d8b34259638daa2ae21943243cb32ed039b0"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Сакральный объект Косово; местные условия культурного наследия и коммерческое разрешение не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "haeinsa-janggyeong-panjeon": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/haeinsa-janggyeong-panjeon.json",
+      "record_sha256": "a4c3505e5ed2d13cf6b99fc8a8a9ebdf21efcb1b400f3519921498ccb3f91428",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/haeinsa-janggyeong-panjeon.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/haeinsa-janggyeong-panjeon.e6bea5727059d1dc.js",
+          "sha256": "e6bea5727059d1dcd9d674b2e5055c942955e0761f91e646a96da27cc919effe",
+          "bytes": 1514502
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/haeinsa-janggyeong-panjeon.webp",
+          "credit": "Encyclopedia of Korean Culture",
+          "license_or_status": "KOGL Type 1",
+          "license_url": "http://www.kogl.or.kr/info/licenseType1.do",
+          "source": "https://commons.wikimedia.org/wiki/File:%ED%95%A9%EC%B2%9C_%ED%95%B4%EC%9D%B8%EC%82%AC_%EC%9E%A5%EA%B2%BD%ED%8C%90%EC%A0%84.jpg",
+          "source_context": null,
+          "sha256": "8d571e819a816d38f77339f32af1afd5653d255ac0625661017e48fb05b69100"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/haeinsa-janggyeong-panjeon-detail.webp",
+          "credit": "SpongeFan0304",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20170812.%ED%95%B4%EC%9D%B8%EC%82%AC_%EC%9E%A5%EA%B2%BD%ED%8C%90%EC%A0%84(Haeinsa_Janggyeong_Panjeon).02.jpg",
+          "source_context": null,
+          "sha256": "adee1a32d474ef4dc29d4c84d904fa98651de3eb69ca43869d830fe7f17a7da7"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Республика Корея: права на сам памятник/условия площадки отдельно проверять.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "hagia-irene-istanbul": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/hagia-irene-istanbul.json",
+      "record_sha256": "ac7d084dd1093f725855eabf812defd79f812373d78721acb915d37e799be3f9",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/hagia-irene-istanbul.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/hagia-irene-istanbul.22ca4c7d36f28668.js",
+          "sha256": "22ca4c7d36f286682b0cf5905b2cfb686ac869667c063bb4179ad8fb86be7e03",
+          "bytes": 1086777
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/hagia-irene-istanbul.webp",
+          "credit": "Dosseman",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Hagia_Eirene_SE_Side_in_2006_13_7532.jpg",
+          "source_context": null,
+          "sha256": "66561b9bd612f31bf427be47db67547380df031cf3c3856b3e6b9cd3d424022e"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Турция: условия музея и культурного наследия не уточнены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "hagios-demetrios-thessaloniki": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/hagios-demetrios-thessaloniki.json",
+      "record_sha256": "9f21f4f03b5d2e4dfc1840a0f78a2dda56d918a5bdd7a70d9c50d63be7aff95d",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/hagios-demetrios-thessaloniki.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/hagios-demetrios-thessaloniki.da8be8b794aa8f91.js",
+          "sha256": "da8be8b794aa8f91bbff91840ec48284ebcdd34a3546e14a380fb1d248eeec22",
+          "bytes": 944161
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/hagios-demetrios-thessaloniki.webp",
+          "credit": "Vanbasten 23; edited by MenkinAlRire",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_of_Agios_Dimitrios-edit.jpg",
+          "source_context": null,
+          "sha256": "0c35f768f79c46d332a49802d8377c1f07282de017af1c09b425a954a7c6ea90"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Греция: разрешение на воспроизведение памятника культурного наследия не подтверждено.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "helsinki-cathedral": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/helsinki-cathedral.json",
+      "record_sha256": "daaf0ff132e02dd06eda1037479d669011233663efd6632576f88cce8da0d530",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/helsinki-cathedral.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/helsinki-cathedral.4084fcc12697c449.js",
+          "sha256": "4084fcc12697c449a893654a3e67726c965eb73e422d3238c3fa54e7c76e0e97",
+          "bytes": 1314805
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/helsinki-cathedral.webp",
+          "credit": "Leonhard Lenz",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Helsingin_tuomiokirkko_2022-09-16_01.jpg",
+          "source_context": null,
+          "sha256": "fbdbf81ee5059b9e9a2962d0c0b7bcc7542a3447376e8468ee18b09f68ee9a34"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Финляндия: историческая архитектура, оригинальная учебная геометрия; права фотографий раздельно, условия коммерческой эксплуатации отдельно не проверены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "jinci-holy-mother-hall": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/jinci-holy-mother-hall.json",
+      "record_sha256": "5746651a9a3d388f52d400f6d93d67f35ac41fc7290ceef15cd6c386929470a2",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/jinci-holy-mother-hall.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/jinci-holy-mother-hall.dbbf6276f2facfc7.js",
+          "sha256": "dbbf6276f2facfc7c454b870864b26fe3b94a7a2333391c7c2176820bb775d89",
+          "bytes": 1087074
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/jinci-holy-mother-hall.webp",
+          "credit": "Zeus1234",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jinci_1.jpg",
+          "source_context": null,
+          "sha256": "15fd86b44f45a54e6744646bcb6c88420116341f1f177e4b64acacfdcdd1efa5"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/jinci-holy-mother-hall-detail.webp",
+          "credit": "Patrick20242023",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%99%8B%E7%A5%A0%E5%9C%A3%E6%AF%8D%E6%AE%BF%E5%89%8D%E5%BB%8A.jpg",
+          "source_context": null,
+          "sha256": "4320574dad189a678c49fffe7e50fed1783812168a6d24a85246c726864d8a9c"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Китай: условия культурного объекта и коммерческого использования не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "kiyomizu-dera-hondo": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/kiyomizu-dera-hondo.json",
+      "record_sha256": "a368640e027ccea0a8fc7899674d59dfa5ed56f9a5ed12abb0628c3d75917122",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/kiyomizu-dera-hondo.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/kiyomizu-dera-hondo.0003eceaccaae77a.js",
+          "sha256": "0003eceaccaae77a4bd60b623f7b7609e1d73a0e6d524fc9fd9baf0823fadbd8",
+          "bytes": 1336888
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/kiyomizu-dera-hondo.webp",
+          "credit": "Reginald Pentinio",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera_(18199680391).jpg",
+          "source_context": null,
+          "sha256": "5695e0f47765aad08146fa1b5480c1c1296018c343d61847727d0f3de79aff35"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/kiyomizu-dera-hondo-detail.webp",
+          "credit": "そらみみ",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Stage_of_Kiyomizudera_Temple_20131217.JPG",
+          "source_context": null,
+          "sha256": "96472c491888837986fb86df1323c3d77b77ea8d4b420cdffddd933143158701"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Япония: правила площадки и коммерческого использования не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "lalibela-bete-medhane-alem": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/lalibela-bete-medhane-alem.json",
+      "record_sha256": "7594b95a052942f33aeac3bb34726647c414b71f23e930f06078e0cfcccfab9c",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/lalibela-bete-medhane-alem.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/lalibela-bete-medhane-alem.4eafc3f0b37e5d61.js",
+          "sha256": "4eafc3f0b37e5d61544a67d3b34d231011f576f0e37a4141b57588194ff393e6",
+          "bytes": 350335
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/lalibela-bete-medhane-alem.webp",
+          "credit": "Sailko",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Lalibela,_chiesa_di_bete_medhane_alem,_esterno_08,0.jpg",
+          "source_context": null,
+          "sha256": "8197903c6f751117aa9ef5f5f35ac348461ffa3622dcd4be56ab7a88f0afc25e"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Эфиопия: сакральный действующий объект, местные/коммерческие условия и разрешение не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "monticello-jefferson": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/monticello-jefferson.json",
+      "record_sha256": "28eccec74a5992b571cbb832c0935e0f9a324b113c10372f0fee918f8e95c15b",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/monticello-jefferson.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/monticello-jefferson.9b53a8d89ce5e861.js",
+          "sha256": "9b53a8d89ce5e8611cc120176b3cfff35727c6d7c92b420ae52ffa3091d9644b",
+          "bytes": 476938
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/monticello-jefferson.webp",
+          "credit": "Matt Kozlowski",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Monticello_west_lawn.JPG",
+          "source_context": null,
+          "sha256": "3e1fba1168ade84fd2cfeb1275f03668b8187082a89ce3baa82ef143a91b2858"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): США: историческая архитектура, оригинальная учебная геометрия; права каждого использованного фото отдельно атрибутированы, коммерческие/площадочные условия не удостоверены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "palace-of-ardashir": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/palace-of-ardashir.json",
+      "record_sha256": "841c87acd65747ff5acb8bf60567df7d9252e909f40ad0d93c221fb0a741e924",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/palace-of-ardashir.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/palace-of-ardashir.a4323acb90b1dcc0.js",
+          "sha256": "a4323acb90b1dcc0d246450654ead969dbe37f28080088a136eafd699969e6dd",
+          "bytes": 698115
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/palace-of-ardashir.webp",
+          "credit": "Stuart Dennison",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Palaceofardeshir.jpg",
+          "source_context": null,
+          "sha256": "5c57dbe9893fed098f5a017b1058aaa6768f938ea187a8ad037c77c104b5ee16"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/palace-of-ardashir-detail.webp",
+          "credit": "Stuart Dennison",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Iwan-palaceofardeshir.jpg",
+          "source_context": null,
+          "sha256": "78e4c8412b336930227196949a389a0426699a1832b4ca57beedf420c36de9ba"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Иран: режим использования изображения памятника и коммерческое разрешение не подтверждены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "panagia-chalkeon-thessaloniki": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/panagia-chalkeon-thessaloniki.json",
+      "record_sha256": "98b8513fe9568b546436af661542871e49de2d6a6b033c80d9006d3e26aa1c2f",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/panagia-chalkeon-thessaloniki.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/panagia-chalkeon-thessaloniki.d5c412081e40b01e.js",
+          "sha256": "d5c412081e40b01ebab7df6370a4866ab865989ef8c4644ed6170c693a021e2d",
+          "bytes": 831881
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/panagia-chalkeon-thessaloniki.webp",
+          "credit": "Hermann Hammer",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Panagia_Chalkeon_in_Thessaloniki.jpg",
+          "source_context": null,
+          "sha256": "867d75028b8780d92f500774f7cc4509530c4f9052c4cfb67fa86c470175a427"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Греция: условия воспроизведения культурного наследия не уточнены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "perugia-etruscan-arch": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/perugia-etruscan-arch.json",
+      "record_sha256": "0c4df34fd509974334e3454b065c66db5f116859aae759d7d2428d2ada64c5fe",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/perugia-etruscan-arch.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/perugia-etruscan-arch.f64fa118efb254aa.js",
+          "sha256": "f64fa118efb254aa543daa9c81602c5e9c2ef3502eb931d566448f31eefab72f",
+          "bytes": 1004766
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/perugia-etruscan-arch.webp",
+          "credit": "Francesco Gasparetti",
+          "license_or_status": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Perugia_Arco_Etrusco.jpg",
+          "source_context": null,
+          "sha256": "508ddb77549f8ce7fb7b33fc9f84abc89512ae108d0b41b18af45714150d3f19"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/perugia-etruscan-arch-detail.webp",
+          "credit": "Daniele Costantini",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Perugia,_2009_-_Etruscan_Arch.jpg",
+          "source_context": null,
+          "sha256": "c01b16ee24ff137f54121f85c638f8b985455a7dfd26cac09dc6abf759cdd6f8"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Италия: разрешение на воспроизведение памятника не подтверждено.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "phaistos-palace": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/phaistos-palace.json",
+      "record_sha256": "5754b842169640b3ba87ca276efb48409d8d3ad19c35ab5943c991161c0ba731",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/phaistos-palace.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/phaistos-palace.9311976b758606a1.js",
+          "sha256": "9311976b758606a15a4ca9f91ff5cc0a19396eaea1c93267cf5a4c7539d4e929",
+          "bytes": 644954
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/phaistos-palace.webp",
+          "credit": "Norbert Nagel",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:West_Court_and_monumental_staircase_at_Phaistos_with_the_Messara_Plain_beyond,_Crete_-_2014-08-14_-_DSC2409.jpg",
+          "source_context": null,
+          "sha256": "3ee8d2065b970e2fb02b1156a275d28af297ae358839a764620030b3967709b7"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/phaistos-palace-detail.webp",
+          "credit": "Jebulon",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Central_courtyard_Phaistos_palace_Crete.jpg",
+          "source_context": null,
+          "sha256": "3743b4c0868a5682daa03ce411575d4f2e75aed81bc12d5fef2433a5b1ed08d1"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Греция: разрешение на воспроизведение памятника культурного наследия не подтверждено.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "pontcysyllte-aqueduct": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/pontcysyllte-aqueduct.json",
+      "record_sha256": "a2fe47ba02eb92a30051791f17035ac9ce0f36758b2df4717cac19da69d0bec3",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/pontcysyllte-aqueduct.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/pontcysyllte-aqueduct.cf4e1a144b75a509.js",
+          "sha256": "cf4e1a144b75a5092fcb00e7c0336cadf5efc928275cc3c896f69d99a5652eb9",
+          "bytes": 1129119
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/pontcysyllte-aqueduct.webp",
+          "credit": "Graham Horn",
+          "license_or_status": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Pontcysyllte_Aqueduct_-_geograph.org.uk_-_711614.jpg",
+          "source_context": null,
+          "sha256": "00dc4645b4c96cb2e10bc6bd2c6aee74c0f9b9c115da1c899ae28b490baba876"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/pontcysyllte-aqueduct-crossing.webp",
+          "credit": "Stephen McKay",
+          "license_or_status": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Crossing_Pontcysyllte_Aqueduct_-_geograph.org.uk_-_1001198.jpg",
+          "source_context": null,
+          "sha256": "1b48d127c9d16ff9b344bd2dfb0a2eebc4bb56f21f517b4b848118d9b972b33d"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Великобритания: исторический объект; не заявляем прав на сайт/третьи материалы.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "pylos-palace-of-nestor": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/pylos-palace-of-nestor.json",
+      "record_sha256": "cf012bc8b8e2bc8395cfed7e146e8f7a84686b5de40469d2ffa04e2d7f472dd7",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/pylos-palace-of-nestor.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/pylos-palace-of-nestor.02ede05a3e9b75ee.js",
+          "sha256": "02ede05a3e9b75ee0a5a98451042b899adac7023b9d8da6facf2b9423e320311",
+          "bytes": 514257
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/pylos-palace-of-nestor.webp",
+          "credit": "YukioSanjo",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Hearth_of_the_megaron_of_Pylos.jpg",
+          "source_context": null,
+          "sha256": "14ac6ef0edecd06cf69010f242ea43527e6ec942b90968cd36a35697954de8fb"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/pylos-palace-of-nestor-detail.webp",
+          "credit": "Jean Housen",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:20190508_076_pylos_nestor.jpg",
+          "source_context": null,
+          "sha256": "4e770e5f3003b530ecfb5a1fa5509c50f12e8bf996d41944b34b6edcc25d7e86"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Греция: условия воспроизведения культурного наследия не уточнены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "rookery-building-chicago": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/rookery-building-chicago.json",
+      "record_sha256": "d60bc387450632ade6e05a8fc562b8f4a5b33665d180d5078b3f70b822389ec9",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/rookery-building-chicago.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/rookery-building-chicago.9e94c01af57295da.js",
+          "sha256": "9e94c01af57295dae66633aa3a1695144a85d901435ae0c539def929fd60ca09",
+          "bytes": 1329998
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/rookery-building-chicago.webp",
+          "credit": "Cervin Robinson / Historic American Buildings Survey (National Park Service)",
+          "license_or_status": "Public domain (U.S. federal HABS work)",
+          "license_url": "https://www.loc.gov/rr/print/res/114_habs.html",
+          "source": "https://commons.wikimedia.org/wiki/File:Rookery_Building_HABS.jpg",
+          "source_context": null,
+          "sha256": "c3ce7b10078b0f4db754f4e61c7ecc41b2d2fbfa0842a913abe03217b731b3de"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/rookery-building-chicago-lobby.webp",
+          "credit": "Kidfly182",
+          "license_or_status": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Rookery_Building.jpg",
+          "source_context": null,
+          "sha256": "9327288ce2b4aee45eb0f73abceaeac46e9502272838e1aa3f232a2c2905842a"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): США: исторические HABS материалы PD-US; права на сторонние материалы не присваиваются.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "sant-apollinare-nuovo": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/sant-apollinare-nuovo.json",
+      "record_sha256": "c235c35ce26606e931b7bafc6e5b229d0eba98befc2681d417177f2bca71a0f9",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/sant-apollinare-nuovo.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/sant-apollinare-nuovo.35a08459aa439c5e.js",
+          "sha256": "35a08459aa439c5eaa31eadd395d6862251b6e1874986b1eefdfc99bd622e054",
+          "bytes": 1078157
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/sant-apollinare-nuovo.webp",
+          "credit": "Chiara Dobro",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilica_Sant%27Apollinare_Nuovo_-_esterno.jpg",
+          "source_context": null,
+          "sha256": "8657eb1542ed594be84c6987aaac9183c2ad0afd8852aeef8dc9269f6d4fbc8f"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Италия: разрешение на воспроизведение памятника культурного наследия не подтверждено.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "segesta-doric-temple": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/segesta-doric-temple.json",
+      "record_sha256": "f4604a01b6bed663a3a62b881791cbb796afcc683343fa7d5e1c6e1f526b7516",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/segesta-doric-temple.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/segesta-doric-temple.4dba03a028f85f15.js",
+          "sha256": "4dba03a028f85f150203faceda40d84db8e426ae8de3f78f9970ec0c38a66b7b",
+          "bytes": 1157430
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/segesta-doric-temple.webp",
+          "credit": "Mboesch",
+          "license_or_status": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Segesta-tempel.JPG",
+          "source_context": null,
+          "sha256": "cea2c38a16f43e3642ecfaf771d8fa04244abcc326415ca683e395b220df75d0"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/segesta-doric-temple-detail.webp",
+          "credit": "Bjs",
+          "license_or_status": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Segesta-bjs-3.jpg",
+          "source_context": null,
+          "sha256": "48c5ef5733bd7f7c1412cb02aee9c4a82c3eeffd361904d6e2512ee9b878aaa5"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Италия: разрешение на воспроизведение памятника культурного наследия не подтверждено.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "shosoin-treasure-house": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/shosoin-treasure-house.json",
+      "record_sha256": "7312ce16d0f8f5899ff0e6df3efc6dfbe6479ce0c64a9d6c8f84d135be4790c2",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/shosoin-treasure-house.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/shosoin-treasure-house.af6f0b7787421630.js",
+          "sha256": "af6f0b778742163076879f64e8e73ca08222ec6aacfad7e6e7c66d89bcc0c850",
+          "bytes": 616321
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/shosoin-treasure-house.webp",
+          "credit": "Drivephotographer",
+          "license_or_status": "CC0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%AD%A3%E5%80%89%E9%99%A2-2.jpg",
+          "source_context": null,
+          "sha256": "439d62d0d7c8d990788d88a9b0d0ca291010275f9b25f772d4d89dd243f021b7"
+        },
+        {
+          "role": "detail",
+          "path": "assets/photos/shosoin-treasure-house-detail.webp",
+          "credit": "Z Tanuki.",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Japan-_Nara,_Todaiji_Shosoin_2011.jpg",
+          "source_context": null,
+          "sha256": "78928fc3bc1064ff15e580ffab8cb1092a58f205e73885e7f0fb92129e181f5a"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Япония: режим памятника и коммерческого использования не подтверждён.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "st-nicholas-mala-strana-prague": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/st-nicholas-mala-strana-prague.json",
+      "record_sha256": "103e11567da6881b1b138d6e1904605af392621ecbc0685b821cccae730c574c",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/st-nicholas-mala-strana-prague.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/st-nicholas-mala-strana-prague.10a14b9d5277c800.js",
+          "sha256": "10a14b9d5277c8008923b3620f84382230feda51b658f925bf346c97fbb71cd9",
+          "bytes": 896612
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/st-nicholas-mala-strana-prague.webp",
+          "credit": "Hynek Moravec",
+          "license_or_status": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mikulas_Mala_Strana_Prague_8349.JPG",
+          "source_context": null,
+          "sha256": "97941b89d7e89cd6db1e4bfaab5c48a30693922c0c15eb1edc2a9b8efcfc2f8c"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Чехия: историческая архитектура, оригинальная геометрия; отдельные фото атрибутированы, условия площадки и коммерческой эксплуатации не удостоверены.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "thessaloniki-rotunda-galerius": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/thessaloniki-rotunda-galerius.json",
+      "record_sha256": "09ad097bf206cdd9fea24c9c2d5883ddc4d4197a5c84059e92e306f257cde74d",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/thessaloniki-rotunda-galerius.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/thessaloniki-rotunda-galerius.eca9a361901051f0.js",
+          "sha256": "eca9a361901051f0f1f4af2071a83b8258d9d2deb75aeda07910689b0a62bf1f",
+          "bytes": 627750
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/thessaloniki-rotunda-galerius.webp",
+          "credit": "Jaba1977",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Rotunda_Thessaloniki_02.jpg",
+          "source_context": null,
+          "sha256": "381e067e79d682ee91a7595142053725fa5b386e50f7438bbfb631ea4bebaae0"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Греция: разрешение на воспроизведение памятника культурного наследия не подтверждено.",
+        "reference": null
+      },
+      "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."
+    },
+    "zwinger-dresden": {
+      "release_tier": "new-original-content",
+      "record_path": "src/objects/zwinger-dresden.json",
+      "record_sha256": "fbb79d9d0cdfd8ebb53b344c2fab2a544c265a7d448f60ad7060777d074ca565",
+      "editorial_text": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Original copyrightable editorial expression; historical facts and external source rights excluded."
+      },
+      "geometry": {
+        "license": "CC-BY-NC-SA-4.0",
+        "scope": "Only original copyrightable model contributions and rights actually held; underlying buildings, historical facts, factual dimensions, third-party documentation and cultural heritage rights excluded.",
+        "source_component": "src/objects/zwinger-dresden.json#geometry",
+        "payload": {
+          "type": "mesh",
+          "file": "payload/zwinger-dresden.e2430faf07407583.js",
+          "sha256": "e2430faf07407583b309670a39eee9eb8a2861fa8e91aa7e873338c27fb6914c",
+          "bytes": 1839990
+        }
+      },
+      "media": [
+        {
+          "role": "photo",
+          "path": "assets/photos/zwinger-dresden.webp",
+          "credit": "JopkeB",
+          "license_or_status": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Zwinger_Dresden_in_2010.jpg",
+          "source_context": null,
+          "sha256": "535e874a238995215683a25ad9338762c0a93ddac6729273b3d26bf6436519ab"
+        }
+      ],
+      "underlying_rights_notice": {
+        "status": "not-independently-cleared",
+        "note": "Original educational schematic; underlying architecture, site/heritage and commercial reproduction rights not independently cleared. Preserve individual media terms. Original review note (RU): Германия: исторический ансамбль, оригинальная учебная геометрия; отдельные права на фотографии и условия площадки должны учитываться.",
         "reference": null
       },
       "credit": "ArchHistory Atlas - project creator: Ivan Makogon; individual credits in AUTHORS.md and each media record; AI assistance disclosed."

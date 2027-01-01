@@ -59,8 +59,12 @@ export function mountGraph(canvas,nodes,choose){
       if(gpu&&selected.kind){
         const size=selected.kind==='pantheon'?165:140
         const box=selected.bounds??=gpu.outline(selected.kind,selected.angle,size,{ca:1,sa:0,cp:Math.cos(pitch(selected)),sp:Math.sin(pitch(selected)),f:1250})
-        const scale=Math.min(aw*.70/(box.right-box.left),room*.70/(box.bottom-box.top),aw*.78/(size*2))
-        cx=aw*(stack?.46:.52)-(box.right+box.left)*scale*.5
+        // В полном портретном виде рамка уже исключает шапку, инструменты и подвал.
+        // Базовый силуэт фиксирован, чтобы при вращении не менялся масштаб.
+        const full=wide&&sheet.matches&&mobile
+        const bw=Math.max(1,box.right-box.left),bh=Math.max(1,box.bottom-box.top)
+        const scale=full?Math.min(aw*.89/bw,room*.82/bh):Math.min(aw*.70/bw,room*.70/bh,aw*.78/(size*2))
+        cx=aw*(full?.5:stack?.46:.52)-(box.right+box.left)*scale*.5
         cy=top+room*.49-(box.top+box.bottom)*scale*.5
         lens=1250*scale*zoom
       }
@@ -211,7 +215,8 @@ export function mountGraph(canvas,nodes,choose){
     hitAreas=[]
     n.v=view(n.anchor)
     const extent=n.kind==='pantheon'?330:280
-    disk(n,extent,'#ffac63',t)
+    const full=sheet.matches&&document.body.classList.contains('wide')
+    disk(n,full?Math.min(extent,cam.aw*.73*1250*zoom/cam.f):extent,'#ffac63',t)
     const models=[]
     if(n.kind&&gpu)models.push({kind:n.kind,at:n.anchor,size:extent/2,tint:[.52,.97,.94],light:n.id==='structuralism'?.56:n.id==='modular'?.49:1.03,angle:n.angle})
     else if(canvas.dataset.payload!=='loading')plate(n,extent)
@@ -293,8 +298,9 @@ export function mountGraph(canvas,nodes,choose){
   retry.textContent=tr('Повторить загрузку 3D','Retry 3D model')
   retry.hidden=true
   document.body.append(retry)
+  let pending
   function load(n){
-    store.select(n,status=>{
+    pending=store.select(n,status=>{
       canvas.dataset.payload=status
       retry.hidden=status!=='error'
       request()
@@ -329,6 +335,30 @@ export function mountGraph(canvas,nodes,choose){
   // Проекция обзора и осмотр используют один и тот же буфер геометрии.
   const layouts=new Map()
   const pointRows=[]
+  // Плотность считаем в плоскости экрана, а не по числу объектов в эпохе.
+  // Билинейное распределение по четырём соседним ячейкам сглаживает переходы
+  // при орбите и приближении. Координаты и области выбора не меняются.
+  let density=new Float32Array(0)
+  function measureDensity(entries){
+    const cell=16,cols=Math.ceil(w/cell)+4,rows=Math.ceil(h/cell)+4
+    if(density.length<cols*rows)density=new Float32Array(cols*rows)
+    else density.fill(0,0,cols*rows)
+    for(const n of entries){
+      const p=n.v,u=p.x/cell+1,v=p.y/cell+1
+      if(u<0||v<0||u>=cols-1||v>=rows-1)continue
+      const i=Math.floor(u),j=Math.floor(v),x=u-i,y=v-j,k=i+j*cols
+      p.bin=k;p.dx=x;p.dy=y
+      density[k]+=(1-x)*(1-y);density[k+1]+=x*(1-y)
+      density[k+cols]+=(1-x)*y;density[k+cols+1]+=x*y
+    }
+    for(const n of entries){
+      const p=n.v,{bin:k,dx:x,dy:y}=p
+      if(k===undefined){p.gain=1;continue}
+      const total=(density[k]*(1-x)+density[k+1]*x)*(1-y)+(density[k+cols]*(1-x)+density[k+cols+1]*x)*y
+      const self=(1-2*x*(1-x))*(1-2*y*(1-y))
+      p.gain=1/Math.sqrt(1+1.45*Math.max(0,total-self))
+    }
+  }
   const frontHint={front:true},textWidths=new Map(),captionAnchors=new WeakMap()
   document.fonts?.ready.then(()=>{textWidths.clear();request()})
   function textWidth(font,text){
@@ -384,6 +414,7 @@ export function mountGraph(canvas,nodes,choose){
     const frames=[],occupied=[],labels=[],models=[]
     hitAreas=[]
     for(const p of map.members.values()){p.n.v=project(p.u,p.v,p.z,p.g.depth);p.n.drawSize=12}
+    measureDensity(map.entries)
     const available=(x,y,extra=0)=>x>=4-extra&&x<w-4+extra&&y>top+13-extra&&y<bottom+extra
     function blocked(b){
       for(let i=occupied.length-1;i>=0;i--)if(intersects(b,occupied[i],4))return true
@@ -455,6 +486,8 @@ export function mountGraph(canvas,nodes,choose){
       }
     }
     ctx.restore()
+    // Суммирование света сотен рёбер засвечивало центры плотных созвездий.
+    if(isWorld)bg.globalCompositeOperation='source-over'
     bg.save()
     bg.beginPath();bg.rect(0,top+13,w,Math.max(10,bottom-top+23));bg.clip()
     for(const {a,b,type} of map.paths){
@@ -462,7 +495,9 @@ export function mountGraph(canvas,nodes,choose){
       const same=a.culture===b.culture
       if((A.x<0&&B.x<0)||(A.x>w&&B.x>w)||(A.y>bottom&&B.y>bottom)||(A.y<top&&B.y<top))continue
       bg.strokeStyle=hot?'#ffab65':type==='contact'?'#efa95d':same?'#91e6d7':'#8bbdb9'
-      bg.globalAlpha=hot?.98:far?(same?.57:.055):hover?.115:same?.47:.25
+      const attenuation=Math.min(A.gain,B.gain)
+      bg.globalAlpha=hot?(a===hover||b===hover?.98:.28+.5*attenuation):
+        (far?(same?.49:.05):hover?.115:same?.47:.25)*attenuation
       bg.lineWidth=hot?1.6:far?.72:.93
       if(type==='compare')bg.setLineDash([3,4])
       const dx=(B.x-A.x)*.49,dy=(A.y-B.y)*.16
@@ -479,13 +514,11 @@ export function mountGraph(canvas,nodes,choose){
       bg.lineWidth=hot?1.6:.87;bg.beginPath();bg.moveTo(a.x,y);bg.lineTo(b.x,y);bg.stroke()
       for(const n of g.members){
         const p=n.v
-        bg.globalAlpha=hot?.28:.075;bg.beginPath();bg.moveTo(p.x,p.y);bg.lineTo(x,y);bg.stroke()
+        bg.globalAlpha=(hot?.28:.075)*p.gain;bg.beginPath();bg.moveTo(p.x,p.y);bg.lineTo(x,y);bg.stroke()
         bg.globalAlpha=1
       }
       if(!available(x,y))continue
-      light(bg,x,y,hot?35:25,hot?'#ffac64':'#6ae8dc',hot?.86:.58)
-      bg.beginPath();bg.arc(x,y,hot?8:5,0,tau);bg.stroke()
-      bg.fillStyle=hot?'#ffae6b':'#cef8eb';bg.fillRect(x-2,y-2,4,4)
+      light(bg,x,y,hot?30:20,hot?'#ffac64':'#6ae8dc',hot?.75:.38)
     }
     bg.restore()
     const list=map.entries.filter(n=>available(n.v.x,n.v.y))
@@ -526,10 +559,13 @@ export function mountGraph(canvas,nodes,choose){
       if(blocked(r))continue
       const hot=hover===n,lit=activeGroup===map.members.get(n).g
       const col=hot?'#ffae6c':lit?'#b0fff5':n.kind?'#a7f9ea':'#65bbbd'
-      const size=(hot?4.6:n.landmark?3.1:1.9)*k
-      light(bg,x,y,size*6,col,hot?.98:.52)
+      const gain=n.v.gain
+      const size=(hot?4.6:(n.landmark?3.1:1.9)*(.43+.57*gain))*k
+      if(hot||gain>.25)light(bg,x,y,size*6,col,hot?.98:.52*gain*gain)
+      bg.globalAlpha=hot?1:(lit?.65:.32)+(lit?.35:.68)*gain
       bg.fillStyle=col;bg.beginPath();bg.arc(x,y,size,0,tau);bg.fill()
-      if(hot||n.landmark&&!far){bg.strokeStyle=col;bg.lineWidth=.8;bg.beginPath();bg.arc(x,y,size+3,0,tau);bg.stroke()}
+      if(hot||n.landmark&&!far&&gain>.5){bg.strokeStyle=col;bg.lineWidth=.8;bg.beginPath();bg.arc(x,y,size+3,0,tau);bg.stroke()}
+      bg.globalAlpha=1
       if(!far)hitAreas.push([r,n])
       if(!far||hot)labels.push({n,box:r})
     }
@@ -544,19 +580,26 @@ export function mountGraph(canvas,nodes,choose){
         row.push(p)
       }
     }
-    function coversPoint([l,t,r,b]){
+    // Ядра групп и соседние подписи всегда защищены occupied.
+    // На малом экране крупная группа может заслонить до трёх фоновых точек.
+    function coversPoint([l,t,r,b],budget){
       for(let i=(t-3)>>4;i<=(b+3)>>4;i++){
         const row=pointRows[i]
         if(!row)continue
-        for(const p of row)if(p.x>=l-3&&p.x<=r+3&&p.y>=t-3&&p.y<=b+3)return true
+        for(const p of row)if(p.x>=l-3&&p.x<=r+3&&p.y>=t-3&&p.y<=b+3&&--budget<0)return true
       }
       return false
     }
     const labelBudget=landscape?Math.max(10,Math.floor(w/56)):Math.max(10,Math.floor(H/32))
     const groupList=far?map.groups.filter(g=>available(g.vp.x,g.vp.y)).sort((a,b)=>
-      Number(b===activeGroup)-Number(a===activeGroup)||(crowded?b.members.length-a.members.length:a.members.length-b.members.length)):[]
+      Number(b===activeGroup)-Number(a===activeGroup)||b.members.length-a.members.length):[]
     for(const g of groupList){
       const {x,y}=g.vp
+      const hot=g===activeGroup
+      bg.beginPath();bg.arc(x,y,hot?7:5,0,tau)
+      bg.fillStyle='#0b191c';bg.fill()
+      bg.strokeStyle=hot?'#ffb475':'#75d5c7';bg.lineWidth=hot?1.6:.9;bg.stroke()
+      bg.fillStyle=hot?'#ffae6b':'#cef8eb';bg.fillRect(x-2,y-2,4,4)
       occupied.push([x-6,y-6,x+6,y+6])
       hitAreas.push([[x-12,y-12,x+12,y+12],g])
     }
@@ -567,7 +610,7 @@ export function mountGraph(canvas,nodes,choose){
       if(crowded&&!hot&&captionCount>=labelBudget)return
       const size=mini?(group?11:10):group?clamp(w/95,13,17):item.kind?clamp(w/105,12,15):12
       const font=(group?'600 ':'530 ')+size+'px Geist'
-      const name=group?item.label:item.shortName?.[+english]||(item.area||item.group==='rome'?item.name:item.example)
+      const name=group?item.label+' · '+item.members.length:item.shortName?.[+english]||(item.area||item.group==='rome'?item.name:item.example)
       const showDate=!group&&(hot||(!mini&&(item.landmark||zoom>2.4)))
       const sub=showDate?(dateOf(item).length<23?dateOf(item):tr('ок. ','c. ')+shortDate(item.year)):''
       const max=group?Math.min(w*.4,230):Math.min(w*(mini?.41:.215),265)
@@ -617,7 +660,7 @@ export function mountGraph(canvas,nodes,choose){
         if((crowded&&hud.height&&r[3]>hud.top-6)||r[1]<top+13||r[3]>bottom+24||blocked(r))continue
         if(group&&!hot){
           if(crowded&&(Math.abs(tx-x)>tw/2+58||Math.abs(yy-y)>72))continue
-          if(coversPoint(r))continue
+          if(coversPoint(r,crowded&&item.members.length>=12?(w<360?3:1):0))continue
         }
         const ex=clamp(x,r[0]+4,r[2]-4),ey=clamp(y,r[1],r[3])
         if(!group||Math.abs(tx-x)>5||Math.abs(ey-y)>15){
@@ -814,5 +857,5 @@ export function mountGraph(canvas,nodes,choose){
     if(e.key==='Enter'&&selected.overview)choose(selected)
   }
   $('#spin').onclick=()=>toggleSpin(!auto)
-  return {remember:id=>store.remember(id),focus,reset,seek,zoom:magnify,snapshot,request}
+  return {remember:id=>store.remember(id),ready:n=>n===selected?pending:null,focus,reset,seek,zoom:magnify,snapshot,request}
 }

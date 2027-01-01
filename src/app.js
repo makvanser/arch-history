@@ -2,6 +2,10 @@ import {mountGraph} from './graph.js'
 
 const $=s=>document.querySelector(s)
 const shapes={
+ compare:'M3 5h7v14H3z M14 5h7v14h-7z',
+ swap:'M3 8h17l-4-4 M21 16H4l4 4',
+ chain:'M10 13a5 5 0 0 0 7 .2l3-3a5 5 0 0 0-7-7l-1.7 1.7 M14 11a5 5 0 0 0-7-.2l-3 3a5 5 0 0 0 7 7l1.7-1.7',
+ replace:'M3 7h16l-3-3m3 3-3 3M21 17H5l3-3m-3 3 3 3',
  network:'M14 5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M7 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M22 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M10 7l-4 8M13 7l5 8M7 17h10',
  search:'M16 16l5 5 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0',
  grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
@@ -148,8 +152,8 @@ function setSheet(expanded){
   if(!expanded&&article.dataset.sheet==='expanded')sheetScroll=article.scrollTop
   article.dataset.sheet=expanded?'expanded':'compact'
   toggle.setAttribute('aria-expanded',String(expanded))
-  toggle.setAttribute('aria-label',expanded?tr('Свернуть карточку','Collapse details'):
-    tr('Развернуть карточку','Expand details')+' · '+article.getAttribute('aria-label'))
+  toggle.setAttribute('aria-label',expanded?tr('3D · Свернуть описание','3D · Collapse details'):
+    tr('Описание','Description')+' · '+article.getAttribute('aria-label'))
   if(mobileSheet.matches)article.scrollTop=expanded?sheetScroll:0
   refreshMobileFrame()
 }
@@ -297,24 +301,9 @@ function zoomPhoto(detail=false){
   light.showModal()
 }
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll(/[-–—]/g,' ')
-function results(){
-  const q=norm($('#library input').value).trim().split(/\s+/)
-  const list=items.filter(x=>(filter<0||filter===x.era) && q.every(w=>[x,otherLanguage.items[x.i]].some(v=>norm([v.name,v.example,v.region,v.place,v.wiki,v.year,v.date?.ru,v.date?.en,...archive.groups[v.culture],v.description,v.innovation,v.period,v.history,v.structure,v.legacy,JSON.stringify(archive.studies[x.id]||{}),archive.pairs[v.id].slice(0,2).join(" ")].join(' ')).includes(w))||(x.id==='vitruvius'&&[...books,...otherLanguage.books].some(b=>bookMatches(b,w)))))
-  $('#results').innerHTML=list.map(x=>'<button class="entry" data-id="'+x.id+'">'+photo(x,true)+'<span><strong>'+esc(x.name)+'</strong>'+esc(x.example)+' · '+esc(x.place)+'</span><time>'+esc(dateOf(x))+'</time>'+icon('right')+'</button>').join('')||'<p>'+tr('Тем не найдено. Попробуйте другое слово или выберите все эпохи.','No results. Try another word or select all periods.')+'</p>'
-  $('#results').scrollTop=0
-  $('#filters').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',+b.dataset.filter===filter))
-}
-$('#filters').innerHTML=[{id:-1,name:tr('Все разделы','All chapters')},...chapters].map(c=>'<button data-filter="'+c.id+'">'+c.name+'</button>').join('')
-function browse(search){
-  filter=-1
-  $('#library input').value=''
-  results()
-  library.showModal()
-  $('#filters').scrollLeft=0
-  if(search)$('#library input').focus()
-}
-$('#library input').oninput=results
-$('#library input').onkeydown=e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();library.close()}if(e.key==='Enter'){e.preventDefault();$('.entry')?.click()}}
+const catalogue=mountCatalogue()
+function results(){catalogue.render()}
+function browse(search){catalogue.open(search)}
 $('#count').textContent=items.length+tr(' тем, ',' topics, ')+edges+tr(' связи. Стили, региональные традиции, инженерные приёмы и архитектурные движения.',' links. Styles, regional traditions, construction techniques and movements.')
 $('#search').onclick=()=>browse(true)
 $('#list').onclick=()=>browse(false)
@@ -371,22 +360,31 @@ window.addEventListener('keydown',e=>{
   if(e.key==='ArrowLeft')step(-1)
   if(e.key==='ArrowRight')step(1)
 })
+const comparison=mountComparison()
 function rememberInspection(destination){
   graph.remember(active.id)
   if(!returnView)return
   const relative=article.scrollTop/Math.max(1,article.scrollHeight-article.clientHeight)
-  try{sessionStorage.setItem('atlas-inspection',JSON.stringify({destination,returnView,relative,camera:graph.snapshot(),wide:document.body.classList.contains('wide'),sheet:article.dataset.sheet}))}catch{}
+  try{sessionStorage.setItem('atlas-inspection',JSON.stringify({destination,returnView,relative,camera:graph.snapshot(),wide:document.body.classList.contains('wide'),sheet:article.dataset.sheet,comparison:comparison.snapshot()}))}catch{}
 }
 function load(){
-  const [id,section]=location.hash.slice(1).split('/')
-  const next=index.get(id)||index.get('origins')
-  const saved=returnView
+  const parts=location.hash.slice(1).split('/')
+  const pair=parts[0]==='compare'&&parts.length===3&&parts[1]!==parts[2]&&parts.slice(1).every(key=>Number.isInteger(index.get(key)?.i))?parts.slice(1).map(key=>index.get(key)):null
   let resume
   try{
     const state=JSON.parse(sessionStorage.getItem('atlas-inspection'))
     sessionStorage.removeItem('atlas-inspection')
-    if(state?.destination===location.href&&!next.overview){resume=state;returnView=state.returnView}
+    if(state?.destination===location.href)resume=state
   }catch{}
+  const origin=resume?.comparison?.origin||history.state?.compareFrom
+  if(comparison.open){
+    comparison.dismiss()
+    if(!pair&&parts[0]===active.id)return
+  }
+  const [id,section]=pair?[Number.isInteger(index.get(origin)?.i)?origin:pair[0].id]:parts
+  const next=index.get(id)||index.get('origins')
+  const saved=returnView
+  if(resume&&!next.overview)returnView=resume.returnView
   if(!next.overview&&!returnView&&history.state?.returnView)returnView=history.state.returnView
   select(next,false,resume|| (next.id===saved?.id?saved:null))
   if(resume){
@@ -394,6 +392,8 @@ function load(){
     if(resume.wide)$('#wide').click()
     document.fonts.ready.then(()=>{if(active===next)article.scrollTop=resume.relative*(article.scrollHeight-article.clientHeight)})
   }
+  if(pair)comparison.show(pair,resume?.comparison)
+  else if(resume?.comparison?.picker&&!next.overview)comparison.start(next,resume.comparison)
   if(section==='read'||id==='vitruvius'&&section){
     if(active.overview)read()
     else setSheet(true)

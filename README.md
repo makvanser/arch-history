@@ -6,7 +6,9 @@ An interactive 3D atlas of world architecture, designed primarily for architectu
 
 Explore a hologram-like map of architectural history. Travel along the timeline, zoom into a culture or period, and open a building to examine its model and read about its history, composition, construction and architectural significance.
 
-**627 topics · 19 chapters · 1,124 connections · 613 separately loaded 3D model files**
+**657 topics · 19 chapters · 1,209 connections · 643 separately loaded 3D model files**
+
+- Compare two buildings side by side with independent or linked cameras, bilingual study data and sources. [Try Amiens and Salisbury](https://makvanser.github.io/arch-history/?lang=en#compare/amiens-cathedral/salisbury-cathedral).
 
 [![The English atlas showing the full chronological 3D graph](.github/atlas-en-20261231.png)](https://makvanser.github.io/arch-history/?lang=en#atlas)
 
@@ -79,7 +81,7 @@ If your browser restricts local files, start a local server from the directory c
 ## Source code and authoring
 
 - [Editable source and object cards](src/) — one JSON document per object, modular JavaScript and the build pipeline.
-- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 613 separate geometry payloads loaded on demand (169 packed meshes and 444 analytical meshes); 14 further topics do not use a separate geometry payload.
+- [Bob model recipes](src/bob/) and [packed mesh data](assets/models/) — 643 separate geometry payloads loaded on demand (169 packed meshes and 474 analytical meshes); 14 further topics do not use a separate geometry payload.
 - [Model recipe specification](docs/model-recipes.md) and [object authoring guide](docs/authoring.md).
 
 With Node.js 22 or newer, run:

@@ -20,6 +20,34 @@ function detailPhoto(x){
  const photo=archive.details[x.id+'-detail']
  return photo&&{photo,example:photo.caption?.[+english]||x.example,place:x.place}
 }
+// Навигация остаётся внутри прокрутки статьи и не меняет маршрут объекта.
+function bindInspectionSections(){
+ const select=$('#inspectionSections'),bar=select.closest('.inspectBar')
+ const targets=[]
+ const add=(target,title)=>{
+   target.tabIndex=-1
+   select.add(new Option(title,String(targets.length)))
+   targets.push(target)
+ }
+ add(article.querySelector('.identity h1'),tr('В начало','Back to top'))
+ for(const el of article.querySelectorAll('.story > .chapterBlock h3, .story > h3, #books > h3, .story > .asideFact, .story > figure:not(.detailPhoto)')){
+   if(el.matches('figure'))add(el,tr('Иллюстрации','Illustrations'))
+   else if(el.matches('aside'))add(el,el.querySelector('strong').textContent)
+   else{
+     const next=el.nextElementSibling
+     if(next?.matches('h3')||next?.matches('.references:empty'))continue
+     add(el,el.textContent.slice(el.querySelector('b')?.textContent.length||0))
+   }
+ }
+ select.onchange=()=>{
+   const target=targets[Number(select.value)]
+   select.selectedIndex=0
+   if(!target)return
+   const delta=target.getBoundingClientRect().top-bar.getBoundingClientRect().bottom
+   article.scrollTop=target===targets[0]?0:article.scrollTop+delta-12
+   target.focus({preventScroll:true})
+ }
+}
 function inspectObject(x,rows){
  const lang=+english,other=archive.en.items[x.i]
  const [en,ru,,context]=archive.pairs[x.id]
@@ -63,9 +91,13 @@ function inspectObject(x,rows){
  const ref=[...new Set([x.source,x.secondary,x.date?.source,...(study.sources||[])].filter(Boolean))]
  const caption=val('caption')||x.example
  const sheetButton='<button id="sheetToggle" aria-controls="sheetStory" aria-expanded="false">'+
-   '<span class="sheetPreview"><strong>'+esc(name)+'</strong><small>'+esc(dateOf(x))+'</small></span>'+
-   '<span class="sheetFold">'+tr('Свернуть','Collapse')+'</span>'+icon('right')+'</button>'
- const head='<div class="inspectBar"><span>'+panelTitle+'</span>'+sheetButton+closeBtn+'<i></i></div>'
+   '<span class="sheetPreview"><strong>'+esc(x.shortName?.[lang]||name)+'</strong><span><small>'+esc(dateOf(x))+'</small><b>'+tr('Описание','Description')+'</b></span></span>'+
+   '<span class="sheetFold">3D</span>'+icon('right')+'</button>'
+ const sectionsLabel=tr('Разделы','Sections')
+ const jump='<div class="inspectJump"><select id="inspectionSections" aria-label="'+sectionsLabel+'" aria-controls="sheetStory"><option value="" disabled selected>'+sectionsLabel+'</option></select>'+icon('right')+'</div>'
+ const compareLabel=tr('Сравнить','Compare')
+ const compare='<button type="button" id="compare-open" aria-haspopup="dialog" aria-label="'+compareLabel+'" title="'+compareLabel+'">'+icon('compare')+'<span>'+compareLabel+'</span></button>'
+ const head='<div class="inspectBar"><span>'+panelTitle+'</span>'+sheetButton+jump+compare+closeBtn+'<i></i></div>'
  const title='<div class="identity"><h1>'+esc(name)+'</h1>'+(native&&native!==name?'<div class="original" dir="auto" lang="'+(study.lang||'en')+'">'+esc(native)+'</div>':'')+'</div>'
  const summary='<dl>'+facts.filter(([,s])=>s).map(([label,value])=>'<dt>'+label+'</dt><dd>'+esc(value)+'</dd>').join('')+'</dl>'
  const wiki=wikipediaLinks(en,ru,name,context)
@@ -77,5 +109,7 @@ function inspectObject(x,rows){
  article.innerHTML=head+'<div class="story" id="sheetStory">'+title+summary+wiki+sections+(person?bookList():'')+more+visual+extra+
    '<h3>'+tr('Связи и сравнения','Connections and comparisons')+'</h3>'+rows+links+'</div>'
  article.setAttribute('aria-label',name)
+ bindInspectionSections()
+ $('#compare-open').onclick=()=>comparison.start(x)
  article.onscroll=()=>{const meter=article.querySelector('.inspectBar i');if(meter)meter.style.transform='scaleX('+article.scrollTop/Math.max(1,article.scrollHeight-article.clientHeight)+')'}
 }

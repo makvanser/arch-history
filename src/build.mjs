@@ -68,7 +68,7 @@ for(const file of fs.readdirSync('assets/fonts'))copy('assets/fonts/'+file)
 for(const p of Object.values(photos).filter(Boolean)) copy(p.file)
 for(const name of ['style.css','column.svg','support.html'])fs.copyFileSync('src/'+name,out+name)
 const save=(name,text)=>fs.writeFileSync(path.join(out,name),text)
-save('style.css',read('style.css')+'\n'+read('inspection.css'))
+save('style.css',read('style.css')+'\n'+read('inspection.css')+'\n'+read('comparison.css'))
 save('index.html',read('index.html').replace('type="module" ',''))
 for(const plate of Object.values(plates).flat()){
   assert(/^assets\/plates\/[a-z0-9_-]+\.(png|webp|jpg|jpeg)$/i.test(plate.file))
@@ -123,6 +123,22 @@ for(const {geometry,id} of items){
 save('models.js','const modelManifest='+JSON.stringify(manifest)+';')
 console.log('Payloads',Object.keys(manifest).length)
 save('data.js','const archive='+JSON.stringify({chapters,items,photos,edges,books,romanIds,en,pairs,studies,details,groups,plates})+';')
-save('app.js',['i18n.js','pantheon.js','monuments.js','ancient.js','colosseum.js','roman-models.js','hologram.js','payload.js','chronology.js','graph.js','inspection.js'].map(f=>read(f).replace('export function','function')).join('\n')+'\n'+read('app.js').replace(/^import .*$/m,''))
+// Данные сравнения не заменяют карточки корпуса и не задают масштаб сеток.
+const comparisonData=JSON.parse(read('comparison-data.json'))
+for(const [id,entry] of Object.entries(comparisonData)){
+  assert(items.some(n=>n.id===id),id)
+  const bilingual=v=>assert(Array.isArray(v)&&v.length===2&&v.every(s=>typeof s==='string'&&s.trim())&&/[а-яё]/i.test(v[0])&&!/[а-яё]/i.test(v[1]),id)
+  for(const [url,...names] of entry.sources){
+    assert(new URL(url).protocol==='https:',id)
+    bilingual(names)
+  }
+  for(const [name,value,unit,source,op] of entry.dimensions||[]){
+    bilingual(name)
+    assert(Number.isFinite(value)&&value>0&&['m','m²'].includes(unit),id)
+    assert(Number.isInteger(source)&&entry.sources[source]&&[undefined,'>'].includes(op),id)
+  }
+  for(const [key,val] of Object.entries(entry))if(!['sources','dimensions'].includes(key))bilingual(val)
+}
+save('app.js','const comparisonData='+JSON.stringify(comparisonData)+';\n'+['i18n.js','pantheon.js','monuments.js','ancient.js','colosseum.js','roman-models.js','hologram.js','payload.js','chronology.js','graph.js','inspection.js','compare-view.js','comparison.js','catalog.js'].map(f=>read(f).replace('export function','function')).join('\n')+'\n'+read('app.js').replace(/^import .*$/m,''))
 save('.nojekyll','')
 console.log({topics:items.length,edges,photos:Object.values(photos).filter(Boolean).length,missing:items.filter(x=>!photos[x.id]).map(x=>x.id)})

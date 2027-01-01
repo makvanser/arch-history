@@ -119,8 +119,8 @@ function makeProjector(surface,glow){
         for(let i=1;i<points.length;i++)for(const p of [points[i-1],points[i]])wire.push(p[0],p[1],p[2],b,0,0,0)
       }
     }
-    if(typeof kind==='string'&&kind.startsWith('bob:')){
-      const {faces,edges}=unpackBob(kind)
+    if(kind?.packed||typeof kind==='string'&&kind.startsWith('bob:')){
+      const {faces,edges}=kind.packed?unpackBob('packed',kind):unpackBob(kind)
       for(const face of faces)g.face(face,.75)
       for(const edge of edges)g.line(edge,.78)
     }else if(Object.hasOwn(namedMeshes,kind)&&kind!=='pyramid'){

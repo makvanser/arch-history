@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url'
 const base=new URL('../',import.meta.url)
 export function checkInspection(accept=false){
  const record=new URL('docs/inspection.review.json',base)
- const files=['docs/inspection.md','src/index.html','src/inspection.js','src/inspection.css','src/style.css','src/app.js','src/graph.js','src/chronology.js','src/chapters.json','src/hologram.js','src/payload.js','src/i18n.js','src/corpus.mjs','qa/inspect.cjs']
+ const files=['docs/inspection.md','src/index.html','src/inspection.js','src/inspection.css','src/comparison.js','src/comparison-data.json','src/comparison.css','src/compare-view.js','docs/comparison.md','docs/atlas-ux.md','src/style.css','src/app.js','src/catalog.js','src/graph.js','src/chronology.js','src/chapters.json','src/hologram.js','src/payload.js','src/i18n.js','src/corpus.mjs','qa/inspect.cjs']
  const hash=f=>createHash('sha256').update(fs.readFileSync(new URL(f,base),'utf8').replace(/\r\n/g,'\n')).digest('hex')
  const snapshot=Object.fromEntries(files.map(f=>[f,hash(f)]))
  if(accept)fs.writeFileSync(record,JSON.stringify(snapshot,null,2)+'\n')

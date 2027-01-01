@@ -39,6 +39,24 @@
 
 .inspection .citation{margin-left:0}
 .references{font-size:14px}
+.inspectBar{container-type:inline-size}
+.inspectBar .close{flex:none;min-height:44px;min-width:44px}
+.inspectBar #compare-open{margin-left:0;flex:none;min-height:44px;min-width:44px}
+.inspectJump{position:relative;margin-left:auto;flex:none;height:100%}
+.inspectJump svg{pointer-events:none;position:absolute;right:8px;top:50%;transform:translateY(-50%) rotate(90deg);width:15px;height:15px;color:var(--ice)}
+#inspectionSections{cursor:pointer;display:block;width:108px;min-height:44px;height:100%;padding:0 26px 0 9px;color:var(--fg);background:transparent;border:none;border-inline:1px solid var(--line);border-radius:0;appearance:none;font:500 14px Geist,sans-serif;outline-offset:-3px}
+#inspectionSections option{background:#102221;color:var(--fg)}
+#inspectionSections:hover{background:#ffac6911}
+@container (max-width:520px){
+ .inspectBar #compare-open{width:44px;padding:0}
+ .inspectBar #compare-open span{display:none}
+ .inspectBar>span{letter-spacing:.05em}
+}
+@container (max-width:380px){
+ .inspectBar>span{display:none}
+ .inspectJump{margin-left:0}
+ .inspectBar #compare-open{margin-left:auto}
+}
 @keyframes arrive{from{opacity:0;transform:translateX(38px)}to{opacity:1;transform:none}}
 #sheetToggle{display:none}
 @media(max-width:960px) and (orientation:portrait){
@@ -46,15 +64,20 @@
  #article.inspection[open]{right:max(10px,env(safe-area-inset-right));bottom:calc(var(--base) + 4px);--pad:16px;animation:none;scroll-padding-top:52px}
  #article.inspection[open][data-sheet=compact]{top:auto;height:clamp(66px,11dvh,92px);overflow:hidden}
  .inspection[data-sheet=compact] .story,.inspection[data-sheet=compact] .sheetFold,
- .inspection[data-sheet=compact] .inspectBar i,.inspection[data-sheet=expanded] .sheetPreview{display:none}
+ .inspection[data-sheet=compact] .inspectJump,.inspection[data-sheet=compact] .inspectBar i,.inspection[data-sheet=expanded] .sheetPreview{display:none}
  .inspection[data-sheet=compact] .inspectBar{height:100%}
  .inspectBar{height:46px;padding:0;font-size:10px}
  .inspectBar:before,.inspectBar>span{display:none}
- #sheetToggle{display:flex;flex:1;min-width:0;justify-content:space-between;height:100%;padding:0 12px;text-align:left;outline-offset:-4px}
+ #sheetToggle{display:flex;flex:1;min-width:44px;min-height:44px;justify-content:space-between;height:100%;padding:0 10px;text-align:left;outline-offset:-4px;gap:6px}
+ #sheetToggle[aria-expanded=true]{justify-content:flex-start}
+ .inspectBar #compare-open{width:44px;padding:0}
+ .inspectBar #compare-open span{display:none}
  #sheetToggle svg{transform:rotate(-90deg);color:var(--ice)}
  #sheetToggle[aria-expanded=true] svg{transform:rotate(90deg)}
  .sheetFold{font:500 12px/1.2 var(--mono);color:var(--ice);text-transform:uppercase}
- .sheetPreview{display:grid;min-width:0;gap:4px}
+ .sheetPreview{display:grid;grid-template-columns:minmax(0,1fr);min-width:0;gap:4px;flex:1}
+ .sheetPreview>span{display:flex;align-items:center;justify-content:space-between;gap:6px}
+ .sheetPreview b{font:500 12px/1.2 Geist,sans-serif;color:var(--ice);flex:none}
  .sheetPreview strong{font:400 clamp(17px,4.7vw,25px)/1.07 var(--display);color:var(--fg);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
  .sheetPreview small{font:500 11px/1.15 var(--mono);color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  .inspection .story{font-size:16px}
